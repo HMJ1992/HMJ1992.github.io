@@ -155,6 +155,20 @@ div#archive {
 }
 
 /* ---------- above the fold ---------- */
+/* The theme paints #page-header with $light-blue (a solid #49b1f5) before any
+   background-image arrives. On archive/category/tag pages top_img resolves to
+   false, so that blue is all the visitor sees — a 400px flat blue slab where the
+   starfield should be. Clearing it lets #web_bg show through, which is what the
+   reference layout does. */
+#page-header {
+  background: 0 0 !important;
+}
+
+#page-header::before {
+  background: 0 0 !important;
+  display: none !important;
+}
+
 /* The theme reserves 400px for a post header whose background is transparent,
    so the body copy starts ~526px down. Trimming it roughly doubles the amount
    of text visible on a 813px viewport. */
@@ -162,9 +176,19 @@ div#archive {
   height: 260px;
 }
 
+/* Archive, category and tag pages have no banner image, so a 400px empty band is
+   pure dead space. 200px keeps the title legible without pushing content down. */
+#page-header.not-home-page {
+  height: 200px;
+}
+
 @media (max-width: 768px) {
   #page-header.post-bg {
     height: 210px;
+  }
+
+  #page-header.not-home-page {
+    height: 150px;
   }
 }
 
