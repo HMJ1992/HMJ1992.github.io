@@ -182,6 +182,16 @@ div#archive {
   height: 200px;
 }
 
+/* The theme positions this title absolutely at top:200px, a value chosen for the
+   400px header it ships with. Shrinking the header to 200px made that offset land
+   exactly on the container's bottom edge, so the title overflowed out of the
+   header and was painted underneath the first content card.
+   Centring on the box is independent of the height we pick. */
+#page-header #page-site-info {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
 @media (max-width: 768px) {
   #page-header.post-bg {
     height: 210px;
