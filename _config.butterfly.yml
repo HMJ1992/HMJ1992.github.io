@@ -294,7 +294,7 @@ inject:
   head:
     - <link rel="preload" as="image" href="/img/astronaut.webp" fetchpriority="high">
     - <link rel="stylesheet" href="/css/hebing.css">
-    - <meta name="google-adsense-account" content="ca-pub-7304614629052385">
+    - <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7304614629052385" crossorigin="anonymous"></script>
     - <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin="">
 
 # CDN 配置
@@ -311,8 +311,4 @@ footer:
   copyright: true
 
 google_adsense:
-  enable: true
-  auto_ads: false
-  js: https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
-  client: ca-pub-7304614629052385
-  enable_page_level_ads: false
+  enable: false
