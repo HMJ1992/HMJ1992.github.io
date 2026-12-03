@@ -196,6 +196,19 @@ div#archive {
   transform: translateY(-50%);
 }
 
+/* The theme animates #site-title in with `titleScale` (opacity 0 -> 1, scale
+   .7 -> 1). A CSS animation only advances in a visible document: if the page is
+   restored from the back/forward cache, opened in a background tab, or the tab is
+   not composited for any reason, the animation sits at 0% and the page title is
+   permanently invisible. That is a blank h1 for a category page, which is exactly
+   the element search engines read.
+   Setting the end state as the base style means the title is readable even if the
+   animation never runs; the animation still plays when it does. */
+#page-header #page-site-info h1 {
+  opacity: 1;
+  transform: none;
+}
+
 @media (max-width: 768px) {
   #page-header.post-bg {
     height: 210px;
