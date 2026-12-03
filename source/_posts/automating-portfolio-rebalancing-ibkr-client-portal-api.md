@@ -9,7 +9,7 @@ tags:
 categories:
   - Investing
 keywords: investing, brokers, tracking, automating portfolio rebalancing ibkr client portal api
-description: "Interactive Brokers' Client Portal Web API can drive a rebalancing script end to end, but the work lives in three places most people underestimate: the session lifecycle, the order-preview handshake, "
+description: Interactive Brokers' Client Portal API can automate rebalancing, but the session lifecycle and order-preview handshake decide whether it works.
 cover: /img/covers/6c590ab1.webp
 abbrlink: 6c590ab1
 ---

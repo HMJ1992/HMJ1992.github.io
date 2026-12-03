@@ -9,7 +9,7 @@ tags:
 categories:
   - Crypto & Web3
 keywords: crypto, bitcoin, nodes, bitcoin core tor only no clearnet peers
-description: Forcing Bitcoin Core behind Tor only is a dozen lines of config plus a Tor daemon, and the cost is real but predictable — slower initial block download, a quieter mempool, and measurably less outbound
+description: Running Bitcoin Core behind Tor only takes a dozen config lines. The cost is a slower initial sync and a quieter mempool — both measurable.
 cover: /img/covers/9d5db1b5.webp
 abbrlink: 9d5db1b5
 ---
