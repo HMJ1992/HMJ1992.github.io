@@ -97,3 +97,7 @@ Only after the other wins. Generation is roughly a third of the bill, and a chea
 **How many chunks should I retrieve per query?**
 
 Cap retrieved chunks at 5 and rerank before truncating. Six chunks at 400 tokens is 2,400 input tokens per query, and retrieval that returns ten doubles it. 20 chunks is often within 3 points of 5 on quality while costing four times the input.
+
+**What is the cost per query if I cut reranker candidates from 100 to 20?**
+
+At 20 candidates the reranker drops from $80.00 to $16 per 1,000 queries and the total falls from $104 to $40 — a 60% cost cut, for the 6 NDCG points measured earlier. The reranker dominates the bill, so candidate count is the first cheap win.

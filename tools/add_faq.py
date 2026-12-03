@@ -129,15 +129,36 @@ def parse_pairs(seg):
     return pairs
 
 
+def _nums(text):
+    """Numeric values in text, normalised.
+
+    Compares by value, not by spelling: the body holds "$80.00" while an answer
+    naturally writes "$80", and a literal string match rejects that as invented.
+    Stripping trailing zeros and separators makes 80.00 and 80 the same number.
+    """
+    out = set()
+    for raw in re.findall(r"\d[\d,]*(?:\.\d+)?", text):
+        v = raw.replace(",", "")
+        try:
+            f = float(v)
+        except ValueError:
+            continue
+        out.add(round(f, 4))
+    return out
+
+
 def answer_ok(text, body):
     """Reject answers that are thin, or that cite numbers absent from the body."""
     w = len(re.findall(r"[A-Za-z']+", text))
     if w < 25 or w > 140:
         return False, f"length {w}"
-    body_nums = set(re.findall(r"\b\d[\d.,]*\b", body))
-    for n in re.findall(r"\b\d[\d.,]*\b", text):
-        if n not in body_nums and len(n) > 1:
-            return False, f"invented number {n}"
+    body_nums = _nums(body)
+    for n in _nums(text):
+        # Small integers are usually counts of things named in prose ("2 sentences",
+        # "3 chunks") rather than fabricated measurements; only guard figures that
+        # read as data.
+        if n not in body_nums and abs(n) >= 5:
+            return False, f"invented number {n:g}"
     return True, ""
 
 

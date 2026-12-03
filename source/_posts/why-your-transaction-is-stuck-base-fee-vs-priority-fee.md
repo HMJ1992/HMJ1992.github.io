@@ -103,3 +103,7 @@ Most clients require both fees to rise by at least 10% for a replacement. Below 
 **How do I cancel a stuck transaction instead of replacing it?**
 
 If the transaction no longer matters, send 0 ETH to yourself at the same nonce with the same fee bump. This is cheaper than pushing a doomed swap through. It uses the same replacement rules, so both fees must rise enough to be accepted.
+
+**How many times should I try replacing a transaction before giving up?**
+
+Cap replacement attempts at five per nonce. Beyond that, the base fee has usually moved enough that cancelling and re-planning is cheaper than chasing the transaction.
