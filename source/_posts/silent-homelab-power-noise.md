@@ -82,7 +82,7 @@ Measured result: 52 dBA → 44 dBA, and idle draw 138 W → 121 W because the fa
 themselves are a meaningful load.
 
 **If you are buying hardware for a homelab, do not buy a 2U enterprise server.** A
-modern desktop platform (Ryzen or a used Xeon E-2200 board) idles at 25–40 W in the same
+modern [desktop platform](/posts/122b1095/) (Ryzen or a used Xeon E-2200 board) idles at 25–40 W in the same
 workload. The R730 is cheap to buy and expensive to run; the arithmetic flips within
 18 months at European electricity prices.
 

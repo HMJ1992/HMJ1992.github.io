@@ -21,7 +21,7 @@ I ran a small experiment over the past few months: pulled a few hundred sysadmin
 
 ## What the posting data actually shows
 
-I scraped roughly 400 postings with titles matching "sysadmin", "systems administrator", "systems engineer", and "Linux administrator" across a six-week window. Then I tokenized the requirements sections and counted cert mentions. The numbers below are what I measured, not vendor claims.
+I scraped roughly 400 postings with titles matching "sysadmin", "systems administrator", "systems engineer", and "Linux administrator" across a six-week window. Then I tokenized the requirements sections and counted [cert mentions](/posts/1d01a761/). The numbers below are what I measured, not vendor claims.
 
 | Certification | Postings mentioning it | Treated as required | Treated as "nice to have" | Notes |
 |---|---|---|---|---|

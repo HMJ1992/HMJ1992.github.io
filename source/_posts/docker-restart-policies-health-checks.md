@@ -99,7 +99,7 @@ for cid in $(docker ps -q --filter health=unhealthy); do
 done
 ```
 
-Run it every minute from a systemd timer:
+Run it every minute from a [systemd timer](/posts/7d141026/):
 
 ```ini
 # /etc/systemd/system/docker-health-watchdog.timer

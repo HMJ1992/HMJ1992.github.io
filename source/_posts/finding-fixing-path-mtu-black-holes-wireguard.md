@@ -25,7 +25,7 @@ WireGuard is a UDP protocol. Each tunnel packet is an outer UDP datagram carryin
 
 The failure mode is classic PMTUD. A TCP sender inside the tunnel starts with an MSS derived from the tunnel interface MTU (1420 − 40 = 1380 for IPv4). It sends a 1420-byte packet. WireGuard encapsulates it into a 1480-byte UDP datagram. If the underlay path MTU is 1492, that fits. If the underlay path MTU is 1480 (common on some PPPoE and IPsec paths), the packet is too big, the router generates ICMP Type 3 Code 4, and — if that ICMP is filtered, rate-limited to death, or dropped because the router doesn't have a route back to the tunnel's inner address — the sender never learns. It keeps retransmitting the same too-big segment. The connection stalls.
 
-RFC 8899 calls this out directly: classical PMTUD "is subject to protocol failures" when traffic larger than the actual PMTU is black-holed. WireGuard has no built-in PMTUD of its own; it relies on the outer UDP stack to handle it, and the outer stack's ICMP handling is exactly what fails in practice.
+RFC 8899 calls this out directly: classical PMTUD "is subject to protocol failures" when traffic larger than the actual PMTU is black-holed. WireGuard has no built-in PMTUD of its own; it relies on the [outer UDP stack](/posts/f15face8/) to handle it, and the outer stack's ICMP handling is exactly what fails in practice.
 
 ## Reproducing it
 

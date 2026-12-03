@@ -17,7 +17,7 @@ abbrlink: dacf1510
 
 **Bottom line:** systemd timers do not start a second copy of a service that is still running, and a `flock`-guarded `ExecStart` closes the remaining gap where a job outlives its timer interval, so the combination gives you overlap protection and idempotent side effects that cron never provided.
 
-cron will happily start a second copy of a job while the first is still running. If that job rotates logs, syncs a directory, or charges a card, you get two rotations, two syncs, or two charges. systemd's timer semantics already refuse to restart an active unit, and adding an advisory lock inside the service makes the guarantee explicit and testable. What follows is the setup I run, the unit files, and the failure modes I have actually hit.
+cron will happily start a second copy of a job while the first is still running. If that job rotates logs, syncs a directory, or charges a card, you get two rotations, two syncs, or two charges. systemd's timer semantics already refuse to restart an active unit, and adding an [advisory lock](/posts/3e03d385/) inside the service makes the guarantee explicit and testable. What follows is the setup I run, the unit files, and the failure modes I have actually hit.
 
 ## Why cron overlaps and systemd timers do not
 

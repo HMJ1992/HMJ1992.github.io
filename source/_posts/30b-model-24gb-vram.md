@@ -20,7 +20,7 @@ abbrlink: 5a7b3c21
 **Bottom line:** A 30B-class model at 4-bit quantisation fits on a 24 GB card with room
 for about 16k tokens of context, and runs at 25–40 tokens/sec on an [RTX 4090](/posts/a75160f1/). Push the
 context past what fits in VRAM and throughput collapses to 2–5 tokens/sec — not gradually,
-but in a cliff. The number that decides everything is not model size. It is KV cache size
+but in a cliff. The number that decides everything is not model size. It is [KV cache size](/posts/347ebab6/)
 at your intended context length.
 
 That distinction is what this post is about, because most "will it run" tables ignore it

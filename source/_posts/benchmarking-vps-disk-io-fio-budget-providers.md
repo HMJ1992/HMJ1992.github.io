@@ -27,7 +27,7 @@ Before benchmarking I did three things that matter more than the fio invocation 
 
 1. Wrote the full disk once with `dd` so the thin-provisioned volume was actually allocated. Benchmarking a freshly provisioned sparse volume measures the host's page cache and nothing else.
 2. Dropped caches before every read test.
-3. Ran each job three times and kept the median. The first run on a noisy neighbour host is often an outlier in both directions.
+3. Ran each job three times and kept the median. The first run on a [noisy neighbour host](/posts/7d141026/) is often an outlier in both directions.
 
 The test file was 4 GB, twice the RAM of the smallest instance, so the page cache could not absorb the working set. All I/O used `--direct=1` to bypass the page cache entirely.
 
