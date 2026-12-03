@@ -11,41 +11,47 @@ def cut(text, start_marker, end_marker, replacement):
     return text[:i] + replacement + text[j:]
 
 MENU = '''menu:
-  AI Tools||fa-solid fa-robot||hide:
-    ChatGPT: https://chatgpt.com/
-    Claude: /categories/ai/claude
-    Gemini: https://gemini.google.com/app
-    Perplexity: https://www.perplexity.ai/
-    Grok: https://grok.com/
+  AI||fa-solid fa-robot||hide:
+    AI Tools: /categories/ai/tools
     Local LLMs: /categories/ai/local-llm
-    Agents: /categories/ai/agents
-  Web3||fa-solid fa-coins||hide:
-    Wallets: /categories/web3/wallets
-    Running a Node: /categories/web3/nodes
-    Airdrops: /categories/web3/airdrops
-  VPS & Hosting||fa-solid fa-server||hide:
-    Getting Started: /categories/vps/basics
-    Nginx: /categories/vps/nginx
-    Docker: /categories/vps/docker
-    Cloudflare: /categories/vps/cloudflare
-  Self-Hosting||fa-solid fa-house-laptop||hide:
-    Home Lab: /categories/selfhost/lab
-    NAS: /categories/selfhost/nas
-    Monitoring: /categories/selfhost/monitoring
-    Backups: /categories/selfhost/backups
-  OS Guides||fa-solid fa-gear||hide:
-    Linux: /categories/os/linux
-    macOS: /categories/os/macos
-    Windows: /categories/os/windows
-    Android: /categories/os/android
-    iOS: /categories/os/ios
-  Toolbox||fa-solid fa-toolbox||hide:
-    Command Line: /categories/tools/cli
-    Git: /categories/tools/git
-    Security Checks: /categories/tools/security
-    Crontab Guru: https://crontab.guru/
-    DNS Leak Test: https://browserleaks.com/dns
-  Directory: /links/ || fa-solid fa-link
+    AI Agents: /categories/ai/agents
+    AI Hardware: /categories/ai/hardware
+    Prompting: /categories/ai/prompting
+  Crypto & Web3||fa-solid fa-coins||hide:
+    Bitcoin: /categories/crypto/bitcoin
+    Ethereum: /categories/crypto/ethereum
+    Wallets & Keys: /categories/crypto/wallets
+    Running a Node: /categories/crypto/nodes
+    DeFi: /categories/crypto/defi
+    On-Chain Data: /categories/crypto/onchain
+  Investing||fa-solid fa-chart-line||hide:
+    Index Funds: /categories/investing/index-funds
+    Brokers: /categories/investing/brokers
+    Portfolio Tracking: /categories/investing/tracking
+    Tax & Records: /categories/investing/tax
+  Hardware||fa-solid fa-microchip||hide:
+    PC Builds: /categories/hardware/pc-builds
+    Homelab Gear: /categories/hardware/homelab
+    Storage: /categories/hardware/storage
+    Reviews: /categories/hardware/reviews
+  Servers & Network||fa-solid fa-server||hide:
+    VPS: /categories/servers/vps
+    Linux: /categories/servers/linux
+    Docker: /categories/servers/docker
+    Nginx & Caddy: /categories/servers/web-servers
+    Networking: /categories/servers/networking
+    Cloudflare: /categories/servers/cloudflare
+  Software||fa-solid fa-code||hide:
+    Developer Tools: /categories/software/dev-tools
+    Self-Hosted Apps: /categories/software/self-hosted
+    Privacy: /categories/software/privacy
+    Automation: /categories/software/automation
+  IT & Career||fa-solid fa-briefcase||hide:
+    Certification: /categories/it/certification
+    Sysadmin: /categories/it/sysadmin
+    Remote Work: /categories/it/remote-work
+  Deals: /deals/ || fa-solid fa-tags
+  About: /about/ || fa-solid fa-user
 
 '''
 
@@ -67,9 +73,9 @@ out = cut(out, 'subtitle:\n  enable: true', 'index_layout:', '''subtitle:
   enable: true
   effect: true
   sub:
-    - Field notes on AI, Web3, VPS and self-hosting.
-    - Tested commands, real configs, no fluff.
-    - Everything here I have actually run.
+    - AI, crypto, hardware and the servers behind them.
+    - Tested commands, real configs, actual numbers.
+    - Written by an engineer, for people who run things.
 
 ''')
 # 4. 404
@@ -80,7 +86,7 @@ out = cut(out, "  message_prev: '本文已发布'", "# 侧边栏\n", '''  messag
 
 ''')
 # 6. announcement
-out = out.replace('    content: 联系方式：alpineba@gmail.com', '    content: Written and maintained by an AI engineer. Corrections welcome.')
+out = out.replace('    content: 联系方式：alpineba@gmail.com', '    content: Independent testing, no sponsored verdicts. Corrections welcome.')
 # 7. comments off (no Twikoo backend on this site)
 out = cut(out, 'comments:\n  use: Twikoo', 'lightbox:', '''comments:
   use: ''

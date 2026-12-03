@@ -17,16 +17,25 @@ If a command in a guide fails, that is a bug and I want to know. Please include:
 - the output or error message
 - your OS and version
 
+Corrections are handled first, usually within a few days, and the post is updated with a
+note when the fix changes the conclusion.
+
 ## Topic requests
 
 Tell me what broke. "How do I back up a Proxmox VM to a NAS without a full restore
 test" is a usable request. "Write about Kubernetes" is not.
 
+## Advertising and review units
+
+Manufacturers may send hardware for review. The conditions are in the
+[editorial policy](/disclaimer/): the unit is disclosed in the post, there is no
+pre-publication review, and a bad result gets published as a bad result.
+
 ## Email
 
-**hello@bytecraft.example** — replace this with the real address before launch.
+hello@bytecraft.dev
 
-## Response time
+## What I will not do
 
-Corrections are handled first, usually within a few days. Topic requests are
-queued and answered in batches; a reply does not always mean the post is coming.
+No paid link insertions, no "guest post" placements, no sponsored posts with a
+pre-approved verdict. Those are the arrangements that make a review site worthless.

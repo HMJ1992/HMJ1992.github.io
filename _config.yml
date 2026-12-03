@@ -4,8 +4,8 @@
 # Site
 title: Bytecraft
 subtitle: AI, Web3, VPS & self-hosting notes
-description: Hands-on notes on AI tooling, Web3 infrastructure, VPS operations and self-hosting. Every guide here has been run end to end before it was published.
-keywords: AI, Web3, VPS, self-hosting, Linux, Docker, Nginx, Cloudflare, homelab, tutorials
+description: Independent, hands-on coverage of AI, crypto and Web3, investing tools, PC hardware, servers, networking and self-hosted software — written by an engineer who runs this stack daily.
+keywords: AI, crypto, bitcoin, Web3, investing, index funds, PC hardware, homelab, VPS, Linux, Docker, Nginx, self-hosting, networking, software reviews, technology
 author: Bytecraft
 language: en
 timezone: UTC
