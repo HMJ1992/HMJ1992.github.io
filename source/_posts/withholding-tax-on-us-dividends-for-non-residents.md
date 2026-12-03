@@ -1,0 +1,71 @@
+---
+title: Withholding Tax on US Dividends for Non-Residents
+date: 2026-12-04 01:18:03
+updated: 2026-12-04 01:18:03
+tags:
+  - dividend
+  - withholding
+  - nonresident
+categories:
+  - Investing
+keywords: dividend, withholding, nonresident, withholding tax on us dividends for non residents
+description: The US withholds 30% on dividends paid to non-resident aliens by default, reduced to 15% or lower under a treaty with a valid W-8BEN on file.…
+cover: /img/covers/38ee7644.webp
+abbrlink: 38ee7644
+---
+**Bottom line:** The US withholds 30% on dividends paid to non-resident aliens by default, reduced to 15% or lower under a treaty with a valid W-8BEN on file. Interest and capital gains are generally not withheld. The form is valid three calendar years and must be renewed.
+
+## The default and the treaty
+
+Without a W-8BEN, brokers withhold 30% at source on every dividend. With the form and a treaty claim, the treaty rate applies — commonly 15%, sometimes 10% or 0%.
+
+| Situation | Rate |
+|---|---|
+| No W-8BEN | 30% |
+| W-8BEN, treaty 15% | 15% |
+| W-8BEN, treaty 10% | 10% |
+| Irish-domiciled ETF | 15% at fund level, 0% to you |
+
+## The Irish-domiciled route
+
+A US-domiciled ETF holding US stocks suffers 15% at the fund level when the fund's treaty applies (with a valid W-8BEN at the fund), and distributes net. An Irish-domiciled equivalent suffers 15% on the underlying US dividends under the US–Ireland treaty and then distributes with **no** further withholding to a non-resident holder — and Ireland levies nothing.
+
+The result is the same 15% either way on US-source dividends, but the Irish fund avoids the US estate-tax exposure above $60,000 that US-domiciled holdings carry for many non-residents.
+
+## Estate tax
+
+US situs assets over $60,000 are exposed to US estate tax at up to 40% for non-residents without a treaty estate provision. Irish-domiciled ETFs are not US situs. For a long-horizon portfolio this is usually the deciding factor, not the 15 points of withholding.
+
+## The paperwork
+
+W-8BEN at each broker, renewed before the third calendar year ends. Name must match the account exactly. A treaty claim without a tax id in some jurisdictions gets the 30% default instead.
+
+## Crediting the withheld tax
+
+The withheld amount is generally creditable at home, subject to the home country's rules and a ceiling. Keep the annual tax statement; without it the credit is unavailable and the 15% is a pure loss.
+
+## What to check on the statement
+
+Dividend gross, withheld, and the rate applied. A rate of 30% on a treaty country means the form lapsed — fix it before the next pay date, refunds are slow and often partial.
+
+## Operating notes
+
+Confirm the applied rate on every dividend statement. 30% on a treaty country means the W-8BEN lapsed or the name does not match — fix it before the next pay date, since refunds are slow and often partial.
+
+```text
+Statement → Dividends → Gross / Withheld / Rate applied
+```
+
+Rate above the treaty figure is a form problem. Rate at treaty level with no tax id on file is a jurisdiction problem.
+
+## Form lifecycle
+
+Three calendar years from signature. Calendar-year renewal, not anniversary — a form signed in December expires the same time as one signed in January of that year. Diarise it two months before expiry.
+
+## Domicile choice
+
+US-domiciled and Irish-domiciled funds both suffer 15% on US-source dividends under the applicable treaty, so withholding is not the deciding factor between them. US estate-tax exposure above $60,000 on US-situs holdings usually is; Irish funds sit outside it.
+
+## Crediting it home
+
+Keep the annual statement — without it the credit is unavailable and the withheld amount is a pure loss. Check the home country's ceiling; a credit above it is not refundable.

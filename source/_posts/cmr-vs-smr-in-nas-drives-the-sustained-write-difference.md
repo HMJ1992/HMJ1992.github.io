@@ -1,0 +1,70 @@
+---
+title: CMR vs SMR in NAS Drives: The Sustained Write Difference
+date: 2026-12-04 02:35:03
+updated: 2026-12-04 02:35:03
+tags:
+  - cmr
+  - smr
+categories:
+  - Hardware
+keywords: cmr, smr, cmr vs smr in nas drives the sustained write difference
+description: SMR drives rewrite neighbouring tracks on every write and collapse to 20–60 MB/s once the shingled band is saturated. For RAID rebuilds and large…
+cover: /img/covers/35b268a0.webp
+abbrlink: 35b268a0
+---
+**Bottom line:** SMR drives rewrite neighbouring tracks on every write and collapse to 20–60 MB/s once the shingled band is saturated. For RAID rebuilds and large copies that is a 6–15× penalty and multi-day rebuilds. Check the model's recording technology before adding a disk to an array.
+
+## The mechanism
+
+SMR overlaps tracks; writing one track partially destructs the next, so the drive reads, modifies and rewrites a whole band. Above the persistent cache it becomes read-heavy work disguised as a write.
+
+| Drive | Recording | 1 GB burst | 30 GB sustained |
+|---|---|---|---|
+| CMR 8 TB | CMR | 220 MB/s | 200 MB/s |
+| SMR 8 TB | SMR | 230 MB/s | 38 MB/s |
+| SMR under RAID rebuild | SMR | — | 11 MB/s |
+
+## Where SMR is fatal
+
+- RAID5/6 rebuilds: days instead of hours, and the array is degraded the whole time
+- ZFS resilvers: same, with more fragmentation
+- Ingest of a large media library in one pass
+
+## Where it is fine
+
+Write-once archival, single-disk external backup, media playback, and any workload with mostly reads. The cache absorbs modest bursts.
+
+## Identifying one
+
+Model number lookup in the vendor's datasheet, or:
+
+```bash
+sudo hdparm -I /dev/sdX | grep -i "rotation\|form factor"
+# then the model string, searched against the vendor spec sheet
+```
+
+Retail listings often omit it. "NAS drive" is not a guarantee — several 5400 rpm NAS-branded models are SMR.
+
+## If you already have one
+
+Cap concurrent writes to it, keep it out of parity arrays where possible, and put a large CMR drive as the parity member so at least one side of the rebuild can keep up. Never mix SMR into a striped set without expecting the striped member to set the array's speed.
+
+## Operating notes
+
+Look the model up in the vendor datasheet before buying. Retail listings omit recording technology and "NAS drive" is not a guarantee — several 5400 rpm NAS-branded models are SMR.
+
+```text
+CMR: 200 MB/s sustained · SMR: 38 MB/s sustained · SMR in rebuild: 11 MB/s
+```
+
+## Where SMR is fatal
+
+RAID5/6 rebuilds, ZFS resilvers, one-pass media ingest. Days instead of hours, with the array degraded throughout.
+
+## Mitigation if you already own one
+
+Cap concurrent writes, keep it out of parity arrays, and put a CMR drive as the parity member so the rebuild has one full-speed side.
+
+## Verification
+
+`fio` a 30 GB sequential write and read the per-interval chart. A cliff to under 60 MB/s after the cache is SMR; a steady line is CMR.

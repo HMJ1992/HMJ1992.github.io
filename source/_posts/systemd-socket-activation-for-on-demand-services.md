@@ -1,0 +1,109 @@
+---
+title: systemd Socket Activation for On-Demand Services
+date: 2026-12-04 04:27:03
+updated: 2026-12-04 04:27:03
+tags:
+  - socket
+  - activation
+categories:
+  - Self-Hosted
+keywords: socket, activation, systemd socket activation for on demand services
+description: Socket activation lets systemd hold the port and start the service on the first connection, so an idle service costs no memory and still gets a clean…
+cover: /img/covers/ec1b1897.webp
+abbrlink: ec1b1897
+---
+**Bottom line:** Socket activation lets systemd hold the port and start the service on the first connection, so an idle service costs no memory and still gets a clean start. Good for occasional admin daemons; wrong for anything with a warm-up cost longer than the client timeout.
+
+## The two units
+
+`demo.socket`:
+
+```ini
+[Socket]
+ListenStream=127.0.0.1:9600
+Accept=no
+
+[Install]
+WantedBy=sockets.target
+```
+
+`demo.service`:
+
+```ini
+[Service]
+ExecStart=/usr/local/bin/demo --listen-fd 3
+StandardInput=socket
+```
+
+`Accept=no` hands the listening socket to the service as fd 3 and lets it accept; `Accept=yes` spawns one instance per connection.
+
+## Reading fd 3
+
+```python
+import socket
+s = socket.socket(fileno=3)
+while True:
+    c, _ = s.accept()
+    handle(c)
+```
+
+`LISTEN_FDS` and `LISTEN_PID` in the environment confirm the handover. nginx, gunicorn and many others accept `--listen-fd` directly.
+
+## Behaviour
+
+Idle: the unit is inactive, zero RSS. First connection: systemd starts it, the connection is queued on the held socket, and `ACCEPT` handoff is instant. Idle again: the unit stops on its own timeout if you set one.
+
+```ini
+[Service]
+TimeStopSec=
+```
+
+Leave `TimeStopSec` empty for services that should persist after first use; set `StopWhenUnneeded=yes` for pure on-demand.
+
+## When not to use it
+
+- Services with a 3 s warm-up and a client timeout of 2 s
+- Anything holding in-memory state that a restart loses
+- High-frequency services, where the start cost is noise
+
+## Security
+
+Binding `127.0.0.1` in the socket unit means the service never needs to bind, so no CAP_NET_BIND for privileged ports, and the exposure is declared in the socket unit where it is easy to audit.
+
+## Verify
+
+```bash
+systemctl start demo.socket
+ss -lntp | grep 9600        # owned by PID 1
+curl -s localhost:9600      # triggers the service
+systemctl status demo.service   # now active
+```
+
+## Operating notes
+
+Bind in the socket unit, accept in the service. The service never needs a port and the exposure is declared where it is auditable.
+
+```ini
+# demo.socket
+[Socket]
+ListenStream=127.0.0.1:9600
+Accept=no
+```
+
+## Reading fd 3
+
+```python
+import socket
+s = socket.socket(fileno=3)
+while True: handle(s.accept()[0])
+```
+
+`LISTEN_FDS` confirms the handover. nginx and gunicorn take `--listen-fd` directly.
+
+## When not to use it
+
+Warm-up longer than the client timeout, in-memory state that a restart loses, high-frequency traffic.
+
+## Verify
+
+`systemctl start demo.socket`, confirm PID 1 owns the port in `ss -lntp`, `curl` to trigger, then confirm the unit is active.

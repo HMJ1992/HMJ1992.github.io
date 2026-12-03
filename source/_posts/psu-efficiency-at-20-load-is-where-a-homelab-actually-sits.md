@@ -1,0 +1,72 @@
+---
+title: PSU Efficiency at 20% Load Is Where a Homelab Actually Sits
+date: 2026-12-04 02:21:03
+updated: 2026-12-04 02:21:03
+tags:
+  - psu
+  - efficiency
+  - low
+categories:
+  - Hardware
+keywords: psu, efficiency, low, psu efficiency at 20 load is where a homelab actually sits
+description: 80 PLUS ratings are taken at 20/50/100% load, and the 20% figure is the only one a low-power server ever sees. A 750 W unit idling a 90 W box runs at…
+cover: /img/covers/7be1c566.webp
+abbrlink: 7be1c566
+---
+**Bottom line:** 80 PLUS ratings are taken at 20/50/100% load, and the 20% figure is the only one a low-power server ever sees. A 750 W unit idling a 90 W box runs at 12% load, below the certification floor, where efficiency drops several points and the fan curve is at its worst.
+
+## The efficiency curve
+
+Efficiency peaks near 50% and falls toward both ends. At 12% load a bronze unit can sit at 78–82% instead of its rated 85% at 20%.
+
+| Load | Typical 80+ Bronze |
+|---|---|
+| 10% | 78% |
+| 20% | 85% |
+| 50% | 88% |
+| 100% | 85% |
+
+A 90 W draw at 78% pulls 115 W from the wall; at 88% it pulls 102 W. Thirteen watts, continuously — about 114 kWh a year.
+
+## Sizing for a homelab
+
+Match the unit to twice the *sustained* load, not the peak. A 90 W server wants 200–250 W, where it idles at 36–45% — near the efficient band and with headroom for spin-up spikes.
+
+| Sustained | Peak | Right size |
+|---|---|---|
+| 60 W | 110 W | 200 W |
+| 120 W | 220 W | 300 W |
+| 300 W | 500 W | 650 W |
+
+## Fan behaviour
+
+Below 20% load, many units are in semi-passive mode and cycle the fan on and off — audible in a quiet room and worse in a rack. Read the semi-passive threshold; a unit that stays passive to 30% is wrong for a 12% idle.
+
+## Titanium is not the answer at low load
+
+Titanium's advantage is at 50% and above. At 12% the gap to gold is 2–3 points, and the price premium for a 1600 W titanium on a 90 W load never pays back.
+
+## Measuring
+
+A wall meter, 24 hours, bare idle and again under a synthetic load. The idle figure is the one that governs the bill. Compare against the PSU's rated efficiency at that exact percentage before deciding the unit is fine.
+
+## Operating notes
+
+Measure wall draw at idle for 24 hours before judging a supply. The idle figure governs the bill and it is the one no review publishes.
+
+```text
+sustained load × 2 = correct size
+90 W box → 200–250 W unit → 36–45% load → efficient band
+```
+
+## The fan problem
+
+Below 20% load many units sit in semi-passive mode and cycle the fan. Read the semi-passive threshold; a unit that stays passive to 30% is wrong for a 12% idle in a quiet room.
+
+## Titanium at low load
+
+Titanium's advantage is at 50% and up. On a 90 W load the gap to gold is 2–3 points and the price premium never repays.
+
+## Monthly check
+
+Wall kWh from the meter, compared with the previous month. A rising figure at unchanged workload is a drive spinning up, a fan stuck on, or a supply degrading — all cheaper to fix than the bill.
