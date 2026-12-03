@@ -45,25 +45,33 @@ function escAttr(s) {
     .replace(/>/g, '&gt;');
 }
 
-// English FAQ heading: "## FAQ" or "## Frequently asked questions"
+// Locate "## FAQ" / "## Frequently asked questions" and pull question/answer pairs.
+// Tolerant on purpose: the writer may put the answer in the same <p> as the
+// question, or use <br> instead of a new paragraph. A strict HTML shape check
+// silently drops the FAQ schema for otherwise correct posts.
 function extractFaq(html) {
-  const h2 = html.match(/<h2[^>]*>\s*(?:<a[^>]*><\/a>)?\s*(?:FAQ|Frequently [Aa]sked [Qq]uestions)\s*<\/h2>/);
-  if (!h2) return [];
-  const rest = html.slice(h2.index + h2[0].length);
+  const heading = html.match(/<h2[^>]*>\s*(?:<a[^>]*><\/a>)?\s*(?:FAQ|Frequently [Aa]sked [Qq]uestions)\s*<\/h2>/);
+  if (!heading) return [];
+  const rest = html.slice(heading.index + heading[0].length);
   const nextH2 = rest.search(/<h2[^>]*>/);
   const seg = nextH2 >= 0 ? rest.slice(0, nextH2) : rest;
 
-  const qa = [];
-  const re = /<p>\s*<strong>([\s\S]{4,300}?)<\/strong>\s*(?:<br\s*\/?>|\s*<\/p>\s*<p>)\s*([\s\S]*?)<\/p>/g;
+  const marks = [];
+  const markRe = /<(?:strong|h3|h4)[^>]*>\s*([^<]{8,240}\?)\s*<\/(?:strong|h3|h4)>/g;
   let m;
-  while ((m = re.exec(seg)) !== null) {
-    const q = stripTags(m[1]);
-    const a = stripTags(m[2]);
-    if (!q || !a || a.length < 20) continue;
-    if (!/\?$/.test(q)) continue;
-    qa.push({ q, a });
+  while ((m = markRe.exec(seg)) !== null) {
+    marks.push({ q: m[1].trim(), start: m.index + m[0].length });
   }
-  return qa;
+
+  const faq = [];
+  for (let i = 0; i < marks.length; i++) {
+    const end = i + 1 < marks.length ? marks[i + 1].start : seg.length;
+    let answer = seg.slice(marks[i].start, end);
+    answer = answer.replace(/^<(\/p|br\s*\/?|\/li)>/i, '');
+    const a = stripTags(answer).replace(/^[\s:–—-]+/, '');
+    if (a.length >= 40) faq.push({ q: marks[i].q, a });
+  }
+  return faq;
 }
 
 hexo.extend.filter.register('after_render:html', function (str, data) {
