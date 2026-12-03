@@ -294,6 +294,8 @@ inject:
   head:
     - <link rel="preload" as="image" href="/img/astronaut.webp" fetchpriority="high">
     - <link rel="stylesheet" href="/css/hebing.css">
+    - <meta name="google-adsense-account" content="ca-pub-7304614629052385">
+    - <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin="">
 
 # CDN 配置
 CDN:

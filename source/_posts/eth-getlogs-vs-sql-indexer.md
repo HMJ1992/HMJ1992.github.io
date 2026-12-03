@@ -10,7 +10,7 @@ categories:
   - Crypto & Web3
   - On-Chain Data
 keywords: onchain, data, crypto, eth getlogs vs sql indexer
-description: "Pulling a month of ERC-20 `Transfer` events from a hosted RPC endpoint with `eth_getLogs` is possible but brittle — block-range caps, response size limits"
+description: Pulling a month of ERC-20 Transfer events through a hosted RPC endpoint with eth_getLogs works, until block-range caps and response limits get in the way.
 cover: /img/covers/ec8c39dd.webp
 abbrlink: ec8c39dd
 ---
