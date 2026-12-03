@@ -38,6 +38,8 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+  # Google 站点验证文件必须原样输出，不能被 nunjucks/ejs 渲染改写
+  - 'google*.html'
 
 # Writing
 new_post_name: :title.md
