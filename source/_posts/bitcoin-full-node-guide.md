@@ -37,7 +37,7 @@ server. That provider learns your addresses and your IP. Your node does not.
 
 The concrete non-benefit: running a node does not hide your transactions from the
 network. When you broadcast, your peers see the transaction and your IP. If that
-matters, you need Tor, which is a separate setup.
+matters, [you need Tor](/posts/9d5db1b5/), which is a separate setup.
 
 ## Hardware: the real numbers
 
@@ -58,7 +58,7 @@ expensive part in time, not money: on a 250 Mbit line it took 19 hours; on a slo
 asymmetric connection the upload side becomes the bottleneck because your node serves
 blocks to peers while syncing.
 
-**A Raspberry Pi 5 with a USB SSD works**, but the USB bus and the SATA adapter become
+**A Raspberry Pi 5 with a [USB SSD](/posts/122b1095/) works**, but the USB bus and the SATA adapter become
 the limiting factor, and a cheap enclosure that drops off the bus mid-sync will waste
 the whole download. If you go that route, buy an enclosure with a known-good UAS
 bridge chip, not the cheapest one on the marketplace.

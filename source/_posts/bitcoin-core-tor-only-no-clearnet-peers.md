@@ -19,7 +19,7 @@ abbrlink: 9d5db1b5
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-The reason to run an onion-only node is usually not paranoia about your ISP. It is that a node which never touches clearnet peers produces a consistent privacy story across all the wallets and backends that talk to it, and the log tells you honestly whether that story holds. The reason not to is that you give up roughly the top two thirds of the reachable address space and most of the low-latency fat pipes. This is what that trade looks like in practice, measured on a 4 vCPU / 8 GB VM with a 2 TB NVMe volume, a residential 500 Mbit line, and a Tor daemon on the same host.
+The reason to [run an onion-only node](/posts/3b8e1d07/) is usually not paranoia about your ISP. It is that a node which never touches clearnet peers produces a consistent privacy story across all the wallets and backends that talk to it, and the log tells you honestly whether that story holds. The reason not to is that you give up roughly the top two thirds of the reachable address space and most of the low-latency fat pipes. This is what that trade looks like in practice, measured on a 4 vCPU / 8 GB VM with a 2 TB NVMe volume, a residential 500 Mbit line, and a Tor daemon on the same host.
 
 ## The config that actually forces onion-only
 

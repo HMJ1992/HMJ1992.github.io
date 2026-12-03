@@ -36,7 +36,7 @@ The approximate shape of what you get, measured on a reference-clocked 4090 with
 | Curve @ 0.875 V | ~260–280 W | ~2.35–2.45 GHz | ~92–94% | Quieter, slight loss |
 | Curve @ 0.850 V | ~230–250 W | ~2.20–2.30 GHz | ~88–91% | For tight thermals only |
 
-Memory clock stays at stock throughout. Overclocking the 24 GB of GDDR6X on a 24/7 box buys you little and adds heat and failure modes.
+Memory clock stays at stock throughout. Overclocking the [24 GB of GDDR6X](/posts/5a7b3c21/) on a 24/7 box buys you little and adds heat and failure modes.
 
 ## Setting the curve in MSI Afterburner
 

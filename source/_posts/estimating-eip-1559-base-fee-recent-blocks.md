@@ -16,7 +16,7 @@ abbrlink: 32e249ff
 
 **Bottom line:** The next block's base fee is a pure integer function of the parent block's `gasUsed` and `baseFeePerGas` — you can recompute it yourself from one `eth_getBlockByNumber` call and verify the result against the next block before you sign anything.
 
-The EIP-1559 base fee is not a market outcome, an oracle input, or a validator decision. It is deterministic arithmetic defined in the EIP, with a hard cap of ±12.5% movement per block. If you can read the parent block header, you can predict the next base fee exactly, down to the wei. That matters when you are building transaction submission logic, debugging a stuck transaction, or writing a fee estimator that you actually trust. This post walks through the formula as it appears in the EIP, implements it in a couple of languages, and validates the prediction against live RPC data.
+The EIP-1559 base fee is not a market outcome, an oracle input, or a validator decision. It is deterministic arithmetic defined in the EIP, with a hard cap of ±12.5% movement per block. If you can read the parent block header, you can predict the next base fee exactly, down to the wei. That matters when you are building transaction submission logic, [debugging a stuck transaction](/posts/b7de1e45/), or writing a fee estimator that you actually trust. This post walks through the formula as it appears in the EIP, implements it in a couple of languages, and validates the prediction against live RPC data.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 

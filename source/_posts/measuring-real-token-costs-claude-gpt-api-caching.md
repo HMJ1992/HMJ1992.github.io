@@ -17,7 +17,7 @@ abbrlink: 5a2dad84
 
 **Bottom line:** The sticker price per million tokens is the least useful number in your cost model — cache write premiums, cache expiry, and retry amplification routinely move real per-request cost by 2-4x in either direction, and the only way to know which way is to log the usage block on every response.
 
-I spent a month running the same workload against Anthropic's Messages API and OpenAI's Responses API: a long system prompt, a tool schema, and a growing conversation history. I logged every response's usage object, priced it against the published tables, and compared that to what I'd have predicted from the headline input/output rates. The gap was large enough that I rebuilt my cost estimator around cache hit rates rather than token counts. Here is what actually happened.
+I spent a month running the same workload against Anthropic's Messages API and OpenAI's Responses API: a long system prompt, a tool schema, and a growing conversation history. I logged every response's usage object, priced it against the published tables, and compared that to what I'd have predicted from the headline input/output rates. The gap was large enough that I rebuilt my cost estimator around [cache hit rates](/posts/5a7b3c21/) rather than token counts. Here is what actually happened.
 
 ## The pricing tables are three tables, not one
 

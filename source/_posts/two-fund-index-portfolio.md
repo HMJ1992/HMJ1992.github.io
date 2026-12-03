@@ -98,7 +98,7 @@ Two approaches:
   from target. Trades less, and the trades are larger when they happen.
 
 Bands are better in taxable accounts because they generate fewer taxable events. In a
-tax-sheltered account, either is fine and calendar is easier to automate.
+tax-sheltered account, either is fine and [calendar is easier to automate](/posts/6c590ab1/).
 
 The mechanics in a taxable account matter:
 

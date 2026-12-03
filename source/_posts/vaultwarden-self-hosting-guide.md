@@ -19,7 +19,7 @@ abbrlink: 7c1f4a92
 
 **Bottom line:** Vaultwarden gives you a Bitwarden-compatible password manager for the
 price of a domain name. It runs in about 60 MB of RAM, the official Bitwarden apps
-talk to it without modification, and the whole stack is one Docker Compose file plus
+talk to it without modification, and the whole stack is one [Docker Compose file](/posts/b4820271/) plus
 a reverse proxy. The parts that trip people up are not the container — they are TLS,
 the admin token format, and whether the backup can actually be restored.
 
@@ -151,7 +151,7 @@ vault.example.com {
 }
 ```
 
-If you are on Nginx instead, the WebSocket block is the part people omit, and the
+If you are on Nginx instead, the [WebSocket block](/posts/374e2caf/) is the part people omit, and the
 symptom is subtle: sync works, but the vault does not update until you manually
 refresh.
 

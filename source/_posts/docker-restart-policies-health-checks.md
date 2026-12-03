@@ -86,7 +86,7 @@ Two things to notice. First, `restart: unless-stopped` and `deploy.restart_polic
 
 ## Turning "unhealthy" into "restarted" without Swarm
 
-Plain Docker won't restart an unhealthy container. If you're not running Swarm, you need a small watchdog. The simplest reliable version is a cron job or systemd timer that inspects health status and restarts anything stuck:
+Plain Docker won't restart an unhealthy container. If you're not running Swarm, you need a small watchdog. The simplest reliable version is a cron job or [systemd timer](/posts/44f68aec/) that inspects health status and restarts anything stuck:
 
 ```bash
 #!/usr/bin/env bash

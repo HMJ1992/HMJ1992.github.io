@@ -17,7 +17,7 @@ abbrlink: ab35df90
 
 **Bottom line:** IBKR does not apply a single headline margin rate to your whole debit balance — it splits the balance across published tiers, charges each slice at its own benchmark rate plus a spread, and blends the result, so the effective rate on a large loan is always lower than the top tier's rate but higher than the bottom tier's.
 
-The mechanics matter because the tier boundaries are where people get surprised. A balance that sits a few thousand dollars above a boundary pays the higher rate only on the excess, not on everything. Conversely, a balance that sits just below a boundary can pay a materially lower blended rate than one just above it, and the difference is not linear. This walks through a concrete borrowed balance against IBKR's published tiered schedule, computes the blended charge line by line, and shows where the boundaries actually bite.
+The mechanics matter because the tier boundaries are where people get surprised. A balance that sits a few thousand dollars above a boundary pays the higher rate only on the excess, not on everything. Conversely, a balance that sits just below a boundary can pay a materially lower [blended rate](/posts/6c590ab1/) than one just above it, and the difference is not linear. This walks through a concrete borrowed balance against IBKR's published tiered schedule, computes the blended charge line by line, and shows where the boundaries actually bite.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
@@ -25,7 +25,7 @@ The mechanics matter because the tier boundaries are where people get surprised.
 
 IBKR publishes a tiered schedule for margin loans: the first slice of borrowed balance is charged at one benchmark rate, the next slice at a lower rate, and so on. Each tier has a "benchmark rate" and IBKR adds a spread on top (the spread depends on loan size and account type — for smaller loans the spread is wider). The published headline "as low as" figure applies only to the top tier, which most retail balances never reach.
 
-The critical structural point: tiers are **marginal**, not **cliff**. Borrowing into a higher tier does not re-rate your entire balance at the higher tier's rate. Only the dollars inside that tier pay that tier's rate. This is the same structure as income tax brackets, and the same intuition applies — the blended rate is a weighted average of the tier rates, weighted by how many dollars sit in each tier.
+The critical structural point: tiers are **marginal**, not **cliff**. Borrowing into a higher tier does not re-rate your entire balance at the higher tier's rate. Only the dollars inside that tier pay that tier's rate. This is the same structure as income tax brackets, and the same intuition applies — the blended rate is a [weighted average of the tier rates](/posts/9d2c5e18/), weighted by how many dollars sit in each tier.
 
 For a worked example, take a USD debit balance of **$250,000** in an IBKR Pro individual account. The published schedule at the time of writing runs in tiers with benchmark rates that step down as the balance grows. I'll use the following tier structure, which matches the shape of IBKR's published USD schedule (the exact benchmark figures move with the reference rate, so treat the numbers below as illustrative of the *method*, and re-pull the live schedule before you rely on any figure):
 

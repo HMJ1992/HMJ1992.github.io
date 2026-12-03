@@ -99,7 +99,7 @@ ACTION=="add", SUBSYSTEM=="block", KERNEL=="sd[a-z]", RUN+="/usr/bin/hdparm -B 1
 `-S 240` is 20 minutes (the encoding is 5-second units, so 240 × 5 s). `-B 127` allows
 spindown without disabling write caching entirely.
 
-**The caveat that matters:** spindown is wrong for drives in a ZFS pool with frequent
+**The caveat that matters:** spindown is wrong for drives in a [ZFS pool](/posts/da6166dd/) with frequent
 writes. Every spin-up costs a few seconds of latency and wears the motor. If your pool
 receives writes from a monitoring system every 30 seconds, the drives will thrash between
 states and you will shorten their life. Check first:

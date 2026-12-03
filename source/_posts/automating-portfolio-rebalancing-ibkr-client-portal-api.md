@@ -17,14 +17,14 @@ abbrlink: 6c590ab1
 
 **Bottom line:** Interactive Brokers' Client Portal Web API can drive a rebalancing script end to end, but the work lives in three places most people underestimate: the session lifecycle, the order-preview handshake, and the gap between what your target weights say and what the account actually holds.
 
-The mechanics are not complicated once you have a working session. You authenticate, pull a snapshot of positions and cash, compute the drift against your target allocation, translate that drift into share quantities, then send the orders through the preview endpoint before you place them. What causes trouble is that the Client Portal API is a browser-backed gateway rather than a clean REST service, so authentication is stateful, tokens expire quietly, and the preview step is mandatory in practice because it is where IBKR surfaces margin, contract, and sizing rejections. Below is the loop I actually run, with the parts that bit me.
+The mechanics are not complicated once you have a working session. You authenticate, pull a snapshot of positions and cash, compute the drift against your [target allocation](/posts/9d2c5e18/), translate that drift into share quantities, then send the orders through the preview endpoint before you place them. What causes trouble is that the Client Portal API is a browser-backed gateway rather than a clean REST service, so authentication is stateful, tokens expire quietly, and the preview step is mandatory in practice because it is where IBKR surfaces margin, contract, and sizing rejections. Below is the loop I actually run, with the parts that bit me.
 
 ## Why drive the API instead of the UI
 
 If you rebalance a handful of ETFs a few times a year, the web UI is fine. Automation earns its keep when the portfolio has enough positions that manual entry becomes error-prone, or when you want a repeatable, logged process you can audit later. Three things make the Client Portal Web API a reasonable tool for this:
 
 - It talks to the same gateway your logged-in browser session uses, so you get account, position, and order endpoints that reflect your real permissions.
-- It exposes an order preview that returns margin impact and warnings before anything is transmitted.
+- It exposes an order preview that returns [margin impact](/posts/ab35df90/) and warnings before anything is transmitted.
 - It works across account types, including cash and margin accounts, and supports the standard US equity and ETF order types you would use for a rebalance.
 
 The trade-off is that it is not a fire-and-forget HTTP API. The gateway must be running and authenticated, and your script inherits all the fragility of a session-based login. Plan for that up front.

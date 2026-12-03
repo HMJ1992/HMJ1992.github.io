@@ -87,7 +87,7 @@ Median of three runs, 60 seconds each, 4 GB file, `--direct=1`. IOPS rounded to 
 | D | 460 | 340 | 29,500 | 6,200 | 380 | 4,800 |
 | E | 390 | 260 | 33,100 | 7,900 | 290 | 3,100 |
 
-Provider D had the best sequential write throughput of the five and the second-best sequential read, but it placed fourth on random write IOPS and third on P99. Provider A had the best random write numbers and only middling sequential throughput. Provider C is the cautionary tale: its sequential figures look survivable at 220/180 MB/s, but 1,100 random write IOPS and a 41 ms P99 mean any workload with a write-ahead log will stall badly under concurrency.
+Provider D had the best sequential write throughput of the five and the second-best sequential read, but it placed fourth on [random write IOPS](/posts/da6166dd/) and third on P99. Provider A had the best random write numbers and only middling sequential throughput. Provider C is the cautionary tale: its sequential figures look survivable at 220/180 MB/s, but 1,100 random write IOPS and a 41 ms P99 mean any workload with a write-ahead log will stall badly under concurrency.
 
 The 10x claim holds between A and C on random writes (9,800 vs 1,100 IOPS) and the P99 gap is over 20x. Sequential throughput between the same two providers differs by only about 2x. That asymmetry is the whole point: the cheap benchmark everyone runs is the one that discriminates least.
 

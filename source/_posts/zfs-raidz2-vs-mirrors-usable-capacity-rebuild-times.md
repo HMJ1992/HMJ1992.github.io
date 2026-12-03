@@ -17,7 +17,7 @@ abbrlink: da6166dd
 
 **Bottom line:** For the same raw drive count, RAIDZ2 gives you roughly twice the usable capacity of a two-way mirror layout, but mirrors resilver in a fraction of the time and tolerate more simultaneous failures in the common case. Pick RAIDZ2 when capacity per lost drive matters and your drives are large; pick mirrors when rebuild window and IOPS matter more than bytes.
 
-The tradeoff is not subtle once you put numbers on it. A 6-drive RAIDZ2 pool loses two drives' worth of capacity to parity and can survive any two failures. A 6-drive pool built as three two-way mirrors loses three drives' worth of capacity and can survive three failures — but only if they land in different vdevs. The mirror pool also resilvers far faster because a replacement drive only has to receive one drive's worth of data, not a full stripe reconstruction across the surviving members. That difference compounds as drive sizes grow, which is why 20 TB drives change the calculus compared to the 4 TB drives most homelab advice was written around.
+The tradeoff is not subtle once you put numbers on it. A 6-drive RAIDZ2 pool loses two drives' worth of capacity to parity and can survive any two failures. A 6-drive pool built as three two-way mirrors loses three drives' worth of capacity and can survive three failures — but only if they land in different vdevs. The mirror pool also resilvers far faster because a replacement drive only has to receive one drive's worth of data, not a full stripe reconstruction across the surviving members. That difference compounds as drive sizes grow, which is why 20 TB drives change the calculus compared to the 4 TB drives most [homelab advice](/posts/122b1095/) was written around.
 
 ## The capacity math, done properly
 
@@ -71,7 +71,7 @@ A note on the man page: `zpool create` refuses to mix redundant and non-redundan
 
 ## Rebuild times: where mirrors actually win
 
-Resilvering is the process of reconstructing a replacement drive's contents from parity or its mirror partner. The duration depends on how much data must be read and written, the pool's current load, and the drive's sequential throughput. The critical difference is what gets read.
+Resilvering is the process of reconstructing a replacement drive's contents from parity or its mirror partner. The duration depends on how much data must be read and written, the pool's current load, and the drive's [sequential throughput](/posts/fa3f83be/). The critical difference is what gets read.
 
 When a mirror member fails, ZFS reads the surviving partner and writes to the replacement. That is one drive's worth of sequential read and one drive's worth of sequential write. When a RAIDZ2 member fails, ZFS must read from all surviving members to reconstruct each stripe, compute parity, and write the result. That is (n − 1) drives' worth of reads for one drive's worth of writes, and the reads are not perfectly sequential because they follow stripe boundaries.
 

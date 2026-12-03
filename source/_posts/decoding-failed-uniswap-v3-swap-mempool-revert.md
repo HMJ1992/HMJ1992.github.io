@@ -19,7 +19,7 @@ abbrlink: 7a389009
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-A swap that reverts on-chain still costs gas. The user pays for the computation, the state changes are rolled back, and the mempool ordering that produced the failure is gone by the time anyone looks. What survives is the transaction receipt, the block, and — if you run an archive node or have access to one — the ability to re-execute the transaction against the state it actually saw. That is enough to distinguish the three common failure modes: the price moved past the slippage bound, the gas limit was too low for the route, or an attacker reordered the pool state around the victim's transaction.
+A swap that reverts on-chain still costs gas. The user pays for the computation, the state changes are rolled back, and the mempool ordering that produced the failure is gone by the time anyone looks. What survives is the transaction receipt, the block, and — if you [run an archive node](/posts/5cf7aa0c/) or have access to one — the ability to re-execute the transaction against the state it actually saw. That is enough to distinguish the three common failure modes: the price moved past the slippage bound, the gas limit was too low for the route, or an attacker reordered the pool state around the victim's transaction.
 
 ## What a Uniswap V3 swap actually touches
 
