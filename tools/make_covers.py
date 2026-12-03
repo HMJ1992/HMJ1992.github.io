@@ -80,15 +80,36 @@ def font(size, bold=False):
 
 
 def accent_for(key, category=""):
-    """Colour by category, falling back to a hash of the post key.
+    """Category sets the hue family; the post key varies within it.
 
-    Category first means a reader scanning the index can tell AI from Hardware by
-    colour alone; the hash keeps unknown categories stable rather than random.
+    Pure per-category colour made the index page monotone: the homepage shows ten
+    recent posts, which were all Self-Hosted, so every cover came out the same
+    green. Rotating hue and lightness inside the category's range keeps the
+    "same series" read while giving each article its own colour.
     """
-    if category in CATEGORY_ACCENT:
-        return CATEGORY_ACCENT[category]
-    h = hashlib.sha1(key.encode()).digest()
-    return ACCENTS[h[0] % len(ACCENTS)]
+    import colorsys
+
+    base = CATEGORY_ACCENT.get(category)
+    if base is None:
+        h = hashlib.sha1(key.encode()).digest()
+        return ACCENTS[h[0] % len(ACCENTS)]
+
+    r, g, b = [c / 255 for c in base]
+    hh, ll, ss = colorsys.rgb_to_hls(r, g, b)
+
+    d = hashlib.sha1(key.encode()).digest()
+    # A small hue jitter inside the category keeps sibling posts distinguishable
+    # when they happen to sit next to each other in the index feed, while the
+    # category hue still dominates. Kept narrow (+/-13 deg) so a Self-Hosted cover
+    # never looks like an AI one.
+    hh = (hh + ((d[0] / 255) - 0.5) * 0.072) % 1.0
+    # Lightness carries most of the variation: two greens a reader can still name
+    # "green" but tell apart at a glance.
+    ll = min(0.70, max(0.35, ll + ((d[1] / 255) - 0.5) * 0.34))
+    ss = min(0.95, max(0.50, ss + ((d[2] / 255) - 0.5) * 0.28))
+
+    r2, g2, b2 = colorsys.hls_to_rgb(hh, ll, ss)
+    return (int(r2 * 255), int(g2 * 255), int(b2 * 255))
 
 
 def vertical_gradient(w, h, top, bottom):

@@ -16,11 +16,15 @@ const STRICT = process.argv.includes('--strict');
 const HARD = [];   // fails the build
 const WARN = [];   // reported only
 
+// Search-engine ownership proofs sit at the site root as bare HTML with no head.
+// They must be served verbatim, so they are not pages and cannot carry metadata.
+const NOT_A_PAGE = /^(google[0-9a-f]{8,}\.html|[0-9a-f]{32}\.html|yandex_[0-9a-f]+\.html|BingSiteAuth\.xml)$/i;
+
 function walk(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walk(p, out);
-    else if (e.name.endsWith('.html')) out.push(p);
+    else if (e.name.endsWith('.html') && !NOT_A_PAGE.test(e.name)) out.push(p);
   }
   return out;
 }
