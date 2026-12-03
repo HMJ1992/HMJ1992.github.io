@@ -155,18 +155,18 @@ div#archive {
 }
 
 /* ---------- above the fold ---------- */
-/* The theme paints #page-header with $light-blue (a solid #49b1f5) before any
-   background-image arrives. On archive/category/tag pages top_img resolves to
-   false, so that blue is all the visitor sees — a 400px flat blue slab where the
-   starfield should be. Clearing it lets #web_bg show through, which is what the
-   reference layout does. */
+/* The theme paints #page-header with `background-color: $light-blue` (#49b1f5).
+ * On archive/category/tag pages top_img resolves to false and no inline
+ * background-image is emitted, so that blue is all the visitor sees: a 400px flat
+ * slab where the starfield should be.
+ *
+ * Clear only the COLOR. Using the `background` shorthand (or `background: none
+ * !important`) would also wipe the inline `style="background-image: url(...)"`
+ * that carries the homepage and post banners — an !important shorthand outranks
+ * an inline longhand. Setting background-color alone leaves those images intact.
+ */
 #page-header {
-  background: 0 0 !important;
-}
-
-#page-header::before {
-  background: 0 0 !important;
-  display: none !important;
+  background-color: transparent !important;
 }
 
 /* The theme reserves 400px for a post header whose background is transparent,
