@@ -4,8 +4,6 @@ date: 2026-12-04 03:24:03
 updated: 2026-12-04 03:24:03
 tags:
   - docker
-  - volume
-  - backup
 categories:
   - Self-Hosted
 keywords: "docker, volume, backup, consistent docker volume backups"
@@ -87,3 +85,25 @@ The `trap` is not optional — one `tar` error otherwise leaves the service down
 ## Restore drill
 
 Monthly: restore the newest archive into a scratch volume, start the container, assert a row count. An unrestored backup is a hypothesis.
+
+## FAQ
+
+**Why does copying a Docker volume with `cp` produce a corrupt backup?**
+
+A database page can be written mid-copy, so the backup captures a state that never existed. On restore, SQLite may report corruption, and the WAL and data file can disagree. The failure often goes unnoticed until the restore is actually attempted.
+
+**How do I back up a Docker volume without downtime?**
+
+Use a bind mount plus a filesystem snapshot: snapshot the volume's data directory, then copy from the read-only snapshot. On btrfs use `btrfs subvolume snapshot -r`; on ZFS use `zfs snapshot`. Downtime drops to seconds instead of the full copy duration.
+
+**What is the safest way to stop a container and copy its volume?**
+
+Stop the container with `docker stop --time 30`, then run a temporary container that tars the volume to a backup file. Set a `trap 'docker start app' EXIT` so the service restarts even if `tar` fails. Without the trap, one error leaves the service down.
+
+**Why should I use `pg_dump` or `sqlite3 .backup` instead of copying database files?**
+
+Application-level dumps are consistent by construction and usually smaller than file copies. A PostgreSQL volume copy without a dump is only safe with a filesystem snapshot underneath. Where the app supports a dump, prefer it over copying files.
+
+**How do I verify that a Docker volume backup actually restores?**
+
+Monthly, restore the newest archive into a scratch volume, start the container on it, and query a row count. Automate the query assertion so a broken archive fails the job. A backup that has never been restored is a hypothesis.

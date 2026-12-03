@@ -3,9 +3,7 @@ title: "Monitoring a Homelab With node_exporter and Grafana"
 date: 2026-12-04 04:06:03
 updated: 2026-12-04 04:06:03
 tags:
-  - prometheus
-  - node
-  - exporter
+  - nodes
 categories:
   - Self-Hosted
 keywords: "prometheus, node, exporter, monitoring a homelab with node exporter and grafana"
@@ -84,3 +82,25 @@ Drop per-core CPU series after 30 days with `metric_relabel_configs`; keep aggre
 ## Fatigue control
 
 Every rule needs `for:`. Warnings to a muted channel, criticals to the phone. A rule firing twice a week without action gets widened or deleted.
+
+## FAQ
+
+**How much RAM does a node_exporter, Prometheus and Grafana stack use?**
+
+About 200 MB of RAM. That covers real alerting on temperatures, SMART attributes, disk fill and service state. The article's point is that the alert rules carry the value, not the graphs.
+
+**How does the DiskWillFillIn4Days alert work?**
+
+It uses `predict_linear` on `node_filesystem_avail_bytes` for the root mountpoint over a 6-hour window, projecting 4 days ahead, with a `for:` of 1 hour. Because it fires on trend rather than current usage, it triggers days before the disk is actually full. The article calls it the rule people skip and the one that prevents the outage.
+
+**How do I get SMART data into Prometheus?**
+
+Run `node_exporter` with `--collector.textfile.directory` and have a cron job run `smartctl -a` and write a `.prom` file into that directory. Watch `Reallocated_Sector_Ct`, `Media_Wearout_Indication` and `Temperature_Celsius`. A nonzero reallocated count that keeps growing means a failing disk regardless of the overall SMART verdict.
+
+**Why is my homelab Prometheus using so much disk?**
+
+Likely raw high-cardinality series such as per-core CPU kept for the full 30-day retention. Drop those with `metric_relabel_configs` and keep aggregates instead. A homelab Prometheus that reaches 40 GB is a configuration problem, not a capacity requirement.
+
+**How do I stop alert rules from paging me constantly?**
+
+Give every rule a `for:` so a brief blip does not fire. Route warnings to a muted channel and send only criticals to the phone. Any rule that fires more than twice a week without prompting action should be widened or deleted.

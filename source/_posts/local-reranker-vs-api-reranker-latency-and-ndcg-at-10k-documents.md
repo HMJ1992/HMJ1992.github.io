@@ -3,9 +3,7 @@ title: "Local Reranker vs API Reranker: Latency and NDCG at 10k Documents"
 date: 2026-12-03 22:51:03
 updated: 2026-12-03 22:51:03
 tags:
-  - reranker
-  - latency
-  - recall
+  - ai
 categories:
   - AI
 keywords: "reranker, latency, recall, local reranker vs api reranker latency and ndcg at 10k documents"
@@ -86,3 +84,25 @@ CPU reranking at 38 pairs/second means 100 candidates is 2.6 s: fine for nightly
 ## Rollout
 
 Shadow first: rerank, log the order, serve the old order. Compare for a week, then flip per endpoint behind a flag. Keep the flag for a month — a reranker that looks good on aggregate can regress long-tail queries badly, and the flag is the rollback.
+
+## FAQ
+
+**How much does reranking improve NDCG@10 at 10k documents?**
+
+A cross-encoder reranker on 100 candidates beats no reranker by 12–18 NDCG points, on both the local and API paths. BM25 alone scores 0.412 NDCG@10, while reranked configurations range from 0.561 to 0.607. The gain is described as large and consistent across paths.
+
+**What is the latency difference between a local and an API reranker?**
+
+The API version adds 180–400 ms of network round trip. The hosted API reranker has a p50 of 395 ms and p99 of 980 ms, while the local MiniLM cross-encoder runs at 62 ms p50 and 140 ms p99. The article frames the choice as infrastructure-driven, not price-driven.
+
+**How many candidates should I rerank to control latency?**
+
+Cutting from 100 to 50 candidates halves latency and costs about 2 NDCG points; cutting to 20 costs 6. The article recommends tuning candidate count rather than model size when latency hurts. Reranking cost is linear in candidates.
+
+**How fast is CPU reranking compared to GPU?**
+
+A MiniLM cross-encoder in int8 on 8 cores processes 38 candidates per second, so 100 candidates takes 2.6 seconds. That is too slow for interactive use but fine for nightly reindexing. At that rate, the article suggests reranking only the nightly batch and serving the cached order.
+
+**Why is my reranker not improving results?**
+
+A reranker can only reorder what the first stage retrieves, so reranking before fixing retrieval limits gains. The article advises fixing chunking and the BM25/dense balance first, confirming baseline NDCG, then adding reranking and measuring the delta. If p99 spikes on a subset of queries, those queries retrieve garbage and retrieval should be fixed, not the reranker.

@@ -3,9 +3,7 @@ title: "How IBKR Actually Accrues Margin Interest"
 date: 2026-12-04 00:43:03
 updated: 2026-12-04 00:43:03
 tags:
-  - ibkr
-  - margin
-  - accrual
+  - investing
 categories:
   - Investing
 keywords: "ibkr, margin, accrual, how ibkr actually accrues margin interest"
@@ -83,3 +81,25 @@ At any borrowing above a few tens of thousands, compare the margin rate against 
 ## Alerting
 
 Alert on accrue-to-date exceeding your modelled figure by 10%, on any upward tier crossing, and on weeks where interest exceeds realised gain. The last is the one that says the leverage is not paying for itself.
+
+## FAQ
+
+**How is IBKR margin interest actually calculated each day?**
+
+Interest is computed on each day's closing debit balance, divided by 360, and posted monthly. The rate is a benchmark plus a spread, tiered by loan size. Posted interest then increases the debit, which raises tomorrow's accrual.
+
+**Does crossing a rate tier change the rate on my whole balance or just the new borrowing?**
+
+It changes the rate on the entire debit balance, not marginally. The published rate applies to the whole borrowed amount in that tier, so crossing a boundary reprices every borrowed dollar. That means a $1 increase in borrowing can lower total interest, and a $1 decrease can raise it.
+
+**Why does IBKR divide by 360 instead of 365?**
+
+Dividing by 360 is the broker's convention, and the article states it is not negotiable. The difference between 360 and 365 works out to 1.4% of the interest. Compute daily interest as debit times rate divided by 360.
+
+**How much does daily compounding add to the cost of margin interest?**
+
+Posted interest increases the debit, which raises tomorrow's accrual. At 6.3%, the daily compounding drag adds roughly 0.2 percentage points of annual cost over a year of unchanged borrowing. That is on top of the stated rate itself.
+
+**What alternatives to margin does the article suggest for cheaper financing?**
+
+The article lists box spreads on SPX options, which give a fixed rate for a fixed term but carry a round-trip commission and assignment mechanics. Portfolio margin, where eligible, is risk-based rather than Reg-T and lowers requirements on hedged positions. Futures instead of stock embed leverage at an implied financing rate usually below retail margin.

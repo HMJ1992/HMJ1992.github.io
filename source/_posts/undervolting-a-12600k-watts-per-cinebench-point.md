@@ -3,8 +3,7 @@ title: "Undervolting a 12600K: Watts per Cinebench Point"
 date: 2026-12-04 02:00:03
 updated: 2026-12-04 02:00:03
 tags:
-  - undervolt
-  - 12600k
+  - hardware
 categories:
   - Hardware
 keywords: "undervolt, 12600k, undervolting a 12600k watts per cinebench point"
@@ -63,3 +62,25 @@ At −120 mV the multi-core loss is real but the 18 °C drop delays the thermal 
 ## Acceptance bar
 
 No WHEA events across a 24-hour idle-and-load soak. Cinebench loops alone pass an undervolt that crashes in an hour of gaming.
+
+## FAQ
+
+**How much power does undervolting a 12600K actually save?**
+
+At a −120 mV offset, package power drops from 142 W to 94 W, about a 34% reduction. That is 48 W saved, and max temperature falls from 89 °C to 71 °C. The trade is a 4% drop in Cinebench R23 multi-core score.
+
+**How much performance do you lose from a −120 mV undervolt?**
+
+Cinebench R23 multi falls from 17,540 to 16,860, about 4%. Single-thread scores do not move, because light loads rarely hit the reduced ceiling, so desktop responsiveness is unchanged. Only sustained multi-core work takes the loss.
+
+**What is a safe undervolt offset for an i5-12600K?**
+
+−120 mV was stable in testing; −150 mV was borderline and −180 mV threw WHEA errors. Test in 10 mV steps, stop at the first WHEA, then back off 30 mV. Accepting the last stable step leaves no margin for a warm room.
+
+**How do you test an undervolt for stability?**
+
+Cinebench loops alone miss instability. Watch WHEA-Logger events 19 and 18 across a 24-hour idle-plus-load soak, since an unstable undervolt usually throws WHEA errors long before it bluescreens. Zero WHEA after 24 hours is the acceptance bar, not "it boots."
+
+**What LLC setting should I use when undervolting?**
+
+Set LLC to a mid level, roughly 4 of 8, so the offset is not fought by vdroop compensation. Maximum LLC plus a large offset overshoots at idle and causes the very instability you are testing for.

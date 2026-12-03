@@ -3,8 +3,7 @@ title: "ERC-20 Decimals Bugs That Quietly Lose Funds"
 date: 2026-12-04 00:01:03
 updated: 2026-12-04 00:01:03
 tags:
-  - decimals
-  - bugs
+  - cost
 categories:
   - Crypto & Web3
 keywords: "decimals, bugs, erc 20 decimals bugs that quietly lose funds"
@@ -90,3 +89,25 @@ Never cache a balance across blocks. Store shares against a stored `totalShares`
 ## Tests that catch it
 
 Fork mainnet and run the deposit path against USDC, WBTC and a known tax token on three separate forks. A mock token with 18 decimals passes everything a real 6-decimal token reverts on — the mock is the trap, not the test.
+
+## FAQ
+
+**Why does hardcoding 1e18 lose funds?**
+
+`decimals()` is attacker-controlled and not guaranteed to be 18. Code that hardcodes `1e18` over-sends by up to 10^12 on USDC and 10^6 on WBTC. Always read decimals per token and compute amounts from it.
+
+**How do I compute a token amount correctly?**
+
+Read the token's decimals and derive the amount from it: `uint8 d = IERC20(t).decimals(); uint amount = 100 * 10 ** d;`. Cache `d` per token in storage, since `decimals()` is a staticcall per use otherwise. Sanity-bound it to 0–36 and revert outside that range.
+
+**What should I do if decimals() reverts or returns a huge number?**
+
+Wrap the call in try/catch, default to 18, and log the failure. If it returns a value above 36, clamp and warn. A token returning 255 is either broken or hostile, so bound the input rather than trusting it.
+
+**Why do my unit tests pass but the real token reverts?**
+
+A mock token with 18 decimals passes everything a real 6-decimal token reverts on — the mock is the trap, not the test. Fork a real mainnet block and run the deposit path against USDC, WBTC and DAI. That gap is exactly what mocks hide.
+
+**How do I handle fee-on-transfer tokens in accounting?**
+
+Compare `balanceOf` before and after every deposit and credit the delta, not the argument. A 5% tax token silently breaks a ledger built on the argument value, and the discrepancy compounds with each deposit until a withdrawal underflows.

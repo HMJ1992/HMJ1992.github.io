@@ -5,7 +5,6 @@ updated: 2026-12-03 18:10:37
 tags:
   - hardware
   - storage
-  - zfs
 categories:
   - Hardware
   - Storage

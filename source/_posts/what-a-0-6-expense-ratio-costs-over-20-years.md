@@ -3,9 +3,7 @@ title: "What a 0.6% Expense Ratio Costs Over 20 Years"
 date: 2026-12-04 00:57:03
 updated: 2026-12-04 00:57:03
 tags:
-  - expense
-  - ratio
-  - compounding
+  - cost
 categories:
   - Investing
 keywords: "expense, ratio, compounding, what a 0 6 expense ratio costs over 20 years"
@@ -82,3 +80,25 @@ Check the brokerage's cash sweep yield. Parking a portfolio's cash at 0.01% whil
 ## Reviewing
 
 Recompute total cost annually and after any fee change. A 0.15% increase on a $300k portfolio is $450 a year — worth a switch, and worth noticing before the statement arrives.
+
+## FAQ
+
+**How much does a 0.6% expense ratio cost over 20 years?**
+
+On $100,000 growing at 7% gross, a 0.6% fee produces a terminal balance of $320,714 versus $386,968 at 0.03% — a $36,771 gap. Total fees over the period exceed $60,000. The fee is charged on a growing base, so its absolute cost rises every year.
+
+**Why does a small expense ratio cost so much more than it looks?**
+
+The fee is charged on a growing base, so its dollar cost rises every year. Year 1 of a 0.6% fee on $100,000 costs $600; year 20 costs about $1,900. Each 0.5% of fee is worth roughly 10–14% of terminal wealth at 20 years.
+
+**What costs are hidden beyond the published expense ratio?**
+
+Front and back loads of 5.75% and 0.25%, 12b-1 fees of 0.25–1.00%, unreported internal transaction costs of 0.05–0.40%, and advisory fees of 0.50–1.50%. Advisory plus fund fees at 1.5% combined erodes half of a 7% return. Compare funds on total cost, never the expense ratio alone.
+
+**Is a higher-fee fund ever the better choice?**
+
+Yes. A 0.9% fund that tracks its benchmark well beats a 0.05% fund with a 3% tracking error. Tracking difference is the realised cost and is published in the fund's annual report. Between two funds tracking the same index, though, the fee gap is the entire decision.
+
+**How often should I recompute my total costs?**
+
+Recompute total cost annually and after any fee change. A 0.15% increase on a $300k portfolio is $450 a year — worth a switch, and worth noticing before the statement arrives. Also check the brokerage's cash-sweep yield, since parking cash at 0.01% while paying 6% margin is a six-point spread.

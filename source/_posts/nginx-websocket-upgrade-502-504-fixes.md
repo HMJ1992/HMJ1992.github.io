@@ -5,7 +5,6 @@ updated: 2026-12-03 19:06:00
 tags:
   - nginx
   - caddy
-  - web-servers
 categories:
   - Servers & Network
   - Web Servers

@@ -3,9 +3,7 @@ title: "PostgreSQL on 8 GB: The Settings That Matter"
 date: 2026-12-04 03:38:03
 updated: 2026-12-04 03:38:03
 tags:
-  - postgres
-  - tuning
-  - 8gb
+  - cost
 categories:
   - Self-Hosted
 keywords: "postgres, tuning, 8gb, postgresql on 8 gb the settings that matter"
@@ -86,3 +84,25 @@ Beyond about 40 on 8 GB throughput falls. pgbouncer in transaction mode with a p
 ## What to change first when slow
 
 The index, via `EXPLAIN (ANALYZE, BUFFERS)`; then `work_mem` for that query only; then `shared_buffers` if the cache miss ratio rises with load. Autovacuum is the other quiet one — `autovacuum_naptime = 30s`, `autovacuum_vacuum_scale_factor = 0.05`.
+
+## FAQ
+
+**Why is `work_mem` described as per node rather than per connection?**
+
+A single query can allocate `work_mem` multiple times because each sort or hash node gets its own allocation. A query with three sorts allocates three times the setting. This is why forty connections at a 64 MB `work_mem` can demand 7.6 GB and OOM the box. Start at 16 MB and raise it for specific reports with `SET LOCAL work_mem` rather than globally.
+
+**What should I change first when PostgreSQL is slow?**
+
+Start with the index: run `EXPLAIN (ANALYZE, BUFFERS)` and look for a seq scan on a filtered column. Then raise `work_mem` for that query only. If the cache miss ratio rises with load, increase `shared_buffers`. If `pg_stat_activity` shows idle-in-transaction, add connection pooling.
+
+**Why set `random_page_cost` to 1.1?**
+
+The default of 4.0 assumes storage is seek-bound, which makes the planner refuse index scans on fast storage. Setting `random_page_cost = 1.1` tells the planner that SSDs are not seek-bound, so it will trust index scans. The article lists it among the settings to apply after the four core ones.
+
+**How many connections should an 8 GB box allow?**
+
+Cap `max_connections` at 40, because beyond roughly that number on 8 GB throughput falls. Every connection is a process with its own memory, and each holds `work_mem` in the worst case. Put pgbouncer in front in transaction mode and cap the pool at 20.
+
+**How do I know if my settings are wrong rather than my queries?**
+
+Check two signals: a cache miss ratio above 2%, or a `work_mem` spill count rising in the log. Either means the settings are wrong, not the query. You can compute the miss ratio from `pg_stat_database` and find the slowest statements via `pg_stat_statements` ordered by mean execution time.

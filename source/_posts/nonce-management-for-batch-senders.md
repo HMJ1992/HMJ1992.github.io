@@ -3,8 +3,7 @@ title: "Nonce Management for Batch Senders"
 date: 2026-12-03 23:40:03
 updated: 2026-12-03 23:40:03
 tags:
-  - nonce
-  - management
+  - cost
 categories:
   - Crypto & Web3
 keywords: "nonce, management, nonce management for batch senders"
@@ -73,3 +72,25 @@ One address per sender. Two senders sharing an address need a distributed lock o
 ## Alerting
 
 Alert on: counter minus on-chain latest greater than 20, any gap open longer than ten minutes, and a reconcile that raises the counter by more than 5 in one pass. The first two are stalls, the third is a second sender you did not know about.
+
+## FAQ
+
+**Why do my transactions sit unmined even though I set a high fee?**
+
+Transactions mine strictly in nonce order, so a single pending nonce blocks everything behind it regardless of fee. If nonce 7 is pending, nonces 8, 9, and 10 stay unmined even at generous fees. A crashed sender that allocated a nonce but never broadcast blocks the address until that nonce is filled or replaced.
+
+**Why shouldn't each worker call eth_getTransactionCount to get its own nonce?**
+
+Concurrent workers calling `eth_getTransactionCount(addr, "pending")` read the same value and collide on the same nonce. Instead, allocate from a local counter seeded once and persisted to disk immediately. The counter should be seeded with `"pending"` so in-flight transactions are counted.
+
+**How do I recover nonces after a sender crashes and restarts?**
+
+On restart, take the maximum of the persisted counter and both onchain counts. Then fill any gap with a 0-value self-transfer at current fees before resuming real work. Gaps left more than an hour should be filled rather than waited out, since an empty block window will not clear them.
+
+**Should I reconcile against "pending" or "latest"?**
+
+Reconcile every thirty seconds against `"pending"`, not `"latest"`. Pending includes the mempool, which is where in-flight transactions are, while latest lags a block and always under-reports. Seed with `"pending"` as well, then reconcile against `"latest"` to raise the local counter when onchain plus broadcast exceeds it.
+
+**What should I do if two senders need to share one address?**
+
+Give each sender its own address rather than a shared nonce counter. Two senders sharing an address need a distributed lock on the counter or they will collide. If throughput requires more than about 50 transactions per minute, add addresses rather than tightening the broadcast interval.

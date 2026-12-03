@@ -4,7 +4,6 @@ date: 2026-12-03 23:54:03
 updated: 2026-12-03 23:54:03
 tags:
   - storage
-  - gas
   - cost
 categories:
   - Crypto & Web3
@@ -68,3 +67,25 @@ Since EIP-3529 refunds cap at 20% of consumed gas. Clearing ten slots in a trans
 ## What to watch in review
 
 A loop with an SSTORE from zero each iteration, a struct written field-by-field instead of assigned wholesale, and any `delete` inside a loop. Those three account for most avoidable storage cost, and all three are visible in the diff.
+
+## FAQ
+
+**Why does writing a zero slot cost so much more than updating a non-zero slot?**
+
+Writing a storage slot from zero to non-zero costs 22,100 gas, which is 20,000 plus warm access. Overwriting a slot that already holds a non-zero value costs 2,900 gas. The gap exists because the zero-to-nonzero write creates new state, while the overwrite replaces existing state.
+
+**How can I avoid paying the zero-to-nonzero cost repeatedly in a loop?**
+
+Split initialisation and updates into two separate loops. A loop that creates and updates each item pays 22,100 per item, while two loops pay 22,100 once per slot and 2,900 for each subsequent update. Initialise in one loop, then update in another.
+
+**Why is a mapping in a loop more expensive than an array of packed structs?**
+
+Each mapping iteration hits a different cold slot, costing 2,100 for cold access plus 22,100 for the write, about 24,200 per item. An array of packed structs amortises the cold access across items sharing a slot. Where iteration order does not matter, the array is cheaper by an order of magnitude.
+
+**How much of an SSTORE refund can I actually recover?**
+
+Since EIP-3529, refunds are capped at 20% of transaction gas. Clearing ten slots recovers 48,000 of refundable value, but only 20% of the total is payable. Build the refund into your estimate rather than assuming all of it comes back.
+
+**How should I measure the gas impact of a storage layout change?**
+
+Snapshot gas before and after the storage change, not the total transaction. Use `forge snapshot --diff` for the per-function delta, which is the only figure a layout change should be judged on. Also compare storage layout across versions, since a struct field reorder can silently change which slots are zero.

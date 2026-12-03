@@ -3,8 +3,6 @@ title: "What a RAG Pipeline Actually Costs Per Query"
 date: 2026-12-03 23:05:03
 updated: 2026-12-03 23:05:03
 tags:
-  - rag
-  - pipeline
   - cost
 categories:
   - AI
@@ -81,3 +79,21 @@ Retrieval count and answer quality are not linear: 20 chunks is often within 3 p
 ## Rollout
 
 Price the pipeline before pricing the product. At $40 per 1,000 queries and a $0.02 unit price the margin is thin before storage; at $104 it is negative. Put the cost per query on a dashboard next to the quality metric so a model swap that halves cost and drops NDCG 6 points is a visible trade rather than a surprise at month end.
+
+## FAQ
+
+**How much does it cost to index 10,000 documents?**
+
+10k documents at 400 tokens each is 4M tokens, which costs $0.08 to embed at $0.02 per million tokens. Indexing is cheap, and so is re-indexing weekly. Re-indexing on every document edit is where teams quietly lose money, so debounce edits and batch re-embeds.
+
+**Why is my RAG cache hit rate near zero?**
+
+A timestamp in the RAG prompt template kills caching across the whole pipeline. Removing it is one of the cheap wins, alongside caching query embeddings for repeat questions. Enabling prompt caching on the static system prompt also helps.
+
+**Should I swap in a cheaper generator to cut RAG costs?**
+
+Only after the other wins. Generation is roughly a third of the bill, and a cheaper model usually costs an extra retrieval round, which comes straight back. Cut reranker candidates to 20, enable prompt caching, cap retrieved chunks at 5, and cache query embeddings first.
+
+**How many chunks should I retrieve per query?**
+
+Cap retrieved chunks at 5 and rerank before truncating. Six chunks at 400 tokens is 2,400 input tokens per query, and retrieval that returns ten doubles it. 20 chunks is often within 3 points of 5 on quality while costing four times the input.

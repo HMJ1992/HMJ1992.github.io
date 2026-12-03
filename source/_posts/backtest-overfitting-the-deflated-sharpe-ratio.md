@@ -3,8 +3,7 @@ title: "Backtest Overfitting: The Deflated Sharpe Ratio"
 date: 2026-12-04 01:32:03
 updated: 2026-12-04 01:32:03
 tags:
-  - deflated
-  - sharpe
+  - investing
 categories:
   - Investing
 keywords: "deflated, sharpe, backtest overfitting the deflated sharpe ratio"
@@ -79,3 +78,25 @@ Reserve the last 30% chronologically and do not touch it until the parameter set
 ## Walk-forward
 
 Re-optimise on a rolling window, evaluate on the next, repeat. It measures the process rather than one fit, and its degradation resembles live trading's.
+
+## FAQ
+
+**Why is the best of many tested strategies' Sharpe ratio inflated?**
+
+The best of N tested strategies has an inflated Sharpe by construction, roughly `sqrt(2·ln N)` standard errors worth. A 1.8 Sharpe from a 1,000-variant search is what you get from pure luck. The deflated ratio subtracts that benchmark before you believe the number.
+
+**How many trials should I count when deflating a Sharpe ratio?**
+
+Count every parameter set actually evaluated, including ones deleted after a bad first look. Twenty grid points × five entry rules × three exits is 300 trials, not "one idea". Grid search over six parameters at five levels each is 15,625 trials.
+
+**What deflated Sharpe ratio is too low to trust?**
+
+Below roughly 1.0 deflated, the strategy is indistinguishable from a lucky draw. Report the deflated figure alongside the raw one. If the raw Sharpe is under the expected max under zero skill, the strategy is indistinguishable from luck.
+
+**How much data should I hold out to test a strategy out-of-sample?**
+
+Hold out the last 30% of the period untouched until the parameter choice is final. One clean out-of-sample run beats any amount of deflation on the in-sample set. If you look twice, deflate by the looks as additional trials.
+
+**What does a fitted parameter curve look like compared with a real one?**
+
+A factor that only works at 12.0 and dies at 11.5 and 12.5 is fitted. A factor with a flat parameter plateau across a 20% range survives out-of-sample. Plateau width is a better out-of-sample predictor than the maximum.

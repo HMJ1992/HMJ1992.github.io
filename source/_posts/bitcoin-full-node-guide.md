@@ -4,7 +4,6 @@ date: 2026-12-03 10:40:00
 updated: 2026-12-03 10:40:00
 tags:
   - bitcoin
-  - full node
   - self-hosting
   - crypto
   - privacy
@@ -13,7 +12,7 @@ categories:
   - Bitcoin
 keywords: "bitcoin full node, run bitcoin node, bitcoin core pruning, node hardware requirements, bitcoin node bandwidth, verify your own transactions"
 description: "A measured look at running Bitcoin Core — real disk, bandwidth and power numbers, when pruning is enough, and what a node does and does not buy you."
-cover: /img/covers/local-llm.webp
+cover: /img/covers/3b8e1d07.webp
 abbrlink: 3b8e1d07
 ---
 

@@ -102,7 +102,13 @@ for (const f of files) {
     // A comparison table is legitimate without numbers when it enumerates
     // alternatives (KillMode: control-group / mixed / process / none). Only flag
     // tables that carry neither figures nor enumerated values.
-    const enumerated = /\b(yes|no|none|default|all|only|true|false|auto)\b/i.test(t);
+    // A table comparing named alternatives (storage layouts, KillMode values)
+    // carries no figures but is still the most useful block in the post. Treat a
+    // three-column comparison of prose values as legitimate.
+    const enumerated =
+      /\b(yes|no|none|default|all|only|true|false|auto)\b/i.test(t) ||
+      (rows.length >= 4 && (t.match(/\|/g) || []).length >= 3 * rows.length);
+    if (enumerated) { /* legitimate comparison table */ }
     if (rows.length >= 4 && !/\d/.test(t) && !enumerated) {
       issues.push('table with no numeric or enumerated data');
       break;

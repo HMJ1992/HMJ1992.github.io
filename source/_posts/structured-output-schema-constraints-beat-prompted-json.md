@@ -3,9 +3,7 @@ title: "Structured Output: Schema Constraints Beat Prompted JSON"
 date: 2026-12-03 22:16:03
 updated: 2026-12-03 22:16:03
 tags:
-  - structured
-  - output
-  - reliability
+  - ai
 categories:
   - AI
 keywords: "structured, output, reliability, structured output schema constraints beat prompted json"
@@ -102,3 +100,25 @@ Streaming and strict schemas conflict on some providers — the validator needs 
 4. Only on long inputs → truncation is cutting the schema anchor; move the schema above the document
 
 Retry rate above 10% on any field means the prompt is under-specified. The schema guarantees shape, never meaning.
+
+## FAQ
+
+**What is grammar-constrained decoding and why does it eliminate malformed JSON?**
+
+Constrained decoding masks logits so only tokens valid for the current grammar position can be sampled. Because malformed next-tokens are unreachable, the output cannot be malformed. Providers expose it as `response_format` with a schema (OpenAI), `response_schema` (Gemini), or a grammar backend (vLLM, llama.cpp).
+
+**How much does prompted JSON actually fail compared to constrained decoding?**
+
+Asking a model to "reply in JSON" fails on 2–8% of calls depending on schema complexity. Grammar-constrained decoding fails on roughly 0% and costs the same in latency. If you parse model output with a `try/except`, switch to a constrained mode.
+
+**Why does constrained decoding still need a validation and repair loop?**
+
+Constrained output guarantees well-formed JSON, not semantically valid JSON. A SKU field can be filled with a plausible-looking code that matches the pattern and nothing else. Validate in application code and retry once with the validator error appended.
+
+**Which schema constructs break constrained decoding?**
+
+`additionalProperties: true`, recursive `$ref`, and extremely wide unions push you back to prompted JSON or a repair pass. Keep schemas boring: flat enums, no free-form dicts, and bounded array lengths using `maxItems`.
+
+**What does `strict: True` do in the OpenAI `response_format` call?**
+
+`strict: True` is what turns the schema into a hard constraint; without it you get best-effort. Note that strict schemas require every property to be in `required`, so adding an optional field later is a breaking change unless the client defaults it.

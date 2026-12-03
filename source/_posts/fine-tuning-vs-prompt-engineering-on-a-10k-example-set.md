@@ -3,8 +3,7 @@ title: "Fine-Tuning vs Prompt Engineering on a 10k-Example Set"
 date: 2026-12-03 23:12:03
 updated: 2026-12-03 23:12:03
 tags:
-  - finetune
-  - prompt
+  - prompting
 categories:
   - AI
 keywords: "finetune, prompt, fine tuning vs prompt engineering on a 10k example set"
@@ -94,3 +93,25 @@ Volume decides economics. The saving is a shorter prompt, roughly $18 per 1,000 
 ## Rollout
 
 Ship behind a flag with the prompt path as fallback, compare live for two weeks on the real distribution, and only retire the prompt when the flag has held. Retrain on a schedule tied to label changes, not to the calendar — a model retrained against stale guidelines relearns yesterday's mistakes.
+
+## FAQ
+
+**How much accuracy does fine-tuning actually add over a good prompt?**
+
+On a 10k-example set the realistic gain is 6–14 points on narrow classification and 0–4 points on open-ended generation. Gains concentrate in classification into 10–50 stable buckets, fixed-schema extraction, tone tightening on short outputs, and routing decisions. Below a 5-point improvement over the prompt plateau, the maintenance burden is not repaid.
+
+**Why does label noise limit fine-tuning results?**
+
+Fine-tuning teaches form and decision boundaries, so it overfits to whatever inconsistency lives in your labels. At 8% inter-annotator disagreement, roughly 80 targets per 1,000 are wrong and the model will learn them. Audit 300 examples by hand and fix the guideline before spending on training.
+
+**When does fine-tuning beat prompt engineering on cost?**
+
+The saving comes from a shorter prompt with no few-shot examples, roughly $18 per 1,000 calls. At 100k calls a month that is about $1,800 versus $600, breaking even against ~$5k of engineering in five months. Under 20k calls a month, break-even is beyond a year.
+
+**Why does fine-tuning fail on tasks needing current information?**
+
+Fine-tuning cannot teach facts it never saw, so tasks needing live data such as prices or releases produce confidently wrong, stale answers. That limitation is expected rather than a training bug. Keep retrieval in the pipeline for anything post-cutoff.
+
+**What should I do before starting a fine-tune?**
+
+Build a 1,000-example held-out set and write the prompt until it plateaus, then train and compare against that plateau number rather than a naive baseline. A weak baseline inflates the fine-tune result and is the most common way teams justify training they did not need. Ship only if it clears the plateau by 5+ points.

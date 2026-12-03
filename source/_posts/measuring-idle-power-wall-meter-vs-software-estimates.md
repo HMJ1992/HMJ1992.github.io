@@ -3,9 +3,7 @@ title: "Measuring Idle Power: Wall Meter vs Software Estimates"
 date: 2026-12-04 03:17:03
 updated: 2026-12-04 03:17:03
 tags:
-  - wall
-  - meter
-  - idle
+  - hardware
 categories:
   - Hardware
 keywords: "wall, meter, idle, measuring idle power wall meter vs software estimates"
@@ -79,3 +77,25 @@ A delta above expected VRM and PSU loss points at something unaccounted: a disk 
 ## Reduction order
 
 Disk spindown, unused NICs and RGB controllers, `powertop --auto-tune` after auditing, undervolt and PL1 cap, PSU replacement last.
+
+## FAQ
+
+**Why does software report 22 W when the wall meter shows 70–95 W?**
+
+RAPL package power covers only the CPU cores and iGPU. It excludes VRM conversion loss of 5–12%, PSU efficiency loss of 12–22% at low load, SATA disks at 5–8 W each, the chipset, NICs, fans and RGB. On a machine with four disks and a bronze PSU, a 22 W package reading is 70–95 W at the wall.
+
+**What does RAPL package power actually measure?**
+
+RAPL package counters cover the CPU cores and integrated GPU only. They do not include VRM conversion loss, PSU efficiency loss, disks, chipset, NICs, fans or RGB. That is why package power understates wall draw by 40–80%.
+
+**Why should I read a 24-hour average instead of a single meter sample?**
+
+A single sample can be skewed by 30 W from a disk spinning up or a background cron job. A plug-in meter with 0.1 W resolution read over 24 hours gives you the average that reflects actual consumption. Use the average, not a snap reading.
+
+**What should I do if the gap between software and wall readings is larger than expected?**
+
+A delta above the expected VRM and PSU loss points to something unaccounted for: a disk that never spins down, a NIC at full link, or an idle dGPU woken by a driver poll. Isolating those is usually worth more than any CPU setting. Establish your own scaling factor, which stays consistent for a given build.
+
+**In what order should I reduce idle power?**
+
+Start with `hdparm -S` or `smartctl` spindown on archival disks, then disable unused NICs and RGB controllers. Next run `powertop --auto-tune` after auditing it, then undervolt the CPU and cap PL1. Replace a bronze PSU with a gold one last.

@@ -3,9 +3,7 @@ title: "Verify a Contract Before You Interact"
 date: 2026-12-04 00:08:03
 updated: 2026-12-04 00:08:03
 tags:
-  - verify
-  - before
-  - interact
+  - cost
 categories:
   - Crypto & Web3
 keywords: "verify, before, interact, verify a contract before you interact"
@@ -83,3 +81,25 @@ Read slot `0x3608...2bbc`, then run all four checks against that address. A veri
 ## Time budget
 
 Four minutes. If it takes longer because the source is confusing, that is itself the signal — you are about to approve code you cannot read in four minutes. Use an exact amount and revoke after.
+
+## FAQ
+
+**What are the four checks to verify a contract before interacting?**
+
+The four checks are verified source, bytecode match, proxy shape, and permissions. Verified source means the source is published on a block explorer with compiler settings shown. Bytecode match confirms the fetched bytecode hash equals the source's compiled hash. Proxy shape covers the implementation address and its admin, and permissions cover who holds upgrade, pause, mint and sweep roles.
+
+**Why does bytecode mismatch matter if the source is verified?**
+
+A verified source that does not match the deployed code is a published lie. Hashes matching means the deployed code is the published code; a mismatch means the verified source is stale or the contract was self-destructed and redeployed. Bytecode is the check that matters most and the one most often skipped.
+
+**How do I check a proxy contract correctly?**
+
+Read the EIP-1967 implementation slot, then run all four checks against the implementation, not the proxy. An unverified implementation behind a verified proxy is the most common way "verified" lies. Also check `upgradeTo` reachability, since an implementation anyone can swap is a different risk class.
+
+**What owner permissions should make me abandon a contract?**
+
+An owner that is a fresh EOA with no timelock is a red flag, because a single EOA with upgrade rights can change every rule after you approve. An owner that is a 3-of-5 multisig with a 48-hour timelock is safe enough for an exact allowance. Also check `paused()` and whether a pause is immediate and unilateral.
+
+**What should I do if I can't finish the checks in time?**
+
+Grant an exact allowance, watch the first transaction, then call `approve(spender, 0)` to revoke. That bounds the blast radius to one call. If the checks take longer than four minutes because the source is confusing, that is itself the signal — you are about to approve code you cannot read.

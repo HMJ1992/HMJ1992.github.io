@@ -3,8 +3,7 @@ title: "When the Batch API Saves Nothing"
 date: 2026-12-03 22:37:03
 updated: 2026-12-03 22:37:03
 tags:
-  - batch
-  - streaming
+  - ai
 categories:
   - AI
 keywords: "batch, streaming, when the batch api saves nothing"
@@ -89,3 +88,25 @@ Rate limits differ per model and per tier; a batch of a premium model routes to 
 ## Rollout
 
 Ship batch behind a flag with a per-job token threshold: under 1M stays synchronous, over 1M goes to batch. That keeps the engineering exposure on the jobs where the money is. Log, per job, which path ran and why — a threshold that flips constantly means it sits in the wrong place.
+
+## FAQ
+
+**At what job size does the Batch API actually pay off?**
+
+The crossover sits around 1–2M tokens per job, not at 100k. At 100k tokens the saving is a few cents, while at 10M tokens it is a few hundred dollars and the extra engineering is worth it. Below that range, the engineering cost of reconciliation outweighs the discount.
+
+**Why is partial failure the real cost of batch jobs?**
+
+Batches return per-request status, so some items succeed, some fail validation, and some expire. The client must map results back to inputs, retry failures, and reconcile counts — code you never write for synchronous calls. Without an assertion check, silent holes appear where a batch item expired and nothing noticed.
+
+**How long does a batch actually take to complete?**
+
+Batches complete in minutes when the provider is idle and in 12–24 hours when busy, and you do not control which. The advertised discount is applied at billing, but the p50/p99 turnaround is not stated. A batch of a premium model routes to a slower queue.
+
+**What kinds of jobs belong in a batch instead of realtime?**
+
+Backfills of historical rows, nightly re-summarisation, bulk classification of a static corpus, and evaluation runs over a fixed set all fit. Each has a human to notice a day's delay and a natural retry window. Synchronous user requests and anything a second request depends on belong in realtime.
+
+**What guardrails should I put in place if I do use batch?**
+
+Use one batch per logical unit capped at 5k items so a failure is scoped, and carry the primary key in `custom_id`, never an array index. Store a manifest of the batch on disk so an expired batch can be rebuilt, and alert on batch age over 6 hours.

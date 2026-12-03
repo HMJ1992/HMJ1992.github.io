@@ -3,8 +3,7 @@ title: "Bridge Costs: Direction Changes Everything"
 date: 2026-12-04 00:15:03
 updated: 2026-12-04 00:15:03
 tags:
-  - bridge
-  - costs
+  - cost
 categories:
   - Crypto & Web3
 keywords: "bridge, costs, bridge costs direction changes everything"
@@ -68,3 +67,25 @@ When the native fast bridge charges under 0.15%, use it — the third-party brid
 ## What to record
 
 Entry and exit cost in dollars, chain, timestamp, and the break-even date. On exit, compare the realised cost with the estimate; a consistent underestimate means a fee table changed and the next position is modelled wrong.
+
+## FAQ
+
+**Why does bridging from L2 to L1 cost more than L1 to L2?**
+
+A deposit is a single L1 transaction that mints on L2, so you pay one L1 gas fee. A withdrawal submits a state root and a proof on L1, then a claim — two L1 transactions plus a 7-day optimistic challenge window on rollups without fast bridges. That extra L1 work is why L2→L1 costs 3–8× L1→L2 for the same asset.
+
+**How long does a canonical withdrawal from an optimistic rollup take?**
+
+Canonical withdrawals wait out the optimistic challenge window: 7 days from OP to L1 and 8 days from Arbitrum to L1. A fast bridge shortens this to about 10 minutes on the OP→L1 route. The fast bridge costs roughly the same as canonical plus a 0.1% fee.
+
+**How do I calculate whether a yield position is worth the bridge cost?**
+
+Compute the round trip as a percentage of principal: (entry + exit) / principal. On optimistic rollups the round trip is about $3.50, so the extra APR must clear that over your holding period. At $1,000 and 5% extra APR, break-even is 26 days; below that, stay on L1 or stay on the L2 you started on.
+
+**How can I reduce withdrawal costs from an L2?**
+
+Bridge back only what you need rather than the whole balance each time, and batch withdrawals — one claim can cover several, so the proof cost amortises. If the interface does not offer batching, withdraw monthly rather than per position. Use the rollup's native fast bridge when its fee is under 0.15%.
+
+**Should I use a native or third-party fast bridge?**
+
+Use the native fast bridge when it charges under 0.15% — a third-party bridge adds a contract and an operator for roughly the same money. Above 0.5%, compare the fee against waiting out the challenge period at your position size. Third-party bridges add contract risk for the same cost.

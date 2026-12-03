@@ -3,9 +3,7 @@ title: "Context Window Myths: Needle-in-a-Haystack vs Real Tasks"
 date: 2026-12-03 22:58:03
 updated: 2026-12-03 22:58:03
 tags:
-  - context
-  - window
-  - myths
+  - ai
 categories:
   - AI
 keywords: "context, window, myths, context window myths needle in a haystack vs real tasks"
@@ -80,3 +78,25 @@ Position matters as much as length: place a fact at the start, the middle and th
 ## Rollout
 
 Begin at 30% of the window and raise only on evidence. Put instructions last, above the question, and retrieval-scored material first. Run the 20-question set on every prompt change, in CI if possible — the set is cheap and it is the only thing standing between a window and a guess.
+
+## FAQ
+
+**Why does a 200k-token context window not give 200k tokens of usable attention?**
+
+Recall at 200k is 91% for a single distinctive needle but only 47% for a 3-fact join and 33% for contradiction spotting. The benchmark flatters because retrieving one unique literal is the easiest thing a transformer does, while real tasks require combining evidence from many positions.
+
+**How much does accuracy drop between 8k and 200k tokens of context?**
+
+On the same model and corpus, a 3-fact join falls from 92% at 8k to 47% at 200k, and contradiction spotting falls from 88% to 33%. Single-needle recall stays high, dropping only from 99% to 91%. The join accuracy at 200k is roughly half the 8k figure.
+
+**Where in a long context is information least likely to be used?**
+
+Recall is best at the start and end of the window and worst in the middle, the classic lost-in-the-middle curve. With a 128k window, material at token 60k is measurably less likely to be used than the same material at token 2k. Ordering context by importance rather than retrieval score recovers several points.
+
+**What percentage of the context window should I actually target?**
+
+Target 30–40% of the window, not 100%. Retrieve 5–10 chunks rather than 50, re-rank, then truncate to budget. For joins over large corpora, summarise per document and then join the summaries.
+
+**How do I test whether long context hurts my own task?**
+
+Write 20 questions whose answers need evidence from three or more separated positions, then run them at 8k, 32k and your intended length, scoring exact-match on the joined facts. If accuracy drops more than 20 points, you need decomposition or a reranker. Run the set on every prompt change, in CI if possible.

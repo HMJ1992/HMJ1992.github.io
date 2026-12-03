@@ -3,9 +3,7 @@ title: "When a Private Mempool Is Worth It"
 date: 2026-12-03 23:47:03
 updated: 2026-12-03 23:47:03
 tags:
-  - mev
-  - private
-  - mempool
+  - cost
 categories:
   - Crypto & Web3
 keywords: "mev, private, mempool, when a private mempool is worth it"
@@ -69,3 +67,25 @@ Keep `maxFeePerGas` within 3× base. Builders drop wild ceilings, and the privat
 ## Size thresholds that move
 
 Recompute the threshold quarterly. Sandwich profitability tracks gas price and pool depth — a rule calibrated when gas was 40 gwei is wrong at 8. Serialise your own measurements rather than hardcoding a dollar figure someone read in a tweet.
+
+## FAQ
+
+**How much does a sandwich attack cost on a $10k swap?**
+
+Searcher profit on a $10k swap at 1% slippage commonly lands at 20–60 bps of notional, which is $100–300. On a $2k swap the same attack yields only $4–12, which is under the gas cost.
+
+**What are the failure rates for private relay submission?**
+
+In a test of 50 attempts per path, a private relay was included within 2 blocks 71% of the time and never included 18% of the time. Public submission with a 3 gwei tip was included 96% of the time and never included 2% of the time.
+
+**At what swap size should I use private submission only?**
+
+Over $20k, use private only, accept the latency, and split into chunks rather than raising slippage. Between $2k and $20k, use private with public rebroadcast after one block. Under $2k, submit publicly with tight slippage.
+
+**When should I rebroadcast my transaction publicly?**
+
+One block is the right interval. Shorter and the private path serves no purpose; longer and you pay the full inclusion penalty for protection you already got. After rebroadcast, raise the tip 15% because the second attempt competes against a fresh block.
+
+**What maxFeePerGas should I set on a private relay?**
+
+Keep maxFeePerGas within 3× of base. Private relays penalise wild fee ceilings and builders drop them, and the private path has no mempool to sit in until the base fee catches up. A priority fee above the 60th percentile is usually enough.

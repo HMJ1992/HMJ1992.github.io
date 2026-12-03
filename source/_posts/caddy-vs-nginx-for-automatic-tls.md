@@ -5,7 +5,6 @@ updated: 2026-12-04 03:31:03
 tags:
   - caddy
   - nginx
-  - tls
 categories:
   - Self-Hosted
 keywords: "caddy, nginx, tls, caddy vs nginx for automatic tls"
@@ -103,3 +102,25 @@ echo | openssl s_client -connect example.com:443 -servername example.com 2>/dev/
 ## Both is legitimate
 
 Caddy in front for TLS, Nginx behind for WAF rules and rewrite chains. The split puts each tool where it is strongest.
+
+## FAQ
+
+**Why does Nginx serve an expired certificate even though certbot renewal succeeded?**
+
+Certbot renews the certificate files on disk, but the running Nginx process keeps the old certificate in memory until it is reloaded. Without a deploy hook that reloads Nginx, renewal logs stay green while an expired certificate is served 90 days later. Adding `--deploy-hook "systemctl reload nginx"` to the renew command closes that gap.
+
+**How do I check which certificate my server is actually serving?**
+
+Use `openssl s_client` against your domain on port 443 with the servername flag, piped into `openssl x509 -noout -dates`. The `notAfter` value is the only certificate fact that matters. Check it monthly regardless of what the ACME client claims, and alert at 20 days remaining.
+
+**Does Caddy renew certificates automatically?**
+
+Yes. Caddy handles ACME, renewal at two-thirds of the certificate lifetime, OCSP stapling, HTTP/3 and sane cipher defaults without any of it being written in the config. It reloads itself after renewal, so there is no equivalent to Nginx's missing-reload gap.
+
+**When should I choose Nginx over Caddy?**
+
+Choose Nginx when you need raw request throughput (roughly 1.4×), third-party modules like ModSecurity or GeoIP, per-location rate limiting, or existing team familiarity. Anything needing WAF rules, complex rewrite chains or a module ecosystem belongs on Nginx with certbot and the deploy hook.
+
+**Can I run Caddy and Nginx together?**
+
+Yes. A legitimate split is Caddy in front for TLS and Nginx behind for WAF rules and rewrite chains. This puts each tool where it is strongest, with Caddy handling certificates and Nginx handling the rule-heavy work.

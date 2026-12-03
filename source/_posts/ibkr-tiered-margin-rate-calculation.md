@@ -5,7 +5,7 @@ updated: 2026-12-03 17:47:30
 tags:
   - investing
   - brokers
-  - fees
+  - cost
 categories:
   - Investing
   - Brokers

@@ -3,8 +3,7 @@ title: "What a 1% Rate Move Actually Does to a Bond"
 date: 2026-12-04 01:25:03
 updated: 2026-12-04 01:25:03
 tags:
-  - bond
-  - duration
+  - investing
 categories:
   - Investing
 keywords: "bond, duration, what a 1 rate move actually does to a bond"
@@ -70,3 +69,25 @@ Cutting cycles: long duration is the instrument, and the entry is sized so a 1% 
 ## What to check monthly
 
 Portfolio duration, and drift from target. A bond fund that was 4.5 duration and is now 6.2 has drifted through a rally and is carrying more risk than when bought.
+
+## FAQ
+
+**How much does a bond's price fall if rates rise 1%?**
+
+A bond's price change for a 1% rate move is approximately −duration percent. A 20-year zero at 4% has duration near 18, so a 1% rise costs about 18% of principal. That loss is more than a year's coupon by a wide margin.
+
+**Why is a bond's duration lower than its maturity?**
+
+Macaulay duration is the present-value-weighted time to cash flows, and coupon payments shorten it. A 10-year 2% coupon at a 5% yield has duration of about 8.4, while a 10-year zero has duration of 10. The coupon brings cash flows forward, pulling duration below maturity.
+
+**What is convexity and why does it matter for bond prices?**
+
+The price-yield curve is curved, so duration is only a tangent to it. For a large down-move, the actual gain exceeds the duration estimate; for a large up-move, the actual loss is smaller than estimated. Long zeros have plenty of convexity, making them both the most volatile and most convex instrument in the curve.
+
+**Is a 20-year bond with a 4% coupon a safe investment?**
+
+It is safe only if held to maturity with no mark-to-market need. Sold after a 1% rate rise, the 4% coupon does not cover an 18% drawdown for four and a half years. Buying it for the coupon and calling it safe is where retail investors go wrong.
+
+**How do I check the real interest-rate risk of a bond fund?**
+
+Read the reported effective duration from the fund's own page, never infer it from the category label. A "short-term" fund at 3.8 duration moves nearly 4% per point, because the category name describes the mandate, not the risk. A fund with 6.5 duration moves about ±6.5% per 1%, the same risk as a 7-year bond.

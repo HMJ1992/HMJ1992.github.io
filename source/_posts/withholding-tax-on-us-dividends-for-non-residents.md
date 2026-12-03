@@ -3,9 +3,7 @@ title: "Withholding Tax on US Dividends for Non-Residents"
 date: 2026-12-04 01:18:03
 updated: 2026-12-04 01:18:03
 tags:
-  - dividend
-  - withholding
-  - nonresident
+  - investing
 categories:
   - Investing
 keywords: "dividend, withholding, nonresident, withholding tax on us dividends for non residents"
@@ -69,3 +67,25 @@ US-domiciled and Irish-domiciled funds both suffer 15% on US-source dividends un
 ## Crediting it home
 
 Keep the annual statement — without it the credit is unavailable and the withheld amount is a pure loss. Check the home country's ceiling; a credit above it is not refundable.
+
+## FAQ
+
+**What is the default withholding rate on US dividends for non-residents?**
+
+Without a W-8BEN on file, brokers withhold 30% at source on every dividend paid to a non-resident alien. Filing the form with a treaty claim reduces the rate — commonly to 15%, sometimes 10% or 0%. Interest and capital gains are generally not withheld.
+
+**How long is a W-8BEN valid?**
+
+A W-8BEN is valid for three calendar years from signature. Renewal is calendar-year based, not anniversary based, so a form signed in December expires at the same time as one signed in January of that year. Diarise renewal two months before expiry.
+
+**Why is my dividend still withheld at 30% despite having a treaty?**
+
+A 30% rate on a treaty-country dividend means the W-8BEN lapsed or the name on the form does not match the account exactly. A treaty claim without a tax id in some jurisdictions also gets the 30% default. Fix it before the next pay date, since refunds are slow and often partial.
+
+**Do Irish-domiciled ETFs avoid US withholding tax on dividends?**
+
+No. An Irish-domiciled ETF suffers 15% on underlying US dividends under the US–Ireland treaty, the same 15% as a US-domiciled fund. The difference is that the Irish fund distributes with no further withholding to a non-resident holder, and Ireland levies nothing.
+
+**Can I reclaim the withheld tax in my home country?**
+
+The withheld amount is generally creditable at home, subject to the home country's rules and a ceiling. Keep the annual tax statement — without it the credit is unavailable and the withheld amount is a pure loss. A credit above the ceiling is not refundable.

@@ -3,8 +3,7 @@ title: "Positive vs Negative Case Pressure: What the Dust Tells You"
 date: 2026-12-04 02:49:03
 updated: 2026-12-04 02:49:03
 tags:
-  - case
-  - pressure
+  - hardware
 categories:
   - Hardware
 keywords: "case, pressure, positive vs negative case pressure what the dust tells you"
@@ -59,3 +58,25 @@ Watch GPU VRM and CPU socket temps, not just cores. Above 90 °C VRM under load 
 ## Maintenance
 
 Vacuum all intake filters every 4–6 weeks. A clogged filter turns positive pressure into a furnace — fans spin, no air moves, temps climb 10 °C with no other change.
+
+## FAQ
+
+**Does positive or negative case pressure cool better?**
+
+Negative pressure cools marginally better. The article's testing shows a 3-exhaust, 1-intake setup at 71 °C GPU versus 73 °C for both balanced and positive configurations. That 1–2 °C advantage is the cost of running positive pressure with filtered intakes.
+
+**How much dust does negative pressure actually pull in?**
+
+A lot. After 8 weeks, the negative-pressure config showed heavy dust at all seams, while positive pressure with filtered intakes showed light dust at the intakes only. Balanced 2/2 landed in between with moderate dust.
+
+**Is positive pressure without intake filters better than negative pressure?**
+
+No — it's worse. Positive pressure without filters pushes dust straight into the case and holds it there. Filters plus positive pressure is the only combination that reduces both dust and temperature.
+
+**How do I set up positive pressure correctly?**
+
+Make intake CFM exceed exhaust by roughly 10–20%, using one extra intake fan or a 10% PWM offset. Don't block exhausts to achieve the ratio — blocking creates dead zones under the GPU where the intake jet doesn't reach.
+
+**How often should I clean or replace intake filters?**
+
+Vacuum all intake filters every 4–6 weeks and replace them when the mesh clogs. A clogged filter turns positive pressure into a furnace: fans run, no air moves, and temps climb 10 °C with no obvious cause.

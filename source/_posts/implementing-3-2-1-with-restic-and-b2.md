@@ -3,7 +3,7 @@ title: "Implementing 3-2-1 With Restic and B2"
 date: 2026-12-04 03:59:03
 updated: 2026-12-04 03:59:03
 tags:
-  - restic
+  - cost
 categories:
   - Self-Hosted
 keywords: "restic, implementing 3 2 1 with restic and b2"
@@ -84,3 +84,25 @@ The repository password lives on the machine and in a sealed note off it. Losing
 ## The drill is the deliverable
 
 Monthly restore into scratch, then `diff -r` and a file count against the manifest. A restore that completes cleanly with the wrong count is the failure only the drill catches.
+
+## FAQ
+
+**How often should I run restic forget with --prune?**
+
+Prune monthly, not weekly. Pruning rewrites packs and costs egress, and B2 egress is free only up to 3× stored volume per month. Weekly prunes eat that allowance.
+
+**What happens if I lose the restic repository password?**
+
+You lose the repository, and B2 cannot help. The password lives on the machine and in a sealed note off the machine. Keep both, because client-side encryption means the provider has no way to recover your data.
+
+**Why doesn't a second copy on the same NAS count toward 3-2-1?**
+
+Because it is one medium. The rule requires three copies on two different media with one offsite. Two copies on the same NAS fail the two-media requirement, so the secondary copy needs a different medium, such as an external HDD.
+
+**How do I verify a restic restore actually worked?**
+
+Restore into a scratch directory monthly, then run `diff -r` against the source and count files against the manifest. A restore that completes without error but yields the wrong count is the failure only the drill catches. The drill is the deliverable, not the upload.
+
+**What should I monitor to know backups are still running?**
+
+Alert on three things: last snapshot older than 26 hours, repository size change over 40% in a day, and any non-zero exit from the backup timer. A backup that silently stopped is far more common than one that silently corrupted.

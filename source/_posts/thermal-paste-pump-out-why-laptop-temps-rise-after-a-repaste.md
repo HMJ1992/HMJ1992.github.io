@@ -4,8 +4,6 @@ date: 2026-12-04 01:53:03
 updated: 2026-12-04 01:53:03
 tags:
   - thermal
-  - paste
-  - pumpout
 categories:
   - Hardware
 keywords: "thermal, paste, pumpout, thermal paste pump out why laptop temps rise after a repaste"
@@ -69,3 +67,25 @@ One 15-minute cycle above 60 °C seats the pad. Expect about 3 °C of steady-sta
 ## Weekly signal
 
 Log package temperature and sustained clock under the same load once a week. A 5 °C rise with a matching clock drop over weeks is pump-out; a single-step jump is dust; a slow ramp with a rising fan speed is a clogged filter.
+
+## FAQ
+
+**How do I know if my laptop's rising temperatures are pump-out or just dust?**
+
+Log package temperature and sustained clock under the same load once a week. A 5 °C rise with a matching clock drop over weeks is pump-out; a single-step jump is usually dust; a slow ramp with a rising fan speed is a clogged filter.
+
+**Why do laptop CPUs suffer pump-out more than desktop CPUs?**
+
+Bare dies have no heat spreader, so the die expands and contracts directly against the cold plate. Each thermal cycle squeezes a little paste outward, and the contact area becomes a rim of paste with a dry centre.
+
+**Which thermal paste resists pump-out best?**
+
+Choose by viscosity, not rated conductivity. Thick, high-fill paste shows minimal pump-out by six months, while thin high-conductivity paste is severe. A phase-change pad shows none at all.
+
+**How should I apply paste to a bare laptop die to reduce pump-out?**
+
+Spread it thin and even across the whole die, not as a centre blob, and use slightly more than the pea method since coverage matters more than excess. Tighten the screws in a cross pattern, half a turn per pass.
+
+**Should I use a phase-change pad instead of paste?**
+
+Pads suit laptops used plugged in, mostly at load, and machines repasted on a schedule. They do not pump out and do not need redoing, at roughly 3 °C of steady-state penalty versus fresh premium paste — which they keep.

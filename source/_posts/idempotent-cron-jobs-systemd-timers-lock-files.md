@@ -3,8 +3,6 @@ title: "Making cron Jobs Idempotent with systemd Timers and Lock Files"
 date: 2026-12-03 18:26:43
 updated: 2026-12-03 18:26:43
 tags:
-  - automation
-  - scripts
   - software
 categories:
   - Software

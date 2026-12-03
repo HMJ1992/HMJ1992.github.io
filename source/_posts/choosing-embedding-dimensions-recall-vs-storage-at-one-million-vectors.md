@@ -3,8 +3,7 @@ title: "Choosing Embedding Dimensions: Recall vs Storage at One Million Vectors"
 date: 2026-12-03 22:09:03
 updated: 2026-12-03 22:09:03
 tags:
-  - embedding
-  - dimensions
+  - ai
 categories:
   - AI
 keywords: "embedding, dimensions, choosing embedding dimensions recall vs storage at one million vectors"
@@ -99,3 +98,25 @@ Quantisation changes the maths: with binary quantisation, width matters less bec
 4. Only bad on one language → tokenizer, not dimensions
 
 Width is the fourth lever. Reaching for it before chunking and reranking is the standard order-of-operations error.
+
+## FAQ
+
+**How much does storage cost for one million vectors at different dimensions?**
+
+At float32, one million vectors use 1.02 GB at 256 dimensions, 3.07 GB at 768, and 6.14 GB at 1,536. With HNSW overhead of roughly 1.5×, that becomes 1.5 GB, 4.6 GB, and 9.2 GB. At $6/GB monthly RAM, those tiers cost $9.20, $27.60, and $55.20 per month respectively.
+
+**Does using fewer dimensions hurt recall?**
+
+On ordinary prose with a domain-tuned model, 256 dimensions loses 4–9 points against 1,536 on long queries, but only 0–3 points on queries under 12 words. If your queries are short, 512 is usually within noise of 1,536 at a third of the cost. Measure recall@10 on your own data before deciding.
+
+**What is dimension truncation and how do I apply it?**
+
+Some models are trained so the first N dimensions remain usable when truncated, known as Matryoshka representation learning. You truncate the vector to the target width and then re-normalise it, since cosine similarity otherwise compares unequal norms. Verify truncation still beats the next-best width on your eval set before shipping.
+
+**How does dimension count affect query latency?**
+
+HNSW search time scales with dimension because distance computation does. At one million vectors, p50 went from 3 ms at 256 dimensions to 11 ms at 1,536 on the same hardware. At ten million vectors, that gap becomes the difference between 3 ms and 40 ms p50.
+
+**Should I choose quantisation before or after picking dimensions?**
+
+Choose quantisation first. With binary quantisation, width matters less because the rescoring pass recovers ranking, and 1,536 binary vectors are smaller than 256 float32 vectors. Quantisation changes the storage maths, so deciding it after width means redoing the trade-off.

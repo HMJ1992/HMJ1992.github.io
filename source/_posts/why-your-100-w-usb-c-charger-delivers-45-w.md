@@ -3,8 +3,7 @@ title: "Why Your 100 W USB-C Charger Delivers 45 W"
 date: 2026-12-04 03:03:03
 updated: 2026-12-04 03:03:03
 tags:
-  - usbc
-  - negotiation
+  - hardware
 categories:
   - Hardware
 keywords: "usbc, negotiation, why your 100 w usb c charger delivers 45 w"
@@ -73,3 +72,25 @@ Docks pass through 60–85 W at best; extension cables cap at 3 A; hubs deliver 
 ## Cable safety
 
 Unmarked cables claiming 5 A overheat at 5 A. Below 3 A nothing fails; the mis-rated 5 A cable is the one that melts.
+
+## FAQ
+
+**Why does my 100 W charger only deliver 45 W to my laptop?**
+
+USB-PD negotiation is capped by the lowest-rated element in the chain: charger, cable, and sink. A 100 W charger with a 60 W cable and a 45 W laptop charges at 45 W. Nothing is broken; the chain is.
+
+**How do I know if my USB-C cable supports 100 W?**
+
+A 100 W cable must have an e-marker chip, which caps the current the source will permit at 5 A. A 5 A cable is thicker and marked "100 W" or "5 A." Cables without an e-marker cap at 3 A, a 60 W ceiling.
+
+**What causes a false ceiling in my charging chain?**
+
+A docking station in the chain often passes through only 60–85 W. An unmarked extension cable caps at 3 A, and a hub often delivers 15 W to the host while feeding peripherals. Any of these sets the whole chain.
+
+**How can I check the negotiated charging contract on Linux?**
+
+Read `/sys/class/power_supply/ucsi-source-psy-*/voltage_now` and `current_max`, which report the negotiated contract directly. Compare the result against the charger's PDO list, the cable's rating, and the laptop's rated input to find the lowest element.
+
+**Are cheap USB-C cables that claim 5 A safe?**
+
+Unmarked cables claiming 5 A can overheat at 5 A. Below 3 A nothing bad happens; a mis-rated 5 A cable is the one that melts. Prefer cables with a visible wattage marking and an e-marker chip.

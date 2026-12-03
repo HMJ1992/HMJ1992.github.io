@@ -4,7 +4,6 @@ date: 2026-12-03 15:02:42
 updated: 2026-12-03 15:02:42
 tags:
   - hardware
-  - pc-builds
   - gpu
 categories:
   - Hardware

@@ -3,9 +3,7 @@ title: "Detecting Hallucinated Citations Automatically"
 date: 2026-12-03 22:44:03
 updated: 2026-12-03 22:44:03
 tags:
-  - detecting
-  - hallucinated
-  - citations
+  - ai
 categories:
   - AI
 keywords: "detecting, hallucinated, citations, detecting hallucinated citations automatically"
@@ -92,3 +90,25 @@ Multi-source claims (three papers behind one sentence) need support from any one
 ## Rollout
 
 Start in shadow mode: run the detectors, publish anyway, log the results. Once precision is measured and stable, make `no` a hard block and `partial` a review queue. Different severities per document type — a technical post tolerates a bad citation better than a medical one.
+
+## FAQ
+
+**How do I check whether a DOI actually resolves to a real document?**
+
+Send a HEAD request to `https://doi.org/{doi}` with redirects disabled and a timeout, then treat status codes 301, 302, or 303 as a pass. Cache the results, since identifiers do not change. This existence check catches fabricated citations, which almost always fail it.
+
+**What's the difference between an existence check and a support check?**
+
+The existence check asks whether the DOI, arXiv id, or URL resolves to a real document. The support check asks whether the cited span in that document actually entails the sentence citing it. Fabricated citations usually fail both; misattributed ones pass existence and fail support.
+
+**Why does a citation that resolves still turn out to be wrong?**
+
+Several silent failure modes pass the existence check. A DOI prefix can resolve to a landing page rather than the article, so compare the returned title against the cited title with fuzzy match ≥ 0.8. Retracted papers, preprints cited as published versions, and correct papers cited for the wrong claim also slip through unless you check.
+
+**What should I do when the support check returns "partial"?**
+
+Treat `no` as a fail and `partial` as needing human review. Emit `partial` as a warning with the offending span attached, not a block. Only mark a document publishable when every citation resolves and none is `no`.
+
+**What should I do when the full text can't be fetched for the support check?**
+
+Mark fetch failure as `unchecked`, never as `pass`. Many publishers block automated fetch, so an existence check can pass while the support check cannot retrieve the paper — reporting "verified" for an unread paper.

@@ -3,8 +3,7 @@ title: "Approve vs Permit: Gas and the Risk You Take On"
 date: 2026-12-03 23:26:03
 updated: 2026-12-03 23:26:03
 tags:
-  - approve
-  - permit
+  - cost
 categories:
   - Crypto & Web3
 keywords: "approve, permit, approve vs permit gas and the risk you take on"
@@ -74,3 +73,25 @@ Some permit implementations let a spender consume less than the signed value and
 ## Revocation cadence
 
 After any session with an unaudited contract, revoke the same day. A weekly sweep of everything untouched for thirty days catches the rest. `approve(spender, 0)` costs 29,000 gas — cheaper than one drained token position by a factor of a thousand.
+
+## FAQ
+
+**How much gas does approve cost compared to permit?**
+
+Approve costs about 46,000 gas on a cold storage slot and about 29,000 on a warm slot. A permit signature plus transfer is roughly 54,000 gas total, so the saving over approve-then-transfer is about 20,000 to 40,000 gas. The saving is real but not a reason to accept an unknown contract.
+
+**Why is an infinite approve dangerous?**
+
+An allowance of 2^256-1 means any bug in the spender contract controls your whole balance of that token, forever, with no further signature. Malicious upgrades and compromised keys do not need you to click anything twice. Infinite approval is the reason most exploits drain unlimited balances.
+
+**What happens if two permits are signed in parallel?**
+
+Two permits signed in parallel share a nonce, so the second one reverts. A correct implementation consumes the nonce, which means a replayed permit also reverts. Sign permits sequentially rather than in parallel to avoid the race.
+
+**How long should a permit deadline be?**
+
+Twenty minutes is a reasonable default. A deadline that spans a chain halt or a fork window can be replayed on the fork. Re-sign rather than extend, since signatures are free to produce and a stale one is free to exploit.
+
+**How do I revoke an approval?**
+
+Call `approve(spender, 0)`, which costs about 29,000 gas on a warm slot. After any session with an unaudited contract, revoke the same day, and run a weekly sweep of everything untouched for thirty days. Revoking is far cheaper than a drained token position.

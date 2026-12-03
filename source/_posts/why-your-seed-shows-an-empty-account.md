@@ -3,8 +3,7 @@ title: "Why Your Seed Shows an Empty Account"
 date: 2026-12-04 00:22:03
 updated: 2026-12-04 00:22:03
 tags:
-  - derivation
-  - paths
+  - cost
 categories:
   - Crypto & Web3
 keywords: "derivation, paths, why your seed shows an empty account"
@@ -71,3 +70,25 @@ A 12-word seed pasted into a Solana wallet derives an ed25519 key at `m/44'/501'
 ## Passphrase, not seed length
 
 A BIP-39 passphrase produces an entirely separate wallet set from the same words. Losing the passphrase loses those accounts even with the seed intact — record that it exists, separately from the seed.
+
+## FAQ
+
+**Why does my seed phrase show an empty account after restoring?**
+
+The same seed derives different addresses under different derivation paths, and wallet defaults changed between versions. A restored seed showing empty is almost always a path mismatch, not a wrong seed. Import with the original path instead of generating a new account.
+
+**What derivation path does MetaMask use?**
+
+MetaMask and most EVM wallets use `m/44'/60'/0'/0/0`. Some Ledger builds use `m/44'/60'/0'/0`. The seed is identical across these, but the derived key differs entirely, so the same words can produce a different address.
+
+**How do I find an account that sits at a higher index?**
+
+Use the "add account" flow that scans indexes 0–20 of the standard path. Scanning is what finds an account at index 7 that the default only created up to index 2. A match at any index confirms the seed is right and the path was the problem.
+
+**Why does my seed produce a different address on Solana?**
+
+A 12-word seed pasted into a Solana wallet derives an ed25519 key at `m/44'/501'/0'/0'`, while an EVM wallet gives an unrelated secp256k1 address. Neither is wrong, but neither recovers the other's funds on the other chain. Multi-chain "one seed" claims hold only when the same wallet supports both schemas.
+
+**Can a BIP-39 passphrase cause an empty account?**
+
+Yes. A BIP-39 passphrase produces an entirely separate wallet set from the same words. Losing the passphrase loses those accounts even with the seed intact, so record that it exists, separately from the seed.

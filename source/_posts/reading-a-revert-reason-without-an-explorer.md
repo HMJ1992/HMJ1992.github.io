@@ -3,9 +3,7 @@ title: "Reading a Revert Reason Without an Explorer"
 date: 2026-12-03 23:33:03
 updated: 2026-12-03 23:33:03
 tags:
-  - read
-  - revert
-  - reason
+  - cost
 categories:
   - Crypto & Web3
 keywords: "read, revert, reason, reading a revert reason without an explorer"
@@ -81,3 +79,25 @@ Run `eth_call` with the real sender and real calldata in the send path. On rever
 ## What to keep in the logs
 
 Block, selector, decoded reason, and the fee ratio at failure. The decoded reason alone is useless for a trend; with the block you can tell whether a contract change preceded the spike.
+
+## FAQ
+
+**What does the `0x08c379a0` selector mean in revert data?**
+
+It marks the standard `Error(string)` revert shape, carrying a human-readable message. Decode the bytes after the selector as a string to get the reason. This is the most common revert format you'll encounter.
+
+**How do I reproduce a revert with `eth_call`?**
+
+Call the contract with the same function signature and arguments, passing `--from` your address and the exact calldata. Add `--block <n>` to replay at the failing block if state has moved. A revert that disappears on the latest block was a state race, not a code bug.
+
+**What does Panic code `0x11` mean?**
+
+Panic `0x11` indicates an arithmetic overflow. It appears in the `Panic(uint256)` shape under selector `0x4e487b71`. In practice it often shows up in a fee calculation with a bad input. Decode the panic code to confirm before changing anything.
+
+**Why should I replay at the failing block instead of latest?**
+
+A revert that vanishes on the current block was a state race; one that reproduces means the code or input is wrong. Those two need opposite fixes, and the block pin is what separates them. Always replay at the exact failing block number.
+
+**How do I decode a custom error without a verified source?**
+
+Use `cast 4byte <selector>` when the selector is public. For a private contract, take the ABI from the verified source or your build output and decode with `eth_abi` using that ABI's error types. An unresolvable selector still narrows the search to an exact 4-byte match in the contract's error definitions.

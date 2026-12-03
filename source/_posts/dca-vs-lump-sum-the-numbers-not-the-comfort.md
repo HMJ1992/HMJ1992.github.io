@@ -3,9 +3,7 @@ title: "DCA vs Lump Sum: The Numbers, Not the Comfort"
 date: 2026-12-04 01:39:03
 updated: 2026-12-04 01:39:03
 tags:
-  - dca
-  - lump
-  - sum
+  - investing
 categories:
   - Investing
 keywords: "dca, lump, sum, dca vs lump sum the numbers not the comfort"
@@ -68,3 +66,25 @@ DCA's 5th-percentile outcome is roughly half the drawdown of lump sum's in the s
 ## Bookkeeping
 
 Log each tranche with date and price, and compute both the average cost and the return against a lump-sum shadow portfolio started the same day. At twelve months the comparison tells you whether the insurance paid or cost — either answer is useful for the next windfall.
+
+## FAQ
+
+**Does lump sum investing actually beat DCA?**
+
+Yes, on average. Lump sum beats DCA in roughly two-thirds of rolling 12-month windows, by about 1.5% on average, because markets rise more often than they fall. The median advantage is modest, though, and the worst-case outcome for lump sum is much worse.
+
+**How much worse is lump sum's downside than DCA's?**
+
+Substantially worse. In the same period set, lump sum's 5th-percentile outcome is −31% versus −14% for DCA over 12 months, and its worst case is −52% versus −27%. DCA's 5th-percentile drawdown is roughly half of lump sum's, which is the entire point of the strategy.
+
+**Why does the average favour lump sum?**
+
+Time in market. DCA holds cash for an average of six months in a rising market, so it forgoes roughly half a year of expected return. That cash drag is the entire mechanism — nothing about DCA improves selection.
+
+**When is DCA genuinely the better choice?**
+
+When the sum is large relative to existing net worth, such as a windfall of a year's income or more, or when the horizon is short so the tail matters more than the average. It also helps if you would otherwise stall and stay in cash, which is worse than either approach.
+
+**How should I structure a DCA plan?**
+
+Twelve monthly tranches, fixed dates, fixed size, no discretion. Shorter than 6 months captures less protection; longer than 12 lets the cash drag dominate. Decide the structure before looking at a chart, and never pause tranches when the market falls — that converts the plan into market timing.

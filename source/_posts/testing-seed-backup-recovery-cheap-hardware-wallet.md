@@ -4,7 +4,6 @@ date: 2026-12-03 18:14:38
 updated: 2026-12-03 18:14:38
 tags:
   - crypto
-  - wallets
   - security
 categories:
   - Crypto & Web3

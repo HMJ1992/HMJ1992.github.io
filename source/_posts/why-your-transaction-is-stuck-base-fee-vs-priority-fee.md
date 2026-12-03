@@ -3,8 +3,7 @@ title: "Why Your Transaction Is Stuck: Base Fee vs Priority Fee"
 date: 2026-12-03 23:19:03
 updated: 2026-12-03 23:19:03
 tags:
-  - stuck
-  - transaction
+  - cost
 categories:
   - Crypto & Web3
 keywords: "stuck, transaction, why your transaction is stuck base fee vs priority fee"
@@ -86,3 +85,21 @@ Sample the last 20 blocks' median priority fee before setting a replacement tip.
 ## Post-mortem signals
 
 Log base fee at submit, at replacement and at inclusion, plus the wait. A growing base-fee slope across your own attempts means your retry interval is too short — you are repricing into a rising market and paying each step. Back off geometrically instead.
+
+## FAQ
+
+**Why is my transaction still pending after I raised the gas price?**
+
+Raising the value in the gas-price field is not enough on EIP-1559 chains. A transaction whose `maxFeePerGas` is under the current base fee is invalid until the base fee falls, not merely low priority. You must raise `maxFeePerGas` above base fee plus your intended priority fee, or replace the transaction.
+
+**How do I set maxFeePerGas and maxPriorityFeePerGas correctly?**
+
+Read the current base fee first, then set `maxFeePerGas = 2 × base + tip` and `maxPriorityFeePerGas = tip`. The tip should track the 60th percentile of recent effective tips, not a guess. Leaving the priority fee at 1 gwei while others pay 3 is a common mistake.
+
+**Why was my replacement transaction dropped silently?**
+
+Most clients require both fees to rise by at least 10% for a replacement. Below that threshold the replacement is dropped silently. Broadcast the replacement to the same node and to at least two others.
+
+**How do I cancel a stuck transaction instead of replacing it?**
+
+If the transaction no longer matters, send 0 ETH to yourself at the same nonce with the same fee bump. This is cheaper than pushing a doomed swap through. It uses the same replacement rules, so both fees must rise enough to be accepted.

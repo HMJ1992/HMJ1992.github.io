@@ -3,9 +3,7 @@ title: "Auditing Your Own Allowances Before Someone Else Does"
 date: 2026-12-04 00:36:03
 updated: 2026-12-04 00:36:03
 tags:
-  - contract
-  - allowance
-  - audit
+  - cost
 categories:
   - Crypto & Web3
 keywords: "contract, allowance, audit, auditing your own allowances before someone else does"
@@ -82,3 +80,25 @@ Batch through a revoker contract: one transaction, loop of `approve(spender, 0)`
 ## The nightly diff
 
 Snapshot every known allowance nightly and alert on any increase you did not initiate. An increase nobody claims is either a compromised key or a phishing signature, and it is the highest-value alert in the whole audit — the sweep is cleanup, the diff is detection.
+
+## FAQ
+
+**How do I find all the token approvals I've made?**
+
+Scan `Approval` events per token contract, filtering by your address as the owner topic. Approvals live on the token, not the router, so a router-only scan misses most of them. Collect the spender from `topic3` and the amount from the event data, and repeat for every token you have ever touched.
+
+**Which approvals should I revoke first?**
+
+Rank by spender age, then owner type, then amount. An infinite approval to a contract created two weeks ago by an EOA with no audit is the top of the list regardless of amount. Revoke everything you are not actively using.
+
+**How do I revoke multiple approvals without paying gas for each one?**
+
+Batch through a revoker contract: one transaction containing a loop of `approve(spender, 0)` calls across the token list. Zeroing is always safe, and some tokens require the allowance to be zeroed before any new approve, so the zeroing step is never wasted.
+
+**Why does my approve transaction revert on some tokens?**
+
+Some tokens require the existing allowance to be zeroed before a new approve is set. Calling `approve(x)` directly on those reverts. Zeroing with `approve(spender, 0)` first is always safe for those tokens.
+
+**What should I automate in an allowance audit?**
+
+A nightly job comparing `allowance(me, spender)` for every known spender against the previous night's snapshot, alerting on any increase. An increase you did not initiate means a compromised key or a phishing signature. That alert is worth more than the revocations combined — the sweep is cleanup, the diff is detection.

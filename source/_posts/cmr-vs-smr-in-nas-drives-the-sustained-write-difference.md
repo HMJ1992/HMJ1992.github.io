@@ -3,8 +3,7 @@ title: "CMR vs SMR in NAS Drives: The Sustained Write Difference"
 date: 2026-12-04 02:35:03
 updated: 2026-12-04 02:35:03
 tags:
-  - cmr
-  - smr
+  - hardware
 categories:
   - Hardware
 keywords: "cmr, smr, cmr vs smr in nas drives the sustained write difference"
@@ -68,3 +67,25 @@ Cap concurrent writes, keep it out of parity arrays, and put a CMR drive as the 
 ## Verification
 
 `fio` a 30 GB sequential write and read the per-interval chart. A cliff to under 60 MB/s after the cache is SMR; a steady line is CMR.
+
+## FAQ
+
+**What sustained write speed does an SMR drive drop to?**
+
+An SMR 8 TB drive falls to 38 MB/s on a 30 GB sustained write, down from a 230 MB/s burst. Once the shingled band is saturated, the drive must read, modify and rewrite whole bands, so writes become read-heavy work. A comparable CMR 8 TB drive holds 200 MB/s sustained.
+
+**Why are RAID5/6 rebuilds so slow with SMR drives?**
+
+Rebuilding a parity array is a sustained write workload, which is exactly where SMR collapses. An SMR drive under RAID rebuild drops to 11 MB/s, turning rebuilds into multi-day operations with the array degraded the whole time. ZFS resilvers show the same behavior with more fragmentation.
+
+**How can I tell if a drive is CMR or SMR before buying?**
+
+Look up the model number in the vendor's datasheet, since retail listings often omit recording technology. You can also run `sudo hdparm -I /dev/sdX` and search the model string against the vendor spec sheet. "NAS drive" is not a guarantee — several 5400 rpm NAS-branded models are SMR.
+
+**Can I test whether a drive I already own is SMR?**
+
+Run a `fio` 30 GB sequential write and read the per-interval chart. A cliff to under 60 MB/s after the cache is exhausted indicates SMR; a steady line indicates CMR. The cache absorbs modest bursts, so the short burst figure alone won't reveal it.
+
+**What should I do if I already have an SMR drive in my NAS?**
+
+Cap concurrent writes to it and keep it out of parity arrays where possible. If it must be in an array, put a large CMR drive as the parity member so at least one side of the rebuild can keep up. Never mix SMR into a striped set without expecting the striped member to set the array's speed.

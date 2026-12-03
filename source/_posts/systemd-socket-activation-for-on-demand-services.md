@@ -3,8 +3,7 @@ title: "systemd Socket Activation for On-Demand Services"
 date: 2026-12-04 04:27:03
 updated: 2026-12-04 04:27:03
 tags:
-  - socket
-  - activation
+  - cost
 categories:
   - Self-Hosted
 keywords: "socket, activation, systemd socket activation for on demand services"
@@ -107,3 +106,25 @@ Warm-up longer than the client timeout, in-memory state that a restart loses, hi
 ## Verify
 
 `systemctl start demo.socket`, confirm PID 1 owns the port in `ss -lntp`, `curl` to trigger, then confirm the unit is active.
+
+## FAQ
+
+**How do I know systemd handed the socket to my service?**
+
+Check the `LISTEN_FDS` and `LISTEN_PID` environment variables inside the service; they confirm the handover. The listening socket itself arrives as fd 3 when `Accept=no` is set. In Python you can wrap it directly with `socket.socket(fileno=3)`.
+
+**What does Accept=no do compared to Accept=yes?**
+
+`Accept=no` passes the listening socket to the service as fd 3 and lets the service call accept itself. `Accept=yes` instead spawns one service instance per connection. Use `Accept=no` when your service handles its own connections.
+
+**Does an idle socket-activated service use any memory?**
+
+No. While idle the unit is inactive with zero RSS, because systemd holds the port instead of the service. The first connection triggers the start, and the connection is queued on the held socket until the service accepts it. The unit stops again on its own timeout if you set one.
+
+**How do I keep the service running after the first connection?**
+
+Leave `TimeStopSec` empty in the service unit for services that should persist after first use. Use `StopWhenUnneeded=yes` instead if you want pure on-demand behaviour. The choice depends on whether the service holds state worth keeping.
+
+**How do I verify socket activation is working?**
+
+Run `systemctl start demo.socket`, then check `ss -lntp` to confirm PID 1 owns the port. A `curl` to the port triggers the service, and `systemctl status demo.service` should show it active. This confirms the handover end to end.

@@ -4,7 +4,6 @@ date: 2026-12-03 19:02:31
 updated: 2026-12-03 19:02:31
 tags:
   - it
-  - remote-work
   - career
 categories:
   - IT

@@ -4,8 +4,6 @@ date: 2026-12-03 18:34:01
 updated: 2026-12-03 18:34:01
 tags:
   - ai
-  - tools
-  - productivity
 categories:
   - AI
   - Tools

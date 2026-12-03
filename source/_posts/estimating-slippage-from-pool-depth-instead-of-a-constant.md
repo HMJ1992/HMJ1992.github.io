@@ -3,9 +3,7 @@ title: "Estimating Slippage From Pool Depth Instead of a Constant"
 date: 2026-12-04 00:29:03
 updated: 2026-12-04 00:29:03
 tags:
-  - slippage
-  - from
-  - depth
+  - cost
 categories:
   - Crypto & Web3
 keywords: "slippage, from, depth, estimating slippage from pool depth instead of a constant"
@@ -74,3 +72,25 @@ Do not use the linear formula past roughly 10% of in-range liquidity on a V3 poo
 ## Post-trade check
 
 Compare realised output against the pre-trade quote. A gap consistently larger than the computed impact means someone front-ran the path and the private-mempool threshold needs revisiting.
+
+## FAQ
+
+**How do I calculate slippage from pool reserves?**
+
+For a constant-product pool, impact equals dx / (x + dx), where dx is the swap size and x is the input reserve. On a 100,000 USDC / 50 WETH pool, a 2,000 USDC swap gives 2000/102000 = 1.96%. Add a 30 bps buffer to that computed impact to get your tolerance.
+
+**Why is a fixed 0.5% slippage tolerance a problem?**
+
+One constant cannot serve both deep and shallow pools. The same 2,000 USDC swap is 1.96% impact on a 100,000 USDC pool but 0.04% on a 5M pool. A fixed tolerance is too loose on deep pools and guaranteed to revert on shallow ones.
+
+**What does INSUFFICIENT_OUTPUT_AMOUNT mean and how should I handle it?**
+
+It means the floor was missed — it is a pricing signal, not a knob. Raise the tolerance by 20 bps and retry once. If it reverts again, the pool moved under you, so re-quote rather than widening further.
+
+**When should I split a swap into tranches?**
+
+Split when computed impact exceeds 3%, into tranches of about 1% impact each, spaced far enough apart to re-quote. Three tranches beat one 9%-impact swap on both price and revert rate. Re-quote between tranches.
+
+**Why not just set a 5% tolerance to avoid reverts?**
+
+On a $10k swap a 5% ceiling invites a sandwich worth up to 5%, which you hand over for free. Tight tolerance plus retry is strictly better than a loose ceiling. Two reverts with a widening tolerance is how a 5% ceiling happens by accident.

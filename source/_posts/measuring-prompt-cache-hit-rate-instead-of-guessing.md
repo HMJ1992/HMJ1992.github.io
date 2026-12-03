@@ -3,9 +3,7 @@ title: "Measuring Prompt Cache Hit Rate Instead of Guessing"
 date: 2026-12-03 22:02:03
 updated: 2026-12-03 22:02:03
 tags:
-  - prompt
-  - cache
-  - hit
+  - prompting
 categories:
   - AI
 keywords: "prompt, cache, hit, measuring prompt cache hit rate instead of guessing"
@@ -104,3 +102,25 @@ Work down this list before touching the prompt again:
 4. Rate collapses at a fixed hour → a cron job rewrites the template file
 
 Only the last is a code change; the first three are prompt structure.
+
+## FAQ
+
+**What is a good prompt cache hit rate?**
+
+A stable application should sit above 80% once warm. Anything below 60% on a long system prompt means your prompt is not byte-stable. A cache-busting bug shows up as a flat 0% with occasional spikes.
+
+**Why is my prompt cache hit rate 0%?**
+
+Caching is prefix-based, so one changed character at position 40 invalidates everything after it. Common culprits include a timestamp or request id at the top of the system prompt, `json.dumps()` with unsorted keys, a tool list ordered by set iteration, or whitespace differences between the template file and the f-string.
+
+**How do I read cached tokens from the API response?**
+
+Read `prompt_tokens_details.cached_tokens` on OpenAI or `cache_read_input_tokens` on Anthropic on every call, then log the ratio of cached to total prompt tokens. Aggregate that per template per hour rather than per model, because a global average hides a single broken template behind nine healthy ones.
+
+**How long does a prompt cache last?**
+
+Providers expire prefixes on their own schedule, commonly a few minutes of inactivity. If your traffic is bursty with 30-minute gaps, expect misses on the first request of each burst regardless of prompt hygiene. Keep the prefix small enough that a miss is cheap.
+
+**Why does my cache miss when many requests run in parallel?**
+
+Fifty parallel requests with a cold prefix all miss, and all fifty compute the same prefix. Serialise the first request of a burst, or accept the warm-up cost once per minute rather than once per burst.

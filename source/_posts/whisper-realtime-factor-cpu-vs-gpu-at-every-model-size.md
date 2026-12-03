@@ -3,9 +3,7 @@ title: "Whisper Realtime Factor: CPU vs GPU at Every Model Size"
 date: 2026-12-03 22:23:03
 updated: 2026-12-03 22:23:03
 tags:
-  - whisper
-  - realtime
-  - factor
+  - ai
 categories:
   - AI
 keywords: "whisper, realtime, factor, whisper realtime factor cpu vs gpu at every model size"
@@ -90,3 +88,25 @@ Long files hit memory, not speed: `medium` at 30 minutes is a 3.5 GB resident se
 4. RTF fine, WER bad → language mismatch or an unset `language`; pin it explicitly
 
 RTF without WER is not a result. A model at RTF 0.1 with 30% WER is slower in practice than one at 0.5 with 8%, because every output needs re-reading.
+
+## FAQ
+
+**What RTF do I need for live captioning with Whisper?**
+
+Live captioning needs RTF below 1 with headroom to spare. `base` on CPU measures RTF 0.72, leaving only 28% headroom, which one thermal throttle can erase. Anything above `small` needs a GPU for realtime use.
+
+**Which Whisper model sizes run faster than realtime on CPU?**
+
+Only `tiny` and `base` clear RTF < 1 on CPU, at 0.35 and 0.72 respectively. `small` measures RTF 2.4 and `medium` 7.8, so both run slower than realtime. A GPU puts `large-v3` at RTF 0.12.
+
+**How much faster is a GPU than CPU for Whisper large-v3?**
+
+On the tested hardware, `large-v3` runs at RTF 0.12 on an RTX 3060 12GB with float16, versus RTF 24 on a 6-core desktop CPU. That is 8× faster than realtime on GPU and 200× the CPU throughput for the same model.
+
+**How much does beam_size affect Whisper's realtime factor?**
+
+`beam_size` is the biggest of the three knobs that change RTF without changing the model. Five beams costs about 1.8× over greedy. Greedy with no conditioning typically lands within 1–2 WER points of the defaults on clean audio at roughly half the time.
+
+**Why does my Whisper RTF double with the same settings?**
+
+RTF doubling with unchanged settings points to thermal throttle, so check package temperature first. A 10 °C warmer room shifts RTF about 8% through throttling. A gradual rise over days is more likely page cache pressure from other work than Whisper itself.

@@ -3,8 +3,7 @@ title: "Tokenizer Differences That Blow Your Context Budget"
 date: 2026-12-03 22:30:03
 updated: 2026-12-03 22:30:03
 tags:
-  - tokenizer
-  - differences
+  - ai
 categories:
   - AI
 keywords: "tokenizer, differences, tokenizer differences that blow your context budget"
@@ -90,3 +89,25 @@ Caching keys off bytes, so normalising text (NFKC, whitespace collapse) changes 
 4. Usage spikes with flat input → an interpolation adding hidden text; dump the final rendered prompt
 
 Cost and correctness both hang off this count. Treat it as a measurement, never as an estimate.
+
+## FAQ
+
+**Why do token counts differ between models for the same text?**
+
+Tokenizers are trained on corpora with different language mixes, so coverage varies by language. A tokenizer with thin CJK coverage falls back to byte-level tokens, turning a Chinese character into 2–3 tokens instead of 1. Identical text can differ by up to 40% between tokenizers, and CJK text can differ by 3×.
+
+**How do I count tokens correctly for a specific model?**
+
+Always count with the model's own tokenizer. For OpenAI use `tiktoken.encoding_for_model`, for Anthropic use `client.messages.count_tokens(...)`, and for local models load the tokenizer from the model directory. A mismatch between the counting tokenizer and the serving tokenizer is a silent 10–30% error.
+
+**Why is the len(text)/4 rule unreliable for non-English text?**
+
+The ratio is calibrated on English, where it holds at roughly 4 characters per token. On Chinese it undercounts by 2–3×, on Japanese with kana by 2×, and on emoji by 4×. A system enforcing a 100k-character limit on a 128k-token model will overflow on Chinese input.
+
+**How should I budget context instead of using character counts?**
+
+Reserve by fraction, not by character count. If the system prompt and tools take 8k tokens, compute `budget = limit - 8000 - 2000` and trim history until `count(history) <= budget`. Trim from the oldest turn, then rerun the count rather than assuming the token count fell.
+
+**Why does slicing text by characters break truncation?**
+
+Slicing a string at `n` characters can cut a multi-byte token in half, producing a replacement character and a slightly larger token count than expected. Truncation must be token-aware: slice with `enc.decode(enc.encode(text)[:limit])` instead of by character index.

@@ -3,9 +3,7 @@ title: "DRAM-less SSDs and the Sustained Write Cliff"
 date: 2026-12-04 02:14:03
 updated: 2026-12-04 02:14:03
 tags:
-  - dramless
-  - ssd
-  - cliff
+  - hardware
 categories:
   - Hardware
 keywords: "dramless, ssd, cliff, dram less ssds and the sustained write cliff"
@@ -78,3 +76,25 @@ Boot, desktop, browsing, documents. Where it is not: backup targets, VM and cont
 ## Identification
 
 Check for `DRAM` in a teardown or the controller datasheet. "HMB support" on a spec sheet means the drive is DRAM-less by definition — it is the fallback, not the feature.
+
+## FAQ
+
+**Why does my DRAM-less SSD slow down so much during large file transfers?**
+
+Once the SLC cache is exhausted, the drive must look up a physical address for every 4 KB write. The mapping table for a 1 TB drive is roughly 1 GB, but HMB provides only 64 MB by default, so it cannot hold the table. Every lookup becomes a flash read, making write throughput read-latency bound and dropping sustained writes to 80–180 MB/s.
+
+**Why does CrystalDiskMark show 3,000 MB/s when the drive actually writes at 110 MB/s?**
+
+CrystalDiskMark's default 1 GB test fits entirely in SLC cache, so it only measures the burst. Write 60 GB instead and the same drive does 110 MB/s. The short benchmark never reaches the point where the cache is exhausted and the cliff appears.
+
+**How do I test an SSD to actually see the sustained write cliff?**
+
+Run fio with a 64 GB file size, 1M block size, iodepth 32, and time-based runtime, then chart throughput per 5-second interval. The cliff is the point where throughput falls and stays low. Read the per-interval numbers rather than the summary, because the summary averages the burst in and hides the cliff.
+
+**How can I tell whether an SSD is DRAM-less before buying it?**
+
+Check for DRAM in a teardown or the controller datasheet, not the marketing page. Many drives list only "HMB support," which every DRAM-less drive has by definition — it is the fallback, not the feature. The spec sheet wording alone will not tell you.
+
+**Is a DRAM-less SSD acceptable for a backup target or VM store?**
+
+No. Backup targets absorbing a burst, VM and container stores, video capture, and game libraries are the workloads that suffer from the write cliff. DRAM-less drives are fine for boot, desktop use, browsing, and documents, where they are also cheaper.

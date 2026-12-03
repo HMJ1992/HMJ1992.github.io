@@ -3,8 +3,6 @@ title: "Currency Hedging Cost for a Non-USD Investor"
 date: 2026-12-04 01:04:03
 updated: 2026-12-04 01:04:03
 tags:
-  - currency
-  - hedge
   - cost
 categories:
   - Investing
@@ -70,3 +68,25 @@ In a period where your home rate exceeds the dollar's, hedging yields a small pi
 ## Record keeping
 
 Store spot, forward, tenor and computed cost per decision. Three months later the only way to know whether hedging helped is that record — the fund's return blends currency move and hedge cost together and attributing it after the fact is guesswork.
+
+## FAQ
+
+**How much does currency hedging cost per year?**
+
+Hedging a USD position back to a home currency typically costs 2–4% a year when the home rate is below the dollar rate, because forward points embed the rate differential. If your currency yields 1% and the dollar yields 5%, hedging costs about 4% a year. When your home rate exceeds the dollar's, hedging pays you instead.
+
+**Why is the hedge cost invisible in a hedged ETF's expense ratio?**
+
+Hedged share classes bury the roll in a 0.2–0.5% ongoing charge and the forward points inside the NAV. Neither appears in the headline expense ratio, so a 4%+ drag is normal in a wide-gap environment yet invisible in the headline figure. Comparing hedged and unhedged share classes of the same fund over the same period reveals the true cost.
+
+**When should I stay unhedged instead of hedging?**
+
+Long horizons of 20+ years favor staying unhedged, where FX tends to mean-revert and the hedge cost compounds unproductively. Equity exposure already has volatility to absorb, and adding a 4% guaranteed drag to avoid a maybe-10% currency swing is often the wrong trade. Hedging suits short horizons with home-currency spending, leveraged positions, or a small rate gap.
+
+**Should I use the policy rate gap to estimate hedging cost?**
+
+No — get the current forward points for your pair before deciding, not the policy rate gap. Forward points are the market's actual price for the hedge and they move with expectations, not just with today's rates. The cost is a rate-differential trade, not a fixed service fee.
+
+**Why did my hedged fund underperform when my currency weakened?**
+
+Judging a hedged fund by its trailing return in a period when your currency weakened is a trap: both the currency move and the hedge cost are in that number, and the attribution is not obvious from the fact sheet. Compare hedged and unhedged share classes of the same fund over the same period — the gap is the cost, cleanly measured.

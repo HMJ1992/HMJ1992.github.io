@@ -3,9 +3,7 @@ title: "Tax Lots: FIFO vs Specific Identification"
 date: 2026-12-04 00:50:03
 updated: 2026-12-04 00:50:03
 tags:
-  - tax
-  - lots
-  - fifo
+  - investing
 categories:
   - Investing
 keywords: "tax, lots, fifo, tax lots fifo vs specific identification"
@@ -69,3 +67,25 @@ Check the holding period before the lot. Moving a sale three weeks later can hal
 ## Records
 
 Export the full lot table before selling, keep the per-sale record with lot id and election evidence, and reconcile the year-end 1099-B against your own list. The broker's summary loses the identification and the difference is what an auditor will ask about.
+
+## FAQ
+
+**Why is FIFO usually the worst tax outcome?**
+
+FIFO sells your oldest shares first, and in a rising position the oldest lots carry the largest gains. Selling FIFO therefore realises the maximum gain, while selling the most recent or highest-cost lot realises the least, or even a loss. In the article's example, FIFO sells the 2019 lot for a $60 gain instead of the 2024 lot for a $5 loss.
+
+**How do I make a specific identification election at my broker?**
+
+Brokers differ: some offer a per-sale lot selector in the order ticket, some require a default-lot change in settings, and some require a written instruction. Get the confirmation in writing on the first sale, because a support thread is your evidence if the default reverts. Capture the order confirmation showing the lot, since a support chat is not proof.
+
+**What is the wash sale window and does dividend reinvestment count?**
+
+The wash sale window is 30 days before and after the loss sale. A repurchase of the same or substantially identical security inside that window disallows the loss and rolls it into the new lot's basis. Automatic dividend reinvestment counts as a purchase, so pause reinvestment for the 61 days around a planned loss harvest.
+
+**Should I check the holding period or the lot first?**
+
+Check the holding period first, then the lot. A lot held over a year is long-term, and if the position is near the boundary, holding a few weeks can halve the rate, which is worth more than lot selection in many cases. Sort candidates by holding period first and cost basis second.
+
+**What records should I keep for identified lots?**
+
+Export the full lot table before selling, not after, because brokers consolidate lots in the 1099-B and lose the identification trail. Keep a per-sale record with date, lot id, quantity, cost, and election evidence, then reconcile the year-end 1099-B against your own list. The difference is what an auditor will ask about.

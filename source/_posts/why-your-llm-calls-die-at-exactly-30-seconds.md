@@ -3,9 +3,7 @@ title: "Why Your LLM Calls Die at Exactly 30 Seconds"
 date: 2026-12-03 21:55:03
 updated: 2026-12-03 21:55:03
 tags:
-  - llm
-  - client
-  - timeouts
+  - local llm
 categories:
   - AI
 keywords: "llm, client, timeouts, why your llm calls die at exactly 30 seconds"
@@ -118,3 +116,25 @@ Triage in this order, each ruling out one layer:
 4. Fails only on the first request of a process → TLS handshake cost, not timeout
 
 Only case 2 responds to a timeout change. The rest need a different fix and a longer ceiling just delays the diagnosis.
+
+## FAQ
+
+**Why do my LLM calls fail at exactly 30 seconds?**
+
+Most OpenAI-compatible SDKs ship with a 30-second default read timeout and no retry on `ReadTimeout`. When a generation exceeds that ceiling, the client gives up and raises `APITimeoutError` or `ReadTimeout` — the model itself is not slow. Raise `timeout` and add `max_retries` to fix it.
+
+**How do I check whether my client is actually timing out early?**
+
+Run a trivial deterministic request three times and compare wall time against your configured timeout. If any run lands within 10% of the limit, you are clipping. Python's `openai` client exposes `timeout` and `max_retries` directly, so verify behavior rather than reading docs.
+
+**Why does streaming fix long generations?**
+
+With `stream=True`, the read timeout applies per chunk rather than to the whole response. A slow-but-steady generation never trips it, while a 12-second stall between chunks does. That is why streaming "fixes" long generations and also surfaces stalls you never saw before.
+
+**What timeout and retry values should I set?**
+
+Use a 120-second `timeout`, `max_retries` of 2, nginx `proxy_read_timeout` of 300 seconds, and a 30-second per-chunk timeout for streaming. Set these once in a shared client factory. Note that timeouts stack — the smallest of client, proxy, and gateway wins.
+
+**Can retrying after a timeout cost me more?**
+
+Yes. Retrying a non-idempotent request after a timeout can double your bill if the original request eventually completed server-side. For generations this is usually acceptable; for tool calls with side effects it is not. Tag requests with an idempotency key where supported, or log usage deltas so double billing is visible.

@@ -3,8 +3,7 @@ title: "Rebalancing Bands vs Calendar"
 date: 2026-12-04 01:11:03
 updated: 2026-12-04 01:11:03
 tags:
-  - rebalance
-  - bands
+  - investing
 categories:
   - Investing
 keywords: "rebalance, bands, rebalancing bands vs calendar"
@@ -73,3 +72,25 @@ Trade to the target, not to the band edge. Trading to the edge puts the portfoli
 ## Review
 
 Count triggers per year. Above two means the bands are too tight for the volatility, below one every two years means drift is being tolerated — widen or tighten one step and re-measure. Targets that keep needing trades are the wrong targets, not a band problem.
+
+## FAQ
+
+**How often does a 5% band on a 60/40 portfolio trigger?**
+
+Historically, a 5% absolute band on a 60/40 portfolio triggers about once every 18 months. That works out to roughly seven trades over ten years, compared with ten for an annual schedule. The band fires only when drift actually crosses the threshold.
+
+**Why is calendar rebalancing worse than band rebalancing?**
+
+An annual check fires regardless of portfolio state: in a flat year it trades nothing useful, and in a crash it fires after the damage is done. Bands fire when the portfolio actually needs it and skip the rest. Calendar rebalancing also has higher tracking error and turnover.
+
+**What band should I use for a small allocation?**
+
+Use a relative band for sleeves under 15% of the portfolio. A 5% absolute band on a 5% sleeve is a 100% relative move and fires constantly. The article's rule: absolute band above 15% of portfolio, relative band below it, such as drift divided by target greater than 0.25.
+
+**Should I trade to the band edge or back to target?**
+
+Trade to the target, not to the band edge. Trading to the edge leaves the portfolio one small move away from another trigger. Do a full correction, then nothing until the band is crossed again.
+
+**How many trades per year is too many with band rebalancing?**
+
+Above two trades a year means the bands are too tight for the volatility. Widen bands to 7–8% and re-measure. Targets that keep needing trades are the wrong targets, not a band problem.

@@ -5,7 +5,7 @@ updated: 2026-12-03 14:58:03
 tags:
   - investing
   - brokers
-  - tracking
+  - portfolio
 categories:
   - Investing
   - Brokers

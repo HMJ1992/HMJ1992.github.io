@@ -4,8 +4,6 @@ date: 2026-12-03 18:00:20
 updated: 2026-12-03 18:00:20
 tags:
   - docker
-  - containers
-  - compose
 categories:
   - Servers & Network
   - Docker

@@ -3,8 +3,7 @@ title: "Journald Disk Use and Retention"
 date: 2026-12-04 04:20:03
 updated: 2026-12-04 04:20:03
 tags:
-  - journald
-  - retention
+  - cost
 categories:
   - Self-Hosted
 keywords: "journald, retention, journald disk use and retention"
@@ -83,3 +82,25 @@ A service logging in a loop fills 1 GB in minutes. 5,000 per 30 s instead of the
 ## Verify
 
 `journalctl --disk-usage` under the configured cap and shrinking after a spike. A journal ignoring its own limit means a syntax error in the config and defaults kept running.
+
+## FAQ
+
+**What is the bottom line on journald disk usage?**
+
+Journald without limits grows until the disk fills, and `SystemMaxUse` is the only thing stopping it. Set a ceiling, set rate limiting, and keep persistent storage. A volatile journal loses the evidence exactly when a machine crashes.
+
+**Why does Storage=volatile lose logs on reboot?**
+
+`Storage=volatile` writes to `/run`, which vanishes on reboot. That means the crash you need to diagnose is the one whose log is gone. Persistent storage survives reboots and is still bounded by the configured limits.
+
+**How do I stop a service that logs in a loop from filling the disk?**
+
+Rate limiting is the control for this. A service logging in a loop fills 1 GB in minutes, and the defaults of 10,000 per 30 seconds are too generous. Setting `RateLimitBurst=5000` with `RateLimitIntervalSec=30s` is usually right, and suppressed messages are counted and reported so nothing is silently lost.
+
+**What does SystemKeepFree do on a nearly full disk?**
+
+`SystemKeepFree` is the setting that saves a nearly-full disk: journald shrinks below the limit to keep the specified amount free. Pair it with `SystemMaxUse` so a nearly-full disk gets shaved automatically rather than filling completely.
+
+**Why does my journal ignore its configured limit?**
+
+A journal that ignores its own limit means the config file has a syntax error and journald silently kept the defaults. Verify with `journalctl --disk-usage` and `du -sh /var/log/journal`: usage should sit under the configured `SystemMaxUse` and shrink after a spike.

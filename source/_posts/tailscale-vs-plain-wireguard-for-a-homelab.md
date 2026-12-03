@@ -3,8 +3,6 @@ title: "Tailscale vs Plain WireGuard for a Homelab"
 date: 2026-12-04 04:41:03
 updated: 2026-12-04 04:41:03
 tags:
-  - tailscale
-  - plain
   - wireguard
 categories:
   - Self-Hosted
@@ -70,3 +68,25 @@ Every device is a config block on both ends, a shared key, a NAT rule. Roaming p
 ## The mixed answer
 
 Plain WireGuard for fixed links, Tailscale for roaming laptops and phones. Both are WireGuard underneath and can run together.
+
+## FAQ
+
+**How much does Tailscale cost compared to plain WireGuard?**
+
+Plain WireGuard costs zero dollars. Tailscale has a free tier with limits, or $6 per user. The tradeoff is that WireGuard costs about two hours of NAT, DNS and key management, while Tailscale removes that work.
+
+**What happens to Tailscale traffic when a direct peer-to-peer connection fails?**
+
+Traffic falls back to Tailscale's DERP relay servers. Latency rises 60–120 ms and throughput caps around 20–50 Mbit/s. That is fine for SSH and dashboards but not for a 4K Plex stream.
+
+**Can I use Tailscale and plain WireGuard together?**
+
+Yes. Both are WireGuard underneath and both can run at once. A common split is plain WireGuard for fixed site-to-site links and Tailscale for roaming laptops and phones.
+
+**What does plain WireGuard require for each new device?**
+
+Every new device needs a config block on both ends, a shared key, a NAT rule and an `AllowedIPs` line. Roaming phones change IP and need DDNS, and a lost phone means manually revoking a key from every peer.
+
+**Can I avoid Tailscale's coordination server seeing my device list?**
+
+Yes, by self-hosting with headscale to keep the control plane without the vendor. Headscale is also an option if you want WireGuard with a control plane but a strict no-third-party rule.

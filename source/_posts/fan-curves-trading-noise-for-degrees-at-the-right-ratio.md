@@ -3,8 +3,6 @@ title: "Fan Curves: Trading Noise for Degrees at the Right Ratio"
 date: 2026-12-04 02:28:03
 updated: 2026-12-04 02:28:03
 tags:
-  - fan
-  - curve
   - noise
 categories:
   - Hardware
@@ -71,3 +69,25 @@ Most 120 mm fans will not start below about 25% PWM. Set the floor 5% above the 
 ## Fan type
 
 Pressure fans on radiators and dense filters, airflow fans on open intakes. A pressure fan on an open intake is noisy and moves less air.
+
+## FAQ
+
+**Why does halving fan speed reduce noise so much more than airflow?**
+
+Airflow scales with the cube of fan speed while noise scales with roughly the fifth power. Halving fan speed keeps about 12% of the airflow but drops noise by 15 dB. That steep ratio is why the noise cliff is so sharp.
+
+**What PWM range should I keep my case fans in?**
+
+The useful band on almost every case fan is 30–55% PWM. Below 30% the gain is inaudible, and above 70% the noise is not. Setting the curve below the knee, usually around 55%, keeps things quiet.
+
+**Why does my fan keep pulsing on and off across a temperature boundary?**
+
+Without hysteresis, a fan oscillates across a boundary and the pulsing is more annoying than a steady higher speed. Set 3 °C of hysteresis on each curve point before anything else. Hysteresis matters more than the shape of the curve.
+
+**What is the lowest PWM my fan will start at?**
+
+Most 120 mm fans will not start below about 25% PWM. Test the start voltage and set the floor 5% above it. Otherwise accept that the fan stops and the point is moot.
+
+**How do I find the right point to stop raising fan speed?**
+
+Use a phone sound meter at 50 cm with the case closed, stepping PWM one at a time with temperature under the same load, and plot both. The knee is where a step in PWM buys less than 2 °C, usually around 55%. Set the curve below the knee and stop.

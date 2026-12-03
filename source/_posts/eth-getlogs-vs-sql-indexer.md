@@ -3,8 +3,6 @@ title: "Querying Ethereum Logs With eth_getLogs vs a SQL Indexer"
 date: 2026-12-03 18:21:34
 updated: 2026-12-03 18:21:34
 tags:
-  - onchain
-  - data
   - crypto
 categories:
   - Crypto & Web3

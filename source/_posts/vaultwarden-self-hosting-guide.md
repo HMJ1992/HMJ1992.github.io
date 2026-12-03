@@ -3,17 +3,15 @@ title: "Self-Hosting Vaultwarden on a $5 VPS: The Complete 2026 Setup"
 date: 2026-12-03 10:20:00
 updated: 2026-12-03 10:20:00
 tags:
-  - vaultwarden
   - self-hosting
   - docker
   - security
-  - password manager
 categories:
   - Software
   - Self-Hosted
 keywords: "vaultwarden, self hosted password manager, bitwarden self host, vaultwarden docker compose, caddy reverse proxy, vaultwarden backup"
 description: "A working Vaultwarden deployment on a small VPS — Docker Compose, Caddy TLS, the admin token that actually works, and a backup you can restore from."
-cover: /img/covers/vaultwarden.webp
+cover: /img/covers/7c1f4a92.webp
 abbrlink: 7c1f4a92
 ---
 

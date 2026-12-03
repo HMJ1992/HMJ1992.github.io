@@ -3,8 +3,7 @@ title: "Running a Mail Server: The Deliverability Checklist"
 date: 2026-12-04 04:34:03
 updated: 2026-12-04 04:34:03
 tags:
-  - mail
-  - deliverability
+  - cost
 categories:
   - Self-Hosted
 keywords: "mail, deliverability, running a mail server the deliverability checklist"
@@ -79,3 +78,25 @@ A residential IP is penalised and often blocked on port 25. A cheap VPS with cle
 ## Warm-up
 
 20 messages a day, then 100, then 500 across three weeks. Sudden volume from a new IP is the top reason a perfect setup lands in spam for a month.
+
+## FAQ
+
+**What is the SPF record for a mail server?**
+
+Publish a single SPF record as `v=spf1 mx -all` in TXT, using `-all` as a hard fail. Multiple SPF records break lookup and count as "none". Keep the record under 10 DNS lookups.
+
+**Why does my mail land in spam when my setup is technically correct?**
+
+Sudden volume from a new IP is the most common reason a technically perfect setup lands in spam for a month. Follow the warm-up schedule: 20 messages a day in week one, 100 in week two, 500 in week three.
+
+**Should I start DMARC at p=reject?**
+
+No. Start at `p=none` with a `rua` address, read the aggregate reports for two weeks, fix what fails, then move to `quarantine`, then `reject`. Starting at `reject` before reading reports aligns you with whatever the reports say is already broken.
+
+**Can I run a mail server on a residential IP?**
+
+A residential IP is heavily penalised and often blocked outright on port 25 by the ISP. Use a cheap VPS with a clean, dedicated IPv4 instead. Check the IP against the Spamhaus blocklist before buying and again monthly.
+
+**How long does it take to set up and maintain a mail server?**
+
+Setup takes three to five hours, and ongoing maintenance is about 20 minutes a month. If that is unappealing, a mail relay or a hosted mailbox with a custom domain gets 90% of the result for the same money.

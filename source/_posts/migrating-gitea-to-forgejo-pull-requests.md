@@ -4,7 +4,7 @@ date: 2026-12-03 18:01:51
 updated: 2026-12-03 18:01:51
 tags:
   - software
-  - self-hosted
+  - self-hosting
   - docker
 categories:
   - Software

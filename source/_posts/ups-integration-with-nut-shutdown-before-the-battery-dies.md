@@ -3,9 +3,7 @@ title: "UPS Integration With NUT: Shutdown Before the Battery Dies"
 date: 2026-12-04 04:48:03
 updated: 2026-12-04 04:48:03
 tags:
-  - ups
-  - nut
-  - graceful
+  - cost
 categories:
   - Self-Hosted
 keywords: "ups, nut, graceful, ups integration with nut shutdown before the battery dies"
@@ -91,3 +89,25 @@ Pull mains on purpose, with work open: notification fires, shutdown starts on sc
 ## Battery care
 
 Log `battery.runtime` monthly; a halved runtime means the battery is due and the configuration is assuming time the UPS no longer has.
+
+## FAQ
+
+**What happens if I run a UPS without NUT installed?**
+
+The machine runs until the battery collapses, and the filesystem takes the hit. A UPS alone only buys time; without NUT nothing triggers a clean shutdown at a set charge. NUT watches the UPS and starts the shutdown before the battery is empty.
+
+**How do I find and start the right UPS driver?**
+
+Run `nut-scanner -U` to find the VID/PID, then set the driver and port in `/etc/nut/ups.conf` — for example `usbhid-ups` with `port = auto`. Start it with `upsdrvctl start` and confirm it is working with `upsc main`.
+
+**Should I trigger shutdown on low battery or on ONBATT?**
+
+Trigger on `LB` (low battery) by default. If the expected runtime exceeds the shutdown time, use `ONBATT` with a timer instead — the article's handler shuts down after a configurable 180 s of `ONBATT`, so short outages cause no downtime and long ones get a clean exit.
+
+**How do I make the machine power back on after an outage?**
+
+Enable "restore on AC power loss" (AC restore → power on) in the BIOS and run `systemctl enable nut-monitor`. With both in place the host comes back unattended after an outage; without the BIOS setting it waits for someone to press a button at 3 a.m.
+
+**How do I test that the whole setup actually works?**
+
+Pull mains at the wall on purpose, with work open. Confirm the notification fires, shutdown starts on schedule, the machine powers off before the battery empties, and it returns when mains returns. A UPS that has never been tested is a heavy box.

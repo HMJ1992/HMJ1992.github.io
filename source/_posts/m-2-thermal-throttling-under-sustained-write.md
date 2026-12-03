@@ -4,7 +4,6 @@ date: 2026-12-04 03:10:03
 updated: 2026-12-04 03:10:03
 tags:
   - thermal
-  - throttle
 categories:
   - Hardware
 keywords: "thermal, throttle, m 2 thermal throttling under sustained write"
@@ -65,3 +64,25 @@ Bare with no airflow: 110 s. One millimetre pad plus a low heatsink: past 900 s.
 ## Monthly signal
 
 `Warning_Temp_Time` from smart-log. A rising counter means hours spent throttled and a heatsink that is overdue.
+
+## FAQ
+
+**How long does it take an M.2 NVMe drive to throttle under sustained write?**
+
+A bare drive with no airflow throttles in about 110 seconds. With a case fan nearby it takes about 240 seconds. A 1 mm pad plus a low heatsink pushes it past 900 seconds, and adding airflow prevents throttling within 20 minutes of testing.
+
+**What write speed does an NVMe drive drop to when it throttles?**
+
+Bare with no airflow, sustained write falls to 380 MB/s. With a case fan nearby it holds 620 MB/s. A pad plus low heatsink sustains 1,700 MB/s, and with airflow it holds 2,900 MB/s.
+
+**Which component on an M.2 drive causes thermal throttling?**
+
+The controller, not the NAND, is the hot component and the throttle trigger. Gen4 controllers dissipate 6–9 W in a package smaller than a fingernail, and M.2 boards have almost no copper to spread that heat into.
+
+**What thermal pad thickness should I use when fitting an M.2 heatsink?**
+
+Use a 1.0–1.5 mm pad sized to the controller and NAND, and remove the factory thermal tape first. Torque the heatsink evenly. A pad that is too thick lifts contact on the edges and hurts cooling.
+
+**How do I know if my M.2 drive is spending time throttled?**
+
+Track `Temperature_Sensor_1` and `Warning_Temp_Time` from `nvme smart-log` monthly. A rising warning-time counter means the drive is spending hours throttled and a heatsink is overdue. Anything above 80 °C under sustained write is a mounting problem.

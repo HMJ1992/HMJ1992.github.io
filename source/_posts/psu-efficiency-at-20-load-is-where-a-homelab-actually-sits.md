@@ -3,9 +3,7 @@ title: "PSU Efficiency at 20% Load Is Where a Homelab Actually Sits"
 date: 2026-12-04 02:21:03
 updated: 2026-12-04 02:21:03
 tags:
-  - psu
-  - efficiency
-  - low
+  - hardware
 categories:
   - Hardware
 keywords: "psu, efficiency, low, psu efficiency at 20 load is where a homelab actually sits"
@@ -70,3 +68,25 @@ Titanium's advantage is at 50% and up. On a 90 W load the gap to gold is 2–3 p
 ## Monthly check
 
 Wall kWh from the meter, compared with the previous month. A rising figure at unchanged workload is a drive spinning up, a fan stuck on, or a supply degrading — all cheaper to fix than the bill.
+
+## FAQ
+
+**Why is 20% load the only efficiency point that matters for a homelab?**
+
+A low-power server idles at a small fraction of a large PSU's capacity, so it never reaches the 50% or 100% load points where 80 PLUS ratings are also taken. A 750 W unit running a 90 W box sits at 12% load, below the certification floor. That is the load level a homelab actually lives at.
+
+**What efficiency does a bronze PSU actually hit at 12% load?**
+
+At 12% load a bronze unit can sit at 78–82% instead of its rated 85% at 20%. The article's table shows 78% at 10% load and 85% at 20%. Efficiency peaks near 50% and falls toward both ends of the curve.
+
+**What size PSU should I buy for a 90 W homelab server?**
+
+Match the unit to twice the sustained load, not the peak. A 90 W server wants a 200–250 W unit, where it idles at 36–45% — near the efficient band and with headroom for spin-up spikes. The same rule scales: 60 W sustained calls for 200 W, 120 W for 300 W, 300 W for 650 W.
+
+**Why does my PSU fan cycle on and off in a quiet room?**
+
+Below 20% load, many units are in semi-passive mode and cycle the fan on and off, which is audible in a quiet room and worse in a rack. Read the semi-passive threshold before buying. A unit that stays passive to 30% is wrong for a 12% idle.
+
+**Does a titanium PSU save money on a low-power server?**
+
+No. Titanium's advantage is at 50% load and above. At 12% load the gap to gold is only 2–3 points, and the price premium for a 1600 W titanium on a 90 W load never pays back.

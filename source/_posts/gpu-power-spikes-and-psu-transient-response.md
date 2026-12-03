@@ -4,8 +4,6 @@ date: 2026-12-04 02:42:03
 updated: 2026-12-04 02:42:03
 tags:
   - gpu
-  - transient
-  - spikes
 categories:
   - Hardware
 keywords: "gpu, transient, spikes, gpu power spikes and psu transient response"
@@ -69,3 +67,25 @@ Random reboots in games, `Event 4101` driver timeouts, coil whine scaling with l
 ## Measurement
 
 Wattmeter with peak hold for 10 minutes in the worst scene. Average-only meters cannot see a millisecond spike and will report a comfortable 320 W.
+
+## FAQ
+
+**How much can a GPU's power spike above its rated board power?**
+
+A modern high-end GPU can spike to 2–2.5× its rated board power for microseconds. Millisecond-scale captures on a 320 W card show peaks near 700 W, even though average power meters show only 320 W.
+
+**What PSU wattage do I need for a 320 W GPU?**
+
+A 320 W card spikes to about 700 W, so the minimum PSU is 850 W. These figures assume a modern unit with a genuine single 12 V rail and credible transient response. Size to the transient column, not the TDP column.
+
+**What are the symptoms of an undersized PSU?**
+
+Look for random reboots only in games, driver timeouts (Event 4101), coil whine that scales with load, and USB devices dropping under load. These are frequently misdiagnosed as GPU driver bugs but are consistent with a soft rail.
+
+**Can I use a daisy-chained PCIe cable for my GPU?**
+
+No — use two separate PCIe cables, never a daisy chain, for any card above 250 W. A daisy chain halves the copper available at the moment it matters. For 12VHPWR cards, use a native cable where the card uses it.
+
+**How do I measure GPU power spikes?**
+
+Use a wattmeter with peak hold or a shunt on the 12 V line. Average-only meters are useless for this because they cannot see a millisecond spike. Play the worst-case scene for 10 minutes and read the peak.

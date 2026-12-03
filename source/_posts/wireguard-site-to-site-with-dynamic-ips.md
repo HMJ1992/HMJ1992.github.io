@@ -4,7 +4,6 @@ date: 2026-12-04 03:45:03
 updated: 2026-12-04 03:45:03
 tags:
   - wireguard
-  - dynamic
 categories:
   - Self-Hosted
 keywords: "wireguard, dynamic, wireguard site to site with dynamic ips"
@@ -96,3 +95,25 @@ Traffic is decrypted at the relay. Fine for a homelab, not for a compliance boun
 ## Verify
 
 `wg show` handshake age under 180 s, then ping an internal host. A fresh handshake with no traffic is routing or MTU — try 1420 before debugging crypto.
+
+## FAQ
+
+**Why does WireGuard need DDNS or a relay when a peer has a dynamic IP?**
+
+WireGuard has no built-in endpoint discovery, so a peer with a changing IP cannot be found unless something fixed points to it. Either one side has a static public IP to point at, or the dynamic side updates a DDNS name, or both sides use a relay. Decide this from your topology before writing any config.
+
+**What happens if I don't set PersistentKeepalive?**
+
+Without `PersistentKeepalive` the NAT mapping expires in 30–120 s and the peer becomes unreachable from the other side. Setting it to 25 s is the usual value and holds the tunnel open. The keepalive tick is also when a stale DDNS record gets retried after one failed handshake.
+
+**How fast does a DDNS update take effect after my IP changes?**
+
+Use a TTL of 60 s. WireGuard resolves the `Endpoint` at handshake time, so a stale record costs one failed handshake, which is retried at the next `PersistentKeepalive` tick. With keepalive at 25 s, recovery is quick.
+
+**What if both sides are behind CGNAT?**
+
+You need a relay: a cheap VPS with two peers, `AllowedIPs` on each pointing at the other side's LAN, and IP forwarding enabled with a MASQUERADE rule. Both LANs then route to each other through the relay. Traffic is decrypted at the relay, which is fine for a homelab but not for a compliance boundary.
+
+**A handshake succeeds but no traffic passes — what should I check?**
+
+Check `wg show` for a handshake age under 180 s, then ping and curl an internal service. A fresh handshake with no traffic points to a routing or MTU problem, not a crypto one. If PPPoE is in the path, try MTU 1420 or lower — a black hole is the classic symptom of 1500.

@@ -3,8 +3,7 @@ title: "Immich vs PhotoPrism: Storage Layout and Indexing"
 date: 2026-12-04 03:52:03
 updated: 2026-12-04 03:52:03
 tags:
-  - immich
-  - photoprism
+  - cost
 categories:
   - Self-Hosted
 keywords: "immich, photoprism, immich vs photoprism storage layout and indexing"
@@ -67,3 +66,25 @@ Many users, mobile auto-upload, heavy search: Immich. Existing archive software 
 ## Both
 
 Immich as the app, PhotoPrism as a read-only browser over the same originals. Common and workable.
+
+## FAQ
+
+**Where does Immich store original photos on disk?**
+
+Immich stores originals in a predictable per-user tree at `library/<user>/<yyyy>/<mm>/`. It manages this tree itself, which makes the layout predictable and rebuildable. Thumbnails are generated under `thumbs/`. PhotoPrism, by contrast, leaves originals wherever you mount them, untouched.
+
+**Can PhotoPrism delete or modify my original photo files?**
+
+No. PhotoPrism indexes your originals read-only and cannot damage them. When you delete a photo, it removes the index row while the file stays on disk. The trade-off is that PhotoPrism depends on you to keep the file tree tidy.
+
+**Why does Immich use so much more RAM and database space than PhotoPrism?**
+
+Immich runs a recognition model per upload and stores embeddings in a Postgres vector column via pgvecto.rs. At 50k photos this means 1.6 GB steady RAM and a 2.4 GB database, versus 900 MB and 380 MB for PhotoPrism's SQLite sidecar. That Postgres index is the operational weight Immich carries.
+
+**How do I back up Immich compared to PhotoPrism?**
+
+For Immich, run `pg_dump` plus the `library/` tree in one consistent pass, because the DB and files must match. The vector index is not rebuildable without re-running recognition over every file. For PhotoPrism, back up originals only; the sidecar index can be rebuilt, at the cost of days.
+
+**Can I run Immich and PhotoPrism against the same photo library?**
+
+Yes, this is common and works. Run Immich as the app and PhotoPrism as a read-only browser over the same originals. PhotoPrism indexes your files without touching them, so it can safely sit alongside Immich's managed tree.

@@ -5,7 +5,6 @@ updated: 2026-12-03 11:40:00
 tags:
   - homelab
   - hardware
-  - power
   - noise
   - server
 categories:
@@ -13,7 +12,7 @@ categories:
   - Homelab
 keywords: "silent homelab, server power consumption, fan curve tuning, dell r730 noise, homelab electricity cost, low power server build"
 description: "Measured watts and dBA for a home rack — where the noise and the bill actually come from, and the four changes that cut both in half."
-cover: /img/covers/proxmox.webp
+cover: /img/covers/1e4f7a63.webp
 abbrlink: 1e4f7a63
 ---
 

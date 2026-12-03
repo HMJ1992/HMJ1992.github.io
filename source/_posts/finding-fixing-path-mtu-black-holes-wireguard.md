@@ -3,9 +3,7 @@ title: "Finding and Fixing Path MTU Black Holes on WireGuard Tunnels"
 date: 2026-12-03 18:18:24
 updated: 2026-12-03 18:18:24
 tags:
-  - networking
-  - dns
-  - vpn
+  - wireguard
 categories:
   - Servers & Network
   - Networking
