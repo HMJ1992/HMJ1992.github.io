@@ -182,13 +182,17 @@ div#archive {
   height: 200px;
 }
 
-/* The theme positions this title absolutely at top:200px, a value chosen for the
-   400px header it ships with. Shrinking the header to 200px made that offset land
-   exactly on the container's bottom edge, so the title overflowed out of the
-   header and was painted underneath the first content card.
-   Centring on the box is independent of the height we pick. */
+/* The theme positions this title absolutely at top:200px and centres it against
+   the whole header box. Two things break that here: the header is 200px instead
+   of 400px (so 200px landed on the bottom edge, painting the title under the
+   first content card), and the fixed nav overlays the top 60px, so centring on
+   the full box leaves only ~10px between the nav and the title while leaving 70px
+   below it.
+   Anchor below the nav and centre in that remaining band instead. 60px is the
+   nav height at desktop; the header is 200px, leaving a 140px band, so the title
+   centre sits at 60 + 70 = 130px from the header top. */
 #page-header #page-site-info {
-  top: 50%;
+  top: 130px;
   transform: translateY(-50%);
 }
 
@@ -199,6 +203,13 @@ div#archive {
 
   #page-header.not-home-page {
     height: 150px;
+  }
+
+  /* Header is 150px and the nav is 50px tall on mobile, so the band is 100px and
+     its centre sits at 50 + 50 = 100px. Scaling the desktop 130px down would
+     leave the title touching the content card again. */
+  #page-header #page-site-info {
+    top: 100px;
   }
 }
 
