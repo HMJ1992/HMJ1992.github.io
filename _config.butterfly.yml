@@ -11,48 +11,39 @@ nav:
 
 menu:
   AI||fa-solid fa-robot||hide:
-    AI Tools: /categories/ai/tools
-    Local LLMs: /categories/ai/local-llm
-    AI Agents: /categories/ai/agents
-    AI Hardware: /categories/ai/hardware
-    Prompting: /categories/ai/prompting
+    Tools: /categories/ai/tools/||fa-solid fa-folder
+    AI Hardware: /categories/ai/ai-hardware/||fa-solid fa-folder
+    Local LLM: /categories/ai/local-llm/||fa-solid fa-folder
   Crypto & Web3||fa-solid fa-coins||hide:
-    Bitcoin: /categories/crypto/bitcoin
-    Ethereum: /categories/crypto/ethereum
-    Wallets & Keys: /categories/crypto/wallets
-    Running a Node: /categories/crypto/nodes
-    DeFi: /categories/crypto/defi
-    On-Chain Data: /categories/crypto/onchain
+    DeFi: /categories/crypto/defi/||fa-solid fa-folder
+    Ethereum: /categories/crypto/ethereum/||fa-solid fa-folder
+    Wallets: /categories/crypto/wallets/||fa-solid fa-folder
+    On-Chain Data: /categories/crypto/onchain/||fa-solid fa-folder
+    Bitcoin: /categories/crypto/bitcoin/||fa-solid fa-folder
+    Nodes: /categories/crypto/nodes/||fa-solid fa-folder
   Investing||fa-solid fa-chart-line||hide:
-    Index Funds: /categories/investing/index-funds
-    Brokers: /categories/investing/brokers
-    Portfolio Tracking: /categories/investing/tracking
-    Tax & Records: /categories/investing/tax
+    Brokers: /categories/investing/brokers/||fa-solid fa-folder
+    Index Funds: /categories/investing/index-funds/||fa-solid fa-folder
   Hardware||fa-solid fa-microchip||hide:
-    PC Builds: /categories/hardware/pc-builds
-    Homelab Gear: /categories/hardware/homelab
-    Storage: /categories/hardware/storage
-    Reviews: /categories/hardware/reviews
+    Homelab: /categories/hardware/homelab/||fa-solid fa-folder
+    Storage: /categories/hardware/storage/||fa-solid fa-folder
+    PC Builds: /categories/hardware/pc-builds/||fa-solid fa-folder
   Servers & Network||fa-solid fa-server||hide:
-    VPS: /categories/servers/vps
-    Linux: /categories/servers/linux
-    Docker: /categories/servers/docker
-    Nginx & Caddy: /categories/servers/web-servers
-    Networking: /categories/servers/networking
-    Cloudflare: /categories/servers/cloudflare
+    VPS: /categories/servers/vps/||fa-solid fa-folder
+    Linux: /categories/servers/linux/||fa-solid fa-folder
+    Web Servers: /categories/servers/web-servers/||fa-solid fa-folder
+    Networking: /categories/servers/networking/||fa-solid fa-folder
+    Docker: /categories/servers/docker/||fa-solid fa-folder
   Software||fa-solid fa-code||hide:
-    Developer Tools: /categories/software/dev-tools
-    Self-Hosted Apps: /categories/software/self-hosted
-    Privacy: /categories/software/privacy
-    Automation: /categories/software/automation
-  IT & Career||fa-solid fa-briefcase||hide:
-    Certification: /categories/it/certification
-    Sysadmin: /categories/it/sysadmin
-    Remote Work: /categories/it/remote-work
-  Deals: /deals/ || fa-solid fa-tags
-  About: /about/ || fa-solid fa-user
+    Self-Hosted: /categories/software/self-hosted/||fa-solid fa-folder
+    Privacy: /categories/software/privacy/||fa-solid fa-folder
+    Automation: /categories/software/automation/||fa-solid fa-folder
+  IT||fa-solid fa-briefcase||hide:
+    Certification: /categories/it/certification/||fa-solid fa-folder
+    Remote Work: /categories/it/remote-work/||fa-solid fa-folder
+  Deals: /deals/||fa-solid fa-tags
+  About: /about/||fa-solid fa-user
 
-# 代码块
 code_blocks:
   theme: darker
   macStyle: true
