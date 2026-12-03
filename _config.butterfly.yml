@@ -1,0 +1,303 @@
+# --------------------------------------
+# Bytecraft — Butterfly theme configuration (v5.7)
+# English sister site of the reference build.
+# --------------------------------------
+
+# 导航栏与菜单
+nav:
+  display_title: true
+  display_post_title: true
+  fixed: true
+
+menu:
+  AI Tools||fa-solid fa-robot||hide:
+    ChatGPT: https://chatgpt.com/
+    Claude: /categories/ai/claude
+    Gemini: https://gemini.google.com/app
+    Perplexity: https://www.perplexity.ai/
+    Grok: https://grok.com/
+    Local LLMs: /categories/ai/local-llm
+    Agents: /categories/ai/agents
+  Web3||fa-solid fa-coins||hide:
+    Wallets: /categories/web3/wallets
+    Running a Node: /categories/web3/nodes
+    Airdrops: /categories/web3/airdrops
+  VPS & Hosting||fa-solid fa-server||hide:
+    Getting Started: /categories/vps/basics
+    Nginx: /categories/vps/nginx
+    Docker: /categories/vps/docker
+    Cloudflare: /categories/vps/cloudflare
+  Self-Hosting||fa-solid fa-house-laptop||hide:
+    Home Lab: /categories/selfhost/lab
+    NAS: /categories/selfhost/nas
+    Monitoring: /categories/selfhost/monitoring
+    Backups: /categories/selfhost/backups
+  OS Guides||fa-solid fa-gear||hide:
+    Linux: /categories/os/linux
+    macOS: /categories/os/macos
+    Windows: /categories/os/windows
+    Android: /categories/os/android
+    iOS: /categories/os/ios
+  Toolbox||fa-solid fa-toolbox||hide:
+    Command Line: /categories/tools/cli
+    Git: /categories/tools/git
+    Security Checks: /categories/tools/security
+    Crontab Guru: https://crontab.guru/
+    DNS Leak Test: https://browserleaks.com/dns
+  Directory: /links/ || fa-solid fa-link
+
+# 代码块
+code_blocks:
+  theme: darker
+  macStyle: true
+  copy: true
+  language: false
+
+# 社交媒体
+social:
+  fa-brands fa-x-twitter: https://x.com/ || X || '#000000'
+  fa-brands fa-github: https://github.com/HMJ1992 || GitHub || '#333333'
+  fa-solid fa-rss: /atom.xml || RSS || '#EE802F'
+
+# 图片与背景
+favicon: /img/ast.webp
+avatar:
+  img: /img/ast.webp
+index_img: /img/astronaut.webp
+background: /img/astronaut.webp
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+
+error_img:
+  flink: /img/friend_404.gif
+  post_page: /img/404.webp
+
+error_404:
+  enable: true
+  subtitle: 'Page not found'
+  background: /img/4041.webp
+
+# 首页与主页设置
+subtitle:
+  enable: true
+  effect: true
+  sub:
+    - Field notes on AI, Web3, VPS and self-hosting.
+    - Tested commands, real configs, no fluff.
+    - Everything here I have actually run.
+
+index_layout: 1
+index_post_content:
+  method: 1
+  length: 300
+
+# 文章元信息与交互
+post_meta:
+  page:
+    date_type: created
+    categories: true
+    tags: true
+  post:
+    position: center
+    date_type: updated
+    categories: true
+    tags: true
+
+# SEO 结构化数据
+structured_data:
+  enable: true
+  type: TechArticle
+
+toc:
+  post: true
+  number: true
+  scroll_percent: true
+
+post_copyright:
+  enable: true
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+related_post:
+  # 重开：实测只有 7 篇有手工「相关阅读」，247/2667 篇正文含文章内链。
+  # 关掉时全站只有 5 篇最新文章被 100% 的页面链接（侧边栏），
+  # 其余文章几乎无入链，PageRank 无法分散 —— 这是老文章进不了索引的直接原因。
+  # 按标签匹配补充上下文内链，对 SEO 的收益远大于那 7 篇的轻微重复。
+  enable: true
+  limit: 6
+  date_type: created
+
+noticeOutdate:
+  enable: true
+  style: flat
+  limit_day: 365
+  position: top
+  message_prev: 'This post is '
+  message_next: ' days old. Links and versions may have changed — check the comments or the latest update.'
+
+# 侧边栏
+aside:
+  enable: true
+  position: right
+  card_author:
+    enable: true
+    button:
+      enable: true
+      icon: fa-solid fa-rss
+      text: Follow Me
+      link: /atom.xml
+  card_announcement:
+    enable: true
+    content: Written and maintained by an AI engineer. Corrections welcome.
+  card_recent_post:
+    enable: true
+    limit: 5
+  card_newest_comments:
+    enable: true
+    limit: 3
+    storage: 10
+  card_categories:
+    enable: true
+    limit: 12
+  card_tags:
+    enable: true
+    limit: 30
+    color: true
+    orderby: length
+    order: -1
+  card_post_series:
+    enable: true
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    runtime_date: 2026/12/03
+
+# 界面工具与交互
+translate:
+  enable: false
+  default: 简
+  msgToTraditionalChinese: '繁'
+  msgToSimplifiedChinese: '簡'
+
+readmode: true
+
+darkmode:
+  enable: true
+  button: true
+
+rightside_scroll_percent: true
+rightside_config_animation: true
+
+copy:
+  enable: true
+
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
+
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
+theme_color:
+  enable: true
+  link_color: "#097AC3"
+  meta_color: "#333333"
+
+rounded_corners_ui: true
+enter_transitions: true
+
+hr_icon:
+  enable: true
+  icon: '\f197'
+
+# 检索、分享与评论系统
+search:
+  use: local_search
+  local_search:
+    preload: false
+    top_n_per_article: 1
+    unescape: false
+    # 必须有 pagination 块：主题模板里是
+    #   const { pagination } = theme.search.local_search
+    #   pagination: { enable: pagination.enable, ... }
+    # 缺这一块会在渲染 config.pug 时抛 TypeError，整个 GLOBAL_CONFIG
+    # 变成空对象 {}，连带站内搜索、懒加载开关、相对时间、运行时长
+    # 全部静默失效。2026-12-03 排查「搜索点了没反应」时才发现。
+    pagination:
+      enable: false
+      hitsPerPage: 10
+
+# 标题锚点（缺这个键会让 config.pug 里 theme.anchor.auto_update 抛错）
+anchor:
+  auto_update: false
+  click_to_scroll: false
+
+photofigcaption: false
+
+share:
+  use: addtoany
+  addtoany:
+    icon: true
+    items: facebook,twitter,wechat,email
+
+comments:
+  use: ''
+
+lightbox: fancybox
+
+note:
+  style: flat
+  icons: true
+  border_radius: 3
+
+# 性能与网络优化
+pjax:
+  enable: true
+  exclude:
+    - /music/
+    - /no-pjax/
+
+snackbar:
+  enable: true
+  position: bottom-left
+  bg_light: '#49b1f5'
+  bg_dark: '#1f1f1f'
+
+instantpage: true
+
+lazyload:
+  enable: true
+  field: site
+  blur: true
+
+Open_Graph_meta:
+  enable: true
+
+css_prefix: true
+
+# 代码与自定义注入 (Inject)
+inject:
+  head:
+    - <link rel="preload" as="image" href="/img/astronaut.webp" fetchpriority="high">
+    - <link rel="stylesheet" href="/css/hebing.css">
+
+# CDN 配置
+CDN:
+  internal_provider: local
+  third_party_provider: local
+  option:
+
+footer:
+  owner:
+    enable: true
+    since: 2026
+  custom_text: <span>Bytecraft — notes on AI, Web3, VPS and self-hosting. Built with Hexo &amp; Butterfly.</span>
+  copyright: true

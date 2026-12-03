@@ -1,0 +1,595 @@
+/* Font Awesome 6 覆盖段已移除：主题已升级到 FA7，家族名变更，原覆盖从未生效 */
+
+/* 将页脚背景设置为透明，并移除背景图案 */
+#footer {
+  background: transparent !important;
+}
+
+/* 确保页脚前的伪元素/蒙层背景也为透明 */
+#footer::before {
+  background: transparent !important;
+}
+
+
+:root {
+  --trans-light: rgba(255, 255, 255, 0.95);
+  --trans-dark: rgba(25, 25, 25, 0.95);
+  --border-style: 1px solid rgb(169, 169, 169);
+  --backdrop-filter: blur(5px) saturate(150%);
+  }
+  
+  /* 首页文章卡片 */
+  #recent-posts > .recent-post-item {
+  background: var(--trans-light);
+  border-radius: 25px;
+  border: var(--border-style);
+  }
+  
+  /* 首页侧栏卡片 */
+  #aside-content .card-widget {
+  background: var(--trans-light);
+  border-radius: 18px;
+  border: var(--border-style);
+  }
+  
+  /* 文章页、普通页面、分类页、归档页 */
+  div#post,
+  div#page,
+  div#category,
+  div#archive {
+  background: var(--trans-light);
+  border: var(--border-style);
+  border-radius: 20px;
+  border: var(--border-style);
+  }
+
+  
+  /* 导航栏 */
+  #page-header.nav-fixed #nav {
+  background: rgba(255, 255, 255, 0.88);
+  }
+  
+  [data-theme="dark"] #page-header.nav-fixed #nav {
+  background: rgba(0, 0, 0, 0.7) !important;
+  }
+  
+  /* 夜间模式遮罩 */
+  [data-theme="dark"] #recent-posts > .recent-post-item,
+  [data-theme="dark"] #aside-content .card-widget,
+  [data-theme="dark"] div#post,
+  [data-theme="dark"] div#archive,
+  [data-theme="dark"] div#category,
+  [data-theme="dark"] div#page {
+  background: var(--trans-dark);
+  }
+  
+  
+  /* 夜间模式页脚页头遮罩透明 */
+  [data-theme="dark"] #footer::before {
+  background: transparent !important;
+  }
+  [data-theme="dark"] #page-header::before {
+  background: transparent !important;
+  }
+  
+  /* 阅读模式 */
+  .read-mode #aside-content .card-widget {
+  background: rgba(118, 238, 152, 0.5) !important;
+  }
+  .read-mode div#post {
+  background: rgba(114, 227, 146, 0.5) !important;
+  }
+  
+  /* 夜间模式下的阅读模式 */
+  [data-theme="dark"] .read-mode #aside-content .card-widget {
+  background: rgba(25, 25, 25, 0.9) !important;
+  color: #ffffff;
+  }
+  [data-theme="dark"] .read-mode div#post {
+  background: rgba(25, 25, 25, 0.9) !important;
+  color: #ffffff;
+  }
+
+
+  /* 头图透明 */
+#page-header{
+  background: transparent!important;
+}
+
+/* 强行隐藏 Butterfly 默认的黑色/渐变遮罩伪元素 */
+#page-header::before,
+#page-header.full_page::before,
+#page-header.not-home-page::before,
+#page-header.post-bg::before {
+  display: none !important;
+  background: transparent !important;
+  opacity: 0 !important;
+}
+/* ============================================================
+   首屏优化：文章页头部是纯空白（背景已设 transparent），
+   400px 把正文推到 526px 处，桌面 813px 视口下首屏只剩 287px
+   能看到内容。收到 260px，正文提前 140px 出现。
+   #post-info 用 bottom:30px 定位，缩高度会自动上移，不会溢出。
+   ============================================================ */
+#page-header.post-bg {
+  height: 260px;
+}
+
+@media (max-width: 768px) {
+  #page-header.post-bg {
+    height: 210px;
+  }
+}
+
+/* ============================================================
+   阅读体验优化：字体栈 / 排版 / 可读性
+   ============================================================ */
+
+/* 中文优先的系统字体栈：Windows 用雅黑/等线，macOS 用苹方，Android 用 Noto */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei",
+    "Source Han Sans SC", "Noto Sans CJK SC", "Noto Sans SC",
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas,
+    "Liberation Mono", Menlo, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* 正文排版：行高 1.85、段距加大、字号跟随屏幕 */
+#article-container {
+  font-family: var(--font-sans);
+  font-size: 16.5px;
+  line-height: 1.85;
+  letter-spacing: 0.012em;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  #article-container {
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: 0.005em;
+  }
+}
+
+#article-container p {
+  margin: 0 0 1.15em;
+}
+
+/* 段落首行不缩进，但段间留白足够，读起来更透气 */
+#article-container > p:first-of-type {
+  margin-top: 0.2em;
+}
+
+/* 小标题：加一点上边距和装饰，便于扫读 */
+#article-container h2 {
+  margin: 2.1em 0 0.9em;
+  padding-left: 0.62em;
+  border-left: 4px solid var(--btn-hover-color, #49b1f5);
+  font-size: 1.32em;
+  line-height: 1.5;
+}
+
+#article-container h3 {
+  margin: 1.7em 0 0.7em;
+  font-size: 1.14em;
+}
+
+/* 列表项之间留白，避免挤成一团 */
+#article-container ul li,
+#article-container ol li {
+  margin: 0.42em 0;
+  line-height: 1.75;
+}
+
+/* 行内代码：底色 + 圆角，和正文区分开但不刺眼 */
+#article-container p code,
+#article-container li code {
+  padding: 0.14em 0.42em;
+  border-radius: 4px;
+  background: rgba(73, 177, 245, 0.1);
+  color: #c7254e;
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+[data-theme="dark"] #article-container p code,
+[data-theme="dark"] #article-container li code {
+  background: rgba(73, 177, 245, 0.16);
+  color: #ff8fa3;
+}
+
+/* 代码块字体 */
+#article-container figure.highlight,
+#article-container pre {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  line-height: 1.65;
+}
+
+/* 引用块：左侧色条 + 淡底 */
+#article-container blockquote {
+  padding: 0.85em 1.1em;
+  border-left: 4px solid var(--btn-hover-color, #49b1f5);
+  border-radius: 0 8px 8px 0;
+  background: rgba(73, 177, 245, 0.06);
+  font-size: 0.97em;
+}
+
+/* 表格：斑马纹 + 横向滚动，窄屏不撑破布局 */
+#article-container table {
+  display: table;
+  width: 100%;
+  font-size: 0.94em;
+}
+
+#article-container table tbody tr:nth-child(odd) {
+  background: rgba(73, 177, 245, 0.04);
+}
+
+@media (max-width: 768px) {
+  #article-container .table-wrap,
+  #article-container figure.highlight {
+    overflow-x: auto;
+  }
+  #article-container table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+/* 图片：圆角 + 微阴影，加载完成渐显 */
+#article-container img {
+  border-radius: 8px;
+  transition: opacity 0.32s ease;
+  /* tools/post-img-dimensions.py 会给每张图注入真实 width/height，
+     目的是让浏览器提前预留空间、消除布局偏移。但只有 height:auto
+     才能让这两个属性退化成「宽高比提示」，实际尺寸仍由 max-width 控制；
+     否则图片会被硬拉成属性里的像素高度，直接变形。 */
+  height: auto;
+  max-width: 100%;
+}
+
+#article-container img[data-lazy-src]:not(.loaded) {
+  opacity: 0;
+}
+
+/* 链接：正文内链接加下划线，便于识别可点 */
+#article-container a:not(.headerlink):not(.fancybox) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(73, 177, 245, 0.45);
+  transition: text-decoration-color 0.2s;
+}
+
+#article-container a:not(.headerlink):not(.fancybox):hover {
+  text-decoration-color: currentColor;
+}
+
+/* 阅读进度条 */
+#read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  z-index: 9999;
+  background: linear-gradient(90deg, #49b1f5, #ff7242);
+  transition: width 0.1s linear;
+  pointer-events: none;
+}
+
+/* 卡片 hover 微交互：轻微上浮，暗示可点 */
+#recent-posts > .recent-post-item {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#recent-posts > .recent-post-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] #recent-posts > .recent-post-item:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* 尊重系统「减少动态效果」偏好 */
+@media (prefers-reduced-motion: reduce) {
+  #recent-posts > .recent-post-item,
+  #article-container img {
+    transition: none;
+  }
+  #recent-posts > .recent-post-item:hover {
+    transform: none;
+  }
+}
+
+/* 表头区分：淡底 + 加粗，数据对照更清晰 */
+#article-container table thead th {
+  background: rgba(73, 177, 245, 0.12);
+  font-weight: 600;
+  padding: 0.62em 0.8em;
+  border-bottom: 2px solid rgba(73, 177, 245, 0.35);
+}
+
+[data-theme="dark"] #article-container table thead th {
+  background: rgba(73, 177, 245, 0.18);
+}
+
+#article-container table td {
+  padding: 0.55em 0.8em;
+}
+
+/* 正文区域左右留白，窄屏自动收回 */
+#post-info {
+  max-width: 100%;
+}
+
+@media (min-width: 1200px) {
+  #article-container {
+    padding-left: 0.4em;
+    padding-right: 0.4em;
+  }
+}
+
+/* ============================================================
+   Font Awesome 图标字体子集化
+   全站只用到 35 个实心图标 + 6 个品牌图标，原字体 116K+112K。
+   子集后 3K+1K，用 unicode-range 精确声明，未列出的码位仍回落到原字体。
+   ============================================================ */
+@font-face {
+  font-family: "Font Awesome 7 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/fa-solid-900.subset.woff2") format("woff2");
+  unicode-range: U+F002,U+F004,U+F005,U+F007,U+F00C,U+F00D,U+F013,U+F015,U+F017,U+F019,U+F01C,U+F023,U+F02B,U+F02C,U+F02E,U+F042,U+F053,U+F054,U+F055,U+F056,U+F057,U+F058,U+F05A,U+F060,U+F061,U+F062,U+F063,U+F068,U+F06A,U+F06D,U+F06E,U+F071,U+F073,U+F075,U+F077,U+F078,U+F07B,U+F07C,U+F086,U+F08D,U+F093,U+F09C,U+F09E,U+F0A1,U+F0A8,U+F0A9,U+F0AC,U+F0C1,U+F0C2,U+F0C4,U+F0C5,U+F0C9,U+F0CA,U+F0D7,U+F0E0,U+F0E7,U+F104,U+F105,U+F106,U+F107,U+F110,U+F118,U+F121,U+F133,U+F141,U+F14C,U+F164,U+F165,U+F187,U+F197,U+F1C2,U+F1D8,U+F1DA,U+F1E0,U+F1F8,U+F1F9,U+F201,U+F21B,U+F2BD,U+F304,U+F337,U+F35D,U+F3E5,U+F3ED,U+F422,U+F424,U+F4AD,U+F518,U+F544,U+F550,U+F552,U+F57D;
+}
+
+@font-face {
+  font-family: "Font Awesome 7 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/fa-brands-400.subset.woff2") format("woff2");
+  unicode-range: U+E07B,U+E3D9,U+E61B,U+F08C,U+F099,U+F09A,U+F09B,U+F167,U+F16C,U+F16D,U+F179,U+F17A,U+F17B,U+F17C,U+F18A,U+F1A1,U+F1D6,U+F1D7,U+F2C6,U+F392,U+F395,U+F3B8,U+F3D3,U+F3E2,U+F63F;
+}
+
+/* regular 字重（文章元信息的时钟/眼睛/评论等）。原版 19KB，
+   全站只用 5-10 个图标，子集化后 1K 以内。 */
+@font-face {
+  font-family: "Font Awesome 7 Free";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/fa-regular-400.subset.woff2") format("woff2");
+  unicode-range: U+F004,U+F005,U+F007,U+F017,U+F02B,U+F02C,U+F02E,U+F03E,U+F058,U+F06E,U+F073,U+F075,U+F07B,U+F07C,U+F086,U+F0E0,U+F133,U+F14A,U+F15B,U+F15C,U+F1C1,U+F1C2,U+F1DA,U+F254;
+}
+
+/* FA5 兼容家族名（老模板残留），同样走子集 */
+@font-face {
+  font-family: "Font Awesome 5 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/fa-solid-900.subset.woff2") format("woff2");
+  unicode-range: U+F002,U+F004,U+F005,U+F007,U+F00C,U+F00D,U+F013,U+F015,U+F017,U+F019,U+F01C,U+F023,U+F02B,U+F02C,U+F02E,U+F042,U+F053,U+F054,U+F055,U+F056,U+F057,U+F058,U+F05A,U+F060,U+F061,U+F062,U+F063,U+F068,U+F06A,U+F06D,U+F06E,U+F071,U+F073,U+F075,U+F077,U+F078,U+F07B,U+F07C,U+F086,U+F08D,U+F093,U+F09C,U+F09E,U+F0A1,U+F0A8,U+F0A9,U+F0AC,U+F0C1,U+F0C2,U+F0C4,U+F0C5,U+F0C9,U+F0CA,U+F0D7,U+F0E0,U+F0E7,U+F104,U+F105,U+F106,U+F107,U+F110,U+F118,U+F121,U+F133,U+F141,U+F14C,U+F164,U+F165,U+F187,U+F197,U+F1C2,U+F1D8,U+F1DA,U+F1E0,U+F1F8,U+F1F9,U+F201,U+F21B,U+F2BD,U+F304,U+F337,U+F35D,U+F3E5,U+F3ED,U+F422,U+F424,U+F4AD,U+F518,U+F544,U+F550,U+F552,U+F57D;
+}
+
+@font-face {
+  font-family: "Font Awesome 5 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/fa-brands-400.subset.woff2") format("woff2");
+  unicode-range: U+E07B,U+E3D9,U+E61B,U+F08C,U+F099,U+F09A,U+F09B,U+F167,U+F16C,U+F16D,U+F179,U+F17A,U+F17B,U+F17C,U+F18A,U+F1A1,U+F1D6,U+F1D7,U+F2C6,U+F392,U+F395,U+F3B8,U+F3D3,U+F3E2,U+F63F;
+}
+
+/* FA5 家族名的 regular 字重 */
+@font-face {
+  font-family: "Font Awesome 5 Free";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/fa-regular-400.subset.woff2") format("woff2");
+  unicode-range: U+F004,U+F005,U+F007,U+F017,U+F02B,U+F02C,U+F02E,U+F03E,U+F058,U+F06E,U+F073,U+F075,U+F07B,U+F07C,U+F086,U+F0E0,U+F133,U+F14A,U+F15B,U+F15C,U+F1C1,U+F1C2,U+F1DA,U+F254;
+}
+
+/* ============================================================
+   Service Worker 更新提示：本地样式，深色，右下角，不刺眼
+   （原样式依赖 jsdelivr，大陆常加载失败变成白块）
+   ============================================================ */
+.c-message {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10000;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 300px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(30, 32, 40, 0.94);
+  border: 1px solid rgba(73, 177, 245, 0.35);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  color: #e8e8e8;
+  backdrop-filter: blur(10px);
+  animation: cm-slide-in 0.35s ease both;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.c-message.cm-hide {
+  opacity: 0;
+  transform: translateY(10px);
+  /* 关键：淡出过程中元素仍在 DOM 里，若不关掉命中测试，
+     右下角会残留一个看不见但可点击的热区，误触会触发刷新。 */
+  pointer-events: none;
+}
+
+/* 竖向滑入：横向位移在「减弱动态效果」或动画被节流时会卡在初始帧，
+   导致元素向右溢出屏幕。竖向最差只是低 10px，仍完整可见。 */
+@keyframes cm-slide-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .c-message { animation: none; transition: opacity 0.2s ease; }
+  .c-message.cm-hide { transform: none; }
+}
+
+.c-message .c-message--icon {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: #49b1f5;
+  position: relative;
+}
+
+.c-message .c-message--icon::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 3px;
+  width: 5px;
+  height: 9px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.c-message .c-message__title {
+  margin: 0 0 3px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.4;
+}
+
+.c-message .el-notification__content {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: rgba(232, 232, 232, 0.78);
+}
+
+.c-message .c-message--close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  /* 40×40 触控热区：整张卡片可点刷新，× 太小会点偏成误刷新 */
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.c-message .c-message--close:hover {
+  color: #fff;
+}
+
+.c-message .el-notification__group {
+  position: relative;
+  /* 给右上角 40px 关闭按钮让位，否则正文会压到按钮下面 */
+  padding-right: 34px;
+}
+
+/* 首页封面懒加载占位：降低模糊强度、加快过渡，减少"糊图"观感 */
+.recent-post-item .post-bg:not(.loaded) {
+  filter: blur(3px) !important;
+}
+
+.recent-post-item .post-bg {
+  transition: filter 0.25s ease, transform 0.3s ease !important;
+}
+
+.recent-post-item:hover .post-bg {
+  transform: scale(1.03);
+}
+
+/* 首屏之外的封面延迟解码，优先保证首屏渲染 */
+.recent-post-item img.post-bg {
+  content-visibility: auto;
+}
+
+/* twikoo 懒加载需要可观测的盒子，否则 IntersectionObserver 永不触发 */
+#twikoo-wrap {
+  min-height: 240px;
+}
+
+#twikoo-wrap:empty::after {
+  content: "评论加载中…";
+  display: block;
+  padding: 40px 0;
+  text-align: center;
+  color: rgba(128, 128, 128, 0.6);
+  font-size: 14px;
+}
+
+/* ============================================================
+   移动端元数据排版：6 项信息挤一行会换行杂乱
+   ============================================================ */
+@media (max-width: 768px) {
+  #post-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    line-height: 1.7;
+  }
+
+  #post-meta .meta-firstline,
+  #post-meta .meta-secondline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0 8px;
+  }
+
+  /* 行首的竖线分隔符在换行后很突兀，移动端去掉 */
+  #post-meta .meta-secondline > .post-meta-separator:first-child {
+    display: none;
+  }
+
+  /* 字数是最次要的信息，手机上隐藏，给日期和分类腾地方 */
+  #post-meta .post-meta-wordcount {
+    display: none;
+  }
+
+  #post-meta .post-meta-icon {
+    font-size: 11px;
+    opacity: 0.85;
+  }
+}
+
+/* 超窄屏（<380px）再收一档 */
+@media (max-width: 380px) {
+  #post-meta {
+    font-size: 12px;
+  }
+
+  /* 分类在极窄屏也隐藏，只留日期 */
+  #post-meta .post-meta-categories {
+    display: none;
+  }
+}

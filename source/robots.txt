@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Pagination duplicates the home page listing; no indexing value.
+Disallow: /page/
+
+# Third-party vendor bundles only. CSS and JS that Google needs for rendering
+# must stay crawlable, so nothing else is blocked.
+Disallow: /vendors/
+
+Sitemap: https://hmj1992.github.io/sitemap.xml

@@ -1,0 +1,9 @@
+/* 将页脚背景设置为透明，并移除背景图案 */
+#footer {
+  background: transparent !important;
+}
+
+/* 确保页脚前的伪元素/蒙层背景也为透明 */
+#footer::before {
+  background: transparent !important;
+}

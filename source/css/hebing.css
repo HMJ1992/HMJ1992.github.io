@@ -1,0 +1,184 @@
+/* Bytecraft — reading experience for an English-language audience.
+   Overrides only; the Butterfly theme files stay untouched. */
+
+:root {
+  --trans-light: rgba(255, 255, 255, 0.96);
+  --trans-dark: rgba(24, 26, 32, 0.96);
+  --border-soft: 1px solid rgba(0, 0, 0, 0.07);
+  --bc-accent: #2f6feb;
+  --bc-read-width: 720px;
+}
+
+[data-theme="dark"] {
+  --border-soft: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+/* ---------- typography ---------- */
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#article-container,
+.post-content {
+  font-size: 18px;
+  line-height: 1.75;
+  letter-spacing: 0.005em;
+}
+
+@media (max-width: 768px) {
+  #article-container,
+  .post-content {
+    font-size: 17px;
+    line-height: 1.7;
+  }
+}
+
+/* comfortable measure: long English lines are the #1 readability killer */
+#article-container > p,
+#article-container > ul,
+#article-container > ol,
+#article-container > blockquote {
+  max-width: var(--bc-read-width);
+}
+
+#article-container p {
+  margin: 0 0 1.15em;
+}
+
+#article-container h2 {
+  font-size: 1.5em;
+  margin: 2.2em 0 0.75em;
+  padding-left: 0.6em;
+  border-left: 4px solid var(--bc-accent);
+  line-height: 1.35;
+}
+
+#article-container h3 {
+  font-size: 1.2em;
+  margin: 1.8em 0 0.6em;
+}
+
+#article-container h2:first-child,
+#article-container h3:first-child {
+  margin-top: 0.6em;
+}
+
+#article-container a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+
+/* ---------- code ---------- */
+
+#article-container code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas,
+    monospace;
+  font-size: 0.88em;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  background: rgba(47, 111, 235, 0.09);
+}
+
+#article-container pre {
+  border-radius: 10px;
+  line-height: 1.6;
+  font-size: 0.86em;
+}
+
+#article-container pre code {
+  background: none;
+  padding: 0;
+  font-size: 1em;
+}
+
+/* ---------- tables ---------- */
+
+#article-container table {
+  font-size: 0.94em;
+  border-collapse: collapse;
+}
+
+#article-container table th {
+  background: rgba(47, 111, 235, 0.08);
+  border-bottom: 2px solid rgba(47, 111, 235, 0.35);
+  font-weight: 600;
+}
+
+#article-container table td,
+#article-container table th {
+  padding: 0.55em 0.85em;
+}
+
+/* ---------- surfaces ---------- */
+
+#recent-posts > .recent-post-item {
+  background: var(--trans-light);
+  border-radius: 18px;
+  border: var(--border-soft);
+}
+
+#aside-content .card-widget {
+  background: var(--trans-light);
+  border-radius: 16px;
+  border: var(--border-soft);
+}
+
+div#post,
+div#page,
+div#category,
+div#archive {
+  background: var(--trans-light);
+  border-radius: 18px;
+  border: var(--border-soft);
+}
+
+[data-theme="dark"] #recent-posts > .recent-post-item,
+[data-theme="dark"] #aside-content .card-widget,
+[data-theme="dark"] div#post,
+[data-theme="dark"] div#page,
+[data-theme="dark"] div#category,
+[data-theme="dark"] div#archive {
+  background: var(--trans-dark);
+}
+
+#footer {
+  background: transparent !important;
+}
+
+#footer::before {
+  background: transparent !important;
+}
+
+/* ---------- above the fold ---------- */
+/* The theme reserves 400px for a post header whose background is transparent,
+   so the body copy starts ~526px down. Trimming it roughly doubles the amount
+   of text visible on a 813px viewport. */
+#page-header.post-bg {
+  height: 260px;
+}
+
+@media (max-width: 768px) {
+  #page-header.post-bg {
+    height: 210px;
+  }
+}
+
+/* ---------- table of contents ---------- */
+
+#card-toc .toc-link {
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
