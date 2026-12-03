@@ -99,8 +99,12 @@ for (const f of files) {
   const tables = noCode.match(/\|[\s\S]*?\n\s*\n/g) || [];
   for (const t of tables) {
     const rows = t.split('\n').filter(l => l.includes('|'));
-    if (rows.length >= 4 && !/\d/.test(t) && !/\b(yes|no)\b/i.test(t)) {
-      issues.push('table with no numeric data');
+    // A comparison table is legitimate without numbers when it enumerates
+    // alternatives (KillMode: control-group / mixed / process / none). Only flag
+    // tables that carry neither figures nor enumerated values.
+    const enumerated = /\b(yes|no|none|default|all|only|true|false|auto)\b/i.test(t);
+    if (rows.length >= 4 && !/\d/.test(t) && !enumerated) {
+      issues.push('table with no numeric or enumerated data');
       break;
     }
   }
