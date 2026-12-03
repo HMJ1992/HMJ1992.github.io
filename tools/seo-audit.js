@@ -60,8 +60,17 @@ for (const f of files) {
   const html = fs.readFileSync(f, 'utf8');
   const isPost = rel.startsWith('/posts/');
 
+  // attr() returns the raw attribute, which is HTML-escaped: a backtick becomes
+  // the six characters `&#96;`. Measuring that inflates every description that
+  // quotes a shell command, so unescape before any length test.
+  const unesc = s => s
+    .replace(/&#(\d+);/g, (_, d) => String.fromCharCode(+d))
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&nbsp;/g, ' ');
+
   const title = attr(html, /<title>([\s\S]*?)<\/title>/);
-  const desc = attr(html, /<meta name="description" content="([^"]*)"/);
+  const descRaw = attr(html, /<meta name="description" content="([^"]*)"/);
+  const desc = descRaw ? unesc(descRaw) : descRaw;
   const canonical = attr(html, /<link rel="canonical" href="([^"]*)"/);
   const ogImage = attr(html, /<meta property="og:image" content="([^"]*)"/);
 
