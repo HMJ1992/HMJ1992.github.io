@@ -8,6 +8,7 @@ tags:
   - gpu
 categories:
   - Hardware
+  - PC Builds
 keywords: hardware, pc-builds, gpu, undervolting rtx 4090 24 7 compute
 description: Capping an RTX 4090's voltage curve at 0.9 V drops sustained power from ~450 W to ~300 W while costing under 5% of compute throughput.
 cover: /img/covers/a75160f1.webp

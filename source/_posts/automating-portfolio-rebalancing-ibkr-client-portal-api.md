@@ -8,6 +8,7 @@ tags:
   - tracking
 categories:
   - Investing
+  - Brokers
 keywords: investing, brokers, tracking, automating portfolio rebalancing ibkr client portal api
 description: Interactive Brokers' Client Portal API can automate rebalancing, but the session lifecycle and order-preview handshake decide whether it works.
 cover: /img/covers/6c590ab1.webp

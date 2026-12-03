@@ -10,7 +10,7 @@ tags:
   - quantisation
 categories:
   - AI
-  - Hardware
+  - Local LLM
 keywords: run 30b model 24gb vram, llama.cpp offload, gguf quantisation, local llm speed tokens per second, vram vs ram offload
 description: Measured tokens/sec for a 30B model on a 24 GB card — which quantisation fits, what offloading costs, and the context-length trap nobody warns about.
 cover: /img/covers/local-llm.webp

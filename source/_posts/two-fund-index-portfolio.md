@@ -10,6 +10,7 @@ tags:
   - personal finance
 categories:
   - Investing
+  - Index Funds
 keywords: bogleheads two fund portfolio, index fund investing, etf expense ratio, rebalancing bands, asset allocation, total market index
 description: The mechanics of a simple index portfolio — allocation, fund choice by country, rebalancing with bands, and the specific ways people break it.
 cover: /img/covers/restic-backup.webp

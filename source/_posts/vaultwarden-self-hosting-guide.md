@@ -9,8 +9,8 @@ tags:
   - security
   - password manager
 categories:
-  - Self-Hosting
-  - Security
+  - Software
+  - Self-Hosted
 keywords: vaultwarden, self hosted password manager, bitwarden self host, vaultwarden docker compose, caddy reverse proxy, vaultwarden backup
 description: A working Vaultwarden deployment on a small VPS — Docker Compose, Caddy TLS, the admin token that actually works, and a backup you can restore from.
 cover: /img/covers/vaultwarden.webp

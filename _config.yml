@@ -70,7 +70,56 @@ index_generator:
   order_by: -date
 
 default_category: uncategorized
+# Display name -> URL slug. Without this, Hexo builds URLs from the raw name,
+# so "Crypto & Web3" becomes /categories/Crypto-Web3/ and every menu link
+# written against /categories/crypto/ returns 404.
 category_map:
+  AI: ai
+  Crypto & Web3: crypto
+  Investing: investing
+  Hardware: hardware
+  Servers & Network: servers
+  Software: software
+  IT: it
+  # AI subtopics
+  Tools: tools
+  Local LLM: local-llm
+  Agents: agents
+  AI Hardware: ai-hardware
+  Prompting: prompting
+  # Crypto subtopics
+  Bitcoin: bitcoin
+  Ethereum: ethereum
+  Wallets: wallets
+  Nodes: nodes
+  DeFi: defi
+  On-Chain Data: onchain
+  # Investing subtopics
+  Index Funds: index-funds
+  Brokers: brokers
+  Tracking: tracking
+  Tax: tax
+  # Hardware subtopics
+  PC Builds: pc-builds
+  Homelab: homelab
+  Storage: storage
+  Reviews: reviews
+  # Servers subtopics
+  VPS: vps
+  Linux: linux
+  Docker: docker
+  Web Servers: web-servers
+  Networking: networking
+  Cloudflare: cloudflare
+  # Software subtopics
+  Dev Tools: dev-tools
+  Self-Hosted: self-hosted
+  Privacy: privacy
+  Automation: automation
+  # IT subtopics
+  Certification: certification
+  Sysadmin: sysadmin
+  Remote Work: remote-work
 tag_map:
 
 date_format: YYYY-MM-DD
@@ -84,7 +133,7 @@ archive_generator:
   enabled: true
   per_page: 0
   yearly: true
-  monthly: false
+  monthly: true
   daily: false
   order_by: -date
 
