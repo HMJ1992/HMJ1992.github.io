@@ -5,7 +5,7 @@
 
 hexo.extend.generator.register('llms_txt', function (locals) {
   const cfg = this.config;
-  const url = (cfg.url || 'https://hmj1992.github.io').replace(/\/$/, '');
+  const url = (cfg.url || 'https://getbytecraft.com').replace(/\/$/, '');
 
   const posts = locals.posts.toArray()
     .filter(p => p.published !== false)

@@ -8,4 +8,4 @@ Disallow: /page/
 # must stay crawlable, so nothing else is blocked.
 Disallow: /vendors/
 
-Sitemap: https://hmj1992.github.io/sitemap.xml
+Sitemap: https://getbytecraft.com/sitemap.xml

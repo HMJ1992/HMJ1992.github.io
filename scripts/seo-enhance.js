@@ -8,7 +8,7 @@
  */
 'use strict';
 
-const SITE = 'https://hmj1992.github.io';
+const SITE = 'https://getbytecraft.com';
 const SITE_NAME = 'Bytecraft';
 const AUTHOR = {
   '@type': 'Person',

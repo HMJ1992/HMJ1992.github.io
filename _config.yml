@@ -11,7 +11,7 @@ language: en
 timezone: UTC
 
 # URL
-url: https://hmj1992.github.io
+url: https://getbytecraft.com
 permalink: posts/:abbrlink/
 abbrlink:
   alg: crc32
