@@ -1,5 +1,5 @@
 ---
-title: Journald Disk Use and Retention
+title: "Journald Disk Use and Retention"
 date: 2026-12-04 04:20:03
 updated: 2026-12-04 04:20:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - retention
 categories:
   - Self-Hosted
-keywords: journald, retention, journald disk use and retention
-description: Journald without limits grows until the disk fills, and `SystemMaxUse` is the only thing stopping it. Set a ceiling, set rate limiting, and keep…
+keywords: "journald, retention, journald disk use and retention"
+description: "Journald without limits grows until the disk fills, and `SystemMaxUse` is the only thing stopping it. Set a ceiling, set rate limiting, and keep…"
 cover: /img/covers/965693e8.webp
 abbrlink: 965693e8
 ---

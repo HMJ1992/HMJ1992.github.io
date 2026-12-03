@@ -1,5 +1,5 @@
 ---
-title: Withholding Tax on US Dividends for Non-Residents
+title: "Withholding Tax on US Dividends for Non-Residents"
 date: 2026-12-04 01:18:03
 updated: 2026-12-04 01:18:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - nonresident
 categories:
   - Investing
-keywords: dividend, withholding, nonresident, withholding tax on us dividends for non residents
-description: The US withholds 30% on dividends paid to non-resident aliens by default, reduced to 15% or lower under a treaty with a valid W-8BEN on file.…
+keywords: "dividend, withholding, nonresident, withholding tax on us dividends for non residents"
+description: "The US withholds 30% on dividends paid to non-resident aliens by default, reduced to 15% or lower under a treaty with a valid W-8BEN on file.…"
 cover: /img/covers/38ee7644.webp
 abbrlink: 38ee7644
 ---

@@ -1,5 +1,5 @@
 ---
-title: Structured Output: Schema Constraints Beat Prompted JSON
+title: "Structured Output: Schema Constraints Beat Prompted JSON"
 date: 2026-12-03 22:16:03
 updated: 2026-12-03 22:16:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - reliability
 categories:
   - AI
-keywords: structured, output, reliability, structured output schema constraints beat prompted json
-description: Asking a model to "reply in JSON" fails on 2–8% of calls depending on schema complexity; grammar-constrained decoding fails on roughly 0% and costs…
+keywords: "structured, output, reliability, structured output schema constraints beat prompted json"
+description: "Asking a model to \"reply in JSON\" fails on 2–8% of calls depending on schema complexity; grammar-constrained decoding fails on roughly 0% and costs…"
 cover: /img/covers/2d795f89.webp
 abbrlink: 2d795f89
 ---

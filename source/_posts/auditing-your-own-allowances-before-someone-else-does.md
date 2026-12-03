@@ -1,5 +1,5 @@
 ---
-title: Auditing Your Own Allowances Before Someone Else Does
+title: "Auditing Your Own Allowances Before Someone Else Does"
 date: 2026-12-04 00:36:03
 updated: 2026-12-04 00:36:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - audit
 categories:
   - Crypto & Web3
-keywords: contract, allowance, audit, auditing your own allowances before someone else does
-description: Every live infinite approval is an unauthenticated key to your balance. Enumerate approvals, rank them by contract age, owner type and TVL at risk,…
+keywords: "contract, allowance, audit, auditing your own allowances before someone else does"
+description: "Every live infinite approval is an unauthenticated key to your balance. Enumerate approvals, rank them by contract age, owner type and TVL at risk,…"
 cover: /img/covers/56d73ad5.webp
 abbrlink: 56d73ad5
 ---

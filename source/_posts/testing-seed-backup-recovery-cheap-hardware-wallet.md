@@ -1,5 +1,5 @@
 ---
-title: Testing Seed Backup Recovery With a Cheap Hardware Wallet
+title: "Testing Seed Backup Recovery With a Cheap Hardware Wallet"
 date: 2026-12-03 18:14:38
 updated: 2026-12-03 18:14:38
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Crypto & Web3
   - Wallets
-keywords: crypto, wallets, security, testing seed backup recovery cheap hardware wallet
-description: A seed backup you have never restored is a hypothesis, not a backup — and timed restore drills on cheap hardware expose exactly where the recovery path…
+keywords: "crypto, wallets, security, testing seed backup recovery cheap hardware wallet"
+description: "A seed backup you have never restored is a hypothesis, not a backup — and timed restore drills on cheap hardware expose exactly where the recovery path…"
 cover: /img/covers/49b01238.webp
 abbrlink: 49b01238
 ---

@@ -1,5 +1,5 @@
 ---
-title: Nginx Rate Limiting That Does Not Break WebSockets
+title: "Nginx Rate Limiting That Does Not Break WebSockets"
 date: 2026-12-04 04:13:03
 updated: 2026-12-04 04:13:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - websocket
 categories:
   - Self-Hosted
-keywords: rate, limit, websocket, nginx rate limiting that does not break websockets
-description: `limit_req` on a WebSocket upgrade path counts one request per connection, so a normal `rate=10r/s` looks fine until a client reconnects in a loop…
+keywords: "rate, limit, websocket, nginx rate limiting that does not break websockets"
+description: "`limit_req` on a WebSocket upgrade path counts one request per connection, so a normal `rate=10r/s` looks fine until a client reconnects in a loop…"
 cover: /img/covers/a0e39a49.webp
 abbrlink: a0e39a49
 ---

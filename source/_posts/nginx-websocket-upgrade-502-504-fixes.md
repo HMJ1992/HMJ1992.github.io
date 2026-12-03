@@ -1,5 +1,5 @@
 ---
-title: Fixing 502 and 504 Errors from WebSocket Upgrades Behind Nginx
+title: "Fixing 502 and 504 Errors from WebSocket Upgrades Behind Nginx"
 date: 2026-12-03 19:06:00
 updated: 2026-12-03 19:06:00
 tags:
@@ -9,7 +9,7 @@ tags:
 categories:
   - Servers & Network
   - Web Servers
-keywords: nginx, caddy, web-servers, nginx websocket upgrade 502 504 fixes
+keywords: "nginx, caddy, web-servers, nginx websocket upgrade 502 504 fixes"
 description: "Almost every 502 and 504 on a WebSocket upgrade behind Nginx comes down to two things: the hop-by-hop Upgrade and Connection headers are not forwarded to…"
 cover: /img/covers/374e2caf.webp
 abbrlink: 374e2caf

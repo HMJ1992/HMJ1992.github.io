@@ -1,5 +1,5 @@
 ---
-title: Laptop Battery Wear and Charge Thresholds
+title: "Laptop Battery Wear and Charge Thresholds"
 date: 2026-12-04 02:56:03
 updated: 2026-12-04 02:56:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - threshold
 categories:
   - Hardware
-keywords: battery, charge, threshold, laptop battery wear and charge thresholds
-description: Staying at 100% and 45 °C is what ages a lithium cell; holding at 60–80% roughly halves the annual capacity loss. Every major vendor exposes a charge…
+keywords: "battery, charge, threshold, laptop battery wear and charge thresholds"
+description: "Staying at 100% and 45 °C is what ages a lithium cell; holding at 60–80% roughly halves the annual capacity loss. Every major vendor exposes a charge…"
 cover: /img/covers/2bd90b0f.webp
 abbrlink: 2bd90b0f
 ---

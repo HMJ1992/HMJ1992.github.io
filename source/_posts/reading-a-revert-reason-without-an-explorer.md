@@ -1,5 +1,5 @@
 ---
-title: Reading a Revert Reason Without an Explorer
+title: "Reading a Revert Reason Without an Explorer"
 date: 2026-12-03 23:33:03
 updated: 2026-12-03 23:33:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - reason
 categories:
   - Crypto & Web3
-keywords: read, revert, reason, reading a revert reason without an explorer
-description: `eth_call` against the failing state returns the revert data hex. Decode it — standard `Error(string)` is selector `0x08c379a0`, `Panic(uint256)` is…
+keywords: "read, revert, reason, reading a revert reason without an explorer"
+description: "`eth_call` against the failing state returns the revert data hex. Decode it — standard `Error(string)` is selector `0x08c379a0`, `Panic(uint256)` is…"
 cover: /img/covers/5367de6e.webp
 abbrlink: 5367de6e
 ---

@@ -1,5 +1,5 @@
 ---
-title: Rebalancing Bands vs Calendar
+title: "Rebalancing Bands vs Calendar"
 date: 2026-12-04 01:11:03
 updated: 2026-12-04 01:11:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - bands
 categories:
   - Investing
-keywords: rebalance, bands, rebalancing bands vs calendar
-description: Band rebalancing triggers on drift, costs less, and tracks the target more tightly than calendar rebalancing. A 5% absolute band on a 60/40 portfolio…
+keywords: "rebalance, bands, rebalancing bands vs calendar"
+description: "Band rebalancing triggers on drift, costs less, and tracks the target more tightly than calendar rebalancing. A 5% absolute band on a 60/40 portfolio…"
 cover: /img/covers/d62a45fa.webp
 abbrlink: d62a45fa
 ---

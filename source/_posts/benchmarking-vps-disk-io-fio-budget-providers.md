@@ -9,8 +9,8 @@ tags:
 categories:
   - Servers & Network
   - VPS
-keywords: vps, hosting, cost, benchmarking vps disk io fio budget providers
-description: Two VPS plans at the same price can differ by an order of magnitude in random write IOPS and P99 latency under fio
+keywords: "vps, hosting, cost, benchmarking vps disk io fio budget providers"
+description: "Two VPS plans at the same price can differ by an order of magnitude in random write IOPS and P99 latency under fio"
 cover: /img/covers/fa3f83be.webp
 abbrlink: fa3f83be
 ---

@@ -1,5 +1,5 @@
 ---
-title: Fine-Tuning vs Prompt Engineering on a 10k-Example Set
+title: "Fine-Tuning vs Prompt Engineering on a 10k-Example Set"
 date: 2026-12-03 23:12:03
 updated: 2026-12-03 23:12:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - prompt
 categories:
   - AI
-keywords: finetune, prompt, fine tuning vs prompt engineering on a 10k example set
-description: Fine-tuning wins when the task is narrow, stable and high-volume, and loses when it needs current world knowledge. On a 10k-example set the realistic…
+keywords: "finetune, prompt, fine tuning vs prompt engineering on a 10k example set"
+description: "Fine-tuning wins when the task is narrow, stable and high-volume, and loses when it needs current world knowledge. On a 10k-example set the realistic…"
 cover: /img/covers/86f58416.webp
 abbrlink: 86f58416
 ---

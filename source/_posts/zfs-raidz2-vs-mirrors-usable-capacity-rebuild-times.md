@@ -9,8 +9,8 @@ tags:
 categories:
   - Hardware
   - Storage
-keywords: hardware, storage, zfs, zfs raidz2 vs mirrors usable capacity rebuild times
-description: For the same raw drive count, RAIDZ2 gives you roughly twice the usable capacity of a two-way mirror layout
+keywords: "hardware, storage, zfs, zfs raidz2 vs mirrors usable capacity rebuild times"
+description: "For the same raw drive count, RAIDZ2 gives you roughly twice the usable capacity of a two-way mirror layout"
 cover: /img/covers/da6166dd.webp
 abbrlink: da6166dd
 ---

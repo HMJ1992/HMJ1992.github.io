@@ -1,5 +1,5 @@
 ---
-title: When the Batch API Saves Nothing
+title: "When the Batch API Saves Nothing"
 date: 2026-12-03 22:37:03
 updated: 2026-12-03 22:37:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - streaming
 categories:
   - AI
-keywords: batch, streaming, when the batch api saves nothing
-description: Batch APIs advertise roughly half price and deliver it only for work that can wait hours. If your job finishes in under 20 minutes, the batch…
+keywords: "batch, streaming, when the batch api saves nothing"
+description: "Batch APIs advertise roughly half price and deliver it only for work that can wait hours. If your job finishes in under 20 minutes, the batch…"
 cover: /img/covers/5589d21c.webp
 abbrlink: 5589d21c
 ---

@@ -1,5 +1,5 @@
 ---
-title: Estimating Slippage From Pool Depth Instead of a Constant
+title: "Estimating Slippage From Pool Depth Instead of a Constant"
 date: 2026-12-04 00:29:03
 updated: 2026-12-04 00:29:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - depth
 categories:
   - Crypto & Web3
-keywords: slippage, from, depth, estimating slippage from pool depth instead of a constant
-description: A 0.5% slippage constant is wrong in both directions — too loose on deep pools, guaranteed to revert on shallow ones. Compute the price impact from…
+keywords: "slippage, from, depth, estimating slippage from pool depth instead of a constant"
+description: "A 0.5% slippage constant is wrong in both directions — too loose on deep pools, guaranteed to revert on shallow ones. Compute the price impact from…"
 cover: /img/covers/55c730ea.webp
 abbrlink: 55c730ea
 ---

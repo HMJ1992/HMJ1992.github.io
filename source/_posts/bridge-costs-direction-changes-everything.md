@@ -1,5 +1,5 @@
 ---
-title: Bridge Costs: Direction Changes Everything
+title: "Bridge Costs: Direction Changes Everything"
 date: 2026-12-04 00:15:03
 updated: 2026-12-04 00:15:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - costs
 categories:
   - Crypto & Web3
-keywords: bridge, costs, bridge costs direction changes everything
-description: L2→L1 costs 3–8× L1→L2 for the same asset, because withdrawal requires proving on L1 while deposit is a cheap L2 transaction. Budget for the exit…
+keywords: "bridge, costs, bridge costs direction changes everything"
+description: "L2→L1 costs 3–8× L1→L2 for the same asset, because withdrawal requires proving on L1 while deposit is a cheap L2 transaction. Budget for the exit…"
 cover: /img/covers/8dcad3f5.webp
 abbrlink: 8dcad3f5
 ---

@@ -1,5 +1,5 @@
 ---
-title: Debugging systemd Unit Start Timeouts with cgroup and Journal Evidence
+title: "Debugging systemd Unit Start Timeouts with cgroup and Journal Evidence"
 date: 2026-12-03 18:22:23
 updated: 2026-12-03 18:22:23
 tags:
@@ -9,7 +9,7 @@ tags:
 categories:
   - Servers & Network
   - Linux
-keywords: linux, sysadmin, systemd, systemd unit start timeout cgroup journal
+keywords: "linux, sysadmin, systemd, systemd unit start timeout cgroup journal"
 description: "A `start operation timed out` message tells you almost nothing on its own — the unit could be stuck in `ExecStartPre`"
 cover: /img/covers/44f68aec.webp
 abbrlink: 44f68aec

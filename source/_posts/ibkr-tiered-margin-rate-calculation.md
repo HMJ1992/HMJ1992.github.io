@@ -1,5 +1,5 @@
 ---
-title: How IBKR Applies Its Tiered Margin Rates to a Margin Loan
+title: "How IBKR Applies Its Tiered Margin Rates to a Margin Loan"
 date: 2026-12-03 17:47:30
 updated: 2026-12-03 17:47:30
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Investing
   - Brokers
-keywords: investing, brokers, fees, ibkr tiered margin rate calculation
-description: IBKR splits a debit balance across published margin tiers and charges each slice its own rate. Here is how the blended rate is computed, with the arithmetic.
+keywords: "investing, brokers, fees, ibkr tiered margin rate calculation"
+description: "IBKR splits a debit balance across published margin tiers and charges each slice its own rate. Here is how the blended rate is computed, with the arithmetic."
 cover: /img/covers/ab35df90.webp
 abbrlink: ab35df90
 ---

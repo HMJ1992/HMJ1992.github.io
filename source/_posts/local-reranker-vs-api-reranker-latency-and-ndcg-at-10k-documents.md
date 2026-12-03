@@ -1,5 +1,5 @@
 ---
-title: Local Reranker vs API Reranker: Latency and NDCG at 10k Documents
+title: "Local Reranker vs API Reranker: Latency and NDCG at 10k Documents"
 date: 2026-12-03 22:51:03
 updated: 2026-12-03 22:51:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - recall
 categories:
   - AI
-keywords: reranker, latency, recall, local reranker vs api reranker latency and ndcg at 10k documents
-description: A cross-encoder reranker on 100 candidates at 10k-document scale beats no reranker by 12–18 NDCG points on both local and API paths. The API version…
+keywords: "reranker, latency, recall, local reranker vs api reranker latency and ndcg at 10k documents"
+description: "A cross-encoder reranker on 100 candidates at 10k-document scale beats no reranker by 12–18 NDCG points on both local and API paths. The API version…"
 cover: /img/covers/029dd73b.webp
 abbrlink: 029dd73b
 ---

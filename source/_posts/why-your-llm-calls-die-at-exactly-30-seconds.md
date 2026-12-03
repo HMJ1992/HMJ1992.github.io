@@ -1,5 +1,5 @@
 ---
-title: Why Your LLM Calls Die at Exactly 30 Seconds
+title: "Why Your LLM Calls Die at Exactly 30 Seconds"
 date: 2026-12-03 21:55:03
 updated: 2026-12-03 21:55:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - timeouts
 categories:
   - AI
-keywords: llm, client, timeouts, why your llm calls die at exactly 30 seconds
-description: Most OpenAI-compatible SDKs ship with a 30-second default read timeout and no retry on `ReadTimeout`. If your generations die at a suspiciously round…
+keywords: "llm, client, timeouts, why your llm calls die at exactly 30 seconds"
+description: "Most OpenAI-compatible SDKs ship with a 30-second default read timeout and no retry on `ReadTimeout`. If your generations die at a suspiciously round…"
 cover: /img/covers/72bc89ce.webp
 abbrlink: 72bc89ce
 ---

@@ -1,5 +1,5 @@
 ---
-title: Detecting Hallucinated Citations Automatically
+title: "Detecting Hallucinated Citations Automatically"
 date: 2026-12-03 22:44:03
 updated: 2026-12-03 22:44:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - citations
 categories:
   - AI
-keywords: detecting, hallucinated, citations, detecting hallucinated citations automatically
-description: A citation is verifiable or it is noise. Check the identifier resolves, then check the retrieved span actually contains the claim. Both checks are…
+keywords: "detecting, hallucinated, citations, detecting hallucinated citations automatically"
+description: "A citation is verifiable or it is noise. Check the identifier resolves, then check the retrieved span actually contains the claim. Both checks are…"
 cover: /img/covers/dc7052ae.webp
 abbrlink: dc7052ae
 ---

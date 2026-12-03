@@ -1,5 +1,5 @@
 ---
-title: What DNS-over-HTTPS Actually Hides From Your ISP
+title: "What DNS-over-HTTPS Actually Hides From Your ISP"
 date: 2026-12-03 18:32:01
 updated: 2026-12-03 18:32:01
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Software
   - Privacy
-keywords: privacy, security, software, what dns over https actually hides from your isp
-description: DNS-over-HTTPS encrypts the query payload and nothing else that matters at the network edge — your ISP still sees which IP you talk to
+keywords: "privacy, security, software, what dns over https actually hides from your isp"
+description: "DNS-over-HTTPS encrypts the query payload and nothing else that matters at the network edge — your ISP still sees which IP you talk to"
 cover: /img/covers/f15face8.webp
 abbrlink: f15face8
 ---

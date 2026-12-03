@@ -1,5 +1,5 @@
 ---
-title: Running Bitcoin Core Behind Tor Only With No Clearnet Peers
+title: "Running Bitcoin Core Behind Tor Only With No Clearnet Peers"
 date: 2026-12-03 14:59:30
 updated: 2026-12-03 14:59:30
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Crypto & Web3
   - Nodes
-keywords: crypto, bitcoin, nodes, bitcoin core tor only no clearnet peers
-description: Running Bitcoin Core behind Tor only takes a dozen config lines. The cost is a slower initial sync and a quieter mempool — both measurable.
+keywords: "crypto, bitcoin, nodes, bitcoin core tor only no clearnet peers"
+description: "Running Bitcoin Core behind Tor only takes a dozen config lines. The cost is a slower initial sync and a quieter mempool — both measurable."
 cover: /img/covers/9d5db1b5.webp
 abbrlink: 9d5db1b5
 ---

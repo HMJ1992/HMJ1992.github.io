@@ -1,5 +1,5 @@
 ---
-title: Hardening SSH for Remote Work With FIDO2 Keys and No Password Auth
+title: "Hardening SSH for Remote Work With FIDO2 Keys and No Password Auth"
 date: 2026-12-03 19:02:31
 updated: 2026-12-03 19:02:31
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - IT
   - Remote Work
-keywords: it, remote-work, career, hardening ssh fido2 keys no password auth
-description: Replacing password and TOTP SSH auth with FIDO2 resident keys gives you phishing-resistant, hardware-bound authentication
+keywords: "it, remote-work, career, hardening ssh fido2 keys no password auth"
+description: "Replacing password and TOTP SSH auth with FIDO2 resident keys gives you phishing-resistant, hardware-bound authentication"
 cover: /img/covers/3e03d385.webp
 abbrlink: 3e03d385
 ---

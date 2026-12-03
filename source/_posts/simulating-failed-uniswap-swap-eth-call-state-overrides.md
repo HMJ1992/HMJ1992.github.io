@@ -1,5 +1,5 @@
 ---
-title: Simulating a Failed Uniswap Swap With eth_call and State Overrides
+title: "Simulating a Failed Uniswap Swap With eth_call and State Overrides"
 date: 2026-12-03 18:27:41
 updated: 2026-12-03 18:27:41
 tags:
@@ -9,7 +9,7 @@ tags:
 categories:
   - Crypto & Web3
   - DeFi
-keywords: defi, ethereum, crypto, simulating failed uniswap swap eth call state overrides
+keywords: "defi, ethereum, crypto, simulating failed uniswap swap eth call state overrides"
 description: "You can reproduce a reverted or sandwiched Uniswap V3 swap against a forked block with `eth_call` and state overrides"
 cover: /img/covers/b7de1e45.webp
 abbrlink: b7de1e45

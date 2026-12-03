@@ -1,5 +1,5 @@
 ---
-title: Docker Restart Policies and Health Checks That Actually Work
+title: "Docker Restart Policies and Health Checks That Actually Work"
 date: 2026-12-03 18:00:20
 updated: 2026-12-03 18:00:20
 tags:
@@ -9,7 +9,7 @@ tags:
 categories:
   - Servers & Network
   - Docker
-keywords: docker, containers, compose, docker restart policies health checks
+keywords: "docker, containers, compose, docker restart policies health checks"
 description: "A restart policy only fires when the container's main process exits, so a process that stays alive but stops answering requests will sit there indefinitely"
 cover: /img/covers/b4820271.webp
 abbrlink: b4820271

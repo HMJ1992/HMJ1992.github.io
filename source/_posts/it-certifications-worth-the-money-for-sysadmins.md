@@ -1,5 +1,5 @@
 ---
-title: Which IT Certifications Pay Off for Sysadmins and Homelab Operators
+title: "Which IT Certifications Pay Off for Sysadmins and Homelab Operators"
 date: 2026-12-03 18:31:09
 updated: 2026-12-03 18:31:09
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - IT
   - Certification
-keywords: it, certification, career, it certifications worth the money for sysadmins
-description: Pay for performance-based, vendor-specific certifications that map to job postings you actually want
+keywords: "it, certification, career, it certifications worth the money for sysadmins"
+description: "Pay for performance-based, vendor-specific certifications that map to job postings you actually want"
 cover: /img/covers/1d01a761.webp
 abbrlink: 1d01a761
 ---

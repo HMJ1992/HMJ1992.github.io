@@ -1,5 +1,5 @@
 ---
-title: WireGuard Site-to-Site With Dynamic IPs
+title: "WireGuard Site-to-Site With Dynamic IPs"
 date: 2026-12-04 03:45:03
 updated: 2026-12-04 03:45:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - dynamic
 categories:
   - Self-Hosted
-keywords: wireguard, dynamic, wireguard site to site with dynamic ips
-description: WireGuard has no built-in endpoint discovery, so a peer with a changing IP needs one fixed relay, or a dynamic DNS name updated by the peer, plus…
+keywords: "wireguard, dynamic, wireguard site to site with dynamic ips"
+description: "WireGuard has no built-in endpoint discovery, so a peer with a changing IP needs one fixed relay, or a dynamic DNS name updated by the peer, plus…"
 cover: /img/covers/8368f554.webp
 abbrlink: 8368f554
 ---

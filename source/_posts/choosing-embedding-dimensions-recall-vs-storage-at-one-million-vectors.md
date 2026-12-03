@@ -1,5 +1,5 @@
 ---
-title: Choosing Embedding Dimensions: Recall vs Storage at One Million Vectors
+title: "Choosing Embedding Dimensions: Recall vs Storage at One Million Vectors"
 date: 2026-12-03 22:09:03
 updated: 2026-12-03 22:09:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - dimensions
 categories:
   - AI
-keywords: embedding, dimensions, choosing embedding dimensions recall vs storage at one million vectors
-description: Dimension count is a cost multiplier on both storage and query latency, and the recall difference between 256 and 1,536 dimensions on ordinary text…
+keywords: "embedding, dimensions, choosing embedding dimensions recall vs storage at one million vectors"
+description: "Dimension count is a cost multiplier on both storage and query latency, and the recall difference between 256 and 1,536 dimensions on ordinary text…"
 cover: /img/covers/ddeafdab.webp
 abbrlink: ddeafdab
 ---

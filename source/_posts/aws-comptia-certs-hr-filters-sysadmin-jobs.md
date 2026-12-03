@@ -1,5 +1,5 @@
 ---
-title: Do AWS and CompTIA Certs Still Clear HR Filters for Sysadmin Jobs
+title: "Do AWS and CompTIA Certs Still Clear HR Filters for Sysadmin Jobs"
 date: 2026-12-03 19:34:26
 updated: 2026-12-03 19:34:26
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - IT
   - Certification
-keywords: it, certification, career, aws comptia certs hr filters sysadmin jobs
-description: AWS Solutions Architect Associate and RHCSA still clear recruiter keyword screens for sysadmin roles
+keywords: "it, certification, career, aws comptia certs hr filters sysadmin jobs"
+description: "AWS Solutions Architect Associate and RHCSA still clear recruiter keyword screens for sysadmin roles"
 cover: /img/covers/2b5c1107.webp
 abbrlink: 2b5c1107
 ---

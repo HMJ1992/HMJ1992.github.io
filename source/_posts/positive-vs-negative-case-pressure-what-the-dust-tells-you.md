@@ -1,5 +1,5 @@
 ---
-title: Positive vs Negative Case Pressure: What the Dust Tells You
+title: "Positive vs Negative Case Pressure: What the Dust Tells You"
 date: 2026-12-04 02:49:03
 updated: 2026-12-04 02:49:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - pressure
 categories:
   - Hardware
-keywords: case, pressure, positive vs negative case pressure what the dust tells you
-description: Negative pressure cools marginally better and fills the case with dust within weeks; positive pressure with filtered intakes keeps it cleaner at a…
+keywords: "case, pressure, positive vs negative case pressure what the dust tells you"
+description: "Negative pressure cools marginally better and fills the case with dust within weeks; positive pressure with filtered intakes keeps it cleaner at a…"
 cover: /img/covers/c20556ba.webp
 abbrlink: c20556ba
 ---

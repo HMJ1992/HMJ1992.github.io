@@ -1,5 +1,5 @@
 ---
-title: When a Private Mempool Is Worth It
+title: "When a Private Mempool Is Worth It"
 date: 2026-12-03 23:47:03
 updated: 2026-12-03 23:47:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - mempool
 categories:
   - Crypto & Web3
-keywords: mev, private, mempool, when a private mempool is worth it
-description: Private submission (Flashbots Protect, bloXroute, an L2 sequencer's private endpoint) costs you MEV protection and pays for it in inclusion latency…
+keywords: "mev, private, mempool, when a private mempool is worth it"
+description: "Private submission (Flashbots Protect, bloXroute, an L2 sequencer's private endpoint) costs you MEV protection and pays for it in inclusion latency…"
 cover: /img/covers/5b0f7f6a.webp
 abbrlink: 5b0f7f6a
 ---

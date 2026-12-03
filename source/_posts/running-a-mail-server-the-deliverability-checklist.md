@@ -1,5 +1,5 @@
 ---
-title: Running a Mail Server: The Deliverability Checklist
+title: "Running a Mail Server: The Deliverability Checklist"
 date: 2026-12-04 04:34:03
 updated: 2026-12-04 04:34:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - deliverability
 categories:
   - Self-Hosted
-keywords: mail, deliverability, running a mail server the deliverability checklist
-description: Inbound mail is easy; landing in the inbox is a six-item checklist that most self-hosters skip. SPF, DKIM, DMARC, rDNS, a static IP with no bad…
+keywords: "mail, deliverability, running a mail server the deliverability checklist"
+description: "Inbound mail is easy; landing in the inbox is a six-item checklist that most self-hosters skip. SPF, DKIM, DMARC, rDNS, a static IP with no bad…"
 cover: /img/covers/a4d2d0f6.webp
 abbrlink: a4d2d0f6
 ---

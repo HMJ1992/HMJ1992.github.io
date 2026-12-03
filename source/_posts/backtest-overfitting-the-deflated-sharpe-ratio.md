@@ -1,5 +1,5 @@
 ---
-title: Backtest Overfitting: The Deflated Sharpe Ratio
+title: "Backtest Overfitting: The Deflated Sharpe Ratio"
 date: 2026-12-04 01:32:03
 updated: 2026-12-04 01:32:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - sharpe
 categories:
   - Investing
-keywords: deflated, sharpe, backtest overfitting the deflated sharpe ratio
-description: The best of N tested strategies has an inflated Sharpe by construction, roughly `sqrt(2·ln N)` standard errors worth. Testing 100 variants and…
+keywords: "deflated, sharpe, backtest overfitting the deflated sharpe ratio"
+description: "The best of N tested strategies has an inflated Sharpe by construction, roughly `sqrt(2·ln N)` standard errors worth. Testing 100 variants and…"
 cover: /img/covers/f1db2aa9.webp
 abbrlink: f1db2aa9
 ---

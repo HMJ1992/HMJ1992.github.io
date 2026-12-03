@@ -1,5 +1,5 @@
 ---
-title: Fan Curves: Trading Noise for Degrees at the Right Ratio
+title: "Fan Curves: Trading Noise for Degrees at the Right Ratio"
 date: 2026-12-04 02:28:03
 updated: 2026-12-04 02:28:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - noise
 categories:
   - Hardware
-keywords: fan, curve, noise, fan curves trading noise for degrees at the right ratio
-description: Airflow scales with the cube of fan speed while noise scales with roughly the fifth power. Halving fan speed keeps about 12% of the airflow but drops…
+keywords: "fan, curve, noise, fan curves trading noise for degrees at the right ratio"
+description: "Airflow scales with the cube of fan speed while noise scales with roughly the fifth power. Halving fan speed keeps about 12% of the airflow but drops…"
 cover: /img/covers/4f7c2dfb.webp
 abbrlink: 4f7c2dfb
 ---

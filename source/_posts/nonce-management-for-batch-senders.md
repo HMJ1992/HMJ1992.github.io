@@ -1,5 +1,5 @@
 ---
-title: Nonce Management for Batch Senders
+title: "Nonce Management for Batch Senders"
 date: 2026-12-03 23:40:03
 updated: 2026-12-03 23:40:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - management
 categories:
   - Crypto & Web3
-keywords: nonce, management, nonce management for batch senders
-description: A nonce is per-address, strictly sequential, and one gap stalls everything behind it. Batched senders must allocate nonces from a single serialised…
+keywords: "nonce, management, nonce management for batch senders"
+description: "A nonce is per-address, strictly sequential, and one gap stalls everything behind it. Batched senders must allocate nonces from a single serialised…"
 cover: /img/covers/1b4f526e.webp
 abbrlink: 1b4f526e
 ---

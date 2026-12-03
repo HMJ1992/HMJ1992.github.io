@@ -1,5 +1,5 @@
 ---
-title: What a 1% Rate Move Actually Does to a Bond
+title: "What a 1% Rate Move Actually Does to a Bond"
 date: 2026-12-04 01:25:03
 updated: 2026-12-04 01:25:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - duration
 categories:
   - Investing
-keywords: bond, duration, what a 1 rate move actually does to a bond
-description: A bond's price change for a 1% rate move is approximately −duration percent, and duration rises as maturity extends. A 20-year zero at 4% has…
+keywords: "bond, duration, what a 1 rate move actually does to a bond"
+description: "A bond's price change for a 1% rate move is approximately −duration percent, and duration rises as maturity extends. A 20-year zero at 4% has…"
 cover: /img/covers/f11b1962.webp
 abbrlink: f11b1962
 ---

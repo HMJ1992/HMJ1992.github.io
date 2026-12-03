@@ -1,5 +1,5 @@
 ---
-title: ERC-20 Decimals Bugs That Quietly Lose Funds
+title: "ERC-20 Decimals Bugs That Quietly Lose Funds"
 date: 2026-12-04 00:01:03
 updated: 2026-12-04 00:01:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - bugs
 categories:
   - Crypto & Web3
-keywords: decimals, bugs, erc 20 decimals bugs that quietly lose funds
-description: `decimals()` is attacker-controlled and not guaranteed to be 18. Code that hardcodes `1e18` over-sends by up to 10^12 on USDC and 10^6 on WBTC.…
+keywords: "decimals, bugs, erc 20 decimals bugs that quietly lose funds"
+description: "`decimals()` is attacker-controlled and not guaranteed to be 18. Code that hardcodes `1e18` over-sends by up to 10^12 on USDC and 10^6 on WBTC.…"
 cover: /img/covers/ccceb6fe.webp
 abbrlink: ccceb6fe
 ---

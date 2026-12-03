@@ -1,5 +1,5 @@
 ---
-title: Why Your systemd Service Gets SIGKILLed at 90 Seconds
+title: "Why Your systemd Service Gets SIGKILLed at 90 Seconds"
 date: 2026-12-03 19:33:25
 updated: 2026-12-03 19:33:25
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Servers & Network
   - Linux
-keywords: linux, sysadmin, systemd, systemd service sigkill 90 seconds timeout
-description: If your service ignores SIGTERM, systemd will SIGKILL it 90 seconds into a stop — because DefaultTimeoutStopSec=90s sets the deadline
+keywords: "linux, sysadmin, systemd, systemd service sigkill 90 seconds timeout"
+description: "If your service ignores SIGTERM, systemd will SIGKILL it 90 seconds into a stop — because DefaultTimeoutStopSec=90s sets the deadline"
 cover: /img/covers/7d141026.webp
 abbrlink: 7d141026
 ---

@@ -1,5 +1,5 @@
 ---
-title: Tailscale vs Plain WireGuard for a Homelab
+title: "Tailscale vs Plain WireGuard for a Homelab"
 date: 2026-12-04 04:41:03
 updated: 2026-12-04 04:41:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - wireguard
 categories:
   - Self-Hosted
-keywords: tailscale, plain, wireguard, tailscale vs plain wireguard for a homelab
-description: Plain WireGuard costs zero dollars and about two hours of NAT, DNS and key management; Tailscale costs free-tier limits or $6 per user and removes…
+keywords: "tailscale, plain, wireguard, tailscale vs plain wireguard for a homelab"
+description: "Plain WireGuard costs zero dollars and about two hours of NAT, DNS and key management; Tailscale costs free-tier limits or $6 per user and removes…"
 cover: /img/covers/b1a2cd98.webp
 abbrlink: b1a2cd98
 ---

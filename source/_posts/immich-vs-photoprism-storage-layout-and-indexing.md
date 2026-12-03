@@ -1,5 +1,5 @@
 ---
-title: Immich vs PhotoPrism: Storage Layout and Indexing
+title: "Immich vs PhotoPrism: Storage Layout and Indexing"
 date: 2026-12-04 03:52:03
 updated: 2026-12-04 03:52:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - photoprism
 categories:
   - Self-Hosted
-keywords: immich, photoprism, immich vs photoprism storage layout and indexing
-description: Immich keeps originals on disk in a predictable per-user tree and builds a Postgres index with a vector column; PhotoPrism keeps originals read-only…
+keywords: "immich, photoprism, immich vs photoprism storage layout and indexing"
+description: "Immich keeps originals on disk in a predictable per-user tree and builds a Postgres index with a vector column; PhotoPrism keeps originals read-only…"
 cover: /img/covers/e1594942.webp
 abbrlink: e1594942
 ---

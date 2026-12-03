@@ -1,5 +1,5 @@
 ---
-title: Cutting VPS Egress Costs With a WireGuard NAT Gateway
+title: "Cutting VPS Egress Costs With a WireGuard NAT Gateway"
 date: 2026-12-03 17:52:04
 updated: 2026-12-03 17:52:04
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Servers & Network
   - VPS
-keywords: vps, hosting, cost, cutting vps egress costs wireguard nat gateway
-description: Routing outbound traffic through a flat-rate WireGuard VPS instead of a metered cloud NAT gateway cuts egress from about $0.09/GB to nearly nothing.
+keywords: "vps, hosting, cost, cutting vps egress costs wireguard nat gateway"
+description: "Routing outbound traffic through a flat-rate WireGuard VPS instead of a metered cloud NAT gateway cuts egress from about $0.09/GB to nearly nothing."
 cover: /img/covers/ad183e80.webp
 abbrlink: ad183e80
 ---

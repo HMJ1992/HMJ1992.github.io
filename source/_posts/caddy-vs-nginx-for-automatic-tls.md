@@ -1,5 +1,5 @@
 ---
-title: Caddy vs Nginx for Automatic TLS
+title: "Caddy vs Nginx for Automatic TLS"
 date: 2026-12-04 03:31:03
 updated: 2026-12-04 03:31:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - tls
 categories:
   - Self-Hosted
-keywords: caddy, nginx, tls, caddy vs nginx for automatic tls
-description: Caddy gets a valid certificate with three lines of config and renews it forever; Nginx needs certbot, a renewal hook, a reload path and a monitoring…
+keywords: "caddy, nginx, tls, caddy vs nginx for automatic tls"
+description: "Caddy gets a valid certificate with three lines of config and renews it forever; Nginx needs certbot, a renewal hook, a reload path and a monitoring…"
 cover: /img/covers/f60389bc.webp
 abbrlink: f60389bc
 ---

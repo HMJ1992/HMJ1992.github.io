@@ -1,5 +1,5 @@
 ---
-title: DRAM-less SSDs and the Sustained Write Cliff
+title: "DRAM-less SSDs and the Sustained Write Cliff"
 date: 2026-12-04 02:14:03
 updated: 2026-12-04 02:14:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - cliff
 categories:
   - Hardware
-keywords: dramless, ssd, cliff, dram less ssds and the sustained write cliff
-description: An SSD without DRAM uses host memory buffering (HMB) sized at 64 MB by default, which cannot hold the mapping table. Sustained writes collapse to…
+keywords: "dramless, ssd, cliff, dram less ssds and the sustained write cliff"
+description: "An SSD without DRAM uses host memory buffering (HMB) sized at 64 MB by default, which cannot hold the mapping table. Sustained writes collapse to…"
 cover: /img/covers/3f5b5b53.webp
 abbrlink: 3f5b5b53
 ---

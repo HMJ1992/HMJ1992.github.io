@@ -1,5 +1,5 @@
 ---
-title: What a 0.6% Expense Ratio Costs Over 20 Years
+title: "What a 0.6% Expense Ratio Costs Over 20 Years"
 date: 2026-12-04 00:57:03
 updated: 2026-12-04 00:57:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - compounding
 categories:
   - Investing
-keywords: expense, ratio, compounding, what a 0 6 expense ratio costs over 20 years
-description: Fees compound against you exactly as returns compound for you. 0.6% annually on $100,000 turns $320,714 of gross growth into $283,943 over 20 years…
+keywords: "expense, ratio, compounding, what a 0 6 expense ratio costs over 20 years"
+description: "Fees compound against you exactly as returns compound for you. 0.6% annually on $100,000 turns $320,714 of gross growth into $283,943 over 20 years…"
 cover: /img/covers/9ad66aa5.webp
 abbrlink: 9ad66aa5
 ---

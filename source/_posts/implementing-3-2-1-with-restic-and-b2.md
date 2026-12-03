@@ -1,13 +1,13 @@
 ---
-title: Implementing 3-2-1 With Restic and B2
+title: "Implementing 3-2-1 With Restic and B2"
 date: 2026-12-04 03:59:03
 updated: 2026-12-04 03:59:03
 tags:
   - restic
 categories:
   - Self-Hosted
-keywords: restic, implementing 3 2 1 with restic and b2
-description: 3-2-1 means three copies, two media, one offsite. Restic to B2 covers the offsite leg with client-side encryption and cheap storage; two local copies…
+keywords: "restic, implementing 3 2 1 with restic and b2"
+description: "3-2-1 means three copies, two media, one offsite. Restic to B2 covers the offsite leg with client-side encryption and cheap storage; two local copies…"
 cover: /img/covers/f5fee6c6.webp
 abbrlink: f5fee6c6
 ---

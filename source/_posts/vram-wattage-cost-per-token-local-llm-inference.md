@@ -1,5 +1,5 @@
 ---
-title: Calculating VRAM, Wattage and Cost per Token for Local LLM Inference
+title: "Calculating VRAM, Wattage and Cost per Token for Local LLM Inference"
 date: 2026-12-03 18:13:18
 updated: 2026-12-03 18:13:18
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - AI
   - AI Hardware
-keywords: ai, gpu, hardware, vram wattage cost per token local llm inference
-description: You can compute a defensible cost-per-token figure for local inference from four inputs — parameter count, quantisation bits, context length
+keywords: "ai, gpu, hardware, vram wattage cost per token local llm inference"
+description: "You can compute a defensible cost-per-token figure for local inference from four inputs — parameter count, quantisation bits, context length"
 cover: /img/covers/347ebab6.webp
 abbrlink: 347ebab6
 ---

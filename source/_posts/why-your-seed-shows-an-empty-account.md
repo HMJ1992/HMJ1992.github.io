@@ -1,5 +1,5 @@
 ---
-title: Why Your Seed Shows an Empty Account
+title: "Why Your Seed Shows an Empty Account"
 date: 2026-12-04 00:22:03
 updated: 2026-12-04 00:22:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - paths
 categories:
   - Crypto & Web3
-keywords: derivation, paths, why your seed shows an empty account
-description: The same seed derives different addresses under different derivation paths, and wallet defaults changed between versions. A restored seed "losing"…
+keywords: "derivation, paths, why your seed shows an empty account"
+description: "The same seed derives different addresses under different derivation paths, and wallet defaults changed between versions. A restored seed \"losing\"…"
 cover: /img/covers/c2cc401f.webp
 abbrlink: c2cc401f
 ---

@@ -1,5 +1,5 @@
 ---
-title: Decoding a Failed Uniswap V3 Swap From the Mempool to Revert
+title: "Decoding a Failed Uniswap V3 Swap From the Mempool to Revert"
 date: 2026-12-03 19:08:55
 updated: 2026-12-03 19:08:55
 tags:
@@ -9,7 +9,7 @@ tags:
 categories:
   - Crypto & Web3
   - DeFi
-keywords: defi, ethereum, crypto, decoding failed uniswap v3 swap mempool revert
+keywords: "defi, ethereum, crypto, decoding failed uniswap v3 swap mempool revert"
 description: "A failed Uniswap V3 swap is almost always reconstructible from three things: the exact block state, the transaction's gas parameters"
 cover: /img/covers/7a389009.webp
 abbrlink: 7a389009

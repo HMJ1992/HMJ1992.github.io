@@ -1,5 +1,5 @@
 ---
-title: Querying Ethereum Logs With eth_getLogs vs a SQL Indexer
+title: "Querying Ethereum Logs With eth_getLogs vs a SQL Indexer"
 date: 2026-12-03 18:21:34
 updated: 2026-12-03 18:21:34
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Crypto & Web3
   - On-Chain Data
-keywords: onchain, data, crypto, eth getlogs vs sql indexer
-description: Pulling a month of ERC-20 Transfer events through a hosted RPC endpoint with eth_getLogs works, until block-range caps and response limits get in the way.
+keywords: "onchain, data, crypto, eth getlogs vs sql indexer"
+description: "Pulling a month of ERC-20 Transfer events through a hosted RPC endpoint with eth_getLogs works, until block-range caps and response limits get in the way."
 cover: /img/covers/ec8c39dd.webp
 abbrlink: ec8c39dd
 ---

@@ -1,5 +1,5 @@
 ---
-title: Tokenizer Differences That Blow Your Context Budget
+title: "Tokenizer Differences That Blow Your Context Budget"
 date: 2026-12-03 22:30:03
 updated: 2026-12-03 22:30:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - differences
 categories:
   - AI
-keywords: tokenizer, differences, tokenizer differences that blow your context budget
-description: Token counts for identical text differ by up to 40% between tokenizers, and CJK text can differ by 3×. Any system that estimates cost or fits context…
+keywords: "tokenizer, differences, tokenizer differences that blow your context budget"
+description: "Token counts for identical text differ by up to 40% between tokenizers, and CJK text can differ by 3×. Any system that estimates cost or fits context…"
 cover: /img/covers/f5deee13.webp
 abbrlink: f5deee13
 ---

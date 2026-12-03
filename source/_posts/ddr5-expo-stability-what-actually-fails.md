@@ -1,5 +1,5 @@
 ---
-title: DDR5 EXPO Stability: What Actually Fails
+title: "DDR5 EXPO Stability: What Actually Fails"
 date: 2026-12-04 02:07:03
 updated: 2026-12-04 02:07:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - stability
 categories:
   - Hardware
-keywords: ddr5, expo, stability, ddr5 expo stability what actually fails
-description: EXPO failure is almost always the memory controller or the board's training, not the sticks. It shows up as cold-boot retries, WHEA errors under…
+keywords: "ddr5, expo, stability, ddr5 expo stability what actually fails"
+description: "EXPO failure is almost always the memory controller or the board's training, not the sticks. It shows up as cold-boot retries, WHEA errors under…"
 cover: /img/covers/c412fa5c.webp
 abbrlink: c412fa5c
 ---

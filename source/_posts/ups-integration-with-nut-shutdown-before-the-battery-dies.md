@@ -1,5 +1,5 @@
 ---
-title: UPS Integration With NUT: Shutdown Before the Battery Dies
+title: "UPS Integration With NUT: Shutdown Before the Battery Dies"
 date: 2026-12-04 04:48:03
 updated: 2026-12-04 04:48:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - graceful
 categories:
   - Self-Hosted
-keywords: ups, nut, graceful, ups integration with nut shutdown before the battery dies
-description: A UPS buys time to shut down cleanly, and without NUT the machine runs until the battery collapses and the filesystem takes the hit. NUT watches the…
+keywords: "ups, nut, graceful, ups integration with nut shutdown before the battery dies"
+description: "A UPS buys time to shut down cleanly, and without NUT the machine runs until the battery collapses and the filesystem takes the hit. NUT watches the…"
 cover: /img/covers/6793bd06.webp
 abbrlink: 6793bd06
 ---

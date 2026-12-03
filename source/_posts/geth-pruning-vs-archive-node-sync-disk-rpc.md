@@ -8,8 +8,8 @@ tags:
 categories:
   - Crypto & Web3
   - Ethereum
-keywords: ethereum, web3, geth pruning vs archive node sync disk rpc
-description: A pruned full node gets you to the chain head in a fraction of the disk and time an archive node needs
+keywords: "ethereum, web3, geth pruning vs archive node sync disk rpc"
+description: "A pruned full node gets you to the chain head in a fraction of the disk and time an archive node needs"
 cover: /img/covers/5cf7aa0c.webp
 abbrlink: 5cf7aa0c
 ---

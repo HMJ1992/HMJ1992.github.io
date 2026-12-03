@@ -1,5 +1,5 @@
 ---
-title: GPU Power Spikes and PSU Transient Response
+title: "GPU Power Spikes and PSU Transient Response"
 date: 2026-12-04 02:42:03
 updated: 2026-12-04 02:42:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - spikes
 categories:
   - Hardware
-keywords: gpu, transient, spikes, gpu power spikes and psu transient response
-description: A modern high-end GPU can spike to 2–2.5× its rated board power for microseconds, and a PSU that meets the average but not the transient browns out —…
+keywords: "gpu, transient, spikes, gpu power spikes and psu transient response"
+description: "A modern high-end GPU can spike to 2–2.5× its rated board power for microseconds, and a PSU that meets the average but not the transient browns out —…"
 cover: /img/covers/3a81017a.webp
 abbrlink: 3a81017a
 ---

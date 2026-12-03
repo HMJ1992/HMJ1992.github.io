@@ -1,5 +1,5 @@
 ---
-title: Why Your 100 W USB-C Charger Delivers 45 W
+title: "Why Your 100 W USB-C Charger Delivers 45 W"
 date: 2026-12-04 03:03:03
 updated: 2026-12-04 03:03:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - negotiation
 categories:
   - Hardware
-keywords: usbc, negotiation, why your 100 w usb c charger delivers 45 w
-description: A charger only supplies what the sink and the cable jointly negotiate, and the negotiation is capped by the lowest-rated element. A 100 W charger…
+keywords: "usbc, negotiation, why your 100 w usb c charger delivers 45 w"
+description: "A charger only supplies what the sink and the cable jointly negotiate, and the negotiation is capped by the lowest-rated element. A 100 W charger…"
 cover: /img/covers/af2bdd88.webp
 abbrlink: af2bdd88
 ---

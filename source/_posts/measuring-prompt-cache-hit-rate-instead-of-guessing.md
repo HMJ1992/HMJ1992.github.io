@@ -1,5 +1,5 @@
 ---
-title: Measuring Prompt Cache Hit Rate Instead of Guessing
+title: "Measuring Prompt Cache Hit Rate Instead of Guessing"
 date: 2026-12-03 22:02:03
 updated: 2026-12-03 22:02:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - hit
 categories:
   - AI
-keywords: prompt, cache, hit, measuring prompt cache hit rate instead of guessing
-description: Prompt caching is billed at a different rate for cached input tokens, so an unmeasured cache is a silent 10–90% cost swing. The usage object reports…
+keywords: "prompt, cache, hit, measuring prompt cache hit rate instead of guessing"
+description: "Prompt caching is billed at a different rate for cached input tokens, so an unmeasured cache is a silent 10–90% cost swing. The usage object reports…"
 cover: /img/covers/129dd8e7.webp
 abbrlink: 129dd8e7
 ---

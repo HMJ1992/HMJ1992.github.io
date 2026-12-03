@@ -1,5 +1,5 @@
 ---
-title: Measuring Real Token Costs for Claude and GPT APIs With Caching
+title: "Measuring Real Token Costs for Claude and GPT APIs With Caching"
 date: 2026-12-03 18:34:01
 updated: 2026-12-03 18:34:01
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - AI
   - Tools
-keywords: ai, tools, productivity, measuring real token costs claude gpt api caching
-description: The sticker price per million tokens is the least useful number in your cost model — cache write premiums, cache expiry
+keywords: "ai, tools, productivity, measuring real token costs claude gpt api caching"
+description: "The sticker price per million tokens is the least useful number in your cost model — cache write premiums, cache expiry"
 cover: /img/covers/5a2dad84.webp
 abbrlink: 5a2dad84
 ---

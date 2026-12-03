@@ -1,5 +1,5 @@
 ---
-title: PostgreSQL on 8 GB: The Settings That Matter
+title: "PostgreSQL on 8 GB: The Settings That Matter"
 date: 2026-12-04 03:38:03
 updated: 2026-12-04 03:38:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - 8gb
 categories:
   - Self-Hosted
-keywords: postgres, tuning, 8gb, postgresql on 8 gb the settings that matter
-description: `shared_buffers`, `work_mem`, `effective_cache_size` and `max_connections` decide whether an 8 GB box runs well or swaps. Four settings, set once…
+keywords: "postgres, tuning, 8gb, postgresql on 8 gb the settings that matter"
+description: "`shared_buffers`, `work_mem`, `effective_cache_size` and `max_connections` decide whether an 8 GB box runs well or swaps. Four settings, set once…"
 cover: /img/covers/d82423d5.webp
 abbrlink: d82423d5
 ---

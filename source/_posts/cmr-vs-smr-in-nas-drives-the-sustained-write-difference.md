@@ -1,5 +1,5 @@
 ---
-title: CMR vs SMR in NAS Drives: The Sustained Write Difference
+title: "CMR vs SMR in NAS Drives: The Sustained Write Difference"
 date: 2026-12-04 02:35:03
 updated: 2026-12-04 02:35:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - smr
 categories:
   - Hardware
-keywords: cmr, smr, cmr vs smr in nas drives the sustained write difference
-description: SMR drives rewrite neighbouring tracks on every write and collapse to 20–60 MB/s once the shingled band is saturated. For RAID rebuilds and large…
+keywords: "cmr, smr, cmr vs smr in nas drives the sustained write difference"
+description: "SMR drives rewrite neighbouring tracks on every write and collapse to 20–60 MB/s once the shingled band is saturated. For RAID rebuilds and large…"
 cover: /img/covers/35b268a0.webp
 abbrlink: 35b268a0
 ---

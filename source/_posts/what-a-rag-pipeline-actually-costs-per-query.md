@@ -1,5 +1,5 @@
 ---
-title: What a RAG Pipeline Actually Costs Per Query
+title: "What a RAG Pipeline Actually Costs Per Query"
 date: 2026-12-03 23:05:03
 updated: 2026-12-03 23:05:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - cost
 categories:
   - AI
-keywords: rag, pipeline, cost, what a rag pipeline actually costs per query
-description: Generation is roughly a third of a RAG query's cost. Chunking, embedding, reranking and the index host together are the other two thirds, and they…
+keywords: "rag, pipeline, cost, what a rag pipeline actually costs per query"
+description: "Generation is roughly a third of a RAG query's cost. Chunking, embedding, reranking and the index host together are the other two thirds, and they…"
 cover: /img/covers/f960b89a.webp
 abbrlink: f960b89a
 ---

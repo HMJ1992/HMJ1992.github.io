@@ -1,5 +1,5 @@
 ---
-title: Undervolting a 12600K: Watts per Cinebench Point
+title: "Undervolting a 12600K: Watts per Cinebench Point"
 date: 2026-12-04 02:00:03
 updated: 2026-12-04 02:00:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - 12600k
 categories:
   - Hardware
-keywords: undervolt, 12600k, undervolting a 12600k watts per cinebench point
-description: An undervolt is a performance-per-watt trade, not free lunch. On an i5-12600K, −120 mV offset cuts package power about 34% and Cinebench R23 multi…
+keywords: "undervolt, 12600k, undervolting a 12600k watts per cinebench point"
+description: "An undervolt is a performance-per-watt trade, not free lunch. On an i5-12600K, −120 mV offset cuts package power about 34% and Cinebench R23 multi…"
 cover: /img/covers/9df42e6d.webp
 abbrlink: 9df42e6d
 ---

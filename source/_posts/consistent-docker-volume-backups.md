@@ -1,5 +1,5 @@
 ---
-title: Consistent Docker Volume Backups
+title: "Consistent Docker Volume Backups"
 date: 2026-12-04 03:24:03
 updated: 2026-12-04 03:24:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - backup
 categories:
   - Self-Hosted
-keywords: docker, volume, backup, consistent docker volume backups
-description: Copying a volume directory while a container writes produces a torn snapshot — half-updated SQLite files, mismatched blobs. Stop-then-copy is correct…
+keywords: "docker, volume, backup, consistent docker volume backups"
+description: "Copying a volume directory while a container writes produces a torn snapshot — half-updated SQLite files, mismatched blobs. Stop-then-copy is correct…"
 cover: /img/covers/044ff407.webp
 abbrlink: 044ff407
 ---

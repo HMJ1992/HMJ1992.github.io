@@ -1,5 +1,5 @@
 ---
-title: Context Window Myths: Needle-in-a-Haystack vs Real Tasks
+title: "Context Window Myths: Needle-in-a-Haystack vs Real Tasks"
 date: 2026-12-03 22:58:03
 updated: 2026-12-03 22:58:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - myths
 categories:
   - AI
-keywords: context, window, myths, context window myths needle in a haystack vs real tasks
-description: A 200k-token window does not mean 200k tokens of usable attention. Recall at 200k is 90%+ for a single distinctive needle and 45–70% for multi-hop…
+keywords: "context, window, myths, context window myths needle in a haystack vs real tasks"
+description: "A 200k-token window does not mean 200k tokens of usable attention. Recall at 200k is 90%+ for a single distinctive needle and 45–70% for multi-hop…"
 cover: /img/covers/010d3dd1.webp
 abbrlink: 010d3dd1
 ---

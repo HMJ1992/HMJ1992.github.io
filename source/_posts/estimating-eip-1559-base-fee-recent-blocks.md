@@ -1,5 +1,5 @@
 ---
-title: Estimating EIP-1559 Base Fee from Recent Blocks with eth_getBlockByNumber
+title: "Estimating EIP-1559 Base Fee from Recent Blocks with eth_getBlockByNumber"
 date: 2026-12-03 19:03:56
 updated: 2026-12-03 19:03:56
 tags:
@@ -8,7 +8,7 @@ tags:
 categories:
   - Crypto & Web3
   - Ethereum
-keywords: ethereum, web3, estimating eip 1559 base fee recent blocks
+keywords: "ethereum, web3, estimating eip 1559 base fee recent blocks"
 description: "The next block's base fee is a pure integer function of the parent block's gasUsed and baseFeePerGas — you can recompute it yourself from one…"
 cover: /img/covers/32e249ff.webp
 abbrlink: 32e249ff

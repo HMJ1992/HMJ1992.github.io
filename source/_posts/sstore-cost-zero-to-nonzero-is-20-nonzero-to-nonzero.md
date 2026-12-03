@@ -1,5 +1,5 @@
 ---
-title: SSTORE Cost: Zero-to-Nonzero Is 20× Nonzero-to-Nonzero
+title: "SSTORE Cost: Zero-to-Nonzero Is 20× Nonzero-to-Nonzero"
 date: 2026-12-03 23:54:03
 updated: 2026-12-03 23:54:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - cost
 categories:
   - Crypto & Web3
-keywords: storage, gas, cost, sstore cost zero to nonzero is 20 nonzero to nonzero
-description: Writing a storage slot from zero costs 22,100 gas (20,000 plus warm access); overwriting a non-zero slot costs 2,900. A loop that initialises one…
+keywords: "storage, gas, cost, sstore cost zero to nonzero is 20 nonzero to nonzero"
+description: "Writing a storage slot from zero costs 22,100 gas (20,000 plus warm access); overwriting a non-zero slot costs 2,900. A loop that initialises one…"
 cover: /img/covers/13e2c47a.webp
 abbrlink: 13e2c47a
 ---

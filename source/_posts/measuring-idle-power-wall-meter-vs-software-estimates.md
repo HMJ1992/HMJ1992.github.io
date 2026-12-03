@@ -1,5 +1,5 @@
 ---
-title: Measuring Idle Power: Wall Meter vs Software Estimates
+title: "Measuring Idle Power: Wall Meter vs Software Estimates"
 date: 2026-12-04 03:17:03
 updated: 2026-12-04 03:17:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - idle
 categories:
   - Hardware
-keywords: wall, meter, idle, measuring idle power wall meter vs software estimates
-description: Software power reporting on desktop CPUs and boards is uncorrected, misses the VRM losses, the PSU losses, the disks and the chipsets, and…
+keywords: "wall, meter, idle, measuring idle power wall meter vs software estimates"
+description: "Software power reporting on desktop CPUs and boards is uncorrected, misses the VRM losses, the PSU losses, the disks and the chipsets, and…"
 cover: /img/covers/9924248d.webp
 abbrlink: 9924248d
 ---

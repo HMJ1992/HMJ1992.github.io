@@ -1,5 +1,5 @@
 ---
-title: Why Your Transaction Is Stuck: Base Fee vs Priority Fee
+title: "Why Your Transaction Is Stuck: Base Fee vs Priority Fee"
 date: 2026-12-03 23:19:03
 updated: 2026-12-03 23:19:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - transaction
 categories:
   - Crypto & Web3
-keywords: stuck, transaction, why your transaction is stuck base fee vs priority fee
-description: A pending transaction is priced below the current base fee. Raising the value in the gas-price field is not enough on EIP-1559 chains — you must…
+keywords: "stuck, transaction, why your transaction is stuck base fee vs priority fee"
+description: "A pending transaction is priced below the current base fee. Raising the value in the gas-price field is not enough on EIP-1559 chains — you must…"
 cover: /img/covers/59ee7c04.webp
 abbrlink: 59ee7c04
 ---

@@ -9,8 +9,8 @@ tags:
 categories:
   - Hardware
   - Homelab
-keywords: homelab, hardware, server, old laptop low power nas idle wattage sata limits
-description: A decommissioned laptop makes a genuinely useful 10-15W idle NAS for one or two drives, but the USB-to-SATA bridge and its spin-down behavior
+keywords: "homelab, hardware, server, old laptop low power nas idle wattage sata limits"
+description: "A decommissioned laptop makes a genuinely useful 10-15W idle NAS for one or two drives, but the USB-to-SATA bridge and its spin-down behavior"
 cover: /img/covers/122b1095.webp
 abbrlink: 122b1095
 ---

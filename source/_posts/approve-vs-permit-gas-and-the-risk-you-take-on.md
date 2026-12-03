@@ -1,5 +1,5 @@
 ---
-title: Approve vs Permit: Gas and the Risk You Take On
+title: "Approve vs Permit: Gas and the Risk You Take On"
 date: 2026-12-03 23:26:03
 updated: 2026-12-03 23:26:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - permit
 categories:
   - Crypto & Web3
-keywords: approve, permit, approve vs permit gas and the risk you take on
-description: `approve` costs a storage write (~46k gas cold, ~29k warm) and leaks a standing allowance; `permit` (EIP-2612) costs one signature plus a combined…
+keywords: "approve, permit, approve vs permit gas and the risk you take on"
+description: "`approve` costs a storage write (~46k gas cold, ~29k warm) and leaks a standing allowance; `permit` (EIP-2612) costs one signature plus a combined…"
 cover: /img/covers/873292b4.webp
 abbrlink: 873292b4
 ---

@@ -1,5 +1,5 @@
 ---
-title: The Hidden FX Spread at Retail Brokers
+title: "The Hidden FX Spread at Retail Brokers"
 date: 2026-12-04 01:46:03
 updated: 2026-12-04 01:46:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - fee
 categories:
   - Investing
-keywords: spread, hidden, fee, the hidden fx spread at retail brokers
-description: Retail brokers monetise currency conversion through a spread of 0.3–1.5% rather than a visible commission. On a $50,000 conversion that is $150–750…
+keywords: "spread, hidden, fee, the hidden fx spread at retail brokers"
+description: "Retail brokers monetise currency conversion through a spread of 0.3–1.5% rather than a visible commission. On a $50,000 conversion that is $150–750…"
 cover: /img/covers/5d34ba5e.webp
 abbrlink: 5d34ba5e
 ---

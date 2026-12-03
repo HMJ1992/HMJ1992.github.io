@@ -1,5 +1,5 @@
 ---
-title: Migrating Off Gitea to Forgejo Without Losing Pull Requests
+title: "Migrating Off Gitea to Forgejo Without Losing Pull Requests"
 date: 2026-12-03 18:01:51
 updated: 2026-12-03 18:01:51
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Software
   - Self-Hosted
-keywords: software, self-hosted, docker, migrating gitea to forgejo pull requests
-description: Forgejo is a drop-in binary replacement for Gitea, and the correct way to migrate is to stop the service, swap the binary, let Forgejo run its schema migra
+keywords: "software, self-hosted, docker, migrating gitea to forgejo pull requests"
+description: "Forgejo is a drop-in binary replacement for Gitea, and the correct way to migrate is to stop the service, swap the binary, let Forgejo run its schema migra"
 cover: /img/covers/2a6a6697.webp
 abbrlink: 2a6a6697
 ---

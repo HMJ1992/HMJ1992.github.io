@@ -1,5 +1,5 @@
 ---
-title: Thermal Paste Pump-Out: Why Laptop Temps Rise After a Repaste
+title: "Thermal Paste Pump-Out: Why Laptop Temps Rise After a Repaste"
 date: 2026-12-04 01:53:03
 updated: 2026-12-04 01:53:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - pumpout
 categories:
   - Hardware
-keywords: thermal, paste, pumpout, thermal paste pump out why laptop temps rise after a repaste
-description: Pump-out is the paste being squeezed out of the die contact area by thermal cycling, and thin low-viscosity pastes do it fastest on bare-die laptop…
+keywords: "thermal, paste, pumpout, thermal paste pump out why laptop temps rise after a repaste"
+description: "Pump-out is the paste being squeezed out of the die contact area by thermal cycling, and thin low-viscosity pastes do it fastest on bare-die laptop…"
 cover: /img/covers/ac7156fa.webp
 abbrlink: ac7156fa
 ---

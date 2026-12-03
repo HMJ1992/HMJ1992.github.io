@@ -1,5 +1,5 @@
 ---
-title: PSU Efficiency at 20% Load Is Where a Homelab Actually Sits
+title: "PSU Efficiency at 20% Load Is Where a Homelab Actually Sits"
 date: 2026-12-04 02:21:03
 updated: 2026-12-04 02:21:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - low
 categories:
   - Hardware
-keywords: psu, efficiency, low, psu efficiency at 20 load is where a homelab actually sits
-description: 80 PLUS ratings are taken at 20/50/100% load, and the 20% figure is the only one a low-power server ever sees. A 750 W unit idling a 90 W box runs at…
+keywords: "psu, efficiency, low, psu efficiency at 20 load is where a homelab actually sits"
+description: "80 PLUS ratings are taken at 20/50/100% load, and the 20% figure is the only one a low-power server ever sees. A 750 W unit idling a 90 W box runs at…"
 cover: /img/covers/7be1c566.webp
 abbrlink: 7be1c566
 ---

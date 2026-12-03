@@ -1,5 +1,5 @@
 ---
-title: Verify a Contract Before You Interact
+title: "Verify a Contract Before You Interact"
 date: 2026-12-04 00:08:03
 updated: 2026-12-04 00:08:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - interact
 categories:
   - Crypto & Web3
-keywords: verify, before, interact, verify a contract before you interact
-description: Verified source plus matching bytecode plus a recent audit is the floor. Anything less is a signature on unread code. The check takes four minutes;…
+keywords: "verify, before, interact, verify a contract before you interact"
+description: "Verified source plus matching bytecode plus a recent audit is the floor. Anything less is a signature on unread code. The check takes four minutes;…"
 cover: /img/covers/e5098697.webp
 abbrlink: e5098697
 ---

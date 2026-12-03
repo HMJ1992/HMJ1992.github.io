@@ -1,5 +1,5 @@
 ---
-title: Finding and Fixing Path MTU Black Holes on WireGuard Tunnels
+title: "Finding and Fixing Path MTU Black Holes on WireGuard Tunnels"
 date: 2026-12-03 18:18:24
 updated: 2026-12-03 18:18:24
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Servers & Network
   - Networking
-keywords: networking, dns, vpn, finding fixing path mtu black holes wireguard
-description: A WireGuard tunnel that works fine for SSH but hangs on large transfers is almost always a path MTU black hole
+keywords: "networking, dns, vpn, finding fixing path mtu black holes wireguard"
+description: "A WireGuard tunnel that works fine for SSH but hangs on large transfers is almost always a path MTU black hole"
 cover: /img/covers/f0718bb9.webp
 abbrlink: f0718bb9
 ---

@@ -1,5 +1,5 @@
 ---
-title: Monitoring a Homelab With node_exporter and Grafana
+title: "Monitoring a Homelab With node_exporter and Grafana"
 date: 2026-12-04 04:06:03
 updated: 2026-12-04 04:06:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - exporter
 categories:
   - Self-Hosted
-keywords: prometheus, node, exporter, monitoring a homelab with node exporter and grafana
-description: Node_exporter plus Prometheus plus Grafana gives real alerting on temperatures, SMART, disk fill and service state for about 200 MB of RAM. The value…
+keywords: "prometheus, node, exporter, monitoring a homelab with node exporter and grafana"
+description: "Node_exporter plus Prometheus plus Grafana gives real alerting on temperatures, SMART, disk fill and service state for about 200 MB of RAM. The value…"
 cover: /img/covers/593b9375.webp
 abbrlink: 593b9375
 ---

@@ -1,5 +1,5 @@
 ---
-title: How IBKR Actually Accrues Margin Interest
+title: "How IBKR Actually Accrues Margin Interest"
 date: 2026-12-04 00:43:03
 updated: 2026-12-04 00:43:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - accrual
 categories:
   - Investing
-keywords: ibkr, margin, accrual, how ibkr actually accrues margin interest
-description: Margin interest accrues daily on the settlement-date balance, at a tiered rate set off a benchmark, and compounds into the next day's balance. The…
+keywords: "ibkr, margin, accrual, how ibkr actually accrues margin interest"
+description: "Margin interest accrues daily on the settlement-date balance, at a tiered rate set off a benchmark, and compounds into the next day's balance. The…"
 cover: /img/covers/4ba2e20f.webp
 abbrlink: 4ba2e20f
 ---

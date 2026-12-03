@@ -1,5 +1,5 @@
 ---
-title: systemd Socket Activation for On-Demand Services
+title: "systemd Socket Activation for On-Demand Services"
 date: 2026-12-04 04:27:03
 updated: 2026-12-04 04:27:03
 tags:
@@ -7,8 +7,8 @@ tags:
   - activation
 categories:
   - Self-Hosted
-keywords: socket, activation, systemd socket activation for on demand services
-description: Socket activation lets systemd hold the port and start the service on the first connection, so an idle service costs no memory and still gets a clean…
+keywords: "socket, activation, systemd socket activation for on demand services"
+description: "Socket activation lets systemd hold the port and start the service on the first connection, so an idle service costs no memory and still gets a clean…"
 cover: /img/covers/ec1b1897.webp
 abbrlink: ec1b1897
 ---

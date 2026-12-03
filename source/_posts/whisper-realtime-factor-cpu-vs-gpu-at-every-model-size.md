@@ -1,5 +1,5 @@
 ---
-title: Whisper Realtime Factor: CPU vs GPU at Every Model Size
+title: "Whisper Realtime Factor: CPU vs GPU at Every Model Size"
 date: 2026-12-03 22:23:03
 updated: 2026-12-03 22:23:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - factor
 categories:
   - AI
-keywords: whisper, realtime, factor, whisper realtime factor cpu vs gpu at every model size
-description: Realtime factor (RTF — processing seconds per audio second) is the only number that matters for transcription, and CPU only clears RTF < 1 at `tiny`…
+keywords: "whisper, realtime, factor, whisper realtime factor cpu vs gpu at every model size"
+description: "Realtime factor (RTF — processing seconds per audio second) is the only number that matters for transcription, and CPU only clears RTF < 1 at `tiny`…"
 cover: /img/covers/9f1ef007.webp
 abbrlink: 9f1ef007
 ---

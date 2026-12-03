@@ -1,5 +1,5 @@
 ---
-title: Making cron Jobs Idempotent with systemd Timers and Lock Files
+title: "Making cron Jobs Idempotent with systemd Timers and Lock Files"
 date: 2026-12-03 18:26:43
 updated: 2026-12-03 18:26:43
 tags:
@@ -9,8 +9,8 @@ tags:
 categories:
   - Software
   - Automation
-keywords: automation, scripts, software, idempotent cron jobs systemd timers lock files
-description: systemd timers do not start a second copy of a service that is still running
+keywords: "automation, scripts, software, idempotent cron jobs systemd timers lock files"
+description: "systemd timers do not start a second copy of a service that is still running"
 cover: /img/covers/dacf1510.webp
 abbrlink: dacf1510
 ---

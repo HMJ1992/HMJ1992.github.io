@@ -1,5 +1,5 @@
 ---
-title: Tax Lots: FIFO vs Specific Identification
+title: "Tax Lots: FIFO vs Specific Identification"
 date: 2026-12-04 00:50:03
 updated: 2026-12-04 00:50:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - fifo
 categories:
   - Investing
-keywords: tax, lots, fifo, tax lots fifo vs specific identification
-description: FIFO is the default at most brokers and sells your oldest shares first, which is usually the worst tax outcome. Specific identification lets you…
+keywords: "tax, lots, fifo, tax lots fifo vs specific identification"
+description: "FIFO is the default at most brokers and sells your oldest shares first, which is usually the worst tax outcome. Specific identification lets you…"
 cover: /img/covers/c6e21e48.webp
 abbrlink: c6e21e48
 ---

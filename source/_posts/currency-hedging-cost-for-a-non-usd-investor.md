@@ -1,5 +1,5 @@
 ---
-title: Currency Hedging Cost for a Non-USD Investor
+title: "Currency Hedging Cost for a Non-USD Investor"
 date: 2026-12-04 01:04:03
 updated: 2026-12-04 01:04:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - cost
 categories:
   - Investing
-keywords: currency, hedge, cost, currency hedging cost for a non usd investor
-description: Hedging a USD position back to your home currency typically costs 2–4% a year in an environment where your home rate is below the dollar rate,…
+keywords: "currency, hedge, cost, currency hedging cost for a non usd investor"
+description: "Hedging a USD position back to your home currency typically costs 2–4% a year in an environment where your home rate is below the dollar rate,…"
 cover: /img/covers/8e57885b.webp
 abbrlink: 8e57885b
 ---

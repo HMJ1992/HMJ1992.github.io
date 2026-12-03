@@ -1,5 +1,5 @@
 ---
-title: DCA vs Lump Sum: The Numbers, Not the Comfort
+title: "DCA vs Lump Sum: The Numbers, Not the Comfort"
 date: 2026-12-04 01:39:03
 updated: 2026-12-04 01:39:03
 tags:
@@ -8,8 +8,8 @@ tags:
   - sum
 categories:
   - Investing
-keywords: dca, lump, sum, dca vs lump sum the numbers not the comfort
-description: Lump sum wins on average because markets rise more often than they fall, but the median advantage is modest (1–2% over 12 months) and the worst case…
+keywords: "dca, lump, sum, dca vs lump sum the numbers not the comfort"
+description: "Lump sum wins on average because markets rise more often than they fall, but the median advantage is modest (1–2% over 12 months) and the worst case…"
 cover: /img/covers/6c639f25.webp
 abbrlink: 6c639f25
 ---
