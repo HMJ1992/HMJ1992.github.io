@@ -307,3 +307,10 @@ footer:
     since: 2026
   custom_text: <span>Bytecraft — notes on AI, Web3, VPS and self-hosting. Built with Hexo &amp; Butterfly.</span>
   copyright: true
+
+google_adsense:
+  enable: true
+  auto_ads: false
+  js: https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
+  client: ca-pub-7304614629052385
+  enable_page_level_ads: false

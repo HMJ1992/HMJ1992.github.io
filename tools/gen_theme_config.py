@@ -97,6 +97,8 @@ out = cut(out, 'inject:\n  head:\n', '# CDN 配置\n', '''inject:
   head:
     - <link rel="preload" as="image" href="/img/astronaut.webp" fetchpriority="high">
     - <link rel="stylesheet" href="/css/hebing.css">
+    - <meta name="google-adsense-account" content="ca-pub-7304614629052385">
+    - <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin="">
 
 ''')
 # 9. busuanzi: no local counter service here
@@ -119,6 +121,19 @@ i = out.index('footer:\n')
 out = out[:i] + 'footer:\n  owner:\n    enable: true\n    since: 2026\n  custom_text: <span>Bytecraft — notes on AI, Web3, VPS and self-hosting. Built with Hexo &amp; Butterfly.</span>\n  copyright: true\n'
 # 12. webinfo runtime
 out = out.replace('    runtime_date: 2023/7/20', '    runtime_date: 2026/12/03')
+
+# 13. AdSense: load the verification script, but no ad units until the site is
+# approved. Blank slots on an unapproved site hurt UX and give reviewers nothing.
+if 'google_adsense:' not in out:
+    out += '''
+google_adsense:
+  enable: true
+  auto_ads: false
+  js: https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
+  client: ca-pub-7304614629052385
+  enable_page_level_ads: false
+'''
+
 
 # remaining zh comments are harmless but let's normalize the header
 out = out.replace('''# --------------------------------------
