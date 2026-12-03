@@ -25,7 +25,7 @@ Ordinary web corpus, 10k documents, 400 tokens per chunk:
 | Generation, 6k in / 400 out | $3 / $15 per Mtok | $24.00 |
 | **Total** | | **$104** |
 
-The reranker dominates. At 20 candidates it drops to $16 and the total to $40 — a 60% cost cut for the 6 NDCG points measured earlier.
+The reranker dominates. At 20 candidates it drops to $16 and the total to $40 — a 60% cost cut for the [6 NDCG points](/posts/029dd73b/) measured earlier.
 
 ## One-off indexing
 
@@ -43,7 +43,7 @@ The reranker dominates. At 20 candidates it drops to $16 and the total to $40 �
 1. Cut reranker candidates to 20
 2. Enable prompt caching on the static system prompt
 3. Cap retrieved chunks at 5 and rerank before truncating
-4. Cache query embeddings for repeat questions
+4. [Cache query embeddings](/posts/ddeafdab/) for repeat questions
 5. Only then consider a cheaper generator
 
 Swapping the generator first is the common mistake: the model is a third of the bill, and a cheaper one usually costs an extra retrieval round, which comes straight back.

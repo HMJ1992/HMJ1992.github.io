@@ -55,7 +55,7 @@ Some tokens require the allowance to be zeroed before a new approve (USDT-style)
 - Exact-amount approvals for one-off swaps
 - Capped approvals (not infinite) for routers used weekly
 - Monthly sweep of anything untouched for 60 days
-- Never approve a spender you found in a DM or a reply
+- [Never approve a spender](/posts/e5098697/) you found in a DM or a reply
 
 ## The check worth automating
 

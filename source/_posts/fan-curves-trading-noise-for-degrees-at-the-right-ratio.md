@@ -22,7 +22,7 @@ abbrlink: 4f7c2dfb
 | 50% | 0.12 | 0.03 |
 | 30% | 0.03 | 0.002 |
 
-Halving speed costs 88% of the airflow and buys 15 dB. That is why the noise cliff is so steep and why "just add more fans at low speed" beats one fan at full.
+Halving speed costs 88% of the airflow and buys 15 dB. That is why [the noise cliff is so steep](/posts/1e4f7a63/) and why "just add more fans at low speed" beats one fan at full.
 
 ## A curve that works
 
@@ -48,7 +48,7 @@ Radiators and dense filters need static-pressure fans; open front intakes want a
 
 ## The measurement that settles it
 
-A phone sound meter at 50 cm, with the case closed, at each PWM step, plus a temperature under the same load. Plot both. The knee is where a step in PWM buys less than 2 °C — usually around 55%. Set the curve below the knee and stop.
+[A phone sound meter at 50 cm](/posts/9924248d/), with the case closed, at each PWM step, plus a temperature under the same load. Plot both. The knee is where a step in PWM buys less than 2 °C — usually around 55%. Set the curve below the knee and stop.
 
 ## Operating notes
 

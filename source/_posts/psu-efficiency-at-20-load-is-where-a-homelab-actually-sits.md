@@ -38,7 +38,7 @@ Match the unit to twice the *sustained* load, not the peak. A 90 W server wants 
 
 ## Fan behaviour
 
-Below 20% load, many units are in semi-passive mode and cycle the fan on and off — audible in a quiet room and worse in a rack. Read the semi-passive threshold; a unit that stays passive to 30% is wrong for a 12% idle.
+Below 20% load, many units are in semi-passive mode and cycle the fan on and off — [audible in a quiet room](/posts/1e4f7a63/) and worse in a rack. Read the semi-passive threshold; a unit that stays passive to 30% is wrong for a 12% idle.
 
 ## Titanium is not the answer at low load
 
@@ -46,7 +46,7 @@ Titanium's advantage is at 50% and above. At 12% the gap to gold is 2–3 points
 
 ## Measuring
 
-A wall meter, 24 hours, bare idle and again under a synthetic load. The idle figure is the one that governs the bill. Compare against the PSU's rated efficiency at that exact percentage before deciding the unit is fine.
+[A wall meter, 24 hours](/posts/9924248d/), bare idle and again under a synthetic load. The idle figure is the one that governs the bill. Compare against the PSU's rated efficiency at that exact percentage before deciding the unit is fine.
 
 ## Operating notes
 

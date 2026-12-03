@@ -48,7 +48,7 @@ Advisory plus fund fees at 1.5% combined erodes half of a 7% return.
 
 ## What to do
 
-Compare funds on the total cost including every above line, prefer index over active where the tracking difference is under 0.15%, and check the brokerage's own cash-sweep yield — parking cash at 0.01% while paying 6% margin is a common and expensive mismatch.
+Compare funds on the total cost including every above line, prefer index over active where the tracking difference is under 0.15%, and check the brokerage's own cash-sweep yield — parking cash at 0.01% while [paying 6% margin](/posts/4ba2e20f/) is a common and expensive mismatch.
 
 ## The honest limit
 

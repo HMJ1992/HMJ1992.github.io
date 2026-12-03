@@ -68,7 +68,7 @@ With `stream=True`, the read timeout applies **per chunk**, not to the whole res
 
 ## The retry that makes it worse
 
-Retrying a non-idempotent request after a timeout can double your bill. If the original request eventually completed server-side, you pay twice. For generations, this is usually acceptable; for tool calls with side effects it is not. Tag each request with an idempotency key if the provider supports it, or accept the cost and log usage deltas so double billing is visible instead of mysterious.
+Retrying a non-idempotent request after a timeout can [double your bill](/posts/5a2dad84/). If the original request eventually completed server-side, you pay twice. For generations, this is usually acceptable; for tool calls with side effects it is not. Tag each request with an idempotency key if the provider supports it, or accept the cost and log usage deltas so double billing is visible instead of mysterious.
 
 ## Practical defaults
 

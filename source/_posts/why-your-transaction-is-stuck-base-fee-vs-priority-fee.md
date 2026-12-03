@@ -34,7 +34,7 @@ Then set `maxFeePerGas = 2 × base + tip` and `maxPriorityFeePerGas = tip` where
 
 ## Replacement
 
-Same nonce, higher fees, broadcast to the same node and to at least two others. Most clients require both fees to rise by ≥10%. Below that the replacement is dropped silently.
+[Same nonce, higher fees](/posts/1b4f526e/), broadcast to the same node and to at least two others. Most clients require both fees to rise by ≥10%. Below that the replacement is dropped silently.
 
 ```bash
 cast send $TO --value 0.1ether \
@@ -74,7 +74,7 @@ Under 1.0: replace. Between 1.0 and 1.2: valid and competing badly, replace if t
 
 ## On replacement hygiene
 
-Broadcast the replacement to at least three independent nodes. Providers drop conflicting transactions on different schedules and a replacement sent to one node can sit behind a mempool that never saw the original. Confirm exactly one hash lands; two confirmed hashes on the same nonce means a reorg split and needs a reconcile pass.
+[Broadcast the replacement to at least three independent nodes](/posts/5b0f7f6a/). Providers drop conflicting transactions on different schedules and a replacement sent to one node can sit behind a mempool that never saw the original. Confirm exactly one hash lands; two confirmed hashes on the same nonce means a reorg split and needs a reconcile pass.
 
 Cap replacement attempts at five per nonce. Beyond that the base fee has usually moved enough that cancelling and re-planning is cheaper than chasing.
 

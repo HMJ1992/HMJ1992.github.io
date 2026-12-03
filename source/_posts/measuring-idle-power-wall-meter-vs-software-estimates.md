@@ -15,7 +15,7 @@ abbrlink: 9924248d
 
 ## What software reports
 
-Package power from the CPU's RAPL counters covers the cores and iGPU only. Not covered: VRM conversion loss (5–12%), PSU efficiency loss (12–22% at low load), SATA disks (5–8 W each), chipset, NICs, fans, RGB.
+Package power from the CPU's RAPL counters covers the cores and iGPU only. Not covered: VRM conversion loss (5–12%), [PSU efficiency loss](/posts/7be1c566/) (12–22% at low load), SATA disks (5–8 W each), chipset, NICs, fans, RGB.
 
 A reported 22 W package on a machine with four disks and a bronze PSU is 70–95 W at the wall.
 
@@ -51,7 +51,7 @@ A delta far above the expected VRM and PSU loss points at something unaccounted 
 1. `hdparm -S` / `smartctl` spindown on archival disks
 2. Disable unused NICs and RGB controllers
 3. `powertop --auto-tune` after auditing it
-4. Undervolt the CPU and cap PL1
+4. [Undervolt the CPU and cap PL1](/posts/9df42e6d/)
 5. Replace a bronze PSU with a gold one at twice the idle load
 
 ## Reporting

@@ -39,7 +39,7 @@ Batch the pairs — one call per candidate is 100 sequential matmuls and roughly
 
 ## API trade-offs
 
-Worth it when: the GPU is elsewhere, volume is bursty, and 400 ms is inside the budget. Not worth it when: you need p99 under 200 ms, the corpus is small enough that a local model fits, or per-query cost matters more than ops time.
+Worth it when: the GPU is elsewhere, volume is bursty, and 400 ms is inside the budget. Not worth it when: you need p99 under 200 ms, the corpus is small enough that a local model fits, or [per-query cost](/posts/f960b89a/) matters more than ops time.
 
 The API also gives you a reranker you did not have to evaluate, host or patch — real value if the team has no ML ops.
 

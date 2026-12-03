@@ -15,7 +15,7 @@ abbrlink: c412fa5c
 
 ## Why the cold pass lies
 
-EXPO raises VDDQ and VDD to 1.35–1.45 V, and the DIMMs run 12–18 °C hotter under load than at idle. A pass at 35 °C says nothing about 55 °C. Run the memory test after 30 minutes of GPU load with the side panel on.
+EXPO raises VDDQ and VDD to 1.35–1.45 V, and the DIMMs run 12–18 °C hotter under load than at idle. A pass at 35 °C says nothing about 55 °C. Run the memory test after [30 minutes of GPU load](/posts/a75160f1/) with the side panel on.
 
 ## The failure modes, ranked
 
@@ -45,7 +45,7 @@ sleep 1800 && TestMem5.exe /profile anta777
 
 ## What to give up in what order
 
-Hitting 6000 CL30 is worth more than 6400 CL36 on most workloads. If 6400 will not stabilise, drop to the next bin and tighten primaries instead of adding voltage beyond 1.40 V VDDQ — heat rises non-linearly and 24/7 at 1.45 V ages the IMC.
+Hitting 6000 CL30 is worth more than 6400 CL36 on most workloads. If 6400 will not stabilise, drop to the next bin and tighten primaries instead of [adding voltage beyond 1.40 V VDDQ](/posts/9df42e6d/) — heat rises non-linearly and 24/7 at 1.45 V ages the IMC.
 
 ## The 24/7 rule
 

@@ -19,7 +19,7 @@ abbrlink: 7c1f4a92
 price of a domain name. It runs in about 60 MB of RAM, the official Bitwarden apps
 talk to it without modification, and the whole stack is one [Docker Compose file](/posts/b4820271/) plus
 a reverse proxy. The parts that trip people up are not the container — they are TLS,
-the admin token format, and whether the backup can actually be restored.
+the admin token format, and [whether the backup can actually be restored](/posts/044ff407/).
 
 This guide covers all four, in the order you hit them.
 

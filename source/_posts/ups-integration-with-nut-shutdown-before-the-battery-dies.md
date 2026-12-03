@@ -58,7 +58,7 @@ BIOS "AC restore → power on", plus `systemctl enable nut-monitor`. After an ou
 
 ## Testing
 
-The only acceptable test pulls mains at the wall, on purpose, with work open. Confirm: notification fires, shutdown starts on schedule, machine powers off before the battery empties, and it returns when mains returns. A UPS that has never been tested is a heavy box.
+The only acceptable test pulls mains at the wall, on purpose, with work open. Confirm: [notification fires](/posts/593b9375/), shutdown starts on schedule, machine powers off before the battery empties, and it returns when mains returns. A UPS that has never been tested is a heavy box.
 
 ## Battery care
 

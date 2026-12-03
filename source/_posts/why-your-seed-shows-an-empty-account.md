@@ -26,7 +26,7 @@ abbrlink: c2cc401f
 
 ## Restoring properly
 
-In the wallet, choose "import existing" and set the path explicitly, or use the "add account" flow that scans indexes 0–20 of the standard path. Scanning is what finds an account at index 7 that the default only created up to index 2.
+In the wallet, choose "import existing" and set the path explicitly, or use the "add account" flow that [scans indexes 0–20](/posts/1b4f526e/) of the standard path. Scanning is what finds an account at index 7 that the default only created up to index 2.
 
 ```python
 from eth_account import Account

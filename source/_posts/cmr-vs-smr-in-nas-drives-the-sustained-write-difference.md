@@ -26,7 +26,7 @@ SMR overlaps tracks; writing one track partially destructs the next, so the driv
 ## Where SMR is fatal
 
 - RAID5/6 rebuilds: days instead of hours, and the array is degraded the whole time
-- ZFS resilvers: same, with more fragmentation
+- [ZFS resilvers](/posts/da6166dd/): same, with more fragmentation
 - Ingest of a large media library in one pass
 
 ## Where it is fine

@@ -45,7 +45,7 @@ Half immediately, half over six months. It keeps half the expected return and ha
 
 ## What does not work
 
-DCA that pauses when the market falls ("wait for confirmation"). That converts the plan into market timing and loses most of the mechanical benefit. Fix the dates in advance and do not look at prices between them.
+DCA that pauses when the market falls ("wait for confirmation"). That converts the plan into market timing and loses most of the [mechanical benefit](/posts/d62a45fa/). Fix the dates in advance and do not look at prices between them.
 
 ## Operating notes
 
@@ -65,7 +65,7 @@ DCA's 5th-percentile outcome is roughly half the drawdown of lump sum's in the s
 
 ## Bookkeeping
 
-Log each tranche with date and price, and compute both the average cost and the return against a lump-sum shadow portfolio started the same day. At twelve months the comparison tells you whether the insurance paid or cost — either answer is useful for the next windfall.
+Log each tranche with date and price, and compute both the [average cost](/posts/c6e21e48/) and the return against a lump-sum shadow portfolio started the same day. At twelve months the comparison tells you whether the insurance paid or cost — either answer is useful for the next windfall.
 
 ## FAQ
 

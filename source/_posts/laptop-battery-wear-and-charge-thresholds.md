@@ -44,7 +44,7 @@ That sysfs node is volatile; make it persistent with a udev rule or a systemd un
 
 ## The cost of the limit
 
-Leaving with 80% instead of 100% costs about 20% of runtime. If the machine is docked most of the day, that is irrelevant; if it travels four days a week, 100% is the right call and the wear is the price of the requirement.
+Leaving with 80% instead of 100% costs about 20% of runtime. If the machine is [docked most of the day](/posts/af2bdd88/), that is irrelevant; if it travels four days a week, 100% is the right call and the wear is the price of the requirement.
 
 ## Calibration
 

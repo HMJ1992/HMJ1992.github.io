@@ -27,7 +27,7 @@ Performance-based exams make you operate a live system under a proctor. You get 
 
 Multiple-choice exams test recall. They're cheap, fast, and easy to cram for with a question bank. That doesn't make them worthless — the AWS SAA is a multiple-choice exam and it's genuinely useful as a vocabulary check — but the market prices them accordingly. A hiring manager who has interviewed people holding a multiple-choice cert knows the cert tells them almost nothing about whether the candidate can [SSH into a box](/posts/3e03d385/) and fix a full disk.
 
-The practical rule: a performance-based cert is worth roughly what it costs to renew, because you'll re-earn it. A multiple-choice cert is worth roughly one interview callback.
+The practical rule: a performance-based cert is worth roughly what it costs to renew, because you'll re-earn it. A [multiple-choice cert](/posts/2b5c1107/) is worth roughly one interview callback.
 
 ## Cost and renewal, tabulated
 

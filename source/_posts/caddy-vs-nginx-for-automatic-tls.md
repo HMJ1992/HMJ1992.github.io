@@ -73,7 +73,7 @@ The `notAfter` value is the only certificate fact that matters. Check it monthly
 
 ## Choosing
 
-Personal site, homelab, small service: Caddy, and stop thinking about certificates. Anything needing WAF rules, complex rewrite chains or a module ecosystem: Nginx with certbot and the deploy hook. Running both is also legitimate — Caddy in front for TLS, Nginx behind for the rules.
+Personal site, homelab, small service: Caddy, and stop thinking about certificates. Anything needing WAF rules, [complex rewrite chains](/posts/374e2caf/) or a module ecosystem: Nginx with certbot and the deploy hook. Running both is also legitimate — Caddy in front for TLS, Nginx behind for the rules.
 
 ## Operating notes
 

@@ -42,7 +42,7 @@ Record three things: the Gitea version string, the absolute path to `app.ini`, a
 
 ## Take a full backup, including the dump
 
-The upgrade guide states a full backup is a requirement when moving to a new stable release and a good precaution for minor and patch releases. For a migration you treat it as mandatory. Two layers: the database-level backup above, and Forgejo's own dump, which captures repositories, attachments, LFS objects, and configuration in one archive.
+The upgrade guide states a [full backup](/posts/044ff407/) is a requirement when moving to a new stable release and a good precaution for minor and patch releases. For a migration you treat it as mandatory. Two layers: the database-level backup above, and Forgejo's own dump, which captures repositories, attachments, LFS objects, and configuration in one archive.
 
 ```bash
 sudo systemctl stop gitea

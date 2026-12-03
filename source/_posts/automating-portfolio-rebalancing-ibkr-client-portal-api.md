@@ -69,7 +69,7 @@ A position snapshot endpoint returns each holding with its position size, market
 3. Drift per holding = target value − current market value.
 4. Convert drift to shares: round(drift ÷ current price), respecting lot sizes and avoiding dust trades below a threshold.
 
-Two practical decisions matter more than the arithmetic. First, cash is a position. If your targets sum to 100% and you hold cash, either your targets are wrong or your cash is intentional; decide which before you compute. Second, set a rebalance band (a minimum absolute drift, say a few percentage points or a dollar floor) so you are not trading every day on rounding noise. The band is what turns a naive diff into a sane order set.
+Two practical decisions matter more than the arithmetic. First, cash is a position. If your targets sum to 100% and you hold cash, either your targets are wrong or your cash is intentional; decide which before you compute. Second, set a [rebalance band](/posts/d62a45fa/) (a minimum absolute drift, say a few percentage points or a dollar floor) so you are not trading every day on rounding noise. The band is what turns a naive diff into a sane order set.
 
 A small Python sketch of the core loop, using `requests`:
 

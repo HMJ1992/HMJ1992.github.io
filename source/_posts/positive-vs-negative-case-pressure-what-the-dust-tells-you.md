@@ -33,7 +33,7 @@ Intake CFM should exceed exhaust by roughly 10–20%, achieved by one extra inta
 
 ## The dead-zone caveat
 
-Positive pressure can starve the top-rear exhaust of the hot air rising off the GPU. Verify GPU VRM and CPU socket temps, not just the core: a clean case with a 95 °C VRM hotspot is a worse trade than dust.
+Positive pressure can starve the top-rear exhaust of the hot air rising off the GPU. [Verify GPU VRM and CPU socket temps](/posts/9924248d/), not just the core: a clean case with a 95 °C VRM hotspot is a worse trade than dust.
 
 ## Dust maintenance regardless
 
@@ -41,7 +41,7 @@ Filters on all intakes, vacuumed every 4–6 weeks, replaced when the mesh clogs
 
 ## Measure to confirm
 
-Log intake and exhaust PWM plus core and VRM temps across a week. If VRM exceeds 90 °C under load, add exhaust rather than more intake; if dust is the complaint and VRM is fine, go positive with filters.
+Log [intake and exhaust PWM](/posts/1e4f7a63/) plus core and VRM temps across a week. If VRM exceeds 90 °C under load, add exhaust rather than more intake; if dust is the complaint and VRM is fine, go positive with filters.
 
 ## Operating notes
 

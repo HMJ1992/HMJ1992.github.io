@@ -67,7 +67,7 @@ Skipping step 1 is the reliable way to end up with a fine-tune nobody can prove 
 
 ## Designing the measurement
 
-Two numbers decide: accuracy on a frozen 1,000-example held-out set, and cost per 1,000 calls. Take a prompt-only baseline to plateau first, then train, then compare against that plateau rather than against a naive baseline.
+Two numbers decide: accuracy on a frozen 1,000-example held-out set, and [cost per 1,000 calls](/posts/5a2dad84/). Take a prompt-only baseline to plateau first, then train, then compare against that plateau rather than against a naive baseline.
 
 ```python
 base = evaluate(prompt_path, holdout)      # plateau, not day one

@@ -38,7 +38,7 @@ Recall is best at the start and end of the window and worst in the middle — th
 
 - Target 30–40% of the window, not 100%
 - Put instructions last, above the question
-- Retrieve 5–10 chunks, not 50
+- [Retrieve 5–10 chunks, not 50](/posts/029dd73b/)
 - Re-rank, then truncate to budget
 - For joins over large corpora, decompose: summarise per document, then join the summaries
 
@@ -64,7 +64,7 @@ The drop from 8k to intended length is the number that decides architecture. Any
 
 ## Boundary conditions
 
-Cost scales linearly with the window: a 200k call at $3/Mtok is $0.60 before output. A dropped answer at 200k costs 25× a dropped answer at 8k, so the accuracy comparison must be read with the price next to it.
+[Cost scales linearly with the window](/posts/5a2dad84/): a 200k call at $3/Mtok is $0.60 before output. A dropped answer at 200k costs 25× a dropped answer at 8k, so the accuracy comparison must be read with the price next to it.
 
 Position matters as much as length: place a fact at the start, the middle and the end of the same 32k window and measure separately. The middle is reliably worst, and ordering by retrieval score makes it worse.
 

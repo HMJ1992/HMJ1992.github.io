@@ -17,7 +17,7 @@ abbrlink: 593b9375
 
 - `node_exporter` per host, 9100
 - `smartctl_exporter` for drive attributes
-- Prometheus scraping every 15 s, 30-day retention
+- Prometheus scraping every 15 s, [30-day retention](/posts/965693e8/)
 - Alertmanager routing to a chat webhook
 - Grafana for read-only debugging views
 

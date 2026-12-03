@@ -26,7 +26,7 @@ An annual check fires regardless of state: in a flat year it trades nothing usef
 
 ## Implementing bands
 
-Define the band as absolute percentage points of total portfolio, and compute drift off target on every contribution and every month-end:
+Define the band as absolute percentage points of total portfolio, and [compute drift off target](/posts/6c590ab1/) on every contribution and every month-end:
 
 ```python
 drift = abs(current_pct - target_pct)
@@ -42,7 +42,7 @@ Direct new contributions to the underweight sleeve and dividends likewise. Most 
 
 ## In taxable accounts
 
-Bands reduce trades and so reduce realised gains. Where a trade is still needed, prefer selling the highest-cost lot and check the wash-sale window if you sold a loss.
+Bands reduce trades and so reduce realised gains. Where a trade is still needed, prefer selling the [highest-cost lot](/posts/c6e21e48/) and check the wash-sale window if you sold a loss.
 
 ## What not to do
 

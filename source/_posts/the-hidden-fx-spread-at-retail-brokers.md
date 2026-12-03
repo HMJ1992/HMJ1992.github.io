@@ -28,7 +28,7 @@ At 68 bps, converting $50,000 costs $340. Nothing on the statement calls it a fe
 ## Why it hides
 
 - Bundled into the execution price, so it does not appear in commission reports
-- Charged again on the reverse conversion when you withdraw
+- Charged again on the [reverse conversion when you withdraw](/posts/8e57885b/)
 - Auto-converted on dividend receipt in a foreign currency
 
 A round trip at 68 bps each way is 1.36% — larger than most funds' annual expense ratio, paid twice.
@@ -53,7 +53,7 @@ Compare the quoted rate against a public mid on the same second, three times acr
 
 ## The comparison that matters
 
-Compare total cost of ownership across brokers: spread plus commission plus custody plus platform. A broker with $0 commission and 80 bps FX is more expensive than one with $5 tickets and 20 bps for anything above a few hundred dollars per trade. Per-trade headline pricing systematically misleads here.
+Compare [total cost of ownership across brokers](/posts/ab35df90/): spread plus commission plus custody plus platform. A broker with $0 commission and 80 bps FX is more expensive than one with $5 tickets and 20 bps for anything above a few hundred dollars per trade. Per-trade headline pricing systematically misleads here.
 
 ## Operating notes
 

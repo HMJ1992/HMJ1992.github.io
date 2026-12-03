@@ -79,7 +79,7 @@ Store the result in a per-model config used by the budgeter. Hardcoded ratios ar
 
 Truncation is token-aware or it is wrong. Slicing a string at `n` characters can cut a multi-byte token in half, producing a replacement character and a slightly larger token count than expected. Slice with the tokenizer: `enc.decode(enc.encode(text)[:limit])`.
 
-Caching keys off bytes, so normalising text (NFKC, whitespace collapse) changes the cache key. Normalise before counting and before caching, in that order, or counts and cache hits disagree.
+[Caching keys off bytes](/posts/129dd8e7/), so normalising text (NFKC, whitespace collapse) changes the cache key. Normalise before counting and before caching, in that order, or counts and cache hits disagree.
 
 ## When counts look wrong
 

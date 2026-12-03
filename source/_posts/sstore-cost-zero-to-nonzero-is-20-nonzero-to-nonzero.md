@@ -25,7 +25,7 @@ abbrlink: 13e2c47a
 | SSTORE nonzero → 0 | 2,900 (refund 4,800) |
 | SSTORE 0 → nonzero → 0, same tx | 100 with refund |
 
-Refunds are capped at 20% of transaction gas since EIP-3529; a contract built on refund farming pays more than it recovers.
+Refunds are capped at 20% of [transaction gas](/posts/59ee7c04/) since EIP-3529; a contract built on refund farming pays more than it recovers.
 
 ## What this means for design
 
@@ -48,7 +48,7 @@ for (uint i; i < n; ++i) f(m[i]);
 
 ## The trap with mappings
 
-A mapping inside a loop each iteration hits a different cold slot: 2,100 + 22,100 = 24,200 per item. An array of structs packed together amortises the cold access across items in the same slot. Layout choices dominate optimisation effort here far more than micro-tweaks to arithmetic.
+A mapping inside a loop each iteration hits a different cold slot: 2,100 + 22,100 = 24,200 per item. An array of structs packed together amortises the [cold access](/posts/1b4f526e/) across items in the same slot. Layout choices dominate optimisation effort here far more than micro-tweaks to arithmetic.
 
 ## Operating notes
 

@@ -17,11 +17,11 @@ abbrlink: 122b1095
 
 **Bottom line:** A decommissioned laptop makes a genuinely useful 10-15W idle NAS for one or two drives, but the USB-to-SATA bridge and its spin-down behavior, not the laptop, decide whether it survives 24/7 duty.
 
-The laptop half of this problem is basically solved: pull the battery if it's swollen, set a charge threshold if the firmware allows it, disable the display, and you have a machine idling in the low teens of watts with an x86 CPU that can saturate gigabit Ethernet for SMB or NFS. The storage half is where people get burned. A single USB 3.0 port or a spare SATA III header limits you to one or two drives, and the enclosure firmware determines whether the drive sleeps when idle, whether it wakes cleanly, and whether it drops off the bus under sustained load. I ran this setup for months before writing anything down, and most of the tuning was on the USB side.
+The laptop half of this problem is basically solved: pull the battery if it's swollen, [set a charge threshold if the firmware allows it](/posts/2bd90b0f/), disable the display, and you have a machine idling in the low teens of watts with an x86 CPU that can saturate gigabit Ethernet for SMB or NFS. The storage half is where people get burned. A single USB 3.0 port or a spare SATA III header limits you to one or two drives, and the enclosure firmware determines whether the drive sleeps when idle, whether it wakes cleanly, and whether it drops off the bus under sustained load. I ran this setup for months before writing anything down, and most of the tuning was on the USB side.
 
 ## Measure the idle floor before you commit
 
-Do not trust the label on the power brick. Measure at the wall with the machine in its final state: drives attached, network up, services running. A cheap plug-in energy meter is enough; you want a 24-hour average, not a spot reading.
+Do not trust the label on the power brick. [Measure at the wall with the machine](/posts/9924248d/) in its final state: drives attached, network up, services running. A cheap plug-in energy meter is enough; you want a 24-hour average, not a spot reading.
 
 On the host, get a baseline from the package power counters and cross-check against the wall meter:
 

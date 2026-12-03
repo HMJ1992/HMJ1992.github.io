@@ -59,7 +59,7 @@ Then count files against the manifest. A restore that completes without error an
 
 ## Monitoring
 
-Alert on: last snapshot older than 26 h, repository size change over 40% in a day, and any non-zero exit from the backup timer. A backup that silently stopped is far more common than one that silently corrupted.
+[Alert on: last snapshot older than 26 h](/posts/593b9375/), repository size change over 40% in a day, and any non-zero exit from the backup timer. A backup that silently stopped is far more common than one that silently corrupted.
 
 ## Operating notes
 

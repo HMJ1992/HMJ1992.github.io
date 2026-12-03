@@ -34,7 +34,7 @@ Pure private drops 18% of attempts to "eventually, or never". Rebroadcasting pub
 ## Size thresholds
 
 - Under $2k: public with tight slippage. Sandwich profit is under the gas cost.
-- $2k–$20k: private with public rebroadcast after one block.
+- $2k–$20k: private with public [rebroadcast](/posts/1b4f526e/) after one block.
 - Over $20k: private only, accept the latency, split into chunks rather than raising slippage.
 
 ## The settings that matter

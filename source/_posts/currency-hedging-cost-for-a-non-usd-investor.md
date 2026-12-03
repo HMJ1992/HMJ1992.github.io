@@ -27,7 +27,7 @@ When your home rate exceeds the dollar's, hedging pays you. It is a rate-differe
 
 ## Where it appears
 
-Hedged ETF share classes show it in the ongoing charge (typically 0.2–0.5% for the roll) plus the forward points booked inside the NAV. Combined, a 4%+ drag is normal in a wide-gap environment — and it is invisible in the headline expense ratio.
+Hedged ETF share classes show it in the ongoing charge (typically 0.2–0.5% for the roll) plus the [forward points](/posts/5d34ba5e/) booked inside the NAV. Combined, a 4%+ drag is normal in a wide-gap environment — and it is invisible in the headline expense ratio.
 
 ## When hedging is right
 
@@ -59,7 +59,7 @@ Positive means the hedge costs you; negative means it pays.
 
 ## Where it hides
 
-Hedged share classes bury the roll in a 0.2–0.5% ongoing charge and the forward points inside the NAV. Neither appears in the headline expense ratio. Compare the hedged and unhedged share classes of the same fund over the same period — the gap is the true cost, cleanly measured.
+Hedged share classes bury the roll in a 0.2–0.5% ongoing charge and the forward points inside the NAV. Neither appears in the [headline expense ratio](/posts/9ad66aa5/). Compare the hedged and unhedged share classes of the same fund over the same period — the gap is the true cost, cleanly measured.
 
 ## When the gap flips
 

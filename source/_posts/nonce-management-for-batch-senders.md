@@ -15,7 +15,7 @@ abbrlink: 1b4f526e
 
 ## Why gaps are fatal
 
-Transactions mine strictly in nonce order. Nonce 7 pending means 8, 9, 10 sit unmined even at generous fees. A crashed sender that allocated 7 but never broadcast blocks the address until 7 is filled or replaced.
+Transactions mine strictly in nonce order. Nonce 7 pending means 8, 9, 10 sit unmined [even at generous fees](/posts/59ee7c04/). A crashed sender that allocated 7 but never broadcast blocks the address until 7 is filled or replaced.
 
 ## Allocation
 

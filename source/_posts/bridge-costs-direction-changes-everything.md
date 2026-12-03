@@ -40,8 +40,8 @@ At $1,000 and 5% extra APR that is 26 days. Below that, stay on L1 or stay on th
 ## Cheaper exits worth knowing
 
 - Bridge back only what you need, not the whole balance each time
-- Batch withdrawals: one claim can cover several, the proof cost amortises
-- Use the rollup's native fast bridge rather than a third-party one when the fee is under 0.15% — third-party bridges add a contract risk for the same money
+- [Batch withdrawals](/posts/1b4f526e/): one claim can cover several, the proof cost amortises
+- Use the rollup's native fast bridge rather than a third-party one when the fee is under 0.15% — [third-party bridges add a contract risk](/posts/5b0f7f6a/) for the same money
 
 ## What not to do
 

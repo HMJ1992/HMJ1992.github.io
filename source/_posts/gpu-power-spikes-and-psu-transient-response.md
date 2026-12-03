@@ -37,7 +37,7 @@ Random reboots only in games, driver timeouts (`Event 4101`), coil whine that sc
 - Two separate PCIe cables, never a daisy chain, for any card above 250 W
 - 12VHPWR with a native cable where the card uses it
 - Cap frame rate below the card's maximum to shorten peaks (-3 dB power, ~2 dB noise)
-- Undervolt: −80 mV typically cuts peak 15% with a 2–4% frame cost
+- [Undervolt](/posts/a75160f1/): −80 mV typically cuts peak 15% with a 2–4% frame cost
 
 ## Measuring
 

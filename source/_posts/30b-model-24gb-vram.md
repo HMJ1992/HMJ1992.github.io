@@ -140,7 +140,7 @@ error depending on settings.
 
 Two mitigations:
 
-**Set context to what you will actually use, not the model maximum.** A 200k-context
+**Set context to what you will actually use, not the [model maximum](/posts/010d3dd1/).** A 200k-context
 model at 4-bit does not fit in 24 GB at full context. It fits at 16k.
 
 **Watch the reported prompt size.** `llama-server` logs `prompt eval time` and the token
