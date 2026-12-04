@@ -288,6 +288,11 @@ inject:
     - <link rel="stylesheet" href="/css/hebing.css">
     - <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7304614629052385" crossorigin="anonymous"></script>
     - <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin="">
+    # Explicit referrer policy. Google will not serve a European regulations
+    # message if the page hides the Referer on cross-origin requests, and the
+    # browser default (strict-origin-when-cross-origin) is only an implicit
+    # promise — stating it removes any doubt when Google checks eligibility.
+    - <meta name="referrer" content="strict-origin-when-cross-origin">
     # Plausible analytics (self-hosted, pl.2020620.xyz). defer so it never blocks
     # paint; no cookies, so no consent banner is required.
     - <script defer data-domain="getbytecraft.com" src="https://pl.2020620.xyz/js/script.js"></script>
