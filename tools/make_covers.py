@@ -244,7 +244,23 @@ CATEGORY_PHOTO = {
     "Self-Hosted": ["photo-1629654297299-c8506221ca97", "photo-1558494949-ef010cbdcc31"],
     "IT": ["photo-1498050108023-c5249f4df085", "photo-1605745341112-85968b19335b"],
 }
-FALLBACK_PHOTOS = sorted(os.path.basename(f)[:-5] for f in glob.glob(PHOTOS + "/*.webp"))
+GENERIC_PHOTOS = []   # filled below: abstract / city / texture shots usable anywhere
+
+
+def _photo_files():
+    return sorted(glob.glob(PHOTOS + "/*.webp") + glob.glob(PHOTOS + "/*.jpg"))
+
+
+FALLBACK_PHOTOS = [os.path.basename(f).rsplit(".", 1)[0] for f in _photo_files()]
+GENERIC_PHOTOS = [p for p in FALLBACK_PHOTOS if p.startswith("picsum-")]
+
+
+def _photo_path(pid):
+    for ext in (".webp", ".jpg"):
+        p = os.path.join(PHOTOS, pid + ext)
+        if os.path.exists(p):
+            return p
+    return None
 
 
 def plate(cat, stem, hue, variant=0):
@@ -262,11 +278,18 @@ def plate(cat, stem, hue, variant=0):
     if not FALLBACK_PHOTOS:
         return None
     h = hashlib.sha1(stem.encode()).digest()
+    # Category photos first, then the generic abstract set. Two per category was not
+    # enough: thirteen Crypto posts over two photos meant the same bitcoin-on-keyboard
+    # frame three times in a nine-card grid. Widening every category's pool to about
+    # ten makes a repeat rare without putting a mountain landscape on a ZFS post.
     pool = [p for p in CATEGORY_PHOTO.get(cat, []) if p in FALLBACK_PHOTOS]
+    pool = pool + [g for g in GENERIC_PHOTOS if g not in pool]
     if not pool or h[9] % 3 == 0:
-        pool = FALLBACK_PHOTOS
+        pool = [p for p in FALLBACK_PHOTOS if p not in GENERIC_PHOTOS] or FALLBACK_PHOTOS
     src_id = pool[(h[0] + variant * 5) % len(pool)]
-    src = os.path.join(PHOTOS, src_id + ".webp")
+    src = _photo_path(src_id)
+    if src is None:
+        return None
     try:
         im = Image.open(src).convert("RGB")
     except Exception:
@@ -283,16 +306,35 @@ def plate(cat, stem, hue, variant=0):
     oy = int((im.height - ch) * (h[5] / 255))
     im = im.crop((ox, oy, ox + cw, oy + ch)).resize((W, H), Image.LANCZOS)
 
-    im = ImageEnhance.Color(im).enhance(0.78 + (h[6] / 255) * 0.18)
-    im = ImageEnhance.Brightness(im).enhance(0.84 + (h[7] / 255) * 0.12)
+    im = ImageEnhance.Color(im).enhance(0.80 + (h[6] / 255) * 0.15)
 
-    # Scrim strength follows the picture, not the hash. A bright white office shot
-    # swallowed a white mark whole; a dark server room needed almost nothing. Read
-    # the mean luminance of the centre (where the mark sits) and darken harder the
-    # brighter the photo is.
-    centre = im.crop((W // 4, H // 4, W * 3 // 4, H * 3 // 4)).convert("L")
-    lum = sum(centre.getdata()) / (centre.width * centre.height) / 255.0
-    scrim = 0.30 + max(0.0, min(1.0, (lum - 0.18) / 0.55)) * 0.34 + (h[8] / 255) * 0.05
+    # Normalise every cover to one exposure. With a brand mark in the middle, a
+    # per-photo scrim was enough because the mark carried the consistency; with no
+    # mark, a bright desk shot next to a black server room reads as two different
+    # sites. Measure mean luminance and scale toward a common target, then a light
+    # cool tint so the set shares a colour temperature too.
+    from PIL import ImageStat
+    import math
+    target = 0.20 + (h[7] / 255) * 0.05
+    # Two passes: one gamma move gets close, a second corrects for the fact that a
+    # photo's mean does not land exactly where the curve predicts (clipping, a large
+    # blown highlight). Cheap, and it converges instead of leaving bright office
+    # shots 2x the brightness of a server room.
+    for _ in range(2):
+        lum = max(ImageStat.Stat(im.convert("L")).mean[0] / 255.0, 0.02)
+        if abs(lum - target) / target < 0.12:
+            break
+        gamma = max(0.25, min(4.5, math.log(target) / math.log(lum)))
+        im = im.point(lambda v, g=gamma: int(255 * ((v / 255) ** g)))
+    # A touch of contrast back, since lifting shadows flattens the picture.
+    im = ImageEnhance.Contrast(im).enhance(1.12)
+
+    # Cool cast, heavier on already-cool photos so the whole set leans the same way.
+    im = Image.blend(im, Image.new("RGB", im.size, (8, 13, 26)), 0.11)
+
+    # A flat veil on top: exposure is normalised, so this only guards against a
+    # blown highlight, it is not doing the work any more.
+    scrim = 0.16
 
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     od = ImageDraw.Draw(ov)
@@ -301,15 +343,16 @@ def plate(cat, stem, hue, variant=0):
         od.line([(0, y), (W, y)], fill=(5, 6, 10, int(255 * scrim * (t ** 1.7))))
     od.rectangle([0, 0, W, H], fill=(5, 6, 10, int(255 * scrim * 0.45)))
 
-    # Guaranteed local contrast under the mark: a soft dark pool centred where the
-    # logo goes, independent of what the photo is doing there.
-    pool = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    pd = ImageDraw.Draw(pool)
-    r = int(min(W, H) * 0.46)
-    pd.ellipse([W // 2 - r, H // 2 - r, W // 2 + r, H // 2 + r],
-               fill=(4, 5, 9, int(150 + scrim * 120)))
-    pool = pool.filter(ImageFilter.GaussianBlur(70))
-    ov = Image.alpha_composite(ov, pool)
+    # Vignette instead of the old centre pool. The dark pool existed to hold the
+    # brand mark; with no mark in the middle it read as a hole. A soft edge
+    # darkening keeps the eye on the picture and matches the dark theme without
+    # drawing attention to anything that is not there.
+    vig = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(vig).ellipse([-W * .10, -H * .18, W * 1.10, H * 1.18], fill=255)
+    vig = vig.filter(ImageFilter.GaussianBlur(90))
+    dark = Image.new("RGBA", (W, H), (3, 4, 8, 255))
+    dark.putalpha(vig.point(lambda v: int((255 - v) * 0.55)))
+    ov = Image.alpha_composite(ov, dark)
     return Image.alpha_composite(im.convert("RGBA"), ov)
 
 
@@ -318,21 +361,6 @@ def make(slug, hue, lshift, out_path, icon_size=170, cat=None, variant=0):
     img = plate(cat, stem, hue, variant)
     if img is None:
         img = field(hue, lshift).convert("RGBA")
-    ic = rasterise(slug, icon_size)
-    if ic is None:
-        return None
-
-    gx, gy = (W - ic.width) // 2, (H - ic.height) // 2
-
-    # Colour bloom behind the mark so it reads as lit rather than pasted on.
-    tint = Image.new("RGBA", ic.size, hls_rgb(hue, 0.58, 0.60) + (255,))
-    tint.putalpha(ic.split()[-1].point(lambda a: int(a * 0.5)))
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    glow.paste(tint, (gx, gy), tint)
-    glow = glow.filter(ImageFilter.GaussianBlur(44))
-    img = Image.alpha_composite(img, glow)
-
-    img.paste(ic, (gx, gy), ic)
 
     # Deterministic grain, seeded from the abbrlink. Image.effect_noise() draws from
     # an unseeded RNG, so re-rendering an unchanged post produced different bytes
