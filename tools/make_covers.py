@@ -246,6 +246,20 @@ CATEGORY_PHOTO = {
 }
 GENERIC_PHOTOS = []   # filled below: abstract / city / texture shots usable anywhere
 
+# Photos that fit any technical post: racks, code, terminals, keyboards, city at
+# night. A container ship or a bitcoin coin does not belong on a CPU article, so
+# those stay locked to their category — mixing the whole pool freely produced a
+# cargo vessel as the cover for a Ryzen undervolting piece.
+UNIVERSAL = {
+    "photo-1558494949-ef010cbdcc31",   # server room
+    "photo-1461749280684-dccba630e2f6",  # code on screen
+    "photo-1629654297299-c8506221ca97",  # terminal
+    "photo-1498050108023-c5249f4df085",  # desk with laptop
+    "photo-1587829741301-dc798b83add3",  # keyboard macro
+    "photo-1451187580459-43490279c0fa",  # earth at night
+    "picsum-232", "picsum-88", "picsum-321", "picsum-181", "picsum-171",
+}
+
 
 def _photo_files():
     return sorted(glob.glob(PHOTOS + "/*.webp") + glob.glob(PHOTOS + "/*.jpg"))
@@ -283,9 +297,9 @@ def plate(cat, stem, hue, variant=0):
     # frame three times in a nine-card grid. Widening every category's pool to about
     # ten makes a repeat rare without putting a mountain landscape on a ZFS post.
     pool = [p for p in CATEGORY_PHOTO.get(cat, []) if p in FALLBACK_PHOTOS]
-    pool = pool + [g for g in GENERIC_PHOTOS if g not in pool]
-    if not pool or h[9] % 3 == 0:
-        pool = [p for p in FALLBACK_PHOTOS if p not in GENERIC_PHOTOS] or FALLBACK_PHOTOS
+    pool = pool + [g for g in sorted(UNIVERSAL) if g in FALLBACK_PHOTOS and g not in pool]
+    if not pool:
+        pool = FALLBACK_PHOTOS
     src_id = pool[(h[0] + variant * 5) % len(pool)]
     src = _photo_path(src_id)
     if src is None:
@@ -315,7 +329,25 @@ def plate(cat, stem, hue, variant=0):
     # cool tint so the set shares a colour temperature too.
     from PIL import ImageStat
     import math
-    target = 0.20 + (h[7] / 255) * 0.05
+    target = 0.17 + (h[7] / 255) * 0.04
+
+    # Pull the highlights down first. Mean luminance alone is a poor guide: a cargo
+    # ship is mostly white container tops, so its mean can match a server room's
+    # while the card still glares off the page. Clamp the 95th percentile, then
+    # normalise the mean with gamma.
+    g = im.convert("L")
+    hist = g.histogram()
+    total = sum(hist)
+    cum, p95 = 0, 255
+    for v, n in enumerate(hist):
+        cum += n
+        if cum >= total * 0.95:
+            p95 = v
+            break
+    if p95 > 190:
+        k = 190.0 / p95
+        im = im.point(lambda v, kk=k: int(v * kk))
+
     # Two passes: one gamma move gets close, a second corrects for the fact that a
     # photo's mean does not land exactly where the curve predicts (clipping, a large
     # blown highlight). Cheap, and it converges instead of leaving bright office
