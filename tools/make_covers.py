@@ -328,21 +328,18 @@ def plate(cat, stem, hue, variant=0):
     oy = int((im.height - ch) * (h[5] / 255))
     im = im.crop((ox, oy, ox + cw, oy + ch)).resize((W, H), Image.LANCZOS)
 
-    im = ImageEnhance.Color(im).enhance(0.80 + (h[6] / 255) * 0.15)
+    im = ImageEnhance.Color(im).enhance(0.95 + (h[6] / 255) * 0.10)
 
-    # Normalise every cover to one exposure. With a brand mark in the middle, a
-    # per-photo scrim was enough because the mark carried the consistency; with no
-    # mark, a bright desk shot next to a black server room reads as two different
-    # sites. Measure mean luminance and scale toward a common target, then a light
-    # cool tint so the set shares a colour temperature too.
+    # Exposure only — no veil, no vignette, no colour cast. An earlier version laid
+    # a 16% black scrim plus a bottom gradient plus an edge vignette over every
+    # cover and normalised the mean down to 0.17; stacked together that read as a
+    # grey film over the whole grid. The photo is now corrected and left alone.
     from PIL import ImageStat
     import math
-    target = 0.17 + (h[7] / 255) * 0.04
+    target = 0.30 + (h[7] / 255) * 0.06
 
-    # Pull the highlights down first. Mean luminance alone is a poor guide: a cargo
-    # ship is mostly white container tops, so its mean can match a server room's
-    # while the card still glares off the page. Clamp the 95th percentile, then
-    # normalise the mean with gamma.
+    # Only pull down genuine glare: a blown highlight is the one thing worth
+    # touching, and only when it is near-white.
     g = im.convert("L")
     hist = g.histogram()
     total = sum(hist)
@@ -352,48 +349,18 @@ def plate(cat, stem, hue, variant=0):
         if cum >= total * 0.95:
             p95 = v
             break
-    if p95 > 190:
-        k = 190.0 / p95
+    if p95 > 215:
+        k = 215.0 / p95
         im = im.point(lambda v, kk=k: int(v * kk))
 
-    # Two passes: one gamma move gets close, a second corrects for the fact that a
-    # photo's mean does not land exactly where the curve predicts (clipping, a large
-    # blown highlight). Cheap, and it converges instead of leaving bright office
-    # shots 2x the brightness of a server room.
     for _ in range(2):
         lum = max(ImageStat.Stat(im.convert("L")).mean[0] / 255.0, 0.02)
-        if abs(lum - target) / target < 0.12:
+        if abs(lum - target) / target < 0.10:
             break
-        gamma = max(0.25, min(4.5, math.log(target) / math.log(lum)))
+        gamma = max(0.35, min(3.2, math.log(target) / math.log(lum)))
         im = im.point(lambda v, g=gamma: int(255 * ((v / 255) ** g)))
-    # A touch of contrast back, since lifting shadows flattens the picture.
-    im = ImageEnhance.Contrast(im).enhance(1.12)
 
-    # Cool cast, heavier on already-cool photos so the whole set leans the same way.
-    im = Image.blend(im, Image.new("RGB", im.size, (8, 13, 26)), 0.11)
-
-    # A flat veil on top: exposure is normalised, so this only guards against a
-    # blown highlight, it is not doing the work any more.
-    scrim = 0.16
-
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    od = ImageDraw.Draw(ov)
-    for y in range(H):
-        t = max(0.0, (y - H * 0.30) / (H * 0.70))
-        od.line([(0, y), (W, y)], fill=(5, 6, 10, int(255 * scrim * (t ** 1.7))))
-    od.rectangle([0, 0, W, H], fill=(5, 6, 10, int(255 * scrim * 0.45)))
-
-    # Vignette instead of the old centre pool. The dark pool existed to hold the
-    # brand mark; with no mark in the middle it read as a hole. A soft edge
-    # darkening keeps the eye on the picture and matches the dark theme without
-    # drawing attention to anything that is not there.
-    vig = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(vig).ellipse([-W * .10, -H * .18, W * 1.10, H * 1.18], fill=255)
-    vig = vig.filter(ImageFilter.GaussianBlur(90))
-    dark = Image.new("RGBA", (W, H), (3, 4, 8, 255))
-    dark.putalpha(vig.point(lambda v: int((255 - v) * 0.55)))
-    ov = Image.alpha_composite(ov, dark)
-    return Image.alpha_composite(im.convert("RGBA"), ov)
+    return im.convert("RGBA")
 
 
 def make(slug, hue, lshift, out_path, icon_size=170, cat=None, variant=0):
@@ -416,7 +383,7 @@ def make(slug, hue, lshift, out_path, icon_size=170, cat=None, variant=0):
     n = Image.merge("RGB", (n, n, n))
     img = Image.blend(img.convert("RGB"), ImageChops.overlay(img.convert("RGB"), n), 0.05)
 
-    img.save(out_path, "WEBP", quality=82, method=6)
+    img.save(out_path, "WEBP", quality=78, method=6)
     return out_path
 
 
