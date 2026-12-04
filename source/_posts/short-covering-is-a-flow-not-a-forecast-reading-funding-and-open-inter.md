@@ -35,7 +35,7 @@ The default rate on most venues is 0.01% per 8 hours, which is not neutral senti
 
 Annualizing is `(1 + r)**(3*365) - 1`, not `r * 3 * 365`. The difference matters at the extremes: −0.10% per interval is −67% compounded, not −109.5%. Anyone quoting the linear version is overstating the pressure.
 
-A reading of −0.05% sustained for several days is the condition JPMorgan is describing. Shorts are paying 42% a year for the privilege of being short, and every candle up costs them carry plus mark-to-market. That is when covering starts, not because the thesis changed but because the carry became unbearable.
+A reading of −0.05% sustained for several days is the condition JPMorgan is describing. Shorts are paying 42% a year for the privilege of being short, and every candle up costs them [carry plus mark-to-market](/posts/59ee7c04/). That is when covering starts, not because the thesis changed but because the carry became unbearable.
 
 ## The four-quadrant test
 

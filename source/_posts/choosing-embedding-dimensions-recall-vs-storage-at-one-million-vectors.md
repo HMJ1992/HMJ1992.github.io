@@ -58,7 +58,7 @@ Verify truncation still beats the next-best width on your eval set. If it does, 
 - Mixed-language corpora: wider helps, because scripts share less structure
 - Code: wider helps on symbol-heavy queries
 - Short FAQ style queries: width is nearly irrelevant, use 256 and save 6×
-- Long documents with subtle semantic distinctions: width helps, but a reranker helps more
+- Long documents with subtle semantic distinctions: width helps, but a [reranker helps more](/posts/029dd73b/)
 
 The honest ordering of impact is: chunking strategy > reranker > model choice > dimensions. Optimising dimensions first is polishing the wrong end.
 

@@ -40,7 +40,7 @@ W-8BEN at each broker, renewed before the third calendar year ends. Name must ma
 
 ## Crediting the withheld tax
 
-The withheld amount is generally creditable at home, subject to the home country's rules and a ceiling. Keep the annual tax statement; without it the credit is unavailable and the 15% is a pure loss.
+The withheld amount is generally creditable at home, subject to the home country's rules and a ceiling. Keep the annual [tax statement](/posts/c6e21e48/); without it the credit is unavailable and the 15% is a pure loss.
 
 ## What to check on the statement
 

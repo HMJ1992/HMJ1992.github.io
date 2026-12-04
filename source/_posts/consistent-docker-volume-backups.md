@@ -58,7 +58,7 @@ A backup that has never been restored is a hypothesis. Monthly, restore the newe
 
 ## Retention
 
-Restic with `--keep-daily 7 --keep-weekly 4 --keep-monthly 6`, pruned by the same timer that backs up. Untested retention expires into nothing exactly when it is needed.
+Restic with `--keep-daily 7 --keep-weekly 4 --keep-monthly 6`, pruned by [the same timer that backs up](/posts/ec1b1897/). Untested retention expires into nothing exactly when it is needed.
 
 ## Operating notes
 

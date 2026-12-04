@@ -71,7 +71,7 @@ The `mixed` row is the one people reach for when a service spawns worker process
 
 ## Proving it with the journal and the cgroup
 
-The journal records the timeout explicitly. When a unit is killed at the deadline you get a line like this, and it names the exact property:
+The [journal records the timeout](/posts/44f68aec/) explicitly. When a unit is killed at the deadline you get a line like this, and it names the exact property:
 
 ```
 $ journalctl -u myservice.service -o short-precise --since '10 min ago'

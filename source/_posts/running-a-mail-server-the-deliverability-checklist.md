@@ -53,11 +53,11 @@ Week 1: 20 messages a day. Week 2: 100. Week 3: 500. Sudden volume from a new IP
 
 ## Monitoring
 
-Postfix rate limits, `pflogsumm` daily, and a DMARC aggregate parser. Alert when rejections exceed 2% — it precedes a reputation collapse by days.
+[Postfix rate limits](/posts/593b9375/), `pflogsumm` daily, and a DMARC aggregate parser. Alert when rejections exceed 2% — it precedes a reputation collapse by days.
 
 ## The honest cost
 
-Three to five hours setup and about 20 minutes a month. If that is unappealing, a mail relay or a hosted mailbox with a custom domain gets 90% of the result for the same money.
+Three to five hours setup and about [20 minutes a month](/posts/f5fee6c6/). If that is unappealing, a mail relay or a hosted mailbox with a custom domain gets 90% of the result for the same money.
 
 ## Operating notes
 

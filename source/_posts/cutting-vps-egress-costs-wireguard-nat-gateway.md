@@ -33,7 +33,7 @@ The numbers that matter are the ones you measure yourself. Pull your actual egre
 
 ## Provisioning the gateway
 
-Pick a provider with a flat bandwidth allowance and a location close to the workload, because every byte now takes an extra hop and latency is additive. A 1 vCPU / 1 GB instance is enough for a NAT gateway handling a few hundred Mbit; WireGuard's crypto is cheap and the kernel does the forwarding.
+Pick a provider with a flat bandwidth allowance and a location close to the workload, because every byte now takes an [extra hop](/posts/f0718bb9/) and latency is additive. A 1 vCPU / 1 GB instance is enough for a NAT gateway handling a few hundred Mbit; WireGuard's crypto is cheap and the kernel does the forwarding.
 
 Install WireGuard from the distribution packages, generate keys, and bring the interface up. The quickstart flow is the same on both ends:
 

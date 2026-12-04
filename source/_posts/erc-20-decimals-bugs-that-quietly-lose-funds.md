@@ -56,7 +56,7 @@ Fork a real mainnet block and run the deposit path against USDC, WBTC and DAI. U
 
 ## The rule
 
-Treat `decimals` as external input on par with a user address: read it, bound it, derive every amount from it. A contract that mentions `1e18` more than it mentions `decimals()` has a bug waiting.
+Treat `decimals` as external input on par with a user address: [read it, bound it](/posts/e5098697/), derive every amount from it. A contract that mentions `1e18` more than it mentions `decimals()` has a bug waiting.
 
 ## Operating notes
 

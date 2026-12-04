@@ -48,7 +48,7 @@ Two paths, and the choice is about downtime and extensions rather than about pre
 | Logical replication to a new cluster | seconds at cutover | per-table, manual for sequences | low downtime, most setup |
 | Do nothing and pin the old package | none | n/a | drifts, and pinning ends eventually |
 
-For anything under a few hundred gigabytes, dump and restore is the right answer. It is boring, it produces a tested backup as a side effect, and it does not care about collation differences between the old and new clusters, because the new cluster is initialized fresh with whatever locale you specify.
+For anything under a few hundred gigabytes, dump and restore is the right answer. It is boring, it produces a [tested backup](/posts/f5fee6c6/) as a side effect, and it does not care about collation differences between the old and new clusters, because the new cluster is initialized fresh with whatever locale you specify.
 
 `pg_upgrade --link` is for databases where the dump window is too long. It hard-links the data files instead of copying them, so it is fast, and it also means the old cluster is no longer independently usable: a failed upgrade can leave you with neither.
 

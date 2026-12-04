@@ -24,7 +24,7 @@ Ada boost is opportunistic. At stock, the card will happily sit at 1.05–1.10 V
 
 A fixed voltage ceiling removes the oscillation. You are telling the boost algorithm: stay under 0.9 V, use whatever clock is stable there, and let the power limit become a backstop rather than the primary control. The result is a nearly flat power trace and a clock trace that barely moves.
 
-The approximate shape of what you get, measured on a reference-clocked 4090 with a 450 W board power limit, running a sustained FP32/mixed workload (round numbers, my board, your silicon will vary):
+The approximate shape of what you get, measured on a reference-clocked 4090 with a 450 W [board power limit](/posts/7be1c566/), running a sustained FP32/mixed workload (round numbers, my board, your silicon will vary):
 
 | Setting | Sustained board power | Sustained core clock | Relative compute | Notes |
 |---|---|---|---|---|

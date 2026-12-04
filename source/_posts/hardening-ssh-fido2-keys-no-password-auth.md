@@ -20,7 +20,7 @@ I run a small fleet of remote boxes — a couple of VPSes, [a home lab behind a 
 
 ## What FIDO2 actually buys you over a plain key
 
-A plain ed25519 key is a file. If an attacker gets the file — via a synced dotfiles repo, a compromised laptop backup, a stray `scp` — they have your key. Passphrase protection helps only until the passphrase is captured or the agent is unlocked. TOTP helps against password reuse but not against a real-time relay: an attacker who can proxy your session can proxy the code too.
+A plain ed25519 key is a file. If an attacker gets the file — via a synced dotfiles repo, [a compromised laptop backup](/posts/044ff407/), a stray `scp` — they have your key. Passphrase protection helps only until the passphrase is captured or the agent is unlocked. TOTP helps against password reuse but not against a real-time relay: an attacker who can proxy your session can proxy the code too.
 
 A FIDO2 security key generates the private key on the device and never exports it. OpenSSH talks to it over USB HID, the same interface class as a keyboard, so there's no vendor driver or PKCS#11 middleware in the path. The key types are `ecdsa-sk` and `ed25519-sk` (plus their `-cert` variants). With `verify-required`, the token demands a PIN per use, which means a stolen key alone is not enough. That's the phishing-resistant property: the signature is bound to the specific SSH handshake, and the user-presence check is a physical touch you can't replay.
 

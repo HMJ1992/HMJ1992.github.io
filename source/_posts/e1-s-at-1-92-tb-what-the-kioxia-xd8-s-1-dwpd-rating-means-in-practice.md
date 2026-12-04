@@ -34,7 +34,7 @@ For the three capacities:
 | 3.84 TB | 1 | 3.84 | 44.4 | not listed |
 | 7.68 TB | 1 | 7.68 | 88.9 | 5.8 GB/s |
 
-A 22 MB/s continuous write budget sounds absurd next to a 3.1 GB/s peak, and that gap is the entire point. Drives are built to absorb bursts into SLC cache and to sit idle most of the time. A node that writes 200 MB/s around the clock will consume the 1.92 TB model's five-year endurance in roughly seven months of runtime, and the drive will not warn you until the spare blocks are gone.
+A 22 MB/s continuous write budget sounds absurd next to a 3.1 GB/s peak, and that gap is the entire point. Drives are built to absorb bursts into [SLC cache](/posts/35b268a0/) and to sit idle most of the time. A node that writes 200 MB/s around the clock will consume the 1.92 TB model's five-year endurance in roughly seven months of runtime, and the drive will not warn you until the spare blocks are gone.
 
 One more conversion is worth keeping on a sticky note: 1.92 TB per day is 22.2 MB/s, and 22.2 MB/s is roughly one 1080p video stream's worth of writes, sustained, forever.
 
@@ -42,7 +42,7 @@ Work the arithmetic once for your own box before ordering: total bytes written p
 
 ## Why the 3.1 GB/s rating is not the interesting one
 
-Sequential write on a TLC drive is a cache measurement. The controller writes incoming data to a portion of the NAND configured as SLC, which is fast, and folds it into TLC later. The 3.1 GB/s figure describes the SLC window and the fold rate combined, and both shrink as the drive fills.
+Sequential write on a TLC drive is a cache measurement. The controller writes incoming data to a portion of the NAND configured as SLC, which is fast, and folds it into TLC later. The 3.1 GB/s figure describes the [SLC window](/posts/3f5b5b53/) and the fold rate combined, and both shrink as the drive fills.
 
 The 1.92 TB model's random write rating, 100,000 IOPS at 4K, is the more honest number for a database or a log store: at 4 KB per operation that is 400 MB/s of random writes, which is respectable, and it is also three times the sequential rating's implied endurance cost per second if sustained. Mixed workloads land between the two.
 

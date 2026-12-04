@@ -23,7 +23,7 @@ The failure mode is consistent: an operator sees the timeout, raises `TimeoutSta
 
 `TimeoutStartSec=` bounds the whole start operation, not any single `Exec*=` line. That means the timer starts when systemd begins activating the unit and stops when the unit reaches its started state — which depends entirely on `Type=`.
 
-For `Type=simple`, systemd considers the unit started immediately after `fork()`, before `execve()` has even run. The start timeout is therefore nearly meaningless for `simple` units; a hung binary will sit there forever without tripping it. `Type=exec` is the better default: the manager waits for the `execve()` to succeed, so a missing binary or a bad interpreter fails fast instead of hanging.
+For `Type=simple`, systemd considers the unit started immediately after `fork()`, before `execve()` has even run. The [start timeout](/posts/7d141026/) is therefore nearly meaningless for `simple` units; a hung binary will sit there forever without tripping it. `Type=exec` is the better default: the manager waits for the `execve()` to succeed, so a missing binary or a bad interpreter fails fast instead of hanging.
 
 For `Type=forking`, systemd waits for the parent process to exit and the child to be reparented. If the parent daemonizes but never exits — a common bug in hand-rolled init scripts wrapped in `ExecStart=` — you get a start timeout that looks like a slow service and is actually a forking contract violation.
 

@@ -63,7 +63,7 @@ geth --datadir /var/lib/geth-archive \
      --http.api eth,net,web3,debug,txpool
 ```
 
-Note `--gcmode archive`. Snap sync still builds the node quickly, but archive mode retains the state it generates rather than pruning it, and the node keeps every subsequent root. There is no shortcut around the historical state you did not sync — you either have it or you regenerate it.
+Note `--gcmode archive`. Snap sync still builds the node quickly, but archive mode retains the state it generates rather than pruning it, and the node keeps every subsequent root. There is no shortcut around the [historical state](/posts/b7de1e45/) you did not sync — you either have it or you regenerate it.
 
 ## Measured results
 

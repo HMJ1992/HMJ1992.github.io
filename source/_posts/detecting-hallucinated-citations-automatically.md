@@ -59,7 +59,7 @@ Run both checks on every generated reference, store per-citation status, and onl
 
 Judging whether a supportable citation is *relevant* to the argument. That is editorial taste and a cheap heuristic will mislabel it. Keep the automated layer to existence and entailment, and leave relevance to the writer.
 
-A reference list without an automated gate is a liability once you are generating more than a handful of documents a week — one invented DOI in a published piece costs more trust than the whole detector costs to build.
+A reference list without an automated gate is a liability once you are generating more than a handful of documents a week — [one invented DOI in a published piece](/posts/f960b89a/) costs more trust than the whole detector costs to build.
 
 ## Designing the measurement
 

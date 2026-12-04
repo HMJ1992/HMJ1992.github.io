@@ -34,7 +34,7 @@ Compare with DoT, RFC 7858 (May 2016), which wraps DNS in TLS on port 853. DoT h
 
 ## Setting up the measurement
 
-I used a Debian 12 box as the client, `unbound` 1.17.1 as a local recursive resolver, and a second host running `unbound` with DoH enabled as the "remote" resolver, reachable over the LAN. The point is to capture both legs: client-to-resolver (DoH) and resolver-to-authoritative (plain DNS).
+I used a Debian 12 box as the client, `unbound` 1.17.1 as a [local recursive resolver](/posts/f9f837e8/), and a second host running `unbound` with DoH enabled as the "remote" resolver, reachable over the LAN. The point is to capture both legs: client-to-resolver (DoH) and resolver-to-authoritative (plain DNS).
 
 Client-side DoH configuration for `unbound`:
 
@@ -82,7 +82,7 @@ Reading the pcap back with `tcpdump -r doh-capture.pcap -A` and `tshark`:
 
 The SNI row is the one people miss. Unless Encrypted Client Hello is in play — and it is not deployed broadly enough to rely on — the [TLS handshake](/posts/374e2caf/) carries the resolver's hostname in the clear. If you use a DoH endpoint identified by a hostname, that hostname is on the wire. If you use one identified only by IP with no SNI, you have removed that leak but made the endpoint trivially fingerprintable by IP.
 
-The [destination IP](/posts/fa3f83be/) row matters more than it looks. Your ISP does not need to read your DNS query to learn which resolver you use. [The five-tuple tells them](/posts/8368f554/). And if the resolver is a large public one, the ISP can correlate your IP against that resolver's known address ranges and infer that you have opted into encrypted DNS — which is itself a signal.
+The [destination IP](/posts/fa3f83be/) row matters more than it looks. Your ISP does not need to read your DNS query to learn which resolver you use. [The five-tuple tells them](/posts/8368f554/). And if the resolver is a large public one, the ISP can correlate your IP against that resolver's known address ranges and infer that you have [opted into encrypted DNS](/posts/3b8e1d07/) — which is itself a signal.
 
 ## The resolver-side leak
 

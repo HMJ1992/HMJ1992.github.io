@@ -53,7 +53,7 @@ On a laptop that has been through three major versions, expect the list to be lo
 
 ## Why the break is silent
 
-When the grant is missing or revoked, `AXIsProcessTrusted()` returns false and any call that posts an event fails. What the user sees depends entirely on how the agent handles that return value. The common pattern is a retry loop, then a timeout, then a log line about a selector that did not respond. Nothing in that chain says "permission".
+When the grant is missing or revoked, `AXIsProcessTrusted()` returns false and any call that posts an event fails. What the user sees depends entirely on [how the agent handles that return value](/posts/129dd8e7/). The common pattern is a retry loop, then a timeout, then a log line about a selector that did not respond. Nothing in that chain says "permission".
 
 ```python
 # the check that should run before any UI step

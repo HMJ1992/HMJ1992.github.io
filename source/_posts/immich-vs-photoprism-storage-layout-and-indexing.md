@@ -40,7 +40,7 @@ Immich's Postgres is the operational weight: back it up like production data, be
 
 ## Backups
 
-Immich: `pg_dump` plus the `library/` tree, in one consistent pass — the DB and files must match. PhotoPrism: originals only; the sidecar index can be rebuilt, at the cost of days.
+Immich: `pg_dump` plus the `library/` tree, in [one consistent pass](/posts/044ff407/) — the DB and files must match. PhotoPrism: originals only; the sidecar index can be rebuilt, at the cost of days.
 
 ## Choosing
 

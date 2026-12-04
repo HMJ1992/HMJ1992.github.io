@@ -26,7 +26,7 @@ The controller, not the NAND, is the hot component and it is the throttle trigge
 
 ## Fitting a heatsink
 
-Only if the clearance allows — the motherboard's own heatsink plate is often better than an aftermarket one because it clamps flat. Remove the factory thermal tape, use a 1.0–1.5 mm pad sized to the controller and NAND, and torque evenly. A pad that is too thick lifts contact on the edges.
+Only if the clearance allows — the motherboard's own heatsink plate is often better than an aftermarket one because it clamps flat. Remove the [factory thermal tape](/posts/ac7156fa/), use a 1.0–1.5 mm pad sized to the controller and NAND, and torque evenly. A pad that is too thick lifts contact on the edges.
 
 ## The bounded cases
 

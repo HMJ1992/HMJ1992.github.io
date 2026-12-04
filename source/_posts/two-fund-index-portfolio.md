@@ -102,7 +102,7 @@ The mechanics in a taxable account matter:
 1. **Rebalance with new contributions first.** If equities are underweight, direct the
    next contributions there. No sale, no tax.
 2. **Rebalance inside the tax-sheltered account** if you hold the same funds there.
-3. **Sell the lots with the highest cost basis** when a sale is unavoidable.
+3. **Sell the [lots with the highest cost basis](/posts/c6e21e48/)** when a sale is unavoidable.
 4. **Never rebalance into a wash sale** — check the 30-day window on both sides.
 
 ## The automation that makes it work

@@ -17,7 +17,7 @@ abbrlink: ec8c39dd
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-The task was simple on paper: get every ERC-20 `Transfer` event for a specific token over a 30-day window, then answer questions about holder concentration and [transfer velocity](/posts/49c8c939/). I tried the obvious path first — point a script at a hosted RPC provider and call `eth_getLogs` with a block range covering the month. Then I built a small Postgres indexer and ran the same query against it. This is what I found, with the numbers and the failure modes.
+The task was simple on paper: get every ERC-20 `Transfer` event for a specific token over a 30-day window, then answer questions about holder concentration and [transfer velocity](/posts/49c8c939/). I tried the obvious path first — point a script at a [hosted RPC provider](/posts/5cf7aa0c/) and call `eth_getLogs` with a block range covering the month. Then I built a small Postgres indexer and ran the same query against it. This is what I found, with the numbers and the failure modes.
 
 ## How eth_getLogs actually behaves
 

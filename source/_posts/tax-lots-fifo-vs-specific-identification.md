@@ -58,7 +58,7 @@ Then capture the order confirmation showing the lot. A support chat is not proof
 
 ## Wash sales
 
-The window is 30 days before and after the loss sale, and automatic dividend reinvestment counts as a purchase inside it. Pause reinvestment for the 61 days around a planned loss harvest, or the loss is deferred into the new lot's basis and the harvest does nothing this year.
+The window is 30 days before and after the loss sale, and [automatic dividend reinvestment counts](/posts/38ee7644/) as a purchase inside it. Pause reinvestment for the 61 days around a planned loss harvest, or the loss is deferred into the new lot's basis and the harvest does nothing this year.
 
 ## Long versus short
 

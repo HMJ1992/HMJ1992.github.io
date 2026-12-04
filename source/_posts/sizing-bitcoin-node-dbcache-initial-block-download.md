@@ -32,7 +32,7 @@ The mempool competes for the same memory. The unused portion of `-maxmempool` (d
 
 ## The test rig and method
 
-One machine, deliberately unremarkable, because most people running a node are not running it on a datacentre box:
+One machine, deliberately unremarkable, because most people [running a node](/posts/3b8e1d07/) are not running it on a datacentre box:
 
 - 8-core x86-64, 32 GB RAM, NVMe SSD with a SATA fallback I tested separately
 - Bitcoin Core built from a recent release branch, default `-par` (cores minus one)
@@ -44,7 +44,7 @@ Each configuration was run from a clean datadir. Network conditions vary between
 
 ## Where the time actually goes
 
-Approximate wall-clock IBD times on that hardware, with peer count held constant. Treat these as the shape of the curve, not as absolute figures you can transplant to your own box — your peer set and bandwidth will move everything.
+Approximate wall-clock IBD times on that hardware, with [peer count held constant](/posts/9d5db1b5/). Treat these as the shape of the curve, not as absolute figures you can transplant to your own box — your peer set and bandwidth will move everything.
 
 | `-dbcache` (MiB) | Peak RSS observed | Swap used | Relative IBD time | Notes |
 |---|---|---|---|---|

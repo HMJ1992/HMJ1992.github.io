@@ -88,7 +88,7 @@ Sample 200 calls per endpoint before claiming a fix. Single-digit failure rates 
 
 `strict` schemas are stricter than they look: every property must be in `required`, and adding an optional field later is a breaking change unless the client defaults it. Version the schema and keep the old one live until the consumer handles both.
 
-Token cost rises: schema tokens are billed on every call. A 900-token schema on a 200-token task is a 4× overhead. Split large schemas into a two-stage extraction rather than one wide object.
+[Token cost rises](/posts/5a2dad84/): schema tokens are billed on every call. A 900-token schema on a 200-token task is a 4× overhead. Split large schemas into a two-stage extraction rather than one wide object.
 
 Streaming and strict schemas conflict on some providers — the validator needs the complete object. Do not combine them without checking.
 

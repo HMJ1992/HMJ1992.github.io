@@ -72,7 +72,7 @@ The chip names are obvious and already priced for perfection. The second-order n
 
 A cooling company selling to hyperscalers has one customer type. An electrical equipment maker with a data-center order book has a backlog that looks like revenue for two years and then stops if orders stop. A regulated utility building generation for a single large customer has a multi-decade asset whose return depends on that customer's load forecast being right.
 
-There is a rates channel here too, and it is the one that turns a sector bet into a macro bet. A buildout of this size is financed with debt, by the hyperscalers and by the utilities and landlords building behind them. Higher long rates raise the discount rate on every one of those projects and raise the cost of the debt that funds them. So the same portfolio that is long AI capex is also long the assumption that financing stays cheap, which is a second bet most holders never wrote down.
+There is a rates channel here too, and it is the one that turns a sector bet into a macro bet. A buildout of this size is financed with debt, by the hyperscalers and by the utilities and landlords building behind them. Higher long rates [raise the discount rate](/posts/f11b1962/) on every one of those projects and raise the cost of the debt that funds them. So the same portfolio that is long AI capex is also long the assumption that financing stays cheap, which is a second bet most holders never wrote down.
 
 None of that makes them bad businesses. It makes them levered to the same variable, which is the thing a diversification check is supposed to catch. A portfolio that holds the index plus a semiconductor ETF plus a data-center REIT plus a power utility is not four positions. It is one position, four times.
 

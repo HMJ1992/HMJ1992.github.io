@@ -104,7 +104,7 @@ These are wall-meter figures from a mini-ITX 5825U board with a 120W DC-DC PSU, 
 | Light (2 containers) | 16.8 W | 12.3 W | 8.1 W | 5.4 W |
 | All-core sustained | 41.2 W | 29.6 W | 31.5 W | 17.8 W |
 
-The idle delta is smaller than the load delta because at idle the SoC is already in a low-power state and the wall figure is dominated by VRM and PSU losses. The load delta is where the PPT cap does its work: the stock table was letting the package pull 31W indefinitely, which is a 35W-class behavior, not 15W.
+The idle delta is smaller than the load delta because at idle the SoC is already in a low-power state and the wall figure is dominated by [VRM and PSU losses](/posts/7be1c566/). The load delta is where the PPT cap does its work: the stock table was letting the package pull 31W indefinitely, which is a 35W-class behavior, not 15W.
 
 ## Making it survive reboots
 

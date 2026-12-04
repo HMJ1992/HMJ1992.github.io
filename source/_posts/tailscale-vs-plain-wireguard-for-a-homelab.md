@@ -46,7 +46,7 @@ One person, a handful of trusted devices, and no interest in maintaining plumbin
 
 ## The mixed answer
 
-Plain WireGuard for the fixed site-to-site links, Tailscale for the roaming laptops and phones. Both are WireGuard underneath and both can run at once; the split puts the effort where it earns something.
+Plain WireGuard for the [fixed site-to-site links](/posts/8368f554/), Tailscale for the roaming laptops and phones. Both are WireGuard underneath and both can run at once; the split puts the effort where it earns something.
 
 ## Operating notes
 

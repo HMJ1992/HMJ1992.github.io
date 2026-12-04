@@ -71,7 +71,7 @@ Chart MB/s per 5 s. The cliff is where it falls and stays. If it never recovers 
 
 ## Where DRAM-less is fine
 
-Boot, desktop, browsing, documents. Where it is not: backup targets, VM and container stores, video capture, game libraries.
+Boot, desktop, browsing, documents. Where it is not: backup targets, [VM and container stores](/posts/da6166dd/), video capture, game libraries.
 
 ## Identification
 

@@ -71,7 +71,7 @@ Do not use the linear formula past roughly 10% of in-range liquidity on a V3 poo
 
 ## Post-trade check
 
-Compare realised output against the pre-trade quote. A gap consistently larger than the computed impact means someone front-ran the path and the private-mempool threshold needs revisiting.
+Compare realised output against the pre-trade quote. A gap consistently larger than the computed impact means someone front-ran the path and the [private-mempool threshold](/posts/5b0f7f6a/) needs revisiting.
 
 ## FAQ
 

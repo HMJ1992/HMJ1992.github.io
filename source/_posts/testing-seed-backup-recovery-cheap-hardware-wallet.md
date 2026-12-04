@@ -18,7 +18,7 @@ abbrlink: 49b01238
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-I run a small [cold-storage setup](/posts/3b8e1d07/) for a handful of accounts and treat seed recovery the same way I treat database restores: if it hasn't been tested on a schedule, assume it's broken. Over a couple of weekends I ran timed recovery drills across 12-, 18-, and 24-word BIP39 backups, with and without passphrases, on a sub-$60 hardware wallet, plus one deliberately corrupted share. The goal was not to compare brands. It was to find out how long a real restore takes, which steps fail silently, and what the failure modes look like when you're tired and reading from a paper card under bad light.
+I run a small [cold-storage setup](/posts/3b8e1d07/) for a handful of accounts and treat [seed recovery](/posts/459e039f/) the same way I treat database restores: if it hasn't been tested on a schedule, assume it's broken. Over a couple of weekends I ran timed recovery drills across 12-, 18-, and 24-word BIP39 backups, with and without passphrases, on a sub-$60 hardware wallet, plus one deliberately corrupted share. The goal was not to compare brands. It was to find out how long a real restore takes, which steps fail silently, and what the failure modes look like when you're tired and reading from a paper card under bad light.
 
 ## What BIP39 actually commits you to
 
