@@ -30,7 +30,7 @@ to rebalance without triggering taxes, and where the strategy breaks.
 ## Why two funds, not ten
 
 The Boglehead argument is arithmetic, not opinion. A fund's return to its investors is
-the market return minus costs. Costs include the expense ratio, trading spreads, and
+the market return minus costs. Costs include [the expense ratio](/posts/9ad66aa5/), trading spreads, and
 taxes on turnover. An index fund minimising all three captures close to the market
 return; an active fund must beat the market by more than its extra costs to do as well.
 
@@ -94,7 +94,7 @@ Two approaches:
 - **Bands**: rebalance when an allocation drifts more than 5 percentage points (absolute)
   from target. Trades less, and the trades are larger when they happen.
 
-Bands are better in taxable accounts because they generate fewer taxable events. In a
+[Bands are better in taxable accounts](/posts/d62a45fa/) because they generate fewer taxable events. In a
 tax-sheltered account, either is fine and [calendar is easier to automate](/posts/6c590ab1/).
 
 The mechanics in a taxable account matter:

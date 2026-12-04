@@ -22,7 +22,7 @@ The 4090 is an efficiency champion at low voltage because Ada's boost algorithm 
 
 Ada boost is opportunistic. At stock, the card will happily sit at 1.05–1.10 V and pull every watt of its power limit to gain a few percent of clock. On a short benchmark that looks great. On an hour-long CUDA workload the die heats, the fan curve ramps, and the card oscillates between power-limited and thermal-limited states — noisy, hot, and unstable in the sense that throughput varies run to run.
 
-A fixed voltage ceiling removes the oscillation. You are telling the boost algorithm: stay under 0.9 V, use whatever clock is stable there, and let the power limit become a backstop rather than the primary control. The result is a nearly flat power trace and a clock trace that barely moves.
+A fixed voltage ceiling removes the oscillation. You are telling the boost algorithm: stay under 0.9 V, use whatever clock is stable there, and let the [power limit become a backstop](/posts/3a81017a/) rather than the primary control. The result is a nearly flat power trace and a clock trace that barely moves.
 
 The approximate shape of what you get, measured on a reference-clocked 4090 with a 450 W [board power limit](/posts/7be1c566/), running a sustained FP32/mixed workload (round numbers, my board, your silicon will vary):
 

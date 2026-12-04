@@ -39,7 +39,7 @@ fio --name=t --filename=/mnt/t.bin --size=100G --bs=1M \
     --rw=write --iodepth=32 --runtime=600 --time_based
 ```
 
-Watch `nvme smart-log` temperature alongside; the throttle point is visible as a throughput cliff at a fixed temperature. Anything above 80 °C under sustained write is a mounting problem.
+Watch `nvme smart-log` temperature alongside; the throttle point is visible as a throughput cliff at a fixed temperature. Anything above 80 °C under [sustained write](/posts/3f5b5b53/) is a mounting problem.
 
 ## Reporting
 

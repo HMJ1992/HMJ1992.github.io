@@ -48,7 +48,7 @@ Nonces can be allocated ahead of broadcast, mined in order. Broadcast interval s
 ## What breaks under load
 
 - Reorgs returning a nonce to unused: reconcile by hash, not by count
-- A provider returning stale `pending`: reconcile against two providers and take the max
+- A provider returning stale `pending`: [reconcile against two providers](/posts/56d73ad5/) and take the max
 - Two senders on one address: give each its own address, not a shared nonce counter
 
 ## The discipline

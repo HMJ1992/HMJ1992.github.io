@@ -46,7 +46,7 @@ server {
 }
 ```
 
-Concurrency (`limit_conn`) is the right instrument for WebSockets. Rate (`limit_req`) belongs on the request path.
+Concurrency (`limit_conn`) is the right instrument for WebSockets. Rate (`limit_req`) belongs on the [request path](/posts/ec1b1897/).
 
 ## Timeouts
 

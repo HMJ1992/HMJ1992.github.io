@@ -48,7 +48,7 @@ Posted interest increases the debit, which raises tomorrow's accrual. At 6.3% th
 ## The cheaper substitutes
 
 - **Box spread** on SPX options: fixed rate for a fixed term, often below margin rate, but with a round-trip commission and assignment mechanics
-- **Portfolio margin** where eligible: risk-based rather than Reg-T, lower requirement on hedged positions
+- **[Portfolio margin](/posts/9d2c5e18/)** where eligible: risk-based rather than Reg-T, lower requirement on hedged positions
 - **Futures** instead of stock: embedded leverage at an implied financing rate usually below retail margin
 
 ## The discipline

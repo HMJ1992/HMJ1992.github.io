@@ -72,7 +72,7 @@ print(4_000_000 // weight)      # 1,024 inputs per block
 
 Those are derived, not measured: a 14.3× jump in per-input weight, so roughly 1,024 such inputs per block where the current limit fits about 15,000. Consolidating a wallet with 500 UTXOs turns from a cheap housekeeping transaction into a multi-block operation. For an exchange with millions of outputs, the migration is a capacity project measured in months of block space, and it competes with everyone else doing the same thing at the same time.
 
-This is the argument for starting the proposal process now rather than when a quantum computer exists. The migration cost is a function of how many outputs move and how much block space is available while they move.
+This is the argument for starting the proposal process now rather than when a quantum computer exists. The migration cost is a function of how many outputs move and how much [block space is available while they move](/posts/d5d67b9d/).
 
 ## What you can do before any soft fork
 

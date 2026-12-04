@@ -80,7 +80,7 @@ Read slot `0x3608...2bbc`, then run all four checks against that address. A veri
 
 ## Time budget
 
-Four minutes. If it takes longer because the source is confusing, that is itself the signal — you are about to approve code you cannot read in four minutes. Use an exact amount and revoke after.
+Four minutes. If it takes longer because the source is confusing, that is itself the signal — you are about to approve code you cannot read in four minutes. Use an exact amount and [revoke after](/posts/56d73ad5/).
 
 ## FAQ
 

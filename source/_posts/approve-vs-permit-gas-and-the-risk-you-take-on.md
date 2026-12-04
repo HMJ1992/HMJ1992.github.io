@@ -58,7 +58,7 @@ The signature covers chain id, verifying contract, nonce, deadline and value. A 
 
 ## Operating notes
 
-Before choosing, check whether the spender contract is verified and how old it is. An unaudited contract created last week gets an exact-amount permit; a router with a year of history and an audit gets a capped approve. The mechanism matters less than the blast radius the spender can reach.
+Before choosing, check whether the [spender contract is verified](/posts/e5098697/) and how old it is. An unaudited contract created last week gets an exact-amount permit; a router with a year of history and an audit gets a capped approve. The mechanism matters less than the blast radius the spender can reach.
 
 Measure the pair: `approve` on a warm slot is 29,000 gas, the same on a cold slot is 46,000. A permit signature plus transfer is roughly 54,000 gas total, so the saving over approve-then-transfer is about 20,000 to 40,000 — real, but not a reason to accept an unknown contract.
 

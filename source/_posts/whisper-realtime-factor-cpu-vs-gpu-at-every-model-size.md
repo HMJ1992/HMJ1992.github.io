@@ -37,7 +37,7 @@ RTF below 1 is faster than realtime. RTF of 2 means a 10-minute recording takes 
 | medium | 769M | 7.8 | 3.4% |
 | large-v3 | 1.55B | 24 | 2.9% |
 
-GPU (RTX 3060 12GB, float16) puts `large-v3` at RTF 0.12 — faster than realtime by 8×, and 200× the CPU throughput for the same model.
+[GPU (RTX 3060 12GB, float16)](/posts/347ebab6/) puts `large-v3` at RTF 0.12 — faster than realtime by 8×, and 200× the CPU throughput for the same model.
 
 ## The three knobs that change RTF without changing model
 

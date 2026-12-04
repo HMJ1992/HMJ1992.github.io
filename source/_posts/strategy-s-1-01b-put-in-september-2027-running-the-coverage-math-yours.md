@@ -61,7 +61,7 @@ Note what the math does not include: taxes, operating costs, and any further buy
 
 The bitcoin price determines the value of the collateral. The share price determines whether the company can raise equity, and equity is how this structure has been financed.
 
-The mechanism is the premium to net asset value. When the stock trades above the value of its bitcoin per share, issuing shares is accretive: each new share brings in more dollars than the bitcoin it represents. When it trades below, issuing shares destroys value per share, and the machine that funded the purchases runs backwards.
+The mechanism is the premium to net asset value. When the stock trades above the value of its bitcoin per share, [issuing shares](/posts/ab35df90/) is accretive: each new share brings in more dollars than the bitcoin it represents. When it trades below, issuing shares destroys value per share, and the machine that funded the purchases runs backwards.
 
 At $70 with bitcoin at $52,000, the premium has compressed hard. That is the pressure the CoinDesk piece describes, and it is why a weak share price makes early repayment attractive to bondholders: if the company cannot issue equity to strengthen the balance sheet, the cash on hand becomes the only thing standing behind the put.
 

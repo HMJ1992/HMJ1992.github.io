@@ -74,7 +74,7 @@ pnputil /enum-drivers
 pnputil /delete-driver oem42.inf /uninstall /force
 ```
 
-`/force` is doing real work there: it deletes the package even if a device is currently bound to it. That is what you want for a driver you are trying to get out of the boot path, and it is also why the registry export comes first. After the delete, clear the vendor name from `UpperFilters` by editing the multi-string value and leaving `cdrom` alone, then reboot.
+`/force` is doing real work there: it deletes the package even if a device is currently bound to it. That is what you want for a driver you are trying to get out of the [boot path](/posts/7be1c566/), and it is also why the registry export comes first. After the delete, clear the vendor name from `UpperFilters` by editing the multi-string value and leaving `cdrom` alone, then reboot.
 
 If the machine will not boot at all, the sequence changes. Boot into Safe Mode, where the filter still loads but the failing path is bypassed, run the same two commands, and reboot. If Safe Mode also fails, use Windows Recovery Environment's command prompt and edit the registry offline by loading the SYSTEM hive:
 
@@ -107,7 +107,7 @@ The practical consequence for anyone managing more than a handful of machines: d
 
 The registry value is also the cheapest thing to check on a machine that is still working, because it survives every uninstaller that never cleaned up after itself and it costs one command to read.
 
-For a single machine, the ten-minute version is enough: check `UpperFilters` on the CDROM class, check the driver dates in that class, and remove anything from the burning-suite era whether or not you have hit the lockout yet. The update that triggers it is chosen by Microsoft's schedule, not yours.
+For a single machine, the ten-minute version is enough: check `UpperFilters` on the CDROM class, check the [driver dates](/posts/9924248d/) in that class, and remove anything from the burning-suite era whether or not you have hit the lockout yet. The update that triggers it is chosen by Microsoft's schedule, not yours.
 
 ## FAQ
 

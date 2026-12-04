@@ -157,7 +157,7 @@ If you must offload, put the layers that matter on the GPU. llama.cpp offloads f
 last layer backwards by default, which is the correct choice — the later layers are
 usually the larger ones and the attention computations there dominate.
 
-Memory bandwidth is what makes CPU offload slow, not compute. DDR5-6000 dual-channel is
+[Memory bandwidth](/posts/99201bc0/) is what makes CPU offload slow, not compute. DDR5-6000 dual-channel is
 about 96 GB/s; a 4090 is about 1008 GB/s. That is a 10× gap, and it is why offloaded
 layers cost roughly 10× the time.
 

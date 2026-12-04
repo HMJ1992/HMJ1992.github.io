@@ -86,7 +86,7 @@ location /ws/ {
 }
 ```
 
-`proxy_send_timeout` governs writes in the other direction and has the same 60-second default; set it to match. `proxy_buffering off` is not strictly required for correctness but prevents Nginx from holding frames in a buffer when the client is slow, which shows up as mysterious latency on busy sockets.
+`proxy_send_timeout` governs writes in the other direction and has the same [60-second default](/posts/7d141026/); set it to match. `proxy_buffering off` is not strictly required for correctness but prevents Nginx from holding frames in a buffer when the client is slow, which shows up as mysterious latency on busy sockets.
 
 ## Choosing timeout values
 

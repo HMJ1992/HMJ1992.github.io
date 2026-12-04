@@ -80,7 +80,7 @@ The 1-hour cache exists for this. It costs $4/MTok to write versus $2.50, so 60%
 
 ## Retries are the hidden multiplier
 
-Both SDKs retry on 429 and 5xx by default. A retried request that already wrote a cache entry may write it again, and a retried request that hit a cache may hit it again — you pay for both. I saw retry overhead between 3% and 11% of total spend depending on how aggressively I was running parallel requests against rate limits.
+Both SDKs retry on 429 and 5xx by default. A retried request that already wrote a cache entry may write it again, and a retried request that hit a cache may hit it again — you pay for both. I saw [retry overhead](/posts/5589d21c/) between 3% and 11% of total spend depending on how aggressively I was running parallel requests against rate limits.
 
 Instrument it rather than guessing:
 

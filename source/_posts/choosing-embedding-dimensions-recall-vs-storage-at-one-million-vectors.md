@@ -86,7 +86,7 @@ Report the curve, not a single point. A curve that is flat from 512 upward means
 
 Truncation is not neutral for all models. Verify it against the full width before shipping — some models degrade sharply past half their dimensions. Re-normalise after truncating, or cosine similarity is comparing unequal norms.
 
-Storage cost is the smaller half of the trade. [Query latency](/posts/d5d67b9d/) scales with dimension too, and at ten million vectors that is the difference between 3 ms and 40 ms p50, which is the difference between an interactive product and a spinner.
+[Storage cost is the smaller half](/posts/f960b89a/) of the trade. [Query latency](/posts/d5d67b9d/) scales with dimension too, and at ten million vectors that is the difference between 3 ms and 40 ms p50, which is the difference between an interactive product and a spinner.
 
 Quantisation changes the maths: with binary quantisation, width matters less because the rescoring pass recovers ranking, and 1,536 binary vectors are smaller than 256 float32. Choose quantisation before choosing width, not after.
 

@@ -56,7 +56,7 @@ Fees are not all that matter. A 0.9% fund that tracks its benchmark well beats a
 
 ## Operating notes
 
-Compare on the total cost line, never the expense ratio alone. Loads, 12b-1 fees and unreported internal transaction costs all compound the same way, and a fund with a low headline ratio and a 1% adviser fee is a 1%+ fund.
+Compare on the total cost line, never the expense ratio alone. Loads, 12b-1 fees and [unreported internal transaction costs](/posts/38ee7644/) all compound the same way, and a fund with a low headline ratio and a 1% adviser fee is a 1%+ fund.
 
 ```python
 def terminal(p, gross, fee, years, contrib=0):
