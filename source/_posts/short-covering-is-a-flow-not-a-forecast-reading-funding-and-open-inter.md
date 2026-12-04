@@ -88,7 +88,7 @@ Stack the two: funding going from extreme negative toward zero plus ETF outflows
 
 ## What the label hides
 
-There is a fourth series nobody quotes in these notes, and it is the one that decides whether a covering rally has legs: the liquidation map. When funding has been deeply negative for a week, leveraged shorts accumulate stop orders just above recent highs, because that is where their margin breaks. Covering does not need a reason to start; it needs a price that touches those stops, and then the exchange does the buying for everyone.
+There is a fourth series nobody quotes in these notes, and it is the one that decides whether a covering rally has legs: the [liquidation map](/posts/7a389009/). When funding has been deeply negative for a week, leveraged shorts accumulate stop orders just above recent highs, because that is where their margin breaks. Covering does not need a reason to start; it needs a price that touches those stops, and then the exchange does the buying for everyone.
 
 That is the mechanism behind the fast, vertical part of a squeeze, and it is why the same positioning that produced a slow bleed down can produce a two-hour candle up. It also means the flow is self-terminating: once the stops are cleared, the forced buyer is gone and price has to stand on its own.
 

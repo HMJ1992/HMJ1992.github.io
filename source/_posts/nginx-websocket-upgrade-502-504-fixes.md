@@ -69,7 +69,7 @@ Two fixes, and you want both.
 
 Raise `proxy_read_timeout` on the WebSocket location. There is no universally correct number; pick one larger than your longest expected quiet period. For most interactive applications something in the 300s–3600s range is reasonable. For a socket that is genuinely idle for hours, a very long timeout just hides dead connections, which is why the second fix matters more.
 
-Make the backend send WebSocket ping frames on an interval. A ping resets the read timeout and doubles as a liveness check — if the peer is gone, the pong never arrives and you can tear the connection down cleanly instead of leaking it. A ping every 30–60 seconds keeps the connection alive under any sane `proxy_read_timeout` and lets you detect half-open TCP connections that would otherwise sit there until the kernel gives up.
+Make the backend send WebSocket ping frames on an interval. A ping resets the read timeout and doubles as a liveness check — if the peer is gone, the pong never arrives and you can tear the connection down cleanly instead of leaking it. A ping every 30–60 seconds keeps the connection alive under any sane `proxy_read_timeout` and lets you detect [half-open TCP connections](/posts/6793bd06/) that would otherwise sit there until the kernel gives up.
 
 ```nginx
 location /ws/ {

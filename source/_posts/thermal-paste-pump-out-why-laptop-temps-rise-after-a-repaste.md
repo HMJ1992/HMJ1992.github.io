@@ -66,7 +66,7 @@ One 15-minute cycle above 60 °C seats the pad. Expect about 3 °C of steady-sta
 
 ## Weekly signal
 
-Log package temperature and sustained clock under the same load once a week. A 5 °C rise with a matching clock drop over weeks is pump-out; a single-step jump is dust; a slow ramp with [a rising fan speed](/posts/4f7c2dfb/) is a clogged filter.
+Log package temperature and sustained clock under the same load once a week. A 5 °C rise with a matching clock drop over weeks is pump-out; a single-step jump is dust; a slow ramp with [a rising fan speed](/posts/4f7c2dfb/) is [a clogged filter](/posts/c20556ba/).
 
 ## FAQ
 

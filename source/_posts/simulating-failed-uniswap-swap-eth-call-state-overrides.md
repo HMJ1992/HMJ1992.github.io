@@ -30,13 +30,13 @@ A V3 swap is not a single contract call to a pool. The periphery `SwapRouter` (a
 3. The pool computes the new price and output amount, calls back into the router's `uniswapV3SwapCallback`, which pays `tokenIn` to the pool.
 4. The pool sends `tokenOut` to the recipient.
 
-The revert conditions you care about live in three places: the router (insufficient allowance, `Too little received` from the slippage check), the pool (`SPL` for a price limit breach, `LOK` for reentrancy lock), and the token (`STF` for transfer failure, or a custom error from a fee-on-transfer token). Being able to see which one fired is the whole point of simulating.
+The revert conditions you care about live in three places: the router (insufficient allowance, `Too little received` from the slippage check), the pool (`SPL` for a price limit breach, `LOK` for reentrancy lock), and the token (`STF` for transfer failure, or a custom error from a [fee-on-transfer token](/posts/ccceb6fe/)). Being able to see which one fired is the whole point of simulating.
 
 The `sqrtPriceLimitX96` argument is the one people forget. If you set it to zero the pool uses its default limit; if you set it to a value that the swap would cross, you get `SPL` and no swap. A sandwich is, mechanically, a swap whose realized price moved past your limit before your transaction landed.
 
 ## Forking a block and pinning it with a block hash
 
-You need an archive node or a fork provider that serves historical state. `eth_call` against `latest` on a public RPC will not reproduce a sandwich that happened at block N; you need the state at N.
+You need an [archive node](/posts/ec8c39dd/) or a fork provider that serves historical state. `eth_call` against `latest` on a public RPC will not reproduce a sandwich that happened at block N; you need the state at N.
 
 Start anvil (Foundry) or a Hardhat node with a fork URL:
 

@@ -67,7 +67,7 @@ Titanium's advantage is at 50% and up. On a 90 W load the gap to gold is 2–3 p
 
 ## Monthly check
 
-Wall kWh from the meter, compared with the previous month. A rising figure at unchanged workload is a drive spinning up, a fan stuck on, or a supply degrading — all cheaper to fix than the bill.
+Wall kWh from the meter, compared with the previous month. A rising figure at unchanged workload is [a drive spinning up](/posts/35b268a0/), a fan stuck on, or a supply degrading — all cheaper to fix than the bill.
 
 ## FAQ
 

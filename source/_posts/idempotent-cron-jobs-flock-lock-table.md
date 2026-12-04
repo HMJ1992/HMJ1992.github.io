@@ -16,7 +16,7 @@ abbrlink: f9f837e8
 
 **Bottom line:** Overlapping schedules and retries cause most duplicate cron runs, and you can stop both with `flock` for host-local exclusion plus a database lock row for cross-host exclusion, in under 20 lines of shell.
 
-The pattern below assumes you run the same job on more than one host — a pair of app servers, a primary/standby pair, or a small fleet behind a scheduler. `flock` alone handles the single-host case cleanly and costs nothing. It cannot see other machines, so on a fleet you also need a shared arbiter. A row in your existing database is the cheapest arbiter you already have.
+The pattern below assumes you run the same job on more than one host — [a pair of app servers](/posts/7c1f4a92/), a primary/standby pair, or a small fleet behind a scheduler. `flock` alone handles the single-host case cleanly and costs nothing. It cannot see other machines, so on a fleet you also need a shared arbiter. A row in your existing database is the cheapest arbiter you already have.
 
 ## Why duplicates happen when your code is correct
 

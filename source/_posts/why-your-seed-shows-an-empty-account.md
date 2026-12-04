@@ -44,7 +44,7 @@ A 12-word seed imported into an EVM wallet produces a valid but unrelated addres
 
 ## The habit that prevents this
 
-Record the path alongside the seed whenever you create an account, and for anything with real value use a hardware wallet where the path is pinned by the device. Recovery notes without a path are half a backup.
+Record the path alongside the seed whenever you create an account, and for anything with real value [use a hardware wallet](/posts/49b01238/) where the path is pinned by the device. Recovery notes without a path are half a backup.
 
 Never generate "a new account" from a seed you are trying to recover — you will get index 0 of the default path and conclude the funds are gone.
 

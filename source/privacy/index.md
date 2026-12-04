@@ -8,7 +8,7 @@ description: How Bytecraft handles data — analytics, advertising cookies, your
 keywords: privacy policy, cookies, gdpr, ccpa, adsense privacy
 ---
 
-Last updated: 3 December 2026
+Last updated: 4 December 2026
 
 This policy explains what data Bytecraft collects, why, and what you can do about
 it. It applies to this website only.
@@ -17,7 +17,7 @@ it. It applies to this website only.
 
 - No account, no login, no newsletter signup is required to read anything here.
 - I do not sell personal data. I do not run a customer database.
-- Two third parties can set cookies on this site: an analytics service and
+- Two third parties receive data from this site: an analytics service and
   advertising partners. Both are described below, and both can be refused.
 
 ## Information collected automatically
@@ -31,9 +31,23 @@ is governed by the [GitHub Privacy Statement](https://docs.github.com/en/site-po
 
 ## Analytics
 
-This site uses privacy-friendly analytics that does not build cross-site profiles
-and does not use cookies to track you between websites. Aggregate page-view counts
-are used to decide which topics are worth writing about.
+This site uses [Plausible](https://plausible.io), a privacy-friendly analytics tool
+that I self-host. What it records per page view:
+
+- the page URL, the referring site, and the country the request came from
+- device type, browser, operating system, and screen size
+- whether the visit was triggered by a campaign parameter
+
+It does **not** use cookies, does not write anything to your device, and does not
+build a cross-site profile. A visitor is identified for the length of one day by a
+salted hash of IP address, user agent and domain; the salt is discarded every 24
+hours, so the hash cannot be traced back to a person or reused to follow you to
+another site. No personal data is sold or shared. Aggregate counts are used only to
+decide which topics are worth writing about.
+
+Because nothing is stored on your device, no consent banner is required for
+analytics under the ePrivacy Directive. You can block the script with any content
+blocker and the site still works.
 
 ## Advertising
 
@@ -48,10 +62,11 @@ This site displays advertising served by Google AdSense.
 - You can also opt out of a third-party vendor's use of cookies for personalised
   advertising at [aboutads.info](https://www.aboutads.info/choices/).
 
-For visitors in the European Economic Area, the United Kingdom and Switzerland, a
-consent banner is shown before any non-essential cookie is set, and advertising
-cookies are only used if you agree. You can change or withdraw that consent at any
-time through the same banner, reachable from the link in the site footer.
+For visitors in the European Economic Area, the United Kingdom and Switzerland,
+Google shows a consent message before any advertising cookie is set, and ads are
+only personalised if you agree. To withdraw consent, clear this site's cookies in
+your browser and reload the page — the message appears again and you can choose
+differently.
 
 ## Your rights under GDPR and CCPA
 

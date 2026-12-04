@@ -54,7 +54,7 @@ The handler shuts down after a configurable 180 s of `ONBATT`, giving short outa
 
 ## Auto-restart
 
-BIOS "AC restore → power on", plus `systemctl enable nut-monitor`. After an outage the host comes back unattended; without the BIOS setting it waits for someone to press a button at 3 a.m.
+BIOS "AC restore → power on", plus `systemctl enable nut-monitor`. After an outage [the host comes back unattended](/posts/ad183e80/); without the BIOS setting it waits for someone to press a button at 3 a.m.
 
 ## Testing
 

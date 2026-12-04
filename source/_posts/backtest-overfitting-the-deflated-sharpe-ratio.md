@@ -45,7 +45,7 @@ Count every parameter set actually evaluated, including the ones deleted after a
 
 ## Out-of-sample is the real test
 
-Hold out the last 30% of the period untouched until the parameter choice is final. One clean out-of-sample run beats any amount of deflation on the in-sample set.
+Hold out the last 30% of the period untouched until the parameter choice is final. One clean [out-of-sample](/posts/6c639f25/) run beats any amount of deflation on the in-sample set.
 
 ## Walk-forward
 

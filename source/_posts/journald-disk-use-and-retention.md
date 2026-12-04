@@ -48,7 +48,7 @@ journalctl --vacuum-time=14d
 
 ## What to forward off-box
 
-Any log that matters for incidents: auth failures, OOM kills, disk errors. A 100-line `journalctl` tail shipped to a chat webhook or syslog is 30 lines of config and survives lost hardware.
+Any log that matters for incidents: auth failures, OOM kills, disk errors. A 100-line `journalctl` tail shipped to a chat webhook or syslog is 30 lines of config and [survives lost hardware](/posts/f5fee6c6/).
 
 ## Verify
 

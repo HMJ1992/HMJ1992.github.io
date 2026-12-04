@@ -39,7 +39,7 @@ Batch the pairs — one call per candidate is 100 sequential matmuls and roughly
 
 ## API trade-offs
 
-Worth it when: the GPU is elsewhere, volume is bursty, and 400 ms is inside the budget. Not worth it when: you need p99 under 200 ms, the corpus is small enough that a local model fits, or [per-query cost](/posts/f960b89a/) matters more than ops time.
+Worth it when: the GPU is elsewhere, [volume is bursty](/posts/5589d21c/), and 400 ms is inside the budget. Not worth it when: you need p99 under 200 ms, the corpus is small enough that a local model fits, or [per-query cost](/posts/f960b89a/) matters more than ops time.
 
 The API also gives you a reranker you did not have to evaluate, host or patch — real value if the team has no ML ops.
 
@@ -79,7 +79,7 @@ CPU reranking at 38 pairs/second means 100 candidates is 2.6 s: fine for nightly
 1. NDCG rises, p99 doubles → candidate count too high, halve it before shrinking the model
 2. NDCG falls after a model change → check truncation, the pair may be longer than the window
 3. p99 spikes on a subset of queries → those queries retrieve garbage; fix retrieval, not the reranker
-4. API timeouts during peaks → no local fallback; add one, even a weak local model
+4. [API timeouts during peaks](/posts/72bc89ce/) → no local fallback; add one, even a weak local model
 
 ## Rollout
 

@@ -31,7 +31,7 @@ SMR overlaps tracks; writing one track partially destructs the next, so the driv
 
 ## Where it is fine
 
-Write-once archival, single-disk external backup, media playback, and any workload with mostly reads. The cache absorbs modest bursts.
+Write-once archival, single-disk external backup, media playback, and any workload with mostly reads. [The cache absorbs modest bursts](/posts/3f5b5b53/).
 
 ## Identifying one
 

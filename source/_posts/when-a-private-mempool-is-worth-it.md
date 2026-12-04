@@ -35,7 +35,7 @@ Pure private drops 18% of attempts to "eventually, or never". Rebroadcasting pub
 
 - Under $2k: public with tight slippage. Sandwich profit is under the gas cost.
 - $2k–$20k: private with public [rebroadcast](/posts/1b4f526e/) after one block.
-- Over $20k: private only, accept the latency, split into chunks rather than raising slippage.
+- Over $20k: private only, accept the latency, split into chunks rather than [raising slippage](/posts/55c730ea/).
 
 ## The settings that matter
 
@@ -62,7 +62,7 @@ One block is the right interval. Shorter and the private path serves no purpose;
 
 ## Fee discipline
 
-Keep `maxFeePerGas` within 3× base. Builders drop wild ceilings, and the private path has no mempool to sit in until the base fee catches up. Priority fee above the 60th percentile is usually enough; padding it further buys nothing.
+Keep `maxFeePerGas` within 3× base. Builders drop wild ceilings, and the private path has no mempool to sit in until the [base fee catches up](/posts/32e249ff/). Priority fee above the 60th percentile is usually enough; padding it further buys nothing.
 
 ## Size thresholds that move
 

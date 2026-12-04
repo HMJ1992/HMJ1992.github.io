@@ -79,7 +79,7 @@ Times are dominated by on-device word entry, not computation. PBKDF2 at 2048 ite
 
 Three failure classes showed up, in order of frequency:
 
-**Passphrase drift.** I typed the passphrase with a transposed character on one run. The wallet accepted it, derived a valid seed, and showed an empty account. Nothing on screen said "wrong passphrase." I only caught it because I had pre-recorded the expected first address. If you use a BIP39 passphrase, your backup must include enough information to detect a wrong passphrase without storing the passphrase itself — a checksum of the expected xpub, or the first address, written down separately.
+**Passphrase drift.** I typed the passphrase with a transposed character on one run. The wallet accepted it, derived a valid seed, and [showed an empty account](/posts/c2cc401f/). Nothing on screen said "wrong passphrase." I only caught it because I had pre-recorded the expected first address. If you use a BIP39 passphrase, your backup must include enough information to detect a wrong passphrase without storing the passphrase itself — a checksum of the expected xpub, or the first address, written down separately.
 
 **Word ambiguity under bad handwriting.** My own card had a word that could read as two different list entries. The checksum caught it, which is the system working as designed, but it cost a full re-entry. Print backups or use a metal stamp; handwriting degrades.
 

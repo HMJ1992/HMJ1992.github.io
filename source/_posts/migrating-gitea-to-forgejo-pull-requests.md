@@ -80,7 +80,7 @@ sudo journalctl -u forgejo -f
 
 Forgejo applies its schema migrations automatically on startup. On a mid-sized instance (a few hundred repositories, tens of thousands of issues) this completes in well under a minute; on a very large one it can take several minutes. Do not interrupt it. If the process exits non-zero, read the migration error before doing anything else — the database is now in a partially migrated state and your rollback is the backup, not a retry.
 
-Before declaring success, flush the queues. The upgrade guide calls this out specifically because queues hold serialized data that is not guaranteed to be backward compatible between versions:
+Before declaring success, [flush the queues](/posts/f9f837e8/). The upgrade guide calls this out specifically because queues hold serialized data that is not guaranteed to be backward compatible between versions:
 
 ```bash
 sudo -u git /usr/local/bin/forgejo manager flush-queues \

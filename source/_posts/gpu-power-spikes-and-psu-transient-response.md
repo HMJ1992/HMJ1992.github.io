@@ -45,7 +45,7 @@ A wattmeter with peak hold, or a shunt on the 12 V line. Average-only meters are
 
 ## The rule that survives
 
-Pick the PSU for the transient column, not the TDP column, then take one size up if the machine also runs CPU-heavy work alongside the GPU. Undersized supplies do not merely crash — they degrade the whole system's stability in ways that look like software.
+Pick the PSU for the transient column, not the TDP column, then take one size up if the machine also runs CPU-heavy work alongside the GPU. Undersized supplies do not merely crash — they degrade [the whole system's stability](/posts/c412fa5c/) in ways that look like software.
 
 ## Operating notes
 

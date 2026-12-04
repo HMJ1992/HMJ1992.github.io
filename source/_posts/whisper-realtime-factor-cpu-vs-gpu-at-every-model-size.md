@@ -56,7 +56,7 @@ Bulk offline transcription of already-published podcasts, overnight batch jobs w
 
 ## Quantisation
 
-`faster-whisper` with int8 on CPU roughly halves RTF at `small` and above with a 0.3–0.8 WER penalty. It is the correct choice for a CPU-only box that must do `small`. CTranslate2 `compute_type="int8_float16"` on GPU cuts VRAM about 40% with negligible quality change — relevant when the GPU is also serving something else.
+`faster-whisper` with int8 on CPU roughly halves RTF at `small` and above with a 0.3–0.8 WER penalty. It is the correct choice for a CPU-only box that must do `small`. CTranslate2 `compute_type="int8_float16"` on GPU [cuts VRAM about 40%](/posts/99201bc0/) with negligible quality change — relevant when the GPU is also serving something else.
 
 ## What to instrument
 

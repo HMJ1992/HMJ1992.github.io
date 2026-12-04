@@ -89,7 +89,7 @@ Multi-source claims (three papers behind one sentence) need support from any one
 
 ## Rollout
 
-Start in shadow mode: run the detectors, publish anyway, log the results. Once precision is measured and stable, make `no` a hard block and `partial` a review queue. Different severities per document type — a technical post tolerates a bad citation better than a medical one.
+Start in [shadow mode](/posts/dacf1510/): run the detectors, publish anyway, log the results. Once precision is measured and stable, make `no` a hard block and `partial` a review queue. Different severities per document type — a technical post tolerates a bad citation better than a medical one.
 
 ## FAQ
 

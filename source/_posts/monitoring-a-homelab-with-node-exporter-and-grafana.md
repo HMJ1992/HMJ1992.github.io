@@ -54,7 +54,7 @@ Every rule needs `for:` so a blip does not page. Route warnings to a muted chann
 
 ## Grafana as secondary
 
-One dashboard per host with CPU, memory, disk trend, network and temperatures. Read it when an alert fires; do not monitor it as a primary surface.
+One dashboard per host with CPU, memory, disk trend, network and [temperatures](/posts/ac7156fa/). Read it when an alert fires; do not monitor it as a primary surface.
 
 ## Operating notes
 

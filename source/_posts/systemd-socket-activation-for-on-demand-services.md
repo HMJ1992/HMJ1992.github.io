@@ -61,7 +61,7 @@ Leave `TimeStopSec` empty for services that should persist after first use; set 
 
 ## When not to use it
 
-- Services with a 3 s warm-up and a client timeout of 2 s
+- Services with a 3 s warm-up and a [client timeout](/posts/a0e39a49/) of 2 s
 - Anything holding in-memory state that a restart loses
 - High-frequency services, where the start cost is noise
 

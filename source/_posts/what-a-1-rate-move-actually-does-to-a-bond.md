@@ -40,7 +40,7 @@ Buying a 20-year bond for its 4% coupon and calling it safe. It is safe only if 
 
 ## Duration of a portfolio
 
-Value-weighted average of holdings. A "[bond fund](/posts/9d2c5e18/)" with 6.5 duration moves about ±6.5% per 1% — the same risk as a 7-year bond, whether or not the label says short-term. Check the reported effective duration before believing a category name.
+[Value-weighted average of holdings](/posts/fed94786/). A "[bond fund](/posts/9d2c5e18/)" with 6.5 duration moves about ±6.5% per 1% — the same risk as a 7-year bond, whether or not the label says short-term. Check the reported effective duration before believing a category name.
 
 ## The arithmetic to keep
 

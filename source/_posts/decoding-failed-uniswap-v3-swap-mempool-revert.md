@@ -27,7 +27,7 @@ Uniswap V3 is a binary contract system: a factory, the pools it deploys, and a p
 
 The periphery is what your wallet usually calls. `SwapRouter.sol` handles single-hop (x to y) and multihop (x to y to z) trades. Multihop matters for debugging because a revert can originate in the second or third pool, not the first. The router also enforces the deadline and the `amountOutMinimum` you signed.
 
-A V3 swap moves the pool's sqrt price along the tick range, consuming liquidity in each initialized tick it crosses. If the price impact of your size exceeds the liquidity available before your `sqrtPriceLimit`, or if the output falls below `amountOutMinimum`, the pool or router reverts. The revert reason is usually `Too little received` from the router or a slippage check inside the pool callback.
+A V3 swap moves the pool's sqrt price along the tick range, consuming liquidity in each initialized tick it crosses. If the price impact of your size exceeds the liquidity available before your `sqrtPriceLimit`, or if the output falls below `amountOutMinimum`, the pool or router reverts. The [revert reason](/posts/5367de6e/) is usually `Too little received` from the router or a slippage check inside the pool callback.
 
 ## Getting the transaction and its context
 

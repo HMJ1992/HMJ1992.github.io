@@ -24,7 +24,7 @@ abbrlink: 86f58416
 | Task definition changes monthly | yes | no |
 | Style imitation | partially | yes |
 
-Fine-tuning teaches form and decision boundaries. It cannot teach facts it never saw, and it overfits to whatever inconsistency lives in your labels.
+Fine-tuning teaches form and decision boundaries. It cannot teach facts it never saw, and it [overfits](/posts/f1db2aa9/) to whatever inconsistency lives in your labels.
 
 ## The label audit comes first
 

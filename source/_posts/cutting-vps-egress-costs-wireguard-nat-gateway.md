@@ -126,7 +126,7 @@ The gateway's `wg0.conf` should list peers explicitly. A peer with `AllowedIPs =
 
 **Rules lost on reboot.** `iptables -L` after a reboot shows an empty `nat` table. Save with `iptables-save > /etc/iptables/rules.v4` and confirm the restore unit is enabled.
 
-**Single point of failure.** The gateway dies and every workload behind it loses egress. Either accept the outage window, or run a second gateway with a second peer and a higher-metric route on the workload so failover is automatic. A health check that curls through the tunnel and flips the route is a few lines of shell.
+**[Single point of failure](/posts/3a81017a/).** The gateway dies and every workload behind it loses egress. Either accept the outage window, or run a second gateway with a second peer and a higher-metric route on the workload so failover is automatic. A health check that curls through the tunnel and flips the route is a few lines of shell.
 
 ## FAQ
 

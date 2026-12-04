@@ -35,7 +35,7 @@ That last column is the part the dialog omits. The grant is powerful, it is not 
 
 ## Finding every binary that holds it
 
-The grant lives in the TCC database, one per user plus a system-wide one. The system database is protected; reading it needs Full Disk Access for your terminal, so run this from a shell that already has it.
+The grant lives in the TCC database, one per user plus a system-wide one. The system database is protected; reading it needs Full Disk Access for your terminal, so [run this from a shell that already has it](/posts/4fae3537/).
 
 ```bash
 sudo sqlite3 "/Library/Application Support/com.apple.TCC/TCC.db" \

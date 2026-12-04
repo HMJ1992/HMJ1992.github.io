@@ -53,7 +53,7 @@ Run all four checks against the implementation, not the proxy. An unverified imp
 
 ## Revocation as the fallback
 
-If checks pass but time is short, grant an exact allowance, watch the first transaction, then `approve(spender, 0)`. That bounds the blast radius to one call.
+If checks pass but time is short, [grant an exact allowance](/posts/873292b4/), watch the first transaction, then `approve(spender, 0)`. That bounds the blast radius to one call.
 
 ## Red flags worth abandoning for
 

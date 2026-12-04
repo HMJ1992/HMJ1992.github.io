@@ -50,7 +50,7 @@ If the transaction no longer matters, send 0 ETH to yourself at the same nonce w
 
 - Always cap `maxFeePerGas` at a sane multiple of current base — a 20× cap survives a spike
 - Watch base fee in the sending loop; pause submissions when it moves > 40% in a minute
-- On L2, remember the sequencer sets ordering and a too-low tip stalls even when L1 is calm
+- [On L2, remember the sequencer](/posts/8dcad3f5/) sets ordering and a too-low tip stalls even when L1 is calm
 
 ## Do not
 

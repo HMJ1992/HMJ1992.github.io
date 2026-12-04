@@ -41,7 +41,7 @@ A query with three sorts allocates three times. Forty connections with a 64 MB `
 
 ## Connections
 
-Every connection is a process with its own memory. Beyond roughly 40 on 8 GB, throughput falls. Put pgbouncer in front in transaction mode and cap the pool at 20.
+Every connection is a process with its own memory. Beyond roughly 40 on 8 GB, throughput falls. Put pgbouncer in front in [transaction mode](/posts/ec1b1897/) and cap the pool at 20.
 
 ## Monitoring with the right signals
 

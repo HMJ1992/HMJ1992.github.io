@@ -54,7 +54,7 @@ The signature covers chain id, verifying contract, nonce, deadline and value. A 
 
 ## Revoking
 
-`approve(spender, 0)` costs ~29k gas warm. Build a revoke sweep into your habits after any session where you granted infinite. More than a handful of live infinite allowances to unaudited contracts is a standing liability.
+`approve(spender, 0)` costs ~29k gas warm. Build a revoke sweep into your habits after any session where you granted infinite. More than a handful of [live infinite allowances](/posts/56d73ad5/) to unaudited contracts is a standing liability.
 
 ## Operating notes
 

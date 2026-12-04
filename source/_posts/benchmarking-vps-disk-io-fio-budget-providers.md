@@ -104,7 +104,7 @@ If `nr_requests` is tiny or the scheduler is `none` on a device that clearly ben
 
 ## What the numbers mean per workload
 
-Sequential throughput predicts almost nothing about database behaviour. A PostgreSQL instance doing 2,000 small transactions per second generates a stream of 8K page writes and WAL appends; what it needs is low-latency random writes with a deep enough queue, not a 500 MB/s stream. Provider D, the sequential winner, would be my last choice for that workload among A, B, D, and E.
+Sequential throughput predicts almost nothing about database behaviour. A [PostgreSQL instance](/posts/d82423d5/) doing 2,000 small transactions per second generates a stream of 8K page writes and WAL appends; what it needs is low-latency random writes with a deep enough queue, not a 500 MB/s stream. Provider D, the sequential winner, would be my last choice for that workload among A, B, D, and E.
 
 The mixed 70/30 job is the closest cheap proxy for OLTP. On provider C it produced a write P99 above 30 ms at iodepth 32, which translates to visible query latency spikes the moment you have more than a handful of concurrent writers. On provider A the same job stayed under 3 ms at P99.
 

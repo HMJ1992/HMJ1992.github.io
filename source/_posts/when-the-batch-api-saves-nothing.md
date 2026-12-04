@@ -44,7 +44,7 @@ Without that `assert`, silent holes appear where a batch item expired and nothin
 
 ## What belongs in a batch
 
-Backfills of historical rows, nightly re-summarisation, bulk classification of a static corpus, evaluation runs over a fixed set. All have a human to notice a day's delay and a natural retry window.
+Backfills of historical rows, nightly re-summarisation, bulk classification of a static corpus, [evaluation runs over a fixed set](/posts/dc7052ae/). All have a human to notice a day's delay and a natural retry window.
 
 Realtime belongs to: synchronous user requests, anything a second request depends on, and jobs under roughly 500k tokens where the dollar saving is smaller than the review cost.
 
@@ -57,7 +57,7 @@ Realtime belongs to: synchronous user requests, anything a second request depend
 
 ## The honest summary
 
-Batch is a 50% discount on the token line and a 2–5× increase in the code you have to maintain. Model the total, not the price sheet. If the job is small and hourly, stay synchronous and put the engineering into caching instead — the same 50% with none of the reconciliation.
+Batch is a 50% discount on the token line and a 2–5× increase in the code you have to maintain. Model the total, not the price sheet. If the job is small and hourly, stay synchronous and [put the engineering into caching](/posts/86f58416/) instead — the same 50% with none of the reconciliation.
 
 ## Designing the measurement
 

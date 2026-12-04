@@ -21,7 +21,7 @@ cron will happily start a second copy of a job while the first is still running.
 
 cron has no concept of a job. It has a schedule and a command line. At the appointed minute it forks a shell and walks away. If the previous invocation is still running, cron does not know and does not care. The classic mitigation is a PID file or a `flock` wrapper written by hand, and half the cron entries in the wild have neither.
 
-systemd models the scheduled thing as a unit. The timer unit activates a service unit, and the service unit has a state: `inactive`, `activating`, `active`, `deactivating`, `failed`. The timer man page is explicit about what happens on a tick: if the unit to activate is already active when the timer elapses, it is not restarted, it is simply left running, and there is no concept of spawning new service instances. That single sentence removes the most common class of overlap bug.
+[systemd](/posts/2294380d/) models the scheduled thing as a unit. The timer unit activates a service unit, and the service unit has a state: `inactive`, `activating`, `active`, `deactivating`, `failed`. The timer man page is explicit about what happens on a tick: if the unit to activate is already active when the timer elapses, it is not restarted, it is simply left running, and there is no concept of spawning new service instances. That single sentence removes the most common class of overlap bug.
 
 Two consequences follow from the same paragraph. A service with `RemainAfterExit=yes` stays active after its main process exits, so a repetitive timer will activate it exactly once and then never again — it is permanently "already active". And a target unit, which by default does not deactivate itself, can be re-triggered only if you set `StopWhenUnneeded=yes` on it. If your timer appears to fire once and then go quiet, check for `RemainAfterExit` first.
 
@@ -73,7 +73,7 @@ A few deliberate choices. `OnBootSec=2min` combined with `OnUnitActiveSec=15min`
 
 The timer prevents a *new activation* while the service is active. It does not prevent a human running `systemctl start backup-sync.service` by hand, a second timer pointing at the same script, or a stale unit file from an old deployment. The lock makes the invariant hold regardless of who starts the job.
 
-`flock` takes an advisory lock on a file or directory, creating it if needed, and by default waits until the lock is available. The flags in the unit above do something specific:
+`flock` takes an [advisory lock](/posts/1991ac58/) on a file or directory, creating it if needed, and by default waits until the lock is available. The flags in the unit above do something specific:
 
 | Flag | Effect | Why it is there |
 |---|---|---|

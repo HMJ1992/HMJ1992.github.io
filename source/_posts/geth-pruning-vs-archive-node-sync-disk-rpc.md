@@ -101,7 +101,7 @@ This is the part that surprises people. A pruned node answers everything about t
 | `debug_traceCall` (old block) | no | yes |
 | `eth_getLogs` over old ranges | yes (receipts in freezer) | yes |
 
-The distinction that matters: block bodies and receipts survive pruning because they live in the freezer. State does not. So anything that reads a receipt or a log works forever; anything that re-executes against historical state does not. `eth_getLogs` over an old range is fine. `eth_call` with an old block tag is not.
+The distinction that matters: block bodies and receipts survive pruning because they live in the freezer. State does not. So anything that reads a receipt or a log works forever; anything that [re-executes against historical state](/posts/13e2c47a/) does not. `eth_getLogs` over an old range is fine. `eth_call` with an old block tag is not.
 
 If you are unsure whether your node can serve a request, probe it before pointing an application at it:
 

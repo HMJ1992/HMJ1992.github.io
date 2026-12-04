@@ -50,7 +50,7 @@ The `trap` guarantees the restart even if `tar` fails. Without it, one error lea
 
 ## Application-level dumps
 
-Where the app supports it, dump rather than copy files: `pg_dump`, `sqlite3 .backup`, `mysqldump`. These are consistent by construction and usually smaller. A PostgreSQL volume copy without a dump is only safe with a filesystem snapshot underneath.
+Where the app supports it, dump rather than copy files: `pg_dump`, `sqlite3 .backup`, `mysqldump`. These are consistent by construction and usually smaller. A [PostgreSQL volume copy](/posts/2e140964/) without a dump is only safe with a filesystem snapshot underneath.
 
 ## Verify the restore
 

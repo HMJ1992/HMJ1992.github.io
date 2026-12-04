@@ -88,6 +88,6 @@ The second run, into a 95% full drive, tells you what happens when the SLC windo
 
 ## What to buy it for
 
-Read-mostly nodes: container image caches, model weight stores, media serving, a Prometheus or Loki box whose writes are small and steady. In those roles the 1.92 TB model's 22 MB/s budget is comfortable, the read specs are the same as the big capacity, and the E1.S footprint buys back drive bay space you can spend on GPUs.
+Read-mostly nodes: [container image caches](/posts/e1594942/), model weight stores, media serving, a Prometheus or Loki box whose writes are small and steady. In those roles the 1.92 TB model's 22 MB/s budget is comfortable, the read specs are the same as the big capacity, and the E1.S footprint buys back drive bay space you can spend on GPUs.
 
 Do not buy it as a backup target that ingests a nightly full, as a database primary with a write-ahead log on the same device, or as the landing zone for a video pipeline. Those workloads want capacity-scaled endurance, and the 7.68 TB model at 88.9 MB/s of budget is the version to price instead. The per-terabyte cost looks worse until you divide by the endurance you are actually consuming, at which point the small drive is the expensive one.

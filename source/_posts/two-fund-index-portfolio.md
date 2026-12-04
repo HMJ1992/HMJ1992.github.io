@@ -62,13 +62,13 @@ inside an ISA are fine but outside it you owe tax on the notional distribution. 
 wrapper decides this, not the fund.
 
 **Domicile matters more than the index.** An S&P 500 ETF domiciled in Ireland and one
-domiciled in the US hold the same stocks but produce different withholding tax outcomes
+domiciled in the US hold the same stocks but produce different [withholding tax outcomes](/posts/38ee7644/)
 for a non-US investor. The difference is roughly 15% of the dividend yield per year,
 compounding. Before buying, check the fund's domicile, not just its ticker.
 
 ## Allocation: the only real decision
 
-The equity/bond split sets the size of the worst drawdown you will experience. That is
+The [equity/bond split](/posts/f11b1962/) sets the size of the worst drawdown you will experience. That is
 its main job — not maximising return.
 
 | Equity % | Worst 1-year drawdown (historical) | Recovery time |
