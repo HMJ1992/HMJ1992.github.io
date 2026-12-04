@@ -33,7 +33,7 @@ import shutil
 import subprocess
 import sys
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 
 POSTS = "/root/enblog/source/_posts"
 COVERS = "/root/enblog/source/img/covers"
@@ -230,27 +230,97 @@ def field(hue, lshift):
     return Image.composite(img, Image.new("RGB", (W, H), (4, 5, 9)), v)
 
 
-def make(slug, hue, lshift, out_path, icon_size=170):
-    img = field(hue, lshift).convert("RGBA")
+PHOTOS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos")
+
+# One or two stock photos per category. Vendored into tools/photos so a rebuild
+# never needs the network, and so the same post always gets the same background.
+CATEGORY_PHOTO = {
+    "AI": ["photo-1677442136019-21780ecad995", "photo-1461749280684-dccba630e2f6"],
+    "Crypto & Web3": ["photo-1622630998477-20aa696ecb05", "photo-1451187580459-43490279c0fa"],
+    "Investing": ["photo-1611974789855-9c2a0a7236a3", "photo-1498050108023-c5249f4df085"],
+    "Hardware": ["photo-1597872200969-2b65d56bd16b", "photo-1587829741301-dc798b83add3"],
+    "Servers & Network": ["photo-1558494949-ef010cbdcc31", "photo-1544197150-b99a580bb7a8"],
+    "Software": ["photo-1461749280684-dccba630e2f6", "photo-1629654297299-c8506221ca97"],
+    "Self-Hosted": ["photo-1629654297299-c8506221ca97", "photo-1558494949-ef010cbdcc31"],
+    "IT": ["photo-1498050108023-c5249f4df085", "photo-1605745341112-85968b19335b"],
+}
+FALLBACK_PHOTOS = sorted(os.path.basename(f)[:-5] for f in glob.glob(PHOTOS + "/*.webp"))
+
+
+def plate(cat, stem, hue, variant=0):
+    """Photo background for a post, or None if no photo is available.
+
+    Cover-fit with a little zoom and an offset, both derived from the abbrlink, so
+    two posts sharing a source photo do not produce the same crop. Then a scrim
+    scaled to the picture's own brightness, plus a soft dark pool under the mark.
+
+    Photo choice leans on the category but is not locked to it. With two photos per
+    category, seventeen Self-Hosted posts meant eight covers with the same picture
+    and only the crop to tell them apart; `variant` (the post's index within its
+    logo group) and a one-in-three fall-through to the whole pool spread them out.
+    """
+    if not FALLBACK_PHOTOS:
+        return None
+    h = hashlib.sha1(stem.encode()).digest()
+    pool = [p for p in CATEGORY_PHOTO.get(cat, []) if p in FALLBACK_PHOTOS]
+    if not pool or h[9] % 3 == 0:
+        pool = FALLBACK_PHOTOS
+    src_id = pool[(h[0] + variant * 5) % len(pool)]
+    src = os.path.join(PHOTOS, src_id + ".webp")
+    try:
+        im = Image.open(src).convert("RGB")
+    except Exception:
+        return None
+
+    # Zoom 1.00-1.30, then cover-crop at an offset the hash chooses.
+    zoom = 1.0 + (h[2] / 255) * 0.30
+    cw = int(im.width / zoom)
+    ch = int(cw * H / W)
+    if ch > im.height:
+        ch = im.height
+        cw = int(ch * W / H)
+    ox = int((im.width - cw) * (h[4] / 255))
+    oy = int((im.height - ch) * (h[5] / 255))
+    im = im.crop((ox, oy, ox + cw, oy + ch)).resize((W, H), Image.LANCZOS)
+
+    im = ImageEnhance.Color(im).enhance(0.78 + (h[6] / 255) * 0.18)
+    im = ImageEnhance.Brightness(im).enhance(0.84 + (h[7] / 255) * 0.12)
+
+    # Scrim strength follows the picture, not the hash. A bright white office shot
+    # swallowed a white mark whole; a dark server room needed almost nothing. Read
+    # the mean luminance of the centre (where the mark sits) and darken harder the
+    # brighter the photo is.
+    centre = im.crop((W // 4, H // 4, W * 3 // 4, H * 3 // 4)).convert("L")
+    lum = sum(centre.getdata()) / (centre.width * centre.height) / 255.0
+    scrim = 0.30 + max(0.0, min(1.0, (lum - 0.18) / 0.55)) * 0.34 + (h[8] / 255) * 0.05
+
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    for y in range(H):
+        t = max(0.0, (y - H * 0.30) / (H * 0.70))
+        od.line([(0, y), (W, y)], fill=(5, 6, 10, int(255 * scrim * (t ** 1.7))))
+    od.rectangle([0, 0, W, H], fill=(5, 6, 10, int(255 * scrim * 0.45)))
+
+    # Guaranteed local contrast under the mark: a soft dark pool centred where the
+    # logo goes, independent of what the photo is doing there.
+    pool = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    pd = ImageDraw.Draw(pool)
+    r = int(min(W, H) * 0.46)
+    pd.ellipse([W // 2 - r, H // 2 - r, W // 2 + r, H // 2 + r],
+               fill=(4, 5, 9, int(150 + scrim * 120)))
+    pool = pool.filter(ImageFilter.GaussianBlur(70))
+    ov = Image.alpha_composite(ov, pool)
+    return Image.alpha_composite(im.convert("RGBA"), ov)
+
+
+def make(slug, hue, lshift, out_path, icon_size=170, cat=None, variant=0):
+    stem = os.path.basename(out_path).rsplit(".", 1)[0]
+    img = plate(cat, stem, hue, variant)
+    if img is None:
+        img = field(hue, lshift).convert("RGBA")
     ic = rasterise(slug, icon_size)
     if ic is None:
         return None
-
-    # Uniform container. simple-icons vary wildly in silhouette — a filled disc,
-    # a thin diamond, a detailed elephant — so scaling them to one height still
-    # left the row looking uneven. A fixed-size translucent plate with a hairline
-    # border gives every cover the same anchor, and the glyph varies inside it.
-    plate = 300
-    px0, py0 = (W - plate) // 2, (H - plate) // 2
-    chip = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    cd = ImageDraw.Draw(chip)
-    cd.rounded_rectangle([px0, py0, px0 + plate, py0 + plate], radius=74,
-                         fill=(255, 255, 255, 13),
-                         outline=(255, 255, 255, 46), width=2)
-    # Inner highlight along the top edge: reads as a lit surface, not a flat box.
-    cd.arc([px0 + 6, py0 + 6, px0 + plate - 6, py0 + plate - 6],
-           start=200, end=340, fill=(255, 255, 255, 40), width=2)
-    img = Image.alpha_composite(img, chip)
 
     gx, gy = (W - ic.width) // 2, (H - ic.height) // 2
 
@@ -278,7 +348,7 @@ def make(slug, hue, lshift, out_path, icon_size=170):
     n = Image.merge("RGB", (n, n, n))
     img = Image.blend(img.convert("RGB"), ImageChops.overlay(img.convert("RGB"), n), 0.05)
 
-    img.save(out_path, "WEBP", quality=90, method=6)
+    img.save(out_path, "WEBP", quality=82, method=6)
     return out_path
 
 
@@ -361,7 +431,7 @@ def main():
                 lshift = d[1] / 255 - 0.5
             os.makedirs(COVERS, exist_ok=True)
             out = os.path.join(COVERS, f"{p['key']}.webp")
-            if make(slug, hue, lshift, out):
+            if make(slug, hue, lshift, out, cat=p["cat"], variant=idx):
                 made += 1
                 print(f"{p['key']} {slug} {os.path.getsize(out)}B")
                 new_ref = f"/img/covers/{p['key']}.webp"
@@ -375,12 +445,12 @@ def main():
         n = int(sys.argv[sys.argv.index("--sample") + 1])
         os.makedirs("/tmp", exist_ok=True)
         outs = []
-        for p in posts[:n]:
+        for i, p in enumerate(posts[:n]):
             d = hashlib.sha1(p["key"].encode()).digest()
             slug = pick_icon(p["title"], p["tags"], p["cat"], p["slug"])
             hue = CATEGORY_HUE.get(p["cat"], 212)
             o = f"/tmp/cv_{p['key']}.webp"
-            if make(slug, hue, (d[1] / 255 - 0.5), o):
+            if make(slug, hue, (d[1] / 255 - 0.5), o, cat=p["cat"], variant=i):
                 outs.append(o)
                 print(f"  {p['key']:10s} {p['cat']:18s} {slug:14s} -> {o}")
         return 0
@@ -420,7 +490,7 @@ def main():
             hue = CATEGORY_HUE.get(p["cat"], 212) + (d[3] / 255 - 0.5) * 12
             lshift = d[1] / 255 - 0.5
         out = os.path.join(COVERS, f"{p['key']}.webp")
-        if make(slug, hue, lshift, out):
+        if make(slug, hue, lshift, out, cat=p["cat"], variant=idx):
             done += 1
             print(f"  [{i}/{len(posts)}] {p['key']} {slug:14s} {p['title'][:40]}")
             new_ref = f"/img/covers/{p['key']}.webp"
