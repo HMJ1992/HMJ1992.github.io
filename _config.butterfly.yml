@@ -18,8 +18,8 @@ menu:
     DeFi: /categories/crypto/defi/||fa-solid fa-folder
     Ethereum: /categories/crypto/ethereum/||fa-solid fa-folder
     Wallets: /categories/crypto/wallets/||fa-solid fa-folder
-    On-Chain Data: /categories/crypto/onchain/||fa-solid fa-folder
     Bitcoin: /categories/crypto/bitcoin/||fa-solid fa-folder
+    On-Chain Data: /categories/crypto/onchain/||fa-solid fa-folder
     Nodes: /categories/crypto/nodes/||fa-solid fa-folder
   Investing||fa-solid fa-chart-line||hide:
     Brokers: /categories/investing/brokers/||fa-solid fa-folder
