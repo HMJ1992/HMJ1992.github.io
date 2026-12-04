@@ -296,8 +296,16 @@ def plate(cat, stem, hue, variant=0):
     # enough: thirteen Crypto posts over two photos meant the same bitcoin-on-keyboard
     # frame three times in a nine-card grid. Widening every category's pool to about
     # ten makes a repeat rare without putting a mountain landscape on a ZFS post.
-    pool = [p for p in CATEGORY_PHOTO.get(cat, []) if p in FALLBACK_PHOTOS]
-    pool = pool + [g for g in sorted(UNIVERSAL) if g in FALLBACK_PHOTOS and g not in pool]
+    pool_cat = [p for p in CATEGORY_PHOTO.get(cat, []) if p in FALLBACK_PHOTOS]
+    pool_gen = [g for g in sorted(UNIVERSAL) if g in FALLBACK_PHOTOS and g not in pool_cat]
+    # Category photos lead. A neutral frame is fine anywhere, but "rain on a window
+    # at night" under a Ryzen undervolting post is worse than seeing the same server
+    # rack twice: the reader notices the mismatch, not the repeat. Six in ten posts
+    # take a category photo, the rest draw from the neutral set for variety.
+    if pool_cat and (h[9] % 10) < 6:
+        pool = pool_cat
+    else:
+        pool = pool_cat + pool_gen
     if not pool:
         pool = FALLBACK_PHOTOS
     src_id = pool[(h[0] + variant * 5) % len(pool)]
