@@ -93,3 +93,25 @@ Pick a number now, while you are calm, and write it with a date. Something like:
 Then automate the check. Download the holdings file monthly, run the sum, and log it next to the date. It is five minutes of work and it produces a time series, which is the only thing that will tell you whether the concentration is drifting up or has stabilized.
 
 If the number comes back at 45% and your honest reaction is that you are fine with it, that is a valid answer. Write it down too, with the drawdown you are accepting in the same sentence. The failure mode this exercise prevents is not owning the AI trade. It is owning it by accident, at a size you never chose, and discovering the size during the drawdown rather than before it.
+
+## FAQ
+
+**How much of the S&P 500 is tied to the AI buildout?**
+
+By one estimate cited in the article, about four dollars out of every ten in the S&P 500 is riding directly on the AI buildout. That published estimate reflects the widest boundary, which counts chip and hardware names, hyperscaler capex, and second-order exposure like power, cooling, electrical equipment, and data-center REITs.
+
+**How do I calculate the AI weight in my index fund?**
+
+Download your fund's published holdings file, which lists ticker, name and weight, then sum the weights of the names you consider AI-exposed. That is the whole method. Also check how many names make up that sum, since forty names at 1% each behave differently from four names at 10% each.
+
+**What does a 35% theme drawdown cost me if my AI weight is 35%?**
+
+Using the article's simple product arithmetic, a 35% AI weight times a 35% theme drawdown is a loss of about 12.3% of the portfolio. At 25% AI weight the same drawdown costs about 8.8%, and at 45% it costs about 15.8%. These assume everything outside the AI basket stays flat, which the article calls generous.
+
+**Why do second-order AI names like cooling and electrical equipment carry extra risk?**
+
+Their revenue is tied to a capex cycle decided by four or five buyers. A cooling company selling to hyperscalers has one customer type, and a data-center backlog looks like revenue for two years and then stops if orders stop. These names are levered to the same variable, which is what a diversification check is meant to catch.
+
+**Does the AI share of my index stay fixed once I measure it?**
+
+No. Because the S&P 500 is cap-weighted, the index keeps raising the AI weight as long as those stocks outperform. Your position size becomes a function of price, so it grows exactly when you should be trimming. That is why the article recommends logging the look-through number monthly to see whether concentration is drifting up.

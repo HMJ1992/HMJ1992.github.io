@@ -66,11 +66,23 @@ for (const f of files) {
 
   // attr() returns the raw attribute, which is HTML-escaped: a backtick becomes
   // the six characters `&#96;`. Measuring that inflates every description that
-  // quotes a shell command, so unescape before any length test.
+  // quotes a shell command, so unescape before any length test. Named entities
+  // matter too — a post ending in "…" ships as `&hellip;`, worth seven characters
+  // of false length on a description that is exactly at the limit.
+  const NAMED = {
+    amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+    hellip: '…', ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’',
+    ldquo: '“', rdquo: '”', laquo: '«', raquo: '»', bull: '•',
+    middot: '·', deg: '°', times: '×', divide: '÷', minus: '−',
+    rarr: '→', larr: '←', uarr: '↑', darr: '↓', hellips: '…',
+  };
   const unesc = s => s
     .replace(/&#(\d+);/g, (_, d) => String.fromCharCode(+d))
-    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&nbsp;/g, ' ');
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => {
+      const v = NAMED[n.toLowerCase()];
+      return v === undefined ? m : v;
+    });
 
   const title = attr(html, /<title>([\s\S]*?)<\/title>/);
   const descRaw = attr(html, /<meta name="description" content="([^"]*)"/);

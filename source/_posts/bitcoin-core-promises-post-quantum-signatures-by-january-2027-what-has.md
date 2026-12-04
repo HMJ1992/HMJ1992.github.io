@@ -93,3 +93,25 @@ Keep a signed, offline record of which wallet software version produced each add
 ## The decision you can defer
 
 You do not need to move coins in December 2026 because a proposal is due in January 2027. You do need to know which of your coins sit in outputs with an exposed public key, because that set is the one with a deadline attached and the one where the cost of moving is highest. Count them now, while block space is cheap and nobody is queueing.
+
+## FAQ
+
+**Does a January 2027 post-quantum proposal mean my bitcoin will be migrated automatically?**
+
+No. A proposal is a scheduling statement about engineering work, not a consensus change or an activation date. A soft fork cannot force anyone to move coins, so coins in vulnerable outputs stay vulnerable until their owners move them.
+
+**Which bitcoin output types are most exposed to a quantum attacker today?**
+
+Exposure depends on whether a public key already sits on chain. P2PK and P2TR are highest priority, because P2TR commits to a tweaked public key directly, so every Taproot output exposes a key from the moment it is created, spent or not.
+
+**Are unspent P2PKH and P2WPKH outputs vulnerable?**
+
+Not while they remain unspent. Those outputs contain only a hash, and an attacker would need to solve from a known public key. They become high priority the moment you spend from them with a reused address, which permanently exposes a key in public.
+
+**Why are post-quantum signatures a block-space problem rather than a cryptography problem?**
+
+ML-DSA-44 signatures are 2,420 bytes with a 1,312-byte public key, against 64 bytes for Schnorr. A P2WPKH input goes from 264 weight units to about 3,903, so a block fits roughly 1,024 such inputs instead of about 15,000. Consolidating large wallets becomes a multi-block operation.
+
+**What can I do now, before any post-quantum soft fork activates?**
+
+Stop reusing addresses, since that is the only action that changes your exposure today and keeps a hash-protected output from becoming key-exposed. Also inventory what you hold in P2PK and Taproot outputs, and keep a signed offline record of which wallet version produced each address type.

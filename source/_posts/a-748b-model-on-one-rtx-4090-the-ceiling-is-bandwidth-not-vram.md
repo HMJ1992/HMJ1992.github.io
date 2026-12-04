@@ -89,3 +89,25 @@ numactl --cpunodebind=0 --membind=0 ./llama-server -m model.gguf -ngl 99 --no-mm
 `MemorySwapMax=0` is the one that saves you. A host-bound model that starts swapping does not degrade gracefully; it drops from 78 tokens per second to single digits while `top` still shows the process alive, and the first symptom is usually a client timeout that looks like a network problem.
 
 The run to copy is not the 748B number. It is the method: state the checkpoint size in GB, state resident host memory, state tokens per second on a named workload, then divide bandwidth by throughput and see whether the answer is plausible. If it is not, you have found either a measurement error or a model that is less sparse than the marketing claims.
+
+## FAQ
+
+**How can a 748B model run on a 24 GB RTX 4090?**
+
+The weights stay in host memory, not VRAM. In the published run the machine held 468.1 GiB resident host memory with zero swap while the GPU sat at 22.7 of 24.0 GiB. The model is sparse, so only a small slice of parameters participates in each token.
+
+**What determines tokens per second when the model doesn't fit in VRAM?**
+
+Decode is a bandwidth problem: tokens per second equals sustained bandwidth divided by bytes read per token. VRAM capacity does not set the ceiling; bytes moved per active parameter does. Work out that number before buying hardware.
+
+**How many bytes does the model read per token?**
+
+The published 78.76 tokens per second implies a few gigabytes per token, under 1.2% of the 510.3 GB checkpoint. At 350 GB/s of realistic host streaming bandwidth, the implied figure is 4.44 GB per token, or 0.87% of the checkpoint. These are derived figures, not measurements.
+
+**Why is the first token slow compared to decode?**
+
+Prefill has to pull the experts the prompt activates: a short prompt that activates many experts can spend more time in memory than in arithmetic. The recorded run took 4.50 seconds to the first token out of 91.61 seconds total. Short requests also pay the cold-expert penalty repeatedly.
+
+**Why don't more GPUs make a host-bound setup much faster?**
+
+The experts still live in host RAM, so every token crosses PCIe, and the link becomes the bottleneck instead of the host. Four cards give 192 GB of VRAM, but the host bandwidth ceiling was already about 87 tokens per second at 4 GB per token. First-token latency gets worse.

@@ -123,3 +123,25 @@ Pin the tag to the major version, never `latest`, and treat a major bump as a mi
 ## What to do before the next `apk upgrade`
 
 Pin `postgresql18` in `/etc/apk/world` until you have a window and a tested restore, take a dump you have verified by restoring it somewhere harmless, and write down the collation of every database you own. Then run the upgrade with the old data directory moved aside rather than deleted, and keep it for a week. The package manager will not warn you, the service will not start, and the error it prints will be about a catalog version rather than about the backup you did not take.
+
+## FAQ
+
+**Why won't PostgreSQL start after an Alpine 3.25 apk upgrade?**
+
+The postgresql package resolves to version 19 and replaces the old binaries, but the data directory was initialized by version 18. The server refuses to start because of an incompatible catalog version. On a worse outcome you get a partially started server and a backup job that has been silently failing since the upgrade.
+
+**How do I check which PostgreSQL versions are installed on Alpine?**
+
+Alpine splits the server and client, and the version is in the package name, so an upgrade can leave both versions installed side by side. Run `apk info -v | grep -i postgres` to list them. Then use `apk info -L postgresql19` to find where the new package puts its binaries and data.
+
+**Should I use pg_dumpall or pg_upgrade to migrate to PostgreSQL 19?**
+
+For anything under a few hundred gigabytes, dump and restore is the right answer: it is slow but low-risk, produces a tested backup, and does not care about collation differences because the new cluster is initialized fresh. Use `pg_upgrade --link` only when the dump window is too long, since a failed upgrade can leave you with neither cluster.
+
+**How do I avoid data loss when migrating PostgreSQL on Alpine?**
+
+Dump the whole cluster with `pg_dumpall`, verify the dump has content and ends cleanly, then move the old data directory aside rather than deleting it. Initialize the new cluster with the locale you want and restore into it. Keeping the old directory for a week buys you a rollback that takes one command.
+
+**Does changing the locale during a PostgreSQL migration affect query results?**
+
+Yes. If the old cluster used a different collation, sorting order in indexes changes, and a query with `ORDER BY name` can return rows in a different order. That is a different collation rather than a bug, and it shows up as a failing test rather than a corrupt database.

@@ -92,3 +92,25 @@ That is the asymmetry worth understanding before you take a position in any of t
 Three numbers, all public, all quarterly. The share count, because it tells you whether dilution is still accretive. The dollar reserve line, because it is the only asset that can pay a put without a sale. And the preferred dividend run rate, because it is the fixed cost that the liquidity has to outlast.
 
 Put them in a spreadsheet with the filing date next to each, and recompute the coverage ratio every quarter. If the ratio falls below 2× while the premium is negative, the September 2027 date stops being a scheduling item and becomes the thing that sets the price of everything else. That is the threshold to write down now, while the arithmetic is still boring.
+
+## FAQ
+
+**What happens to Strategy's convertible notes on September 15, 2027?**
+
+On that date, holders of $1.01 billion in convertible notes can require Strategy to repurchase them at face value plus accrued interest. This is a put, not a maturity: holders choose whether to exercise it. Because the notes convert at $183.19 while the stock traded at $70.96, taking the cash is the far more attractive option.
+
+**How much cash does Strategy need to cover the September 2027 put and its other obligations?**
+
+A stressed year costs about $2.38 billion: the $1.01 billion put, $1.34 billion of annualized preferred dividends, and $34 million of convertible interest. Against $4.5 billion of total near-term liquidity, that leaves roughly $2.1 billion. The stress year consumes just over half of current liquidity.
+
+**Why does Strategy's share price matter more than the bitcoin price for the 2027 put?**
+
+The bitcoin price sets the value of the collateral, but the share price determines whether Strategy can raise equity, which is how the structure has been financed. When the stock trades above its bitcoin value per share, issuing shares is accretive. Below that level, new issuance destroys value per share and the funding mechanism runs backwards.
+
+**How long can Strategy cover its preferred dividends using only its dollar liquidity?**
+
+With no asset sales and no capital raises, $4.5 billion of liquidity covers about 3.3 years of the current $1.34 billion annualized preferred dividend. The cushion is real but finite, and it shrinks if the dividend rate on new preferred issuance rises. Taxes, operating costs, and buybacks are not included in that figure.
+
+**What coverage ratio signals that the September 2027 put has become a problem?**
+
+If the coverage ratio falls below 2× while the stock's premium to net asset value is negative, September 2027 stops being a scheduling item and starts setting the price of everything else. Track the share count, the dollar reserve line, and the preferred dividend run rate each quarter, and recompute the ratio from the filings.

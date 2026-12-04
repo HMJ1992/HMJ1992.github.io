@@ -106,3 +106,25 @@ The distinction is not academic. Voluntary covering leaves open interest lower a
 Covering is a finite flow with an unknown end date, and the announcement of it is itself a catalyst that brings it forward. By the time a bank's positioning note is public and quoted, some of the covering it describes has already happened, which is why the price reaction to these notes is often one candle and then nothing.
 
 What survives the noise is the carry arithmetic. If funding is still negative after the rally, shorts are still paying, and the covering has more room. If funding has normalized to zero while price is up and open interest is flat, the flow is done and you are looking at a market with no forced buyer left. Compute that, write down the date and the values, and check it a week later. It is a five-minute exercise that turns a headline into a testable claim, and it is the only part of this that compounds.
+
+## FAQ
+
+**How do you tell short covering from new buying?**
+
+Compare price against open interest. If price rises while open interest falls, contracts are being closed and the buying is shorts exiting. If both price and open interest rise, the rally is new longs entering fresh money. Funding alone cannot make this distinction because both flows push price up.
+
+**What funding rate signals that short covering is likely?**
+
+A reading of −0.05% per 8 hours sustained for several days is the condition being described. At that level shorts are paying roughly 42% a year to stay short, so every candle up costs them carry plus mark-to-market. Covering starts when the carry becomes unbearable, not because the thesis changed.
+
+**Why annualize funding with compounding instead of multiplying by three?**
+
+Annualizing uses `(1 + r)**(3*365) - 1`, not `r * 3 * 365`. The difference matters at the extremes: −0.10% per interval is −67% compounded, not −109.5%. Quoting the linear version overstates the pressure on shorts.
+
+**What does easing ETF outflow mean for a covering setup?**
+
+Easing outflows means the marginal seller from that channel has stopped selling; it does not mean anyone is buying. Funding moving from extreme negative toward zero plus ETF outflows shrinking to zero describes a market that has stopped being pushed down. That is a floor, not a trend.
+
+**Why do covering rallies tend to be fast and shallow?**
+
+The buying is bounded by the size of the short position and stops when the last short is flat. When funding has been deeply negative, leveraged shorts accumulate stop orders just above recent highs, and a price touching those stops makes the exchange do the buying. Once the stops clear, the forced buyer is gone.

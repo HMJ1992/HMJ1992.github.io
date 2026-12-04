@@ -91,3 +91,25 @@ The second run, into a 95% full drive, tells you what happens when the SLC windo
 Read-mostly nodes: [container image caches](/posts/e1594942/), model weight stores, media serving, a Prometheus or Loki box whose writes are small and steady. In those roles the 1.92 TB model's 22 MB/s budget is comfortable, the read specs are the same as the big capacity, and the E1.S footprint buys back drive bay space you can spend on GPUs.
 
 Do not buy it as a backup target that ingests a nightly full, as a database primary with a write-ahead log on the same device, or as the landing zone for a video pipeline. Those workloads want capacity-scaled endurance, and the 7.68 TB model at 88.9 MB/s of budget is the version to price instead. The per-terabyte cost looks worse until you divide by the endurance you are actually consuming, at which point the small drive is the expensive one.
+
+## FAQ
+
+**How many MB/s of sustained writes does the 1.92 TB Kioxia XD8's 1 DWPD rating allow?**
+
+About 22 MB/s averaged over five years. The conversion is capacity times DWPD, divided by 86,400 seconds and 1e6 to get MB/s, so 1.92 TB per day works out to 22.2 MB/s. That is the sustained write budget the endurance rating implies, not an instantaneous limit.
+
+**What happens if I write 200 MB/s continuously to the 1.92 TB model?**
+
+You consume its five-year endurance in roughly seven months of runtime. The 22 MB/s budget is a five-year average, so a node writing well above it burns through rated endurance proportionally faster. The drive gives no warning until the spare blocks are gone.
+
+**Why is the sequential write rating 3.1 GB/s when the endurance budget is only 22 MB/s?**
+
+Because sequential write on a TLC drive is a cache measurement. The controller writes to NAND configured as SLC first, then folds it into TLC later, and the 3.1 GB/s figure describes the SLC window and fold rate combined. Both shrink as the drive fills, so the gap between peak and sustained budget is expected.
+
+**Is the 1.92 TB model's read performance worse than the larger capacities?**
+
+No. It carries the same read spec as the 7.68 TB model: 12.5 GB/s sequential read and 1.7 million random 4K read IOPS. Normally small capacities lose read parallelism along with the extra NAND packages, but Kioxia kept the read path intact and let write endurance scale with capacity instead.
+
+**How do I measure my own workload's real DWPD on these drives?**
+
+Snapshot the Data Units Written value from `smartctl -a` weekly; multiply by 512,000 to get bytes, and the delta over seven days is your actual DWPD. `Percentage Used` is the drive's own estimate against rated endurance. That measured figure is the only endurance number that reflects your workload, so check it before committing a node.

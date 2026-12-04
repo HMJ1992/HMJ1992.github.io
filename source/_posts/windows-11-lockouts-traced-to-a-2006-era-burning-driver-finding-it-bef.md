@@ -108,3 +108,25 @@ The practical consequence for anyone managing more than a handful of machines: d
 The registry value is also the cheapest thing to check on a machine that is still working, because it survives every uninstaller that never cleaned up after itself and it costs one command to read.
 
 For a single machine, the ten-minute version is enough: check `UpperFilters` on the CDROM class, check the driver dates in that class, and remove anything from the burning-suite era whether or not you have hit the lockout yet. The update that triggers it is chosen by Microsoft's schedule, not yours.
+
+## FAQ
+
+**How do I check whether a Sonic or Roxio burning filter driver is registered on my Windows 11 machine?**
+
+Run an elevated PowerShell and query `UpperFilters` under the CDROM class key `{4d36e965-e325-11ce-bfc1-08002be10318}`. If the value names anything other than `cdrom` — for example `cdrom, PxHelp20` — the Sonic filter is active. You can also run `Get-WindowsDriver -Online` filtered to the CDROM class and look for provider names in the Sonic, Roxio or Corel lineage.
+
+**Why does a CD/DVD burning driver cause a login lockout instead of an error message?**
+
+A filter driver loads early at boot and registers against the entire CDROM device class, so it runs whether or not an optical drive is present. If it faults during boot, the failure lands in the session manager rather than in an application. The visible symptom is a machine that will not let you log in, while update history shows only an unrelated cumulative update.
+
+**How do I remove the legacy driver without breaking the machine?**
+
+Export the CDROM class registry key first with `reg export`, because you will need to restore `UpperFilters` if removal causes a different problem. Then delete the driver package using `pnputil /delete-driver oem##.inf /uninstall /force`, where `/force` removes it even if a device is bound to it. Finally, edit `UpperFilters` to leave `cdrom` alone and reboot.
+
+**What do I do if the machine will not boot at all?**
+
+Boot into Safe Mode, where the filter still loads but the failing path is bypassed, and run the same driver and registry commands there. If Safe Mode also fails, use the Windows Recovery Environment command prompt and edit the registry offline by loading the SYSTEM hive, then query `UpperFilters` on the CDROM class key under the loaded control set.
+
+**How can I tell whether a lockout is the filter driver or something else?**
+
+The confirming test is Safe Mode: if the machine logs in normally with the optical stack bypassed, you are looking at an early-load driver, and the CDROM class is the first place to look if the machine ever had disc-authoring software. A login screen that rejects credentials points instead to the profile service or domain trust, which is far more common and unrelated.

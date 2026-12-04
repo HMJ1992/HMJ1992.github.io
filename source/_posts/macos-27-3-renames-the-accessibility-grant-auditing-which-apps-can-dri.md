@@ -108,3 +108,25 @@ open "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibil
 `tccutil reset` with a bundle id is surgical. Without one it wipes every Accessibility grant on the machine, which will quietly break the window manager, the launcher and the clipboard tool, and the user will blame the last thing that changed rather than the reset.
 
 Then check the thing the dialog never tells them: the grant is per binary, not per app name, and it survives updates only if the signature stays valid. After every agent upgrade, rerun the preflight. If you want a single number to watch, it is the count of rows with `auth_value=2` for `kTCCServiceAccessibility` on each managed Mac. It should be constant. A drop is a user who got scared by a warning screen, and the only way you find out before they file a ticket is to look.
+
+## FAQ
+
+**What is the Accessibility permission called in macOS 27.3?**
+
+In macOS 27.3 the permission arrives as System & App Protection Override. It was Accessibility for years, became Device Control and Data Access in 27.0, and was renamed again in 27.3. The underlying TCC service string is still `kTCCServiceAccessibility`, so existing MDM payloads and audit scripts keep working without edits.
+
+**Why does macOS 27.3 show a warning about browsing history and banking accounts?**
+
+The grant screen describes possibilities rather than the thing being granted, including reading current and future browsing history and acting on sites you are signed in to, such as banking and medical accounts. The same screen appears for sandboxed App Store apps, which cannot read another app's UI content at all. A user who reads it and declines is behaving rationally.
+
+**Does the Accessibility grant let an app do anything on my Mac?**
+
+No. The grant loads the app into the accessibility API surface and enables synthesizing key and mouse events, reading and modifying window geometry, and reading and modifying another app's UI tree for non-sandboxed apps. It does not enable screen capture, which needs Screen Recording, or reading protected files, which needs Full Disk Access, or installing software, which needs admin authorization.
+
+**Why does my automation script fail silently when the grant is missing?**
+
+When the grant is missing or revoked, `AXIsProcessTrusted()` returns false and any call that posts an event fails. The common pattern is a retry loop, then a timeout, then a log line about a selector that did not respond, with nothing in that chain saying "permission". A preflight check at startup that prints the result into the first log line turns a two-hour debugging session into a five-second fix.
+
+**How do I find which binaries hold the Accessibility grant?**
+
+Query the TCC database for rows where `service='kTCCServiceAccessibility'` and `auth_value=2`, which means allowed. The system-wide database at `/Library/Application Support/com.apple.TCC/TCC.db` is protected, so reading it needs Full Disk Access for your terminal. TCC keys on code signature and bundle path, so an app that moves to a new path is a different principal and gets asked again.
