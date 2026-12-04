@@ -79,7 +79,7 @@ Batch through a revoker contract: one transaction, loop of `approve(spender, 0)`
 
 ## The nightly diff
 
-Snapshot every known allowance nightly and alert on any increase you did not initiate. An increase nobody claims is either a compromised key or a phishing signature, and it is the highest-value alert in the whole audit — the sweep is cleanup, the diff is detection.
+Snapshot every known allowance nightly and alert on any increase you did not initiate. An increase nobody claims is either a [compromised key](/posts/e2b15681/) or a phishing signature, and it is the highest-value alert in the whole audit — the sweep is cleanup, the diff is detection.
 
 ## FAQ
 
