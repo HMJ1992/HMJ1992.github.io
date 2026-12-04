@@ -36,8 +36,8 @@ menu:
     Docker: /categories/servers/docker/||fa-solid fa-folder
   Software||fa-solid fa-code||hide:
     Self-Hosted: /categories/software/self-hosted/||fa-solid fa-folder
-    Privacy: /categories/software/privacy/||fa-solid fa-folder
     Automation: /categories/software/automation/||fa-solid fa-folder
+    Privacy: /categories/software/privacy/||fa-solid fa-folder
   IT||fa-solid fa-briefcase||hide:
     Certification: /categories/it/certification/||fa-solid fa-folder
     Remote Work: /categories/it/remote-work/||fa-solid fa-folder
