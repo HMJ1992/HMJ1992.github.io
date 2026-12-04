@@ -59,7 +59,7 @@ Some tokens require the allowance to be zeroed before a new approve (USDT-style)
 
 ## The check worth automating
 
-A nightly job comparing `allowance(me, spender)` for every known spender against last night's snapshot, alerting on any increase. An increase you did not initiate is a compromised key or a phishing signature — that alert is worth more than the revocations combined.
+A nightly job comparing `allowance(me, spender)` for every known spender against last night's snapshot, alerting on any increase. An increase you did not initiate is a [compromised key](/posts/459e039f/) or a phishing signature — that alert is worth more than the revocations combined.
 
 ## Operating notes
 
