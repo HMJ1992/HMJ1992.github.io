@@ -232,6 +232,19 @@ div#archive {
   line-height: 1.5;
 }
 
+/* ---------- list cover cropping ---------- */
+
+/* Covers are 1200x630 (ratio 1.90); the list card is 364x235 (1.55). object-fit:
+   cover therefore trims about 19% of the image width, 9.5% per side, and the
+   default centred crop sliced the first letters off the cover artwork —
+   "SOFTWARE" rendered as "FTWARE". The generated covers keep their kicker and
+   headline inside the left 7%-75% band, so shifting the crop window left shows
+   the whole type block and gives up only empty gradient on the right. */
+.recent-post-item .post-bg,
+#aside-content .item-thumbnail img {
+  object-position: 12% center;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
