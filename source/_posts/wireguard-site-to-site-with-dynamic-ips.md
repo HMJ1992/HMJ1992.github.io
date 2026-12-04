@@ -90,7 +90,7 @@ A stale record costs one failed handshake, retried at the next keepalive tick.
 
 ## Relay caveat
 
-Traffic is decrypted at the relay. Fine for a homelab, not for a compliance boundary.
+Traffic is decrypted at the relay. [Fine for a homelab](/posts/3c2a3ce9/), not for a compliance boundary.
 
 ## Verify
 
