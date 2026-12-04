@@ -288,6 +288,9 @@ inject:
     - <link rel="stylesheet" href="/css/hebing.css">
     - <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7304614629052385" crossorigin="anonymous"></script>
     - <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin="">
+    # Plausible analytics (self-hosted, pl.2020620.xyz). defer so it never blocks
+    # paint; no cookies, so no consent banner is required.
+    - <script defer data-domain="getbytecraft.com" src="https://pl.2020620.xyz/js/script.js"></script>
 
 # CDN 配置
 CDN:
