@@ -3,9 +3,7 @@ title: "E1.S at 1.92 TB: What the Kioxia XD8's 1 DWPD Rating Means in Practice"
 date: 2026-12-04 09:55:57
 updated: 2026-12-04 09:55:57
 tags:
-  - ssd
-  - e1s
-  - endurance
+  - hardware
 categories:
   - Hardware
 keywords: "ssd, e1s, endurance, e1 s at 1 92 tb what the kioxia xd8 s 1 dwpd rating means in practice"

@@ -3,9 +3,7 @@ title: "Alpine 3.25 Makes PostgreSQL 19 the Default: The Upgrade That Loses Data
 date: 2026-12-04 10:16:57
 updated: 2026-12-04 10:16:57
 tags:
-  - alpine
-  - postgresql
-  - upgrade
+  - cost
 categories:
   - Self-Hosted
 keywords: "alpine, postgresql, upgrade, alpine 3 25 makes postgresql 19 the default the upgrade that loses dat"

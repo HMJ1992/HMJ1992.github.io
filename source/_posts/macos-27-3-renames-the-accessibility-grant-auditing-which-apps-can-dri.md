@@ -3,8 +3,6 @@ title: "macOS 27.3 Renames the Accessibility Grant: Auditing Which Apps Can Driv
 date: 2026-12-04 09:34:57
 updated: 2026-12-04 09:34:57
 tags:
-  - macos
-  - accessibility
   - automation
 categories:
   - AI

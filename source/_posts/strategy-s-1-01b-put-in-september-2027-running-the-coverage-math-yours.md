@@ -3,9 +3,7 @@ title: "Strategy's $1.01B Put in September 2027: Running the Coverage Math Yours
 date: 2026-12-04 10:30:57
 updated: 2026-12-04 10:30:57
 tags:
-  - convertible debt
-  - mstr
-  - liquidity
+  - investing
 categories:
   - Investing
 keywords: "convertible debt, mstr, liquidity, strategy s 1 01b put in september 2027 running the coverage math yours"

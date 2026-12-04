@@ -4,8 +4,6 @@ date: 2026-12-04 09:27:57
 updated: 2026-12-04 09:27:57
 tags:
   - local llm
-  - memory bandwidth
-  - moe
 categories:
   - AI
 keywords: "local llm, memory bandwidth, moe, a 748b model on one rtx 4090 the ceiling is bandwidth not vram"

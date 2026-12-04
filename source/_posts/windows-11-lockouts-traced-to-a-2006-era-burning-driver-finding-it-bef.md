@@ -3,9 +3,7 @@ title: "Windows 11 Lockouts Traced to a 2006-Era Burning Driver: Finding It Befo
 date: 2026-12-04 10:02:57
 updated: 2026-12-04 10:02:57
 tags:
-  - windows
-  - drivers
-  - boot
+  - hardware
 categories:
   - Hardware
 keywords: "windows, drivers, boot, windows 11 lockouts traced to a 2006 era burning driver finding it bef"

@@ -4,8 +4,6 @@ date: 2026-12-04 09:41:57
 updated: 2026-12-04 09:41:57
 tags:
   - bitcoin
-  - post-quantum
-  - utxo
 categories:
   - Crypto & Web3
 keywords: "bitcoin, post-quantum, utxo, bitcoin core promises post quantum signatures by january 2027 what has"

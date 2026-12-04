@@ -27,6 +27,7 @@ import glob
 import hashlib
 import io
 import os
+import random
 import re
 import shutil
 import subprocess
@@ -263,7 +264,17 @@ def make(slug, hue, lshift, out_path, icon_size=170):
 
     img.paste(ic, (gx, gy), ic)
 
-    n = Image.effect_noise((W, H), 22).convert("L")
+    # Deterministic grain, seeded from the abbrlink. Image.effect_noise() draws from
+    # an unseeded RNG, so re-rendering an unchanged post produced different bytes
+    # every time and a full --all rewrote all 103 files. Same input now yields the
+    # same file, which keeps git diffs honest and lets the cache hash stay stable.
+    stem = os.path.basename(out_path).rsplit(".", 1)[0]
+    rnd = random.Random(int.from_bytes(hashlib.sha1(stem.encode()).digest()[:4], "big"))
+    # Uniform bytes squeezed toward mid-grey: a flat 0-255 field is far higher
+    # contrast than the sigma=22 gaussian effect_noise() used before, and webp then
+    # spent ~3x the bytes encoding grain nobody can see (55 KB vs 15 KB a cover).
+    lut = bytes(128 + int((v - 127.5) * 0.35) for v in range(256))
+    n = Image.frombytes("L", (W, H), rnd.randbytes(W * H)).point(lut)
     n = Image.merge("RGB", (n, n, n))
     img = Image.blend(img.convert("RGB"), ImageChops.overlay(img.convert("RGB"), n), 0.05)
 
@@ -318,6 +329,47 @@ def read_posts():
 def main():
     dry = "--dry" in sys.argv
     posts = read_posts()
+
+    # --only <abbrlink>[,<abbrlink>] renders just those posts. The daily pipeline
+    # calls this once per new post: it runs under /usr/bin/python3 (the only
+    # interpreter here with cairosvg), so it cannot import this module directly.
+    if "--only" in sys.argv:
+        want = sys.argv[sys.argv.index("--only") + 1].split(",")
+        todo = [p for p in posts if p["key"] in want]
+        missing = set(want) - {p["key"] for p in todo}
+        if missing:
+            print(f"no such post: {sorted(missing)}")
+            return 2
+        # Reuse the full-run grouping so a new post sharing TradingView still lands
+        # on a different hue than its siblings.
+        groups = {}
+        for p in posts:
+            groups.setdefault(pick_icon(p["title"], p["tags"], p["cat"], p["slug"]), []).append(p["key"])
+        made = 0
+        for p in todo:
+            slug = pick_icon(p["title"], p["tags"], p["cat"], p["slug"])
+            d = hashlib.sha1(p["key"].encode()).digest()
+            siblings = groups[slug]
+            n, idx = len(siblings), siblings.index(p["key"]) + 1
+            if n > 1:
+                spread = min(72.0, 30.0 + 4.0 * n)
+                off = (idx - 1) / (n - 1) - 0.5
+                hue = CATEGORY_HUE.get(p["cat"], 212) + off * spread
+                lshift = off * 0.55 + (d[1] / 255 - 0.5) * 0.25
+            else:
+                hue = CATEGORY_HUE.get(p["cat"], 212) + (d[3] / 255 - 0.5) * 12
+                lshift = d[1] / 255 - 0.5
+            os.makedirs(COVERS, exist_ok=True)
+            out = os.path.join(COVERS, f"{p['key']}.webp")
+            if make(slug, hue, lshift, out):
+                made += 1
+                print(f"{p['key']} {slug} {os.path.getsize(out)}B")
+                new_ref = f"/img/covers/{p['key']}.webp"
+                if p["cover"] != new_ref:
+                    raw = open(p["path"], encoding="utf-8").read()
+                    open(p["path"], "w", encoding="utf-8").write(
+                        raw.replace(f"cover: {p['cover']}", f"cover: {new_ref}", 1))
+        return 0 if made == len(todo) else 1
 
     if "--sample" in sys.argv:
         n = int(sys.argv[sys.argv.index("--sample") + 1])

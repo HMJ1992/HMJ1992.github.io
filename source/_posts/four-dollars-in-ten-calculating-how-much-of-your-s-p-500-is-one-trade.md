@@ -3,9 +3,7 @@ title: "Four Dollars in Ten: Calculating How Much of Your S&P 500 Is One Trade"
 date: 2026-12-04 10:23:57
 updated: 2026-12-04 10:23:57
 tags:
-  - index funds
-  - concentration
-  - risk
+  - investing
 categories:
   - Investing
 keywords: "index funds, concentration, risk, four dollars in ten calculating how much of your s p 500 is one trade"

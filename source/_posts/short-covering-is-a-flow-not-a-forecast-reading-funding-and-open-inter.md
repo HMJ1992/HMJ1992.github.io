@@ -3,9 +3,7 @@ title: "Short Covering Is a Flow, Not a Forecast: Reading Funding and Open Inter
 date: 2026-12-04 09:48:57
 updated: 2026-12-04 09:48:57
 tags:
-  - funding rate
-  - derivatives
-  - positioning
+  - cost
 categories:
   - Crypto & Web3
 keywords: "funding rate, derivatives, positioning, short covering is a flow not a forecast reading funding and open inter"

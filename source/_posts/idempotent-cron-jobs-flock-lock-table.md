@@ -4,7 +4,6 @@ date: 2026-12-04 05:42:12
 updated: 2026-12-04 05:42:12
 tags:
   - automation
-  - scripts
   - software
 categories:
   - Software
