@@ -11,36 +11,36 @@ nav:
 
 menu:
   AI||fa-solid fa-robot||hide:
-    Tools: /categories/ai/tools/||fa-solid fa-folder
-    AI Hardware: /categories/ai/ai-hardware/||fa-solid fa-folder
-    Local LLM: /categories/ai/local-llm/||fa-solid fa-folder
+    Tools: /categories/ai/tools/
+    AI Hardware: /categories/ai/ai-hardware/
+    Local LLM: /categories/ai/local-llm/
   Crypto & Web3||fa-solid fa-coins||hide:
-    DeFi: /categories/crypto/defi/||fa-solid fa-folder
-    Ethereum: /categories/crypto/ethereum/||fa-solid fa-folder
-    Wallets: /categories/crypto/wallets/||fa-solid fa-folder
-    Bitcoin: /categories/crypto/bitcoin/||fa-solid fa-folder
-    On-Chain Data: /categories/crypto/onchain/||fa-solid fa-folder
-    Nodes: /categories/crypto/nodes/||fa-solid fa-folder
+    DeFi: /categories/crypto/defi/
+    Ethereum: /categories/crypto/ethereum/
+    Wallets: /categories/crypto/wallets/
+    Bitcoin: /categories/crypto/bitcoin/
+    On-Chain Data: /categories/crypto/onchain/
+    Nodes: /categories/crypto/nodes/
   Investing||fa-solid fa-chart-line||hide:
-    Brokers: /categories/investing/brokers/||fa-solid fa-folder
-    Index Funds: /categories/investing/index-funds/||fa-solid fa-folder
+    Brokers: /categories/investing/brokers/
+    Index Funds: /categories/investing/index-funds/
   Hardware||fa-solid fa-microchip||hide:
-    Homelab: /categories/hardware/homelab/||fa-solid fa-folder
-    Storage: /categories/hardware/storage/||fa-solid fa-folder
-    PC Builds: /categories/hardware/pc-builds/||fa-solid fa-folder
+    Homelab: /categories/hardware/homelab/
+    Storage: /categories/hardware/storage/
+    PC Builds: /categories/hardware/pc-builds/
   Servers & Network||fa-solid fa-server||hide:
-    VPS: /categories/servers/vps/||fa-solid fa-folder
-    Linux: /categories/servers/linux/||fa-solid fa-folder
-    Web Servers: /categories/servers/web-servers/||fa-solid fa-folder
-    Networking: /categories/servers/networking/||fa-solid fa-folder
-    Docker: /categories/servers/docker/||fa-solid fa-folder
+    VPS: /categories/servers/vps/
+    Linux: /categories/servers/linux/
+    Web Servers: /categories/servers/web-servers/
+    Networking: /categories/servers/networking/
+    Docker: /categories/servers/docker/
   Software||fa-solid fa-code||hide:
-    Self-Hosted: /categories/software/self-hosted/||fa-solid fa-folder
-    Automation: /categories/software/automation/||fa-solid fa-folder
-    Privacy: /categories/software/privacy/||fa-solid fa-folder
+    Self-Hosted: /categories/software/self-hosted/
+    Automation: /categories/software/automation/
+    Privacy: /categories/software/privacy/
   IT||fa-solid fa-briefcase||hide:
-    Certification: /categories/it/certification/||fa-solid fa-folder
-    Remote Work: /categories/it/remote-work/||fa-solid fa-folder
+    Certification: /categories/it/certification/
+    Remote Work: /categories/it/remote-work/
   Self-Hosted: /categories/self-hosted/||fa-solid fa-folder
   Deals: /deals/||fa-solid fa-tags
   About: /about/||fa-solid fa-user

@@ -100,7 +100,10 @@ def build(counts):
             for sub, n in subs:
                 if n <= 0:
                     continue
-                lines.append(f"    {sub}: /categories/{slug(top)}/{slug(sub)}/||{SUBTITLE_ICON}")
+                # No icon on sub-items: a folder glyph on every child added noise
+                # without adding meaning — they are all categories, and the parent
+                # already carries one. The value is just the URL.
+                lines.append(f"    {sub}: /categories/{slug(top)}/{slug(sub)}/")
         else:
             # Leaf form puts the icon in the VALUE: the theme splits the value into
             # [link, icon]. Putting it in the key printed the raw `||fa-...` text as
