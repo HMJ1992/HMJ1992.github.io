@@ -2,7 +2,6 @@
 title: "Editorial Policy and Financial Disclaimer"
 date: 2026-12-03 09:20:00
 type: disclaimer
-top_img: /img/astronaut.webp
 comments: false
 description: How Bytecraft tests products, how affiliate links work, and why nothing on this site is investment advice.
 keywords: editorial policy, affiliate disclosure, financial disclaimer, not investment advice

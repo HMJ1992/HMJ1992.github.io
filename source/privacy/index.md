@@ -2,7 +2,6 @@
 title: Privacy Policy
 date: 2026-12-03 09:05:00
 type: privacy
-top_img: /img/astronaut.webp
 comments: false
 description: How Bytecraft handles data — analytics, advertising cookies, your GDPR and CCPA rights, and how to opt out.
 keywords: privacy policy, cookies, gdpr, ccpa, adsense privacy

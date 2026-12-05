@@ -2,7 +2,6 @@
 title: Deals and Discounts
 date: 2026-12-03 09:30:00
 type: deals
-top_img: /img/astronaut.webp
 comments: false
 description: Tracked discounts on hardware, hosting and developer tools — only listings verified to be live, with the regular price shown so the discount is checkable.
 keywords: hardware deals, vps deals, developer tool discounts, black friday hosting

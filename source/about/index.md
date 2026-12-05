@@ -2,7 +2,6 @@
 title: About Bytecraft
 date: 2026-12-03 09:00:00
 type: about
-top_img: /img/astronaut.webp
 comments: false
 description: Who writes Bytecraft, how the guides are tested, and what you can expect from this site.
 keywords: about bytecraft, who writes bytecraft, technical blog editorial policy

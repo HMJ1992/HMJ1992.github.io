@@ -2,7 +2,6 @@
 title: Contact
 date: 2026-12-03 09:15:00
 type: contact
-top_img: /img/astronaut.webp
 comments: false
 description: Report a broken command, suggest a topic, or ask about corrections and advertising.
 keywords: contact bytecraft

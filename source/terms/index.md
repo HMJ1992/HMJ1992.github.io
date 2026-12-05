@@ -2,7 +2,6 @@
 title: Terms of Use
 date: 2026-12-03 09:10:00
 type: terms
-top_img: /img/astronaut.webp
 comments: false
 description: Terms for using Bytecraft — content licence, accuracy disclaimer, and acceptable use.
 keywords: terms of use, disclaimer, content license
