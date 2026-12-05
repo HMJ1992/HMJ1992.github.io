@@ -37,7 +37,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 
 POSTS = "/root/enblog/source/_posts"
 COVERS = "/root/enblog/source/img/covers"
-ICON_SRC = "/tmp/icontest/node_modules/simple-icons/icons"
+ICON_SRC = "/root/enblog/tools/icons"   # vendored; /tmp gets cleared
 ICON_DST = "/root/enblog/tools/icons"
 
 W, H = 1200, 630
@@ -235,14 +235,18 @@ PHOTOS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photos")
 # One or two stock photos per category. Vendored into tools/photos so a rebuild
 # never needs the network, and so the same post always gets the same background.
 CATEGORY_PHOTO = {
-    "AI": ["photo-1677442136019-21780ecad995", "photo-1461749280684-dccba630e2f6"],
+    # Only photographs of real things: racks, boards, keyboards, desks, ships, city
+    # streets. Screen captures, charts and 3D renders were dropped — a K-line chart
+    # next to a photo of a server room reads as two different design languages, and
+    # a screenshot already carries text in it.
+    "AI": ["photo-1558494949-ef010cbdcc31", "photo-1597872200969-2b65d56bd16b"],
     "Crypto & Web3": ["photo-1622630998477-20aa696ecb05", "photo-1451187580459-43490279c0fa"],
-    "Investing": ["photo-1611974789855-9c2a0a7236a3", "photo-1498050108023-c5249f4df085"],
+    "Investing": ["photo-1498050108023-c5249f4df085", "picsum-373"],
     "Hardware": ["photo-1597872200969-2b65d56bd16b", "photo-1587829741301-dc798b83add3"],
     "Servers & Network": ["photo-1558494949-ef010cbdcc31", "photo-1544197150-b99a580bb7a8"],
-    "Software": ["photo-1461749280684-dccba630e2f6", "photo-1629654297299-c8506221ca97"],
-    "Self-Hosted": ["photo-1629654297299-c8506221ca97", "photo-1558494949-ef010cbdcc31"],
-    "IT": ["photo-1498050108023-c5249f4df085", "photo-1605745341112-85968b19335b"],
+    "Software": ["photo-1587829741301-dc798b83add3", "photo-1498050108023-c5249f4df085"],
+    "Self-Hosted": ["photo-1558494949-ef010cbdcc31", "photo-1544197150-b99a580bb7a8"],
+    "IT": ["photo-1498050108023-c5249f4df085", "photo-1587829741301-dc798b83add3"],
 }
 GENERIC_PHOTOS = []   # filled below: abstract / city / texture shots usable anywhere
 
@@ -252,12 +256,12 @@ GENERIC_PHOTOS = []   # filled below: abstract / city / texture shots usable any
 # cargo vessel as the cover for a Ryzen undervolting piece.
 UNIVERSAL = {
     "photo-1558494949-ef010cbdcc31",   # server room
-    "photo-1461749280684-dccba630e2f6",  # code on screen
-    "photo-1629654297299-c8506221ca97",  # terminal
+    # code on screen
+    # terminal
     "photo-1498050108023-c5249f4df085",  # desk with laptop
     "photo-1587829741301-dc798b83add3",  # keyboard macro
     "photo-1451187580459-43490279c0fa",  # earth at night
-    "picsum-232", "picsum-88", "picsum-321", "picsum-181", "picsum-171",
+    "picsum-232", "picsum-181", "picsum-84", "picsum-373",
 }
 
 
