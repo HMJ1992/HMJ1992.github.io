@@ -3,9 +3,7 @@ title: "A Crypto Trust Bank Charter: What It Changes About Where Your Coins Sit"
 date: 2026-12-05 09:50:39
 updated: 2026-12-05 09:50:39
 tags:
-  - custody
-  - regulation
-  - reserves
+  - cost
 categories:
   - Crypto & Web3
 keywords: "custody, regulation, reserves, a crypto trust bank charter what it changes about where your coins sit"
@@ -114,3 +112,25 @@ That distinction has a practical test. Ask which legal entity holds the coins, t
 Open your exchange's terms, search for segregat, lien, rehypothecat and insolvency, and write the four answers into a note with the date and the URL. Then compare the balance you keep there against the amount you would need to recover in a ninety-day freeze. Anything above that number belongs in self-custody, where the only custodian risk is your own key handling.
 
 A charter improves the odds. It does not remove the question.
+
+## FAQ
+
+**Does a crypto trust bank charter mean my coins are insured?**
+
+No. A trust bank charter does not provide FDIC deposit insurance, and there is no SIPC equivalent for coins. If the custodian loses keys through negligence, the fiduciary duty gives you a claim, not a payout. The regulator supervises the entity but does not backstop it.
+
+**What is the difference between a trust bank and a commercial bank for holding crypto?**
+
+A commercial bank takes deposits, is FDIC-insured up to the limit, and holds customer assets on its balance sheet as liabilities. A trust bank takes no deposits, is not insured, holds assets in a fiduciary capacity rather than on its balance sheet, and owes a fiduciary duty to the beneficiary instead of a prudential safety mandate.
+
+**Does a trust charter mean my coins are segregated and outside the estate if the firm fails?**
+
+Only if the custody agreement and audits say so. In a trust arrangement assets are supposed to be segregated and outside the estate, but "supposed to be" depends on whether the segregation is operationally true. Check whether assets sit in titled accounts with a named trustee or are pooled in an omnibus wallet.
+
+**Which custody clauses decide what happens to my coins?**
+
+Four clauses decide almost everything: segregation, rehypothecation, insolvency treatment, and sub-custody. Also check the staking clause—opt-in with disclosed slashing is fine, while automatic staking with socialized slashing losses is risk you never agreed to. Read the fee schedule too, since custody fees are often charged in basis points per year on assets held.
+
+**Does proof of reserves prove my coins are safe?**
+
+No. A reserves attestation proves a point-in-time snapshot of assets, not liabilities, unless the firm also publishes customer balances, and most do not. The number that matters is coverage, and a coverage of 1.00 at one timestamp says nothing about the next block. What you can verify is inclusion: your leaf exists in a tree whose root the auditor signed.

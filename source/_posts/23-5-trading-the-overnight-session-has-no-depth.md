@@ -3,9 +3,7 @@ title: "23/5 Trading: The Overnight Session Has No Depth"
 date: 2026-12-05 10:11:39
 updated: 2026-12-05 10:11:39
 tags:
-  - market-structure
-  - liquidity
-  - orders
+  - investing
 categories:
   - Investing
 keywords: "market-structure, liquidity, orders, 23 5 trading the overnight session has no depth"
@@ -116,3 +114,25 @@ If you have no reason to trade overnight, change nothing. The session adds a way
 If you do have a reason, such as reacting to an earnings release or an overseas macro print, trade the instrument that is actually liquid at that hour: the futures contract or the index ETF, where the book is deeper and the spread is tighter. Then, if you must hold the single name, place a limit order sized at a fraction of your normal clip, and accept that it may not fill until 9:31.
 
 Finally, add one line to your trade log: the session the fill happened in. After a quarter you will know whether the extra hours made you money or just made you busier.
+
+## FAQ
+
+**Is overnight stock trading actually more liquid because the market is open longer?**
+
+No. Extending the trading day to 23 hours does not extend the liquidity. The overnight session from 20:00 to 4:00 ET runs on the thinnest book of the four sessions, with limit-only orders, and most market makers, retail flow and ETF arbitrage are absent.
+
+**How much wider is the spread at 2 a.m. than at midday?**
+
+A stock with a one cent spread at midday might quote forty cents wide at 2 a.m. On a 200 dollar name that is 20 basis points per round trip, charged twice if you enter and exit overnight. The article's illustrative table shows $1,000 costing $4.00 round trip overnight versus $0.20 at midday.
+
+**Why are market orders rejected in the overnight session?**
+
+Overnight sessions are limit-only by design. A market order into a book with three levels is a donation, and there is no continuous quote to fill against. Limit orders are the only sane instrument, and stop orders are usually rejected because triggers need a trade to fire.
+
+**Where does overnight price discovery actually happen?**
+
+In the futures market, which is open nearly 24 hours and is deep. Equity overnight sessions inherit their direction from futures and then apply a wide spread on top, so you pay a retail spread for a price you could have observed in a much more liquid instrument.
+
+**Does a limit order protect me from an overnight halt?**
+
+No. If a stock trips a limit-up or limit-down band overnight, the overnight session has no reopening auction of its own and your position waits for the primary market to open. A limit order that cannot execute is not a hedge against that gap risk.

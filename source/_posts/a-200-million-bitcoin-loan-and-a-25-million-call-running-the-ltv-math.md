@@ -3,8 +3,6 @@ title: "A $200 Million Bitcoin Loan and a $25 Million Call: Running the LTV Math
 date: 2026-12-05 09:43:39
 updated: 2026-12-05 09:43:39
 tags:
-  - collateral
-  - margin
   - bitcoin
 categories:
   - Crypto & Web3
@@ -105,3 +103,25 @@ There is a second cost that never appears in the liquidation math: the borrow ra
 Pull your own collateralized position, write down principal, coin count, and the venue's maintenance threshold, and compute the price at which the first call fires. If that price is within 20 percent of spot, you are not running a strategy, you are running a countdown.
 
 For a company you hold equity in, read the credit agreement before the treasury update. The coins are the asset. The lien is the risk.
+
+## FAQ
+
+**Why did Trump Media get a $25 million margin call on its $200 million Bitcoin loan?**
+
+The call came as bitcoin slid under $46,000, dropping the value of the loan's collateral below the lender's maintenance threshold. The $25 million call against a $200 million loan is a 12.5 percent buffer. The article notes the disclosure does not state the liquidation price, but the call size and the price at origination are enough to bound it.
+
+**What is the liquidation price implied by the $25 million call?**
+
+The article derives a range rather than a single figure. At a 65 percent maximum LTV, the breach point sits near $308 million of collateral, implying roughly 6,150 BTC at $46,000 per coin and a liquidation price near $50,000. Those figures are derived, not disclosed, and the article stresses that the call size alone constrains the coin count to a narrow band.
+
+**What is the difference between a margin call and a liquidation?**
+
+A margin call is not a liquidation; it is a menu with four options. The borrower can post more bitcoin, post cash, sell collateral, or renegotiate. For a company whose equity story is holding bitcoin, selling collateral damages the story most, which is why treasury companies tend to post more coins and announce it loudly.
+
+**Why is the pledged collateral number the missing input for assessing risk?**
+
+A bitcoin treasury company publishes its holdings but not the lien on those holdings. The gap between holdings and pledged coins is where the risk lives, and it is legal to leave it out of a press release. The article says to check the credit agreement exhibit, the collateral schedule, and the maintenance LTV covenant rather than the tweet.
+
+**How does retail crypto margin compare to a corporate bitcoin-backed loan?**
+
+Retail margin uses the same equation with worse terms. Exchanges quote maintenance margin in tiers, from 0.5 percent under $50k up to 5 to 20 percent over $1M. A 0.5 percent maintenance margin means a half-percent move liquidates you, and the distance from entry to liquidation is set by the venue, not chosen by the trader.

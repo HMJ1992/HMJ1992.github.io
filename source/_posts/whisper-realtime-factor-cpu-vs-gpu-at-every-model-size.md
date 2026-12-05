@@ -84,7 +84,7 @@ Long files hit memory, not speed: `medium` at 30 minutes is a 3.5 GB resident se
 
 1. RTF doubles with the same settings → thermal throttle; check package temperature before anything else
 2. RTF high only on some files → long silences, add VAD
-3. Gradual rise over days → page cache pressure from other work, not Whisper
+3. Gradual rise over days → [page cache pressure](/posts/a5e25fde/) from other work, not Whisper
 4. RTF fine, WER bad → language mismatch or an unset `language`; pin it explicitly
 
 RTF without WER is not a result. A model at RTF 0.1 with 30% WER is slower in practice than one at 0.5 with 8%, because every output needs re-reading.

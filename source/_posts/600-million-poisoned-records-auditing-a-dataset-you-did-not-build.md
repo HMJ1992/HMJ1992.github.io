@@ -3,9 +3,7 @@ title: "600 Million Poisoned Records: Auditing a Dataset You Did Not Build"
 date: 2026-12-05 09:36:39
 updated: 2026-12-05 09:36:39
 tags:
-  - datasets
-  - poisoning
-  - dedup
+  - ai
 categories:
   - AI
 keywords: "datasets, poisoning, dedup, 600 million poisoned records auditing a dataset you did not build"
@@ -114,3 +112,25 @@ The license row is the one that gets ignored until a lawyer asks. A dataset with
 Pick 200 rows at random, read them, and count how many you would defend in public. Then run the four cheap checks in order: canary, URL presence, domain entropy, MinHash at 0.8. Whatever survives, hash and freeze, and record the hash in the training config so a future run cannot silently pick up a different file with the same name.
 
 The poisoning campaign is not the threat model for most teams. The threat model is buying a corpus, never looking at it, and shipping a model whose failure mode nobody can trace back to a row.
+
+## FAQ
+
+**How much does it cost to generate 600 million fake records with AI?**
+
+At roughly 200 tokens per record, 600 million rows is about 120 billion tokens. At a bulk API price of 15 cents per million input tokens and 60 cents per million output, generating that volume costs somewhere in the low five figures — around $72,000 at list price. Generating it once with a smaller local model costs less than the electricity.
+
+**How do you detect near-duplicate or templated rows in a dataset?**
+
+Run MinHash or a similar clustering method at a threshold of 0.8, which catches templated output while leaving genuinely similar prose alone. A generator asked for 600 million distinct records produces families of near-identical rows with swapped names and numbers, and those collapse into clusters. If more than a few percent of a purchased corpus clusters together, the corpus is generated or mirrored.
+
+**What is a canary string and what does it tell you about a dataset?**
+
+A canary is a unique token seeded into your own published text, internal docs, or nonsense sentences, which you then grep for in the candidate dataset. If the canary appears, the dataset contains your data, which shows the seller's provenance claim is false and gives you a legal argument. It takes seconds per million rows.
+
+**How do you check whether a dataset was scraped from many domains?**
+
+Count distinct registrable domains per 10,000 rows. A healthy crawl spreads across hundreds of domains, while a poisoned or farmed corpus clusters on a handful. The cluster is visible before you read a single row, and the check takes minutes per million rows.
+
+**How much does eval set contamination inflate benchmark scores?**
+
+Under the assumption that a memorized item scores near 100 percent, a contaminated fraction f adds roughly f times the gap to the ceiling. On a 70% baseline, 1% contamination adds about 3 points, 5% adds about 12 points, and 20% means the model memorizes answers. These are a sanity model, not a measurement.

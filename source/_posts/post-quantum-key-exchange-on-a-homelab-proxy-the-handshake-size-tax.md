@@ -3,9 +3,7 @@ title: "Post-Quantum Key Exchange on a Homelab Proxy: The Handshake Size Tax"
 date: 2026-12-05 10:32:39
 updated: 2026-12-05 10:32:39
 tags:
-  - tls
-  - post-quantum
-  - proxy
+  - cost
 categories:
   - Self-Hosted
 keywords: "tls, post-quantum, proxy, post quantum key exchange on a homelab proxy the handshake size tax"
@@ -112,3 +110,25 @@ The practical consequence for anyone storing long-lived data: encrypted backups 
 Add the hybrid group to your proxy's curve list ahead of the classical one, reload, and confirm with `openssl s_client -groups` that a modern client negotiates it while an old one still connects. Then run the twenty-iteration timing loop on your phone's network, not just on the LAN.
 
 If the numbers are within noise, leave it on and forget it. If HTTP/3 broke, the tunnel MTU is the suspect, and dropping the hybrid group on that one vhost is a legitimate answer until the client stack catches up.
+
+## FAQ
+
+**How much does post-quantum key exchange add to a TLS handshake?**
+
+Roughly 1.2 KB per handshake and about one extra packet. The hybrid X25519MLKEM768 group sends a 1216-byte client key share and a 1120-byte server key share, adding 2272 bytes total over the x25519 baseline. That is negligible on a LAN but measurable on a high-latency mobile link.
+
+**Why does HTTP/3 fail when I enable the hybrid key share?**
+
+QUIC requires the client's Initial packet to fit within a 1200-byte hard limit, and a hybrid key share consumes most of that budget. Clients either split the ClientHello across packets or fall back to a classical group. Behind a WireGuard tunnel with reduced MTU, handshakes start failing rather than just slowing down.
+
+**Will enabling X25519MLKEM768 lock out older clients?**
+
+Only if the server offers the hybrid group exclusively. A proxy that accepts only the hybrid group will lock out every client built before 2024, including IoT devices that will never be updated. Keep a classical group such as X25519 in the curve list as a fallback.
+
+**Does post-quantum key exchange protect my certificate signature?**
+
+No. Key exchange and authentication are separate migrations. Hybrid key exchange protects traffic captured today from later decryption by a quantum computer, but it does nothing for the signature on your certificate. That migration depends on the CA ecosystem moving first.
+
+**How do I confirm the server actually negotiated the hybrid group?**
+
+Use `openssl s_client -connect nas.example.net:443 -tls1_3 -groups X25519MLKEM768 -brief` and grep for the group and protocol lines. Then run the same command with `-groups X25519` to prove an old client still connects. Run both tests: one confirms the upgrade landed, the other confirms the fallback survived.

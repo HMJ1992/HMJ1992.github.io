@@ -3,8 +3,6 @@ title: "Gen5 Read-Heavy SSDs: Why a 7.68 TB Drive Writes at 7.2 GB/s"
 date: 2026-12-05 09:57:39
 updated: 2026-12-05 09:57:39
 tags:
-  - ssd
-  - pcie5
   - storage
 categories:
   - Hardware
@@ -107,3 +105,25 @@ If one core is pinned in softirq while the drive reports 6 GB/s, the fix is queu
 Pull the datasheet, find the endurance line, and multiply: capacity in TB times 365 times 5 times DWPD gives TBW. Divide your expected daily host writes by that number and see what fraction of the drive's life you consume per year.
 
 Then look at the slot. E3.S needs a backplane most consumer boards do not have, and a 25 W drive in a passive 7 mm slot will throttle in a way that makes the write cap look generous. If you are going into an M.2 slot instead, the same silicon in a different shell has a different thermal story, and the heatsink is part of the specification, not an accessory.
+
+## FAQ
+
+**Why does a Gen5 SSD write at only 7.2 GB/s when the link is 15.75 GB/s?**
+
+Because reads and writes are not equally easy. Reads can use almost the whole PCIe 5.0 x4 link, reaching 13 to 14.5 GB/s. Writes must program NAND, which is limited by how many dies run in parallel, how much SLC cache is reserved, and the thermal budget of an E3.S shell dissipating 20 to 25 watts. The 7.2 GB/s cap is a design decision, not a defect.
+
+**What does 1 DWPD mean for a 7.68 TB drive?**
+
+DWPD is drive writes per day, and TBW is calculated as capacity times 365 days times 5 years times the DWPD number. A 1 DWPD 7.68 TB drive works out to about 14 PB written over five years, or roughly 4.2 TB of host writes per day. Confirm against the datasheet, since vendors sometimes rate over three years instead.
+
+**How do I test sustained write speed instead of the SLC cache?**
+
+Write 200 GB into a pre-filled namespace with fio using direct IO, and run it for at least five minutes. The first thirty seconds show cache-speed numbers that never appear again. Watch temperature and throttle counters with smartctl and nvme smart-log while it runs; those counters are the only honest signal about whether the drive holds its rate in a 1U chassis.
+
+**Why doesn't my application reach the drive's rated read speed?**
+
+At 14 GB/s a 128 KB block arrives every 9 microseconds, and the kernel must keep up with completions, page cache insertion and copying into userspace. Buffered single-threaded reads cost 3 to 6 core-seconds per GB, which means 40 to 80 cores of copy at that rate. O_DIRECT, io_uring with registered buffers, or RDMA cut that cost sharply.
+
+**What workloads should not use a read-intensive drive?**
+
+Log ingestion at 5 TB/day exceeds 1 DWPD after overhead, VM datastores suffer random write amplification, and video scratch is sustained sequential write, which is the whole job. A backup target with nightly fulls is marginal and depends entirely on the dedup ratio. Read-heavy drives suit anything written once and read many times, such as model weight loading.

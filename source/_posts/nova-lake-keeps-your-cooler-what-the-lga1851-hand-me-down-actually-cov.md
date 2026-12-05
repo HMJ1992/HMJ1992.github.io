@@ -3,9 +3,7 @@ title: "Nova Lake Keeps Your Cooler: What the LGA1851 Hand-Me-Down Actually Cove
 date: 2026-12-05 10:04:39
 updated: 2026-12-05 10:04:39
 tags:
-  - cooling
-  - socket
-  - upgrade
+  - hardware
 categories:
   - Hardware
 keywords: "cooling, socket, upgrade, nova lake keeps your cooler what the lga1851 hand me down actually cov"
@@ -101,3 +99,25 @@ If you are keeping a cooler across a socket change, install the frame while the 
 Photograph the current mount, note the paste pattern, and write down package watts at plateau under a fixed load, along with room temperature. When the new board goes in, repeat the same run with the same cooler. If the delta exceeds 8 degrees at equal watts, the mount is the problem, not the silicon, and a 15 dollar mounting kit is cheaper than a new cooler.
 
 Keep the old backplate and the original screws. They are the parts vendors stop shipping first, and the part you cannot buy separately in a year.
+
+## FAQ
+
+**Does my LGA1851 cooler fit Nova Lake?**
+
+Yes, mechanically. Nova Lake keeps the 78 mm square mounting hole pattern used on LGA1700 and LGA1851, and manufacturers have confirmed cooler compatibility. What is not promised is cold plate contact, because die location and IHS flatness change with the new layout.
+
+**Why does my cooler perform worse on the same wattage?**
+
+Because heat flux, not wattage, decides whether a cooler copes. The same 200 W spread over roughly 180 mm2 instead of 250 mm2 raises watts per square centimeter, producing a steeper thermal gradient and a hotter hotspot under the cooler's center. A cooler rated for a larger die becomes optimistic on a smaller one.
+
+**How do I check whether my mount is uneven?**
+
+Run a fixed load for ten minutes and record package watts at the plateau with turbostat. Then remount the cooler with the same paste and cross-pattern torque and repeat the run. A 5 degree swing between two mounts means the contact was uneven and the first mount was costing performance.
+
+**Will a reused cooler hold a 250 W load indefinitely?**
+
+Not if the base is convex and the die sits off-center. It will handle a 125 W sustained workload with headroom and a 250 W burst for a few seconds on thermal mass. The failure mode is not a crash, it is a boost clock that quietly stops boosting.
+
+**Should I install a contact frame when changing sockets?**
+
+Yes, and do it while the board is out of the case. The stock loading mechanism bends the substrate slightly, which changes the die-to-cold-plate gap by tens of microns, and an aftermarket contact frame addresses that geometry. Installing it later means pulling the motherboard again.

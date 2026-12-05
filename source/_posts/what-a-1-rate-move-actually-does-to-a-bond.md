@@ -30,7 +30,7 @@ The price-yield curve is curved, so duration is a tangent. For a large down-move
 
 ## Where retail goes wrong
 
-Buying a 20-year bond for its 4% coupon and calling it safe. It is safe only if held to maturity with no mark-to-market need. Sold after a 1% rise, the 4% coupon does not cover an 18% drawdown for four and a half years.
+Buying a 20-year bond for its 4% coupon and calling it safe. It is safe only if held to maturity with no mark-to-market need. Sold after a 1% rise, the 4% coupon does not cover an 18% [drawdown](/posts/e51ce614/) for four and a half years.
 
 ## Matching the horizon
 
@@ -60,7 +60,7 @@ The second term is why long zeros lose slightly less than duration implies on a 
 
 ## Matching horizon
 
-Cash inside two years gets duration under two. A liability in ten years gets duration near ten and accepts the marks. Anything in between is a deliberate bet on the rate path, and should be sized by the drawdown rather than the coupon.
+Cash inside two years gets duration under two. A liability in ten years gets duration near ten and accepts the marks. Anything in between is a deliberate bet on the [rate path](/posts/a9a9e0d1/), and should be sized by the drawdown rather than the coupon.
 
 ## When duration is a feature
 

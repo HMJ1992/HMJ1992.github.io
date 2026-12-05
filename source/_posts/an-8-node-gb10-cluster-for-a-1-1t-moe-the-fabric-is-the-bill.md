@@ -3,9 +3,7 @@ title: "An 8-Node GB10 Cluster for a 1.1T MoE: The Fabric Is the Bill"
 date: 2026-12-05 09:29:39
 updated: 2026-12-05 09:29:39
 tags:
-  - moe
-  - inference
-  - networking
+  - ai
 categories:
   - AI
 keywords: "moe, inference, networking, an 8 node gb10 cluster for a 1 1t moe the fabric is the bill"
@@ -46,7 +44,7 @@ The last line is the whole argument. At batch 1, a decode step that pulls 100 MB
 
 ## Measure the fabric before the model
 
-The failure mode on a cluster like this is not a crash. It is a model that loads, answers the first prompt in two seconds, and then sits at 4 tokens per second because the interconnect is running at a quarter of its rated speed or because one node negotiated a narrower link.
+The failure mode on a cluster like this is not a crash. It is a model that loads, answers the first prompt in two seconds, and then sits at 4 tokens per second because [the interconnect is running at a quarter of its rated speed](/posts/42ccadc8/) or because one node negotiated a narrower link.
 
 ```bash
 # per-node topology as the driver sees it
@@ -97,3 +95,25 @@ Run the collective benchmarks on the actual cluster, at your actual message size
 Then compare against renting. Eight GB10 nodes plus a switch is a five-figure capital purchase with a three-year depreciation curve; the same model on hosted GPUs bills by the hour and lets you walk away when the next architecture lands. The break-even is not a vibe, it is monthly token volume times the gap between your cost per million tokens and the provider's.
 
 Keep the cluster if you need the weights to stay on your premises. Otherwise, measure the link, then rent the link.
+
+## FAQ
+
+**Does a 1.1T-parameter MoE model fit on eight GB10 nodes?**
+
+Yes, at reduced precision. At 4-bit the weights are about 550 GB, and eight GB10 nodes pool to 1 TB of unified memory. At 8-bit the weights reach roughly 1100 GB, which does not fit alongside the KV cache. Most deployments land on int4 with 4-bit KV cache at around 600 GB.
+
+**Why does the 200 Gb/s link between nodes matter so much?**
+
+Each node reads its own weights at 273 GB/s but reaches any peer at only about 25 GB/s, a ten-to-one penalty. In MoE, experts are scattered across nodes and every layer needs an all-to-all exchange. If fabric time exceeds 30 percent of step time at your target batch, the cluster is too slow for the model.
+
+**What batch size makes cross-node MoE serving worthwhile?**
+
+You want the batch size where per-token compute time exceeds per-token communication time. At batch 1, a roughly 0.1 GB exchange takes about 4 ms on a 25 GB/s link, so latency dominates. At batch 32 the exchange grows to about 3.2 GB and 128 ms, where compute starts to matter.
+
+**How should I benchmark the fabric before buying the cluster?**
+
+Run the collective benchmarks on the actual cluster at your actual message sizes, not the default 8-byte floor. MoE exchanges are small messages sent often, so a cluster that looks fine on 1 MB messages can fall to 60 Gb/s on 64 KB ones. Also check per-node topology with `nvidia-smi topo -m` for links that negotiated narrower than rated.
+
+**Should I buy eight GB10 nodes or rent hosted GPUs?**
+
+Buy only if the weights must stay on your premises. Eight nodes plus a switch is a five-figure capital purchase with a three-year depreciation curve, while hosted GPUs bill by the hour and let you walk away when the next architecture lands. The break-even is monthly token volume times the gap between your cost per million tokens and the provider's.

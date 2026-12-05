@@ -3,9 +3,7 @@ title: "A 6,000 Job Drop Against a 90,000 Forecast: When the Print Is Noise"
 date: 2026-12-05 10:18:39
 updated: 2026-12-05 10:18:39
 tags:
-  - macro
-  - payrolls
-  - fed
+  - investing
 categories:
   - Investing
 keywords: "macro, payrolls, fed, a 6 000 job drop against a 90 000 forecast when the print is noise"
@@ -95,7 +93,7 @@ November is a month where seasonal factors do heavy lifting. Retail hires for th
 | January | large negative | post-holiday layoffs |
 | June | small positive | construction and leisure |
 
-The unadjusted change in November is usually much larger than the seasonally adjusted one, because the model subtracts the expected holiday hiring. If retailers hired less than the model expected, the adjusted number goes negative even though the level of employment rose. That is a real signal, but it is a signal about retail hiring relative to a model, not about the whole labor market.
+The unadjusted change in November is usually much larger than the seasonally adjusted one, because [the model subtracts the expected holiday hiring](/posts/561a42db/). If retailers hired less than the model expected, the adjusted number goes negative even though the level of employment rose. That is a real signal, but it is a signal about retail hiring relative to a model, not about the whole labor market.
 
 You can read the factors directly in the BLS table rather than guessing.
 
@@ -112,3 +110,25 @@ If the factor for the current month deviates from its five-year average by more 
 Write down three numbers before the release: the consensus, the three-month average, and the four-week claims average. After the release, compare the new three-month average to the old one. If it moved by less than 30,000, the print changed nothing and any position you take is a bet on positioning rather than on data.
 
 Then diarise the revision date. The second estimate arrives about a month later, and the distribution of revisions is wide enough that the first print is best treated as a rumor with a timestamp.
+
+## FAQ
+
+**Why did the 6,000 job drop matter if it is inside the noise?**
+
+The 6,000 decline against a 90,000 forecast is a 96,000 miss, but BLS publishes a 90 percent confidence interval on the monthly change of roughly plus or minus 130,000. That error bar is larger than the miss itself, so a reading of -6,000 is statistically indistinguishable from +40,000 or -50,000. A forecast that missed by this much would happen roughly one month in four even if the forecast were perfectly centered.
+
+**What do the establishment and household surveys measure?**
+
+The payrolls report combines two surveys that measure different things with different error bars. The establishment survey covers about 121,000 businesses and 631,000 worksites and produces the headline jobs number, while the household survey covers about 60,000 households and produces the unemployment rate. They routinely disagree by a hundred thousand jobs in a month, and the establishment number usually gets revised toward the household number rather than the other way around.
+
+**What does the Fed actually look at instead of the monthly print?**
+
+The Fed looks at three things, none of which is the single month: the three-month average of payroll gains, the direction of the unemployment rate over six months, and the JOLTS quits rate as a proxy for labor demand. A single negative print with a stable three-month average is a footnote. Claims are the fastest signal and the least noisy, so if payrolls print negative and claims stay near cycle lows, the print is a sampling artifact.
+
+**How does November seasonal adjustment affect the headline number?**
+
+November is a month where seasonal factors do heavy lifting because of the holiday retail ramp, and the unadjusted change is usually much larger than the seasonally adjusted one. If retailers hired less than the model expected, the adjusted number goes negative even though the level of employment rose. Two of the last five negative headline prints in expansions were seasonal artifacts that reversed within a quarter.
+
+**When should you trade the payrolls print rather than wait?**
+
+Write down the consensus, the three-month average, and the four-week claims average before the release, then compare the new three-month average to the old one afterward. If it moved by less than 30,000, the print changed nothing and any position is a bet on positioning rather than on data. If you do trade the print, the second hour is where the information is and where the spread is narrower, since the first thirty minutes are dominated by the reaction to the reaction.

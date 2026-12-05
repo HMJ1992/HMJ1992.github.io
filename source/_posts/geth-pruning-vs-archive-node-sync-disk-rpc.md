@@ -18,7 +18,7 @@ abbrlink: 5cf7aa0c
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-A full node and an archive node run the same execution client and follow the same consensus rules. The difference is what they keep after the fact. A full node keeps recent state plus block bodies and receipts; an archive node keeps every intermediate state trie root since genesis. That single storage decision changes sync time, disk footprint, and — most importantly for anyone building on top of the node — which JSON-RPC methods return data versus an error. I ran both paths on the same machine to see where the tradeoff actually bites.
+A full node and an archive node run the same [execution client](/posts/8933ab1b/) and follow the same consensus rules. The difference is what they keep after the fact. A full node keeps recent state plus block bodies and receipts; an archive node keeps every intermediate state trie root since genesis. That single storage decision changes sync time, disk footprint, and — most importantly for anyone building on top of the node — which JSON-RPC methods return data versus an error. I ran both paths on the same machine to see where the tradeoff actually bites.
 
 ## How Geth splits its database
 

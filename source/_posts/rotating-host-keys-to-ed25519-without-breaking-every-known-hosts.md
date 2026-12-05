@@ -3,9 +3,7 @@ title: "Rotating Host Keys to Ed25519 Without Breaking Every known_hosts"
 date: 2026-12-05 10:25:39
 updated: 2026-12-05 10:25:39
 tags:
-  - ssh
-  - keys
-  - hardening
+  - cost
 categories:
   - Self-Hosted
 keywords: "ssh, keys, hardening, rotating host keys to ed25519 without breaking every known hosts"
@@ -152,3 +150,25 @@ awk '{print $1, $NF}' ~/.ssh/authorized_keys | sort | uniq -c | sort -rn
 ```
 
 Anything starting with `ssh-rsa` and a comment you do not recognize gets removed the same day. Anything with `sk-ssh-ed25519` is a hardware key and should stay. The audit takes two minutes and is the highest-yield part of the whole exercise, because a forgotten key from a contractor is a live credential, while a slow handshake is only an inconvenience.
+
+## FAQ
+
+**How much faster is an Ed25519 host key than RSA-4096?**
+
+Ed25519 has a relative sign cost of about 0.03 against an RSA-4096 baseline of 1.0, so it is roughly thirty times cheaper per signature. On a LAN interactive login the difference is about 5 ms versus 1 ms, which is imperceptible. On an embedded ARM router an RSA-4096 handshake can take 40 to 80 ms, while Ed25519 takes 3 to 6 ms.
+
+**What does UpdateHostKeys yes do for known_hosts?**
+
+It lets the server push its new host keys to clients that authenticate with a key, so the keys are added to known_hosts automatically and the second connection is clean. You set it in sshd_config and reload ssh. It only works for clients that support the feature, so it is not a complete migration on its own.
+
+**How long should I keep the old RSA host key before removing it?**
+
+Keep it for one full client-refresh cycle, typically 60 to 90 days, then remove the HostKey line and reload. During that window you can check whether any clients are still negotiating RSA. If the count is zero at the end of the window, delete the RSA key files and remove them from the config.
+
+**Why should I add GPG subkeys instead of replacing the primary key?**
+
+Adding subkeys keeps the primary key and its fingerprint, so existing signatures and WKD entries keep resolving. Only new messages use the new subkey, which makes it the least disruptive path. You can add a cv25519 encryption subkey and an ed25519 signing subkey with gpg --quick-add-key.
+
+**How do I update known_hosts for machines I cannot reach with UpdateHostKeys?**
+
+Batch the update from a jump host you already trust. Run ssh-keyscan for the hosts to collect the new keys, hash the hostnames with ssh-keygen -H, then merge and deduplicate them into your known_hosts with sort -u.
