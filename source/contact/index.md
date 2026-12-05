@@ -32,7 +32,7 @@ pre-publication review, and a bad result gets published as a bad result.
 
 ## Email
 
-hello@bytecraft.dev
+alpineba@gmail.com
 
 ## What I will not do
 

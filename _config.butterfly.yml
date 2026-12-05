@@ -52,10 +52,11 @@ code_blocks:
   language: false
 
 # 社交媒体
+# No GitHub link: the account name is not to be published. No RSS icon either —
+# the theme already exposes the feed in its own nav/footer, so the sidebar copy was
+# a duplicate. Email is the published contact.
 social:
-  fa-brands fa-github: https://github.com/HMJ1992 || GitHub || '#333333'
-  fa-solid fa-rss: /atom.xml || RSS || '#EE802F'
-  fa-solid fa-envelope: /contact/ || Email || '#2f6feb'
+  fa-solid fa-envelope: mailto:alpineba@gmail.com || alpineba@gmail.com || '#2f6feb'
 
 # 图片与背景
 favicon: /img/ast.webp
