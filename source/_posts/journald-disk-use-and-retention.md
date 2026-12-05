@@ -9,7 +9,7 @@ categories:
 keywords: "journald, retention, journald disk use and retention"
 description: "Journald without limits grows until the disk fills, and `SystemMaxUse` is the only thing stopping it. Set a ceiling, set rate limiting, and keep…"
 cover: /img/covers/965693e8.webp
-abbrlink: 965693e8
+abbrlink: "965693e8"
 ---
 **Bottom line:** Journald without limits grows until the disk fills, and `SystemMaxUse` is the only thing stopping it. Set a ceiling, set rate limiting, and keep persistent storage — a volatile journal loses the evidence exactly when a machine crashes.
 
