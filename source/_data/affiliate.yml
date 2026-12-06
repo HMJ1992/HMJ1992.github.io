@@ -1,0 +1,44 @@
+# Affiliate programmes.
+#
+# One entry per provider. `match` is the set of words that make a post a candidate:
+# a post has to actually be about hosting, storage or hardware for a link to belong
+# at the bottom of it. `note` is what the reader sees — keep it concrete, a number or
+# a reason, not "great service".
+#
+# The URLS below are PLACEHOLDERS. Replace `ref=` / `/c/` with your own referral code
+# after signing up; nothing else needs to change.
+
+hetzner:
+  label: Hetzner Cloud
+  url: https://www.hetzner.com/cloud/
+  note: "CX22 from €4.09/mo — the box most of these guides were run on"
+  match: [vps, droplet, instance, server, debian, ubuntu, alpine, nginx, caddy]
+  categories: ["Servers & Network", "Self-Hosted", "Software", "IT"]
+
+digitalocean:
+  label: DigitalOcean
+  url: https://www.digitalocean.com/
+  note: "$6 droplet, $200 credit for new accounts, one-click snapshots"
+  match: [vps, droplet, snapshot, deploy, kubernetes, managed database]
+  categories: ["Servers & Network", "Self-Hosted", "Software"]
+
+vultr:
+  label: Vultr
+  url: https://www.vultr.com/?ref=REPLACE_ME
+  note: "high-frequency instances, 32 datacentres, hourly billing"
+  match: [vps, instance, hourly, datacentre, datacenter, region]
+  categories: ["Servers & Network", "Self-Hosted"]
+
+backblaze:
+  label: Backblaze B2
+  url: https://www.backblaze.com/cloud-storage/?ref=REPLACE_ME
+  note: "object storage at $6/TB-month, free egress up to 3x stored"
+  match: [backup, restic, borg, object storage, offsite, snapshot, s3]
+  categories: ["Self-Hosted", "Servers & Network", "Software"]
+
+amazon:
+  label: Amazon
+  url: https://www.amazon.com/?tag=REPLACE_ME
+  note: "parts and drives linked in this guide"
+  match: [ssd, nvme, hdd, ram, ddr5, psu, fan, thermal paste, ups, cable]
+  categories: ["Hardware", "Servers & Network"]

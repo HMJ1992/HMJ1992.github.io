@@ -64,6 +64,10 @@ for (const f of files) {
   const html = fs.readFileSync(f, 'utf8');
   const isPost = rel.startsWith('/posts/');
 
+  // prune.py leaves a meta-refresh stub behind when a post is retired. It has no
+  // meta description and no JSON-LD by design — it exists only to forward the URL.
+  if (/<title>Page moved<\/title>/.test(html)) continue;
+
   // attr() returns the raw attribute, which is HTML-escaped: a backtick becomes
   // the six characters `&#96;`. Measuring that inflates every description that
   // quotes a shell command, so unescape before any length test. Named entities
