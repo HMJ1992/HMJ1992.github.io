@@ -3,8 +3,7 @@ title: "AI Labs Say They Found Crypto Weaknesses: Three Tests That Settle It"
 date: 2026-12-06 09:41:37
 updated: 2026-12-06 09:41:37
 tags:
-  - cryptography
-  - llm
+  - local llm
   - verification
 categories:
   - AI
@@ -15,7 +14,7 @@ abbrlink: 5c1599ee
 ---
 **Bottom line:** OpenAI and Anthropic said on December 5 that their models found weaknesses in cryptography used online, and that NIST's post-quantum standards are unaffected. That sentence is testable in an afternoon: check whether the weakness is new, check whether it applies at the parameters you deploy, then reproduce it on one primitive. Until a reproducible artifact exists, the correct action is to inventory, not to panic.
 
-The joint statement is short and unusually careful. It names some cryptography in use online as weaker than assumed, endorses faster adoption of the post-quantum standards, and states that those standards are not affected. The Block reported the same day that both labs attributed the findings to their models, and CoinDesk reported that bitcoin recovered to $44,600 after an earlier slide below $42,000 as researchers clarified that the underlying mathematical weaknesses are not new. Two labs, one statement, a 6% intraday bounce, and no paper.
+The joint statement is short and unusually careful. It names some cryptography in use online as weaker than assumed, endorses faster adoption of the post-quantum standards, and states that those standards are not affected. The Block reported the same day that both labs attributed the findings to their models, and CoinDesk reported that [bitcoin recovered to $44,600](/posts/8f5c0c4f/) after an earlier slide below $42,000 as researchers clarified that the underlying mathematical weaknesses are not new. Two labs, one statement, a 6% intraday bounce, and no paper.
 
 That gap is the whole story. A model is a search process with a very good prior over mathematics. When it reports a weakness, the report may be a genuine reduction, a known result it rediscovered, or a statement that is only true for parameters nobody uses. The three tests below separate those cases, and none of them require trusting the lab.
 
@@ -86,3 +85,25 @@ The reverse error is also common. A break that reproduces on a laptop for a 512-
 Two actions survive regardless of how the statement resolves. First, write the inventory: every endpoint, every key size, every algorithm, with the date it was issued and the date it expires. Second, mark which of those keys are long-lived signatures, because those are the ones where a multi-year exposure window actually costs something.
 
 The inventory is not glamorous and it does not depend on any lab being right. It is the artifact that turns the next announcement, from either company or from a competitor, into a diff against a list you already have instead of a scramble. Start with the twenty hosts that terminate TLS for money, run the two commands, and put the output in a file with today's date on it. The next statement will arrive faster than the paper, and the file is how you answer it in an hour rather than a week.
+
+## FAQ
+
+**Did OpenAI and Anthropic actually find new cryptographic weaknesses?**
+
+The joint statement said their models found weaknesses in cryptography used online, but researchers clarified that the underlying mathematical weaknesses are not new. No paper accompanied the December 5 announcement. Until a reproducible artifact exists, the article's guidance is to inventory your systems rather than panic.
+
+**Are NIST's post-quantum standards affected by these findings?**
+
+No. The joint statement explicitly states that NIST's post-quantum standards are not affected. It also endorses faster adoption of those standards. The article notes NIST had already revised lattice estimates downward in 2022, which is a separate matter from these findings.
+
+**How do I know if my own systems use the affected cryptography?**
+
+Run an inventory of what your endpoints actually negotiate. The article's OpenSSL commands show key exchange, signature type, and certificate key sizes; its example output is X25519 key exchange with an RSA-2048 signature. Legacy RSA-1024 certificates, old 2048-bit DH groups, and unrotated firmware signing keys are the places to check.
+
+**What's the difference between key exchange and signatures for this risk?**
+
+Key exchange can be swapped in a maintenance window, and old traffic stays safe because it was never recorded at scale. Signatures are different: a key that signs for twenty years is exposed to anything that can break it within those years. That is why long-lived firmware and root keys migrate first.
+
+**What should I do before the paper is published?**
+
+Write the inventory: every endpoint, key size, and algorithm, with issue and expiry dates. Mark which keys are long-lived signatures, since those carry a multi-year exposure window. The inventory does not depend on any lab being right, and it turns the next announcement into a diff against a list you already have.

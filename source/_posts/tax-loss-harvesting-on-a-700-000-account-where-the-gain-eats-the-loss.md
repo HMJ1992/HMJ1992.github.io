@@ -3,9 +3,7 @@ title: "Tax-Loss Harvesting on a $700,000 Account: Where the Gain Eats the Loss"
 date: 2026-12-06 10:16:37
 updated: 2026-12-06 10:16:37
 tags:
-  - taxes
   - portfolio
-  - wash-sale
 categories:
   - Investing
 keywords: "taxes, portfolio, wash-sale, tax loss harvesting on a 700 000 account where the gain eats the loss"
@@ -103,3 +101,25 @@ Start with the lots, not the strategy. Export the cost basis for every position,
 Then check whether the adviser's fee is on assets or on the harvest. A 1% fee on $700,000 is $7,000 a year; the annual value of harvesting $3,000 of losses against ordinary income is at most about $1,100. The strategy cannot pay for the advice that recommends it, which is not an argument against the advice, only against treating it as the reason for the relationship.
 
 Ask one question before signing anything: what is the realized gain for the year if we do this, and what is it if we do not. If the first number is larger than the second, the plan is a reallocation with a tax story attached, and the tax story is not the part that should decide it.
+
+## FAQ
+
+**Is tax-loss harvesting worth it in a $700,000 taxable account?**
+
+Only on lots already at or below cost, or on money added from now on. Selling mutual funds with large embedded gains to create harvestable losses realizes gains taxed now, and the loss then offsets those gains, leaving you roughly where you started minus the spread and a lower cost basis.
+
+**How long is the wash-sale window?**
+
+The rule covers 30 days before and 30 days after the sale, so the window to avoid is 61 days long. It applies to "substantially identical" securities across all your accounts, including an IRA — selling at a loss in the taxable account while an automatic IRA contribution buys the same fund nine days later triggers it.
+
+**What counts as substantially identical for the wash-sale rule?**
+
+The same fund, the same share class, and often a different share class of the same fund. Two share classes of one index fund, or an ETF and the mutual fund version of the same portfolio, are not safe substitutes. An S&P 500 fund for a total market fund is a safe substitute.
+
+**How much is a harvested loss worth against ordinary income versus long-term gains?**
+
+A dollar of loss offsetting ordinary income at 37% is worth $0.37 now; the same dollar offsetting a long-term gain at 15% is worth $0.15. Losses offset ordinary income up to $3,000 a year, and the excess carries forward indefinitely.
+
+**Can tax-loss harvesting pay for a 1% adviser fee on a $700,000 account?**
+
+No. A 1% fee on $700,000 is $7,000 a year, while the annual value of harvesting $3,000 of losses against ordinary income is at most about $1,100. The strategy cannot pay for the advice that recommends it — an argument against treating it as the reason for the relationship, not against the advice.

@@ -3,8 +3,7 @@ title: "Wine 12.0-RC1 on a Headless Box: Xvfb, Prefixes and DLL Overrides"
 date: 2026-12-06 10:30:37
 updated: 2026-12-06 10:30:37
 tags:
-  - wine
-  - containers
+  - docker
   - linux
 categories:
   - Self-Hosted
@@ -17,7 +16,7 @@ abbrlink: 13a744ff
 
 The pattern is common in homelabs. There is one program that only exists for Windows, it is used twice a week, and it needs a machine that stays on. Running a full desktop for it is wasteful; running it in a container without a display fails at the first window. The middle path is a 640 by 480 virtual display that nobody ever sees.
 
-Wine 12.0-RC1 is a good moment to set that up, because the release candidate freezes the features and the bugs that remain are the ones 12.0 will ship with. Installing an RC on a server is a decision about stability, not novelty, and it is defensible when the alternative is an older branch with a known problem.
+Wine 12.0-RC1 is a good moment to set that up, because the release candidate freezes the features and the bugs that remain are the ones 12.0 will ship with. Installing an RC on a server is a decision about stability, not novelty, and it is defensible when the alternative is an older branch with [a known problem](/posts/e082785a/).
 
 ## What the headless stack looks like
 
@@ -146,3 +145,25 @@ zcat /backup/wine-prefix-2026-12-04.tgz | tar -C / -xzf -
 ```
 
 Test the new RC on a copy, run the screenshot check, compare the window tree with the one from the old build, and only then move the service. The comparison takes a minute and it catches the class of regression where the app starts, draws nothing, and reports success to whatever is watching it.
+
+## FAQ
+
+**Does Wine need a desktop environment to run on a headless server?**
+
+No. Wine expects an X server for anything with a window, and Xvfb provides one in memory, so the app believes it has a display and draws into a framebuffer nobody looks at. A 640 by 480 virtual display is enough to keep a Windows-only app running as a service.
+
+**Why does the Wine prefix size matter on a small VPS?**
+
+A bare 64-bit prefix is a few hundred megabytes, but adding dotnet48, a browser engine, or a large application pushes it past two gigabytes quickly. Wine does not fail gracefully when it runs out of space, it leaves a half-written prefix that refuses to boot, so a container can fill the disk during an install.
+
+**Should the winetricks verbs run before or after installing the application?**
+
+Install the runtime before the application. A verb that runs after an install often fails to register the components the installer already looked for, and vcrun2019 added afterward will not repair a missing DLL the installer skipped. Create the prefix, run the verbs, then install.
+
+**What do the WINEDLLOVERRIDES values d, b and n mean?**
+
+`d` means disabled, `b` builtin, and `n` native. The environment variable is easier and more reproducible than winecfg for a container. Disabling mscoree is the standard trick for installers that insist on .NET when the app does not actually need it.
+
+**How do you confirm a headless Wine app is actually running and not just starting?**
+
+A headless app that exits immediately looks identical to one that is running from the outside, so capture a screenshot of the virtual display. Use xwininfo to check the window tree and import or xwd to capture what the app is drawing. Keep WINEDEBUG off in production, since `+all` produces hundreds of megabytes a minute.

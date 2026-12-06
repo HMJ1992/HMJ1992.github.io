@@ -3,8 +3,6 @@ title: "NVIDIA 621.73.03 Beta: Pinning a Driver Branch That Survives Reboots"
 date: 2026-12-06 10:37:37
 updated: 2026-12-06 10:37:37
 tags:
-  - nvidia
-  - drivers
   - homelab
 categories:
   - Self-Hosted
@@ -118,3 +116,25 @@ The middle path is worth considering: run the beta on the machine you develop on
 If you do take it, do it in a window where you can reboot twice and still be awake, with the previous kernel installed and the pinned package set written down. Then run the four-line check after the reboot, confirm the versions agree, and re-pin to 621 so the next 622 does not arrive by accident. A version is a decision, and the only way it stays a decision is if something holds it.
 
 Write the version number on the machine itself, in a file next to the notes, along with the date you pinned it and the reason. Six months from now the reason will be gone and the pin will look arbitrary, and arbitrary pins get removed by whoever tidies up.
+
+## FAQ
+
+**Why does the NVIDIA driver fail after a kernel upgrade?**
+
+The kernel module is compiled against the running kernel's headers through DKMS, so every kernel upgrade triggers a rebuild that can fail from missing headers, a compiler change, or a kernel API change. A module built for the wrong kernel is invisible until the reboot, which usually happens when you are not at the machine. Symptoms include `nvidia-smi` not being found and a 640x480 console.
+
+**How do I keep a new NVIDIA driver branch from installing during apt upgrade?**
+
+Use apt preferences with a pin priority of 1001 on the version you tested, since that beats any version comparison including a locally installed newer package. Also use `apt-mark hold` on the driver, DKMS, utils, and libnvidia packages together. For unattended upgrades, add the packages to `Unattended-Upgrade::Package-Blacklist` rather than relying on holds alone, because holds are advisory to some tools.
+
+**How do I check that the NVIDIA kernel module matches the running kernel?**
+
+Compare the kernel module version, the userspace library version, and the Vulkan ICD version and confirm all three come from the same branch. Running `modinfo nvidia` and checking that `vermagic` ends in the running kernel's string proves the module matches. If `nvidia-smi` and `/proc/driver/nvidia/version` report different versions, userspace and the kernel module have diverged and a reboot will not fix it.
+
+**What should I do before rebooting a remote machine after a driver change?**
+
+Keep the previous kernel installed and make GRUB show the menu, with `GRUB_TIMEOUT` set to 5, `GRUB_DEFAULT` set to `saved`, and `GRUB_TIMEOUT_STYLE` set to `menu`. Run the check that confirms the module is built for the kernel you are about to boot before rebooting. Also keep the last known-good driver packages in the apt cache so rollback is a `dpkg -i` from a working console rather than a rescue boot.
+
+**Should I install the 621.73.03 beta driver?**
+
+Take it only if a release note names your bug or you need a Vulkan extension the 620 branch does not expose. Otherwise the beta's value is information, which is cheaper to get from someone else's report than from your own outage. A middle path is running the beta on your development machine while keeping the production box on the stable branch and comparing the two.

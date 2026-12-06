@@ -3,9 +3,7 @@ title: "Iran Capped Withdrawals at Eight Exchanges: The Signals That Came First"
 date: 2026-12-06 09:55:37
 updated: 2026-12-06 09:55:37
 tags:
-  - exchanges
-  - custody
-  - iran
+  - cost
 categories:
   - Crypto & Web3
 keywords: "exchanges, custody, iran, iran capped withdrawals at eight exchanges the signals that came first"
@@ -101,3 +99,25 @@ If recommended fees are 3 sat/vB and the mempool is under 5 MB, the network is q
 The allocation question is not "which exchange is safest". It is how much you are willing to have inside a rail that can be capped without notice. A working rule for a country with 80% inflation and a managed currency: keep on the exchange only what you plan to trade in the next month, and keep the rest in self-custody with a seed you have tested. The counterparty risk is not the exchange's solvency alone, it is the combination of solvency and the state's ability to slow the exit.
 
 Test that rule this month. Withdraw a small amount, time it, compare the delay against the mempool, and write the number down. Then repeat next month with the same amount. The change between the two numbers is the signal, and it arrives before any announcement does.
+
+## FAQ
+
+**What does Iran's cap on bank withdrawals at crypto exchanges actually restrict?**
+
+The cap limits how much fiat a customer can withdraw from an exchange into a bank account. It does not stop crypto withdrawals, though an exchange can slow those down separately. The effect is to squeeze the local price, since coins can be bought but not converted to rial through the banking system.
+
+**How is the local crypto premium calculated?**
+
+Take the exchange's local ask in rial, divide it by the parallel USD/rial rate, and compare the implied USD price with global spot. The parallel rate matters more than the official rate in a managed currency. Because the parallel rate is itself an estimate, use two sources and take the lower implied premium.
+
+**What premium level suggests an exit is partially closed?**
+
+A premium of 2% to 5% is friction. A premium above 15% that persists for a week means the exit is partially closed, because buyers are paying for the ability to convert and sellers are pricing in the difficulty of getting fiat out. The premium works as a thermometer, not a trade.
+
+**How long should a crypto withdrawal take before it signals a problem?**
+
+Twenty minutes is normal, four hours is a queue, and two days is a policy. A request stuck in "processing" while support blames network congestion is a statement about the exchange. You can check independently: if recommended fees are 3 sat/vB and the mempool is under 5 MB, the delay is internal.
+
+**How much should be kept on an exchange in a country with high inflation?**
+
+Keep on the exchange only what you plan to trade in the next month, and hold the rest in self-custody with a seed you have tested. The risk is not the exchange's solvency alone but the combination of solvency and the state's ability to slow the exit. Test it by timing a small withdrawal monthly and recording the change.

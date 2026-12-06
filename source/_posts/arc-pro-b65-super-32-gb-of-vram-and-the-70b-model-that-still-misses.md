@@ -4,8 +4,6 @@ date: 2026-12-06 10:02:37
 updated: 2026-12-06 10:02:37
 tags:
   - gpu
-  - local-llm
-  - vram
 categories:
   - Hardware
 keywords: "gpu, local-llm, vram, arc pro b65 super 32 gb of vram and the 70b model that still misses"
@@ -94,3 +92,25 @@ Check the backend actually engaged rather than silently falling back to CPU. The
 If your workload is a 32B model at 16k to 32k context, one card does it and the second card buys you context rather than speed. If your workload is a 70B at any quantisation, 32 GB is one card short and the honest options are two cards with tensor parallelism or a 48 GB part. If your workload is prefill-heavy batch work on 8B to 14B models, this card is faster than its predecessor and the capacity is idle.
 
 Measure your own split before buying. Run your real prompts through your current setup, log prompt tokens, generated tokens, and wall time per request, and compute the ratio. A ratio above ten to one means you are prefill-bound and clocks matter; below two to one means you are decode-bound and bandwidth and capacity matter. The measurement takes an afternoon and it decides between cards that differ by a few hundred dollars and a lot of disappointment.
+
+## FAQ
+
+**Does a 70B model at Q4_K_M fit on 32 GB of VRAM?**
+
+No. A 70B model at Q4_K_M is around 42 GB of weights, which is 10 GB past the card. It can only run with a layer split across system RAM, and the offloaded portion loses the benefit of the GPU.
+
+**How much KV cache does a 32B model use at 32k context?**
+
+With 64 layers, 8 KV heads, and head dimension 128, the cache is 256 KiB per token, which works out to 8.0 GiB at 32,768 tokens. Added to 19.5 GB of Q4 weights and overhead, a 32 GB card is full at that context length.
+
+**Why don't higher clocks make token generation much faster?**
+
+Decode is bandwidth-bound: each generated token requires reading the whole set of active weights once, so tokens per second is roughly bandwidth divided by bytes read per token. Clocks help prefill, where work is compute-heavy, and help very little at batch size one.
+
+**What context length and quantisation should I use for a 32B model on this card?**
+
+Q4_K_M at 16k to 32k context is the practical target. The 19.5 GB of weights leaves roughly 12 GB for everything else, and the table shows about 4 GB of headroom at 32k, down to none at 64k.
+
+**How do I check that llama.cpp is actually using the Intel GPU instead of the CPU?**
+
+The server log prints the device list at startup and the per-layer offload count. If it reports zero layers on SYCL, the build did not find the runtime and every token is running on CPU; `-ngl 99` puts every layer on the device when the backend engages.

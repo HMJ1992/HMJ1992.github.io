@@ -4,8 +4,6 @@ date: 2026-12-06 10:23:37
 updated: 2026-12-06 10:23:37
 tags:
   - bitcoin
-  - treasury
-  - valuation
 categories:
   - Investing
 keywords: "bitcoin, treasury, valuation, metaplanet s 320m bitcoin sale the mnav math behind treasury premiums"
@@ -99,3 +97,25 @@ awk -F, 'NR>0 {printf "%s coins=%s mnav=%.2f\n", $1, $2, $3/$4}' ~/nav.csv
 Keep the file append-only and add one line after each quarterly disclosure. The trend across four lines answers a question a single reading cannot: whether the premium is a stable feature of the structure or a phase that has ended. A company that has printed mNAV below 1 for two consecutive quarters and still issues shares is transferring value from holders to the treasury, and the ledger makes that visible in one line per quarter.
 
 A sale of $320 million against a multi-billion-dollar treasury is a 10% shift, not a liquidation. Read it as a statement about the premium, not about bitcoin, and then check whether the premium is still above 1. If it is, expect more share issuance. If it is not, expect more sales, and check the maturity wall before you assume the board has a choice.
+
+## FAQ
+
+**Why would a bitcoin treasury company sell its bitcoin?**
+
+A sale can be the correct response to trading at a discount to net asset value. If a company trades at 0.8 times NAV, selling coins and buying back stock retires more NAV than it sells, because each dollar of stock bought back removes $1.25 of market value for $1.00 of coin. A $320 million sale against a multi-billion-dollar treasury is a 10% shift, not a liquidation.
+
+**What is mNAV and why does it matter?**
+
+mNAV is the ratio of market capitalisation to net asset value, where NAV is coins times price and market cap is shares times price. It is the number that explains a treasury company's behaviour: above 1 the company accretes by issuing shares, below 1 it accretes by selling coins and buying them back. The ratio is the only number that explains a treasury company's behaviour.
+
+**What should a treasury company do at different mNAV levels?**
+
+Above 2.0, issue shares aggressively. Between 1.2 and 2.0, issue shares when convenient. Between 0.95 and 1.2, do nothing and shareholders get the coin with corporate overhead. Between 0.7 and 0.95, sell coins and buy back shares. Below 0.7, buy back or get acquired, giving shareholders optionality on the discount closing.
+
+**Why do treasury stocks fall faster than bitcoin when analyst targets are cut?**
+
+A target is a forecast of the coin, not of the company. Cutting the 2030 target lowers the NAV in the model used to value the equity, which compresses the premium, which removes the accretion that justified the premium. That loop is why the mNAV acts as a confidence multiplier, and confidence is what gets repriced.
+
+**How can I check a treasury company's mNAV myself?**
+
+Three inputs, all public: coins held, shares outstanding, and price. Pull them quarterly from the disclosure, not from a tweet, and recompute the ratio. Keep an append-only file with one line per quarterly disclosure; the trend across four lines shows whether the premium is a stable feature of the structure or a phase that has ended.

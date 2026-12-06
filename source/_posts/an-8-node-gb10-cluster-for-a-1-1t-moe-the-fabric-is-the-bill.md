@@ -17,7 +17,7 @@ ServeTheHome ran Amazon's new open-weight Ergo model, 1.1T parameters in an MoE 
 
 ## Where 1.1T actually lands
 
-GB10 nodes carry 128 GB of unified LPDDR5X per unit at roughly 273 GB/s. Eight of them pool to 1 TB and 2.2 TB/s of aggregate bandwidth, which sounds like a small datacenter. Then you price the weights.
+GB10 nodes carry [128 GB of unified LPDDR5X](/posts/b8f48ac6/) per unit at roughly 273 GB/s. Eight of them pool to 1 TB and 2.2 TB/s of aggregate bandwidth, which sounds like a small datacenter. Then you price the weights.
 
 | Item | Per node | Eight nodes |
 |---|---|---|

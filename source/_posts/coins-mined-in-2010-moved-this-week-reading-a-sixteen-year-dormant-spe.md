@@ -4,8 +4,6 @@ date: 2026-12-06 09:48:37
 updated: 2026-12-06 09:48:37
 tags:
   - bitcoin
-  - utxo
-  - on-chain
 categories:
   - Crypto & Web3
 keywords: "bitcoin, utxo, on-chain, coins mined in 2010 moved this week reading a sixteen year dormant spe"
@@ -90,3 +88,25 @@ curl -s "https://mempool.space/api/address/$ADDR" \
 ```
 
 If that count comes back above fifty, your next spend is a consolidation whether you call it one or not, and you should decide the fee rate and the change strategy before the network decides them for you. Run the call on every address you control this week, write the UTXO counts down, and pick the two that need consolidation at the next quiet mempool rather than the next panic.
+
+## FAQ
+
+**How much bitcoin mined in 2010 moved this week?**
+
+About $414 million worth, which is roughly 9,860 BTC at $42,000 a coin, or 197 block rewards at the 50 BTC subsidy. The Block reports that most of the movement is attributed to one early miner rather than Satoshi. The coins had sat through four halvings and two bull markets without moving once.
+
+**How can you tell old bitcoin from the transaction itself?**
+
+Coins from 2009 and 2010 are almost always pay-to-public-key outputs, which put the full public key in the script and leave no address in the modern sense. Wallets abandoned P2PK in 2011 for pay-to-pubkey-hash. A P2PK output being spent today is a strong age signal before you look at block height at all.
+
+**Why can't a coinbase reward be spent right away?**
+
+A coinbase output cannot be spent until 100 blocks have been mined on top of it, which locked an early miner's coins for roughly sixteen hours after each block. That is why early spends tend to arrive in batches: the wallet could not move a block's reward until the chain had advanced, so consolidations cluster around moments the holder chose to sweep.
+
+**Does an old coin mean the spender is the original miner?**
+
+No. A 2010 output spent in 2026 was signed by whoever held the key in 2026, which may be an heir, a bankruptcy trustee, or a company that bought the wallet file. The chain records the coin's birthday, not the signer's. Age of the coins is not age of the spender.
+
+**What does the fee rate say about who is spending old coins?**
+
+Fee rate is a proxy for the software. A wallet built in 2010 had no fee estimator because there was no fee market, so those spends often carry the flat 10,000 satoshi fee of that era or whatever the modern wallet that imported the key chose. A round fee with one input suggests an imported key; a competitive rate with many inputs suggests current tooling.

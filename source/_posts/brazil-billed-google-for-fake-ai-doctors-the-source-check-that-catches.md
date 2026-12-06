@@ -4,7 +4,6 @@ date: 2026-12-06 09:34:37
 updated: 2026-12-06 09:34:37
 tags:
   - ai
-  - health
   - verification
 categories:
   - AI
@@ -119,3 +118,25 @@ What you do with the output is the only part that is not mechanical. A channel w
 The other thing worth extracting is the timestamp of the claim and the date of the source. A 2026 video citing a 2014 mouse study as current practice is not lying, exactly, but it is describing a different world. The gap is measurable and it is the cheapest filter available: sort by source age, newest first, and read the ones that survive.
 
 Run the DOI resolver over the last five health videos in your saved list this week. Keep the ones where at least three claims resolve, and delete the rest from your queue. The rule is not that a video must be right, it is that it must be checkable, and a script with no citations has already told you the answer.
+
+## FAQ
+
+**What is the first step to check a medical claim in a video?**
+
+Take the claim, not the video, and turn it into a search string. Resolve the top hit to a persistent identifier such as a DOI, then check a second database for retractions, corrections, or supersessions. Three requests, two of which are free and rate-limit friendly.
+
+**How do I know if a study cited in a video has been retracted?**
+
+Look at the Crossref record's relation fields, not just the title. A populated `update-to` array pointing at a retraction, or a `relation` block naming `is-retracted-by`, means the source is dead. PubMed also flags records typed as `Retracted Publication` or `Expression of Concern`.
+
+**What support rate makes a health video worth following?**
+
+A support rate under 0.3 means the video is commentary dressed as evidence. Any retracted source at all in a video under fifteen minutes means nobody checked. A channel with a 0.8 support rate and one retracted paper from 2019 reads the literature and occasionally gets caught.
+
+**Why does source age matter when checking a video's claims?**
+
+A 2026 video citing a 2014 mouse study as current practice describes a different world, even if it isn't lying. The gap between the claim's timestamp and the source's date is measurable and is the cheapest filter available. Sort by source age, newest first, and read the ones that survive.
+
+**What should I do if the top search results are all reviews or editorials?**
+
+If the top five results are all reviews, editorials, or papers in journals you cannot find an impact factor for, the claim is unsupported. That is a result, not a failure of the search. The query tests whether the video's author had anything specific in mind.

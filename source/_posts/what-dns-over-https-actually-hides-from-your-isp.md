@@ -17,7 +17,7 @@ abbrlink: f15face8
 
 **Bottom line:** DNS-over-HTTPS encrypts the query payload and nothing else that matters at the network edge — your ISP still sees which IP you talk to, which hostname you asked for via TLS SNI, and the resolver you chose still sees every name you look up in plaintext at its end.
 
-I ran a local resolver, pointed a client at it over DoH, and captured both legs with `tcpdump`. The query contents disappeared from the wire between client and resolver. Everything else — destination IP, port 443, SNI, connection timing, query volume — stayed visible. Below is what I measured, what RFC 8484 actually specifies, and where the privacy claims outrun the protocol.
+I ran a local resolver, pointed a client at it over DoH, and captured both legs with `tcpdump`. The query contents disappeared from the wire between client and resolver. Everything else — [destination IP](/posts/820077b8/), port 443, SNI, connection timing, query volume — stayed visible. Below is what I measured, what RFC 8484 actually specifies, and where the privacy claims outrun the protocol.
 
 ## What DoH actually wraps
 
@@ -26,7 +26,7 @@ RFC 8484 (Hoffman and McManus, October 2018) defines DoH as mapping each DNS que
 Two consequences follow directly from that design:
 
 - The DNS message is confidential between client and DoH server, because TLS protects it.
-- The HTTP layer adds its own metadata: the request URL path (often `/dns-query`), headers, and the TLS handshake in front of it.
+- The HTTP layer adds its own metadata: the request URL path (often `/dns-query`), headers, and the [TLS handshake](/posts/5c1599ee/) in front of it.
 
 RFC 8484 Section 8.1 ("On the Wire") is explicit that the protocol protects queries from observers on the path between client and server. Section 8.2 ("In the Server") is equally explicit that the DoH server itself can see everything — it terminates TLS, so it reads every query in the clear. The RFC does not pretend otherwise. The marketing around DoH frequently does.
 

@@ -3,9 +3,7 @@ title: "DisplayLink Docks After the Vino Retreat: Which Chip Your Dock Actually 
 date: 2026-12-06 10:09:37
 updated: 2026-12-06 10:09:37
 tags:
-  - displaylink
   - linux
-  - docks
 categories:
   - Hardware
 keywords: "displaylink, linux, docks, displaylink docks after the vino retreat which chip your dock actually"
@@ -99,3 +97,25 @@ Sort the market by mechanism before price. A dock that advertises USB-C, HDMI, a
 One more check before buying: resolution and refresh are negotiated per monitor, and a dock that drives one 4K60 panel fine may cap a second at 30 Hz because the compressed link is shared. The spec sheet will list a maximum, and the maximum is for one display. Two displays halve the budget, three quarter it, and a laptop panel plus two externals is the configuration where cheap docks visibly fall apart.
 
 For a desktop that stays on one kernel for months, DisplayLink is acceptable and cheap. For a laptop that takes rolling kernel updates, paying for alt mode or Thunderbolt removes a whole class of Monday morning failures, and it is the only version of this decision that does not depend on a module built by a stranger on your behalf.
+
+## FAQ
+
+**How can I tell if my dock uses DisplayLink?**
+
+Run `lsusb -d 17e9:` — DisplayLink devices enumerate under vendor ID `17e9`. If the command returns nothing and your monitor still lights up, the dock uses DisplayPort alt mode or Thunderbolt instead. If it returns a device, the dock depends on the `evdi` module and proprietary userspace.
+
+**Why does my dock stop working after a kernel upgrade?**
+
+`evdi` is maintained outside the kernel tree and must be rebuilt against every kernel version, usually by DKMS. When that rebuild fails, the desktop still comes up and the internal panel works, but external monitors are simply absent. Check `dkms status` and `journalctl -u dkms` to confirm the rebuild failed.
+
+**What does it mean if my DisplayLink monitor is limited to 1080p?**
+
+The dock likely trained at USB 2.0, which caps the link at 480M. A DisplayLink dock in a USB 2.0 port still works, but at a fraction of the bandwidth, and it looks like a broken dock rather than a wrong port. `lsusb -t` showing 480M confirms it.
+
+**Why does video stutter or tear on a DisplayLink dock but not on a native port?**
+
+USB 3.2 Gen 1 gives 5 Gbit/s on the wire, far below the 25.92 Gbit/s raw of four-lane DisplayPort HBR3, so DisplayLink closes the gap with compression and frame differencing. When the compressed stream cannot keep up, it drops frames rather than slowing the cursor. If the same panel is clean on a native port, the link is saturated and the fix is bandwidth.
+
+**How much CPU does a DisplayLink dock use?**
+
+The CPU cost lands on your cores, not the dock. A single 4K60 stream typically shows a measurable share of one core, and two 4K streams more than one core. Under 3% is fine for an office monitor; above 10% on an idle desktop, something is redrawing continuously rather than the dock being at fault.
