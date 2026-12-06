@@ -13,7 +13,7 @@ abbrlink: 820077b8
 ---
 **Bottom line:** Synaptics has been sending legal threats over Vino, the reverse-engineered open-source Rust driver for modern DisplayLink hardware, and the driver's source is now partly redacted, per Phoronix. The practical consequence is small today and structural tomorrow: DisplayLink docks on Linux still run on the proprietary `evdi` module, and the only way to avoid that dependency is to stop buying docks that use it.
 
-DisplayLink is easy to misunderstand because the cable looks like every other cable. A DisplayLink dock carries a compressed, encoded video stream over plain USB data lines and decompresses it in a chip inside the dock. A USB-C dock with DisplayPort alt mode carries actual DisplayPort lanes over the same connector. They cost similar amounts, they look similar, and they behave very differently on a kernel upgrade.
+DisplayLink is easy to misunderstand because [the cable looks like every other cable](/posts/af2bdd88/). A DisplayLink dock carries a compressed, encoded video stream over plain USB data lines and decompresses it in a chip inside the dock. A USB-C dock with DisplayPort alt mode carries actual DisplayPort lanes over the same connector. They cost similar amounts, they look similar, and they behave very differently on a kernel upgrade.
 
 The Vino story is a reminder that the difference is enforced by law as well as by silicon. It is also a good excuse to audit which of your docks is which.
 
@@ -70,7 +70,7 @@ b=$(awk '{print $14+$15}' /proc/$pid/stat)
 echo "$(( (b-a) )) ticks over 30s, $(( (b-a)*100/30/$(getconf CLK_TCK) ))% of one core"
 ```
 
-The bandwidth story also explains the artifacts people blame on drivers. A compressed stream that cannot keep up drops frames rather than slowing the cursor, so a busy DisplayLink link looks like stutter, then like a tearing band, then like a monitor that turned itself off for a second. None of those are the GPU. If the same panel is clean on a native port and stutters on the dock, the link is saturated and the fix is bandwidth, not a config file.
+The bandwidth story also explains the artifacts people blame on drivers. A compressed stream that cannot keep up drops frames rather than slowing the cursor, so a busy DisplayLink link looks like [stutter, then like a tearing band](/posts/3a81017a/), then like a monitor that turned itself off for a second. None of those are the GPU. If the same panel is clean on a native port and stutters on the dock, the link is saturated and the fix is bandwidth, not a config file.
 
 Under 3% is fine for an office monitor. Above 10% on an idle desktop, something is redrawing continuously and the dock is not the problem.
 

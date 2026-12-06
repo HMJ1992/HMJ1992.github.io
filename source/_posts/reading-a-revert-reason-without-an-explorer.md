@@ -50,7 +50,7 @@ Custom errors need the ABI: `cast 4byte <selector>` when the source is verified,
 1. `TRANSFER_FROM_FAILED` — allowance or balance, nearly always allowance
 2. `INSUFFICIENT_OUTPUT_AMOUNT` — slippage too tight for current pool state
 3. `EXPIRED` — deadline passed, usually a clock or a slow signing step
-4. Panic 0x11 — arithmetic overflow in a fee calculation with a bad input
+4. Panic 0x11 — [arithmetic overflow](/posts/13e2c47a/) in a fee calculation with a bad input
 
 Each maps to a different fix. Without the string, all four look like "swap failed".
 

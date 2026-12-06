@@ -31,7 +31,7 @@ Brokers differ: some have a per-sale lot selector in the order ticket, some requ
 
 ## Wash sales
 
-30 days before or after a loss sale, a repurchase of the same or substantially identical security disallows the loss and rolls it into the new lot's basis. Automatic reinvestment counts. Track loss sales against a 61-day window and pause reinvestment inside it.
+30 days before or after a loss sale, a repurchase of the same or substantially identical security disallows the loss and rolls it into the new lot's basis. [Automatic reinvestment](/posts/9d2c5e18/) counts. Track loss sales against a 61-day window and pause reinvestment inside it.
 
 ## Record keeping
 

@@ -72,7 +72,7 @@ Keep your existing session open while you test a second login in another termina
 
 ## nftables: default drop, with counters you can read
 
-Ubuntu ships nftables but the default ruleset is permissive. I replaced it with an explicit policy. The key discipline is a counter on every rule that matters, so you can attribute traffic later.
+Ubuntu ships nftables but [the default ruleset is permissive](/posts/f0718bb9/). I replaced it with an explicit policy. The key discipline is a counter on every rule that matters, so you can attribute traffic later.
 
 ```bash
 cat >/etc/nftables.conf <<'EOF'

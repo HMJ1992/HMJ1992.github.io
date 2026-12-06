@@ -31,7 +31,7 @@ At 68 bps, converting $50,000 costs $340. Nothing on the statement calls it a fe
 - Charged again on the [reverse conversion when you withdraw](/posts/8e57885b/)
 - Auto-converted on dividend receipt in a foreign currency
 
-A round trip at 68 bps each way is 1.36% — larger than most funds' annual expense ratio, paid twice.
+A round trip at 68 bps each way is 1.36% — larger than most funds' [annual expense ratio](/posts/9ad66aa5/), paid twice.
 
 ## Measuring your own
 

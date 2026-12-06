@@ -13,7 +13,7 @@ abbrlink: 8f5c0c4f
 ---
 **Bottom line:** The Block reports Standard Chartered cut its bitcoin targets through 2030 and that Metaplanet could sell more than $320 million of its BTC. For anyone holding a bitcoin treasury company rather than bitcoin, the number that matters is the premium to net asset value: above 1 the company accretes by issuing shares, below 1 it accretes by selling coins and buying them back.
 
-Treasury companies are a leverage structure dressed as an equity. They hold coins, they have shares, and the ratio between the two is the whole investment case. When the market pays more for a share than the coins inside it are worth, the company can issue new shares, buy more coins, and raise the coins-per-share figure without anyone mining anything. When the market pays less, the machine runs backwards: the cheapest way to add coins per share is to sell coins and retire shares.
+Treasury companies are a leverage structure dressed as an equity. They hold coins, they have shares, and the ratio between the two is the whole investment case. When the market pays more for a share than the coins inside it are worth, the company can issue new shares, buy more coins, and raise the coins-per-share figure without anyone mining anything. When the market pays less, the machine runs backwards: the cheapest way to add [coins per share](/posts/9d2c5e18/) is to sell coins and retire shares.
 
 A $320 million sale is large enough to be a signal about which way the machine is running.
 
@@ -59,7 +59,7 @@ The numbers above are illustrative inputs chosen so the ratio is exactly 0.8; su
 
 ## The debt side, which decides whether it is a choice
 
-A sale is optional when the balance sheet is equity. It is compulsory when there are convertibles maturing and no premium to refinance them with. That is the mechanism that turned several treasury companies from accumulators into sellers in the last cycle, and it is visible in the filings long before it is visible in the price.
+A sale is optional when the balance sheet is equity. It is compulsory when there are [convertibles maturing](/posts/ab35df90/) and no premium to refinance them with. That is the mechanism that turned several treasury companies from accumulators into sellers in the last cycle, and it is visible in the filings long before it is visible in the price.
 
 | Signal | Where to look | What it means |
 |---|---|---|

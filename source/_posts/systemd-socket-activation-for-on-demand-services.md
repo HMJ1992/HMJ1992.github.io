@@ -50,7 +50,7 @@ while True:
 
 ## Behaviour
 
-Idle: the unit is inactive, zero RSS. First connection: systemd starts it, the connection is queued on the held socket, and `ACCEPT` handoff is instant. Idle again: the unit stops on its own timeout if you set one.
+Idle: the unit is inactive, [zero RSS](/posts/965693e8/). First connection: systemd starts it, the connection is queued on the held socket, and `ACCEPT` handoff is instant. Idle again: the unit stops on its own timeout if you set one.
 
 ```ini
 [Service]

@@ -26,7 +26,7 @@ Numbers first, because "quiet" and "efficient" are usually argued as opinions.
 
 ## The baseline
 
-Measured with a plug-in power meter at the wall, and a phone dB meter at 1 m from the
+Measured with a [plug-in power meter at the wall](/posts/9924248d/), and a phone dB meter at 1 m from the
 rack, in a room with a 32 dBA noise floor.
 
 | Device | Idle W | Load W | dBA at 1 m |

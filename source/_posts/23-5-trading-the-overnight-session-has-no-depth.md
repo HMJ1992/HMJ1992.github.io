@@ -52,7 +52,7 @@ A stock with a one cent spread at midday might quote forty cents wide at 2 a.m. 
 | $10,000 | 0.01 | 0.40 | $2.00 | $40.00 |
 | $100,000 | 0.02 | 0.55 | $40.00 | $1,100.00 |
 
-The numbers are illustrative, built from the ratio between a liquid midday quote and a thin overnight quote on a mid-cap. The ratio is the point: overnight cost is not ten percent higher, it is an order of magnitude higher, and it scales with size in a way that a fixed commission does not.
+The numbers are illustrative, built from the ratio between a liquid midday quote and a thin overnight quote on a mid-cap. The ratio is the point: overnight cost is not ten percent higher, it is an order of magnitude higher, and it scales with size in a way that a [fixed commission](/posts/ab35df90/) does not.
 
 ## Measure it yourself before you use it
 

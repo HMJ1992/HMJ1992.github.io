@@ -75,7 +75,7 @@ Tracking difference is the realised cost, and it is published in the fund's annu
 
 ## Cash drag
 
-Check the brokerage's cash sweep yield. Parking a portfolio's cash at 0.01% while paying 6% margin is a spread of six points, larger than most of the funds being compared.
+Check the brokerage's cash sweep yield. Parking a portfolio's cash at 0.01% while [paying 6% margin](/posts/ab35df90/) is a spread of six points, larger than most of the funds being compared.
 
 ## Reviewing
 

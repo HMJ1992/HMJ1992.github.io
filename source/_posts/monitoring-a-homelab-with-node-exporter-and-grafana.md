@@ -18,7 +18,7 @@ abbrlink: 593b9375
 - `node_exporter` per host, 9100
 - `smartctl_exporter` for drive attributes
 - Prometheus scraping every 15 s, [30-day retention](/posts/965693e8/)
-- Alertmanager routing to a chat webhook
+- Alertmanager routing to a [chat webhook](/posts/f60389bc/)
 - Grafana for read-only debugging views
 
 ## The rules worth writing
@@ -38,7 +38,7 @@ abbrlink: 593b9375
   for: 10m
 ```
 
-`predict_linear` on the *available bytes* is the one people skip and the one that prevents the outage: it fires on trend, days before the disk is full.
+`predict_linear` on the *available bytes* is the one people skip and the one that prevents the outage: it fires on trend, days before the [disk is full](/posts/044ff407/).
 
 ## SMART specifically
 

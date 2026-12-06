@@ -15,7 +15,7 @@ abbrlink: 0cbd2185
 
 The spend started appearing in mempool data on December 5. At $42,000 a coin, $414 million is about 9,860 BTC, or 197 block rewards at the 50 BTC subsidy that applied until the first halving at block 210,000. Those coins sat through four halvings, two bull markets, and the entire history of custodial exchanges without moving once. Then they moved.
 
-Reading a spend like this is a four-command exercise and it does not require running a node. What it requires is knowing which fields to distrust.
+Reading a spend like this is a four-command exercise and it does not require [running a node](/posts/3b8e1d07/). What it requires is knowing which fields to distrust.
 
 ## The signature of an old output
 
@@ -54,7 +54,7 @@ curl -s "https://mempool.space/api/block/000000000000000000000000000000000000000
   | jq '{height, timestamp: .timestamp, ntx: .tx_count}'
 ```
 
-With a local node the same data comes from `bitcoin-cli getrawtransaction $TX 1` and `getblockheader`. The node is worth the disk if you do this often, because it also gives you the whole input history in one call instead of twenty.
+With a [local node](/posts/d5d67b9d/) the same data comes from `bitcoin-cli getrawtransaction $TX 1` and `getblockheader`. The node is worth the disk if you do this often, because it also gives you the whole input history in one call instead of twenty.
 
 Fee rate is also a proxy for the software. A wallet built in 2010 had no fee estimator because there was no fee market to estimate, and coins spent by one still carry the flat 10,000 satoshi fee of that era or, more often, whatever the modern wallet that imported the key decided. When the fee is round and the input count is one, an imported key is more likely than a preserved wallet file. When the fee rate is competitive and the inputs are many, someone with current tooling did the consolidation.
 

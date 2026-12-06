@@ -102,7 +102,7 @@ Persist the rules with whatever your distribution ships — `iptables-persistent
 
 ## Hardening the box
 
-This VPS is now a router on the public internet with a tunnel endpoint. Treat it accordingly.
+[This VPS is now a router](/posts/e2b15681/) on the public internet with a tunnel endpoint. Treat it accordingly.
 
 - SSH: keys only, no root login, and a firewall rule that allows 22/tcp from your management addresses rather than the world.
 - WireGuard port: allow 51820/udp. Nothing else inbound is needed.

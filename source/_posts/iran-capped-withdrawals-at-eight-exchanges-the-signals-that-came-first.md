@@ -19,7 +19,7 @@ That sequence has happened in enough countries to be a pattern rather than a sur
 
 ## What a cap actually constrains
 
-The distinction between the bank rail and the chain matters because they fail at different speeds. Bank rails fail in a day, with an announcement. Chain withdrawals fail gradually, as a hot wallet drains and the exchange stretches processing times rather than admitting a shortfall.
+The distinction between the bank rail and the chain matters because they fail at different speeds. Bank rails fail in a day, with an announcement. Chain withdrawals fail gradually, as a [hot wallet drains](/posts/13e2c47a/) and the exchange stretches processing times rather than admitting a shortfall.
 
 | Constraint | What it limits | How fast it appears | What it predicts |
 |---|---|---|---|

@@ -18,7 +18,7 @@ abbrlink: dc7052ae
 1. **Existence** — does the DOI/arXiv id/URL resolve to a real document?
 2. **Support** — does the cited span in that document entail the sentence citing it?
 
-Fabricated citations almost always pass neither. Misattributed ones pass the first and fail the second.
+[Fabricated citations](/posts/e082785a/) almost always pass neither. Misattributed ones pass the first and fail the second.
 
 ## Existence check
 

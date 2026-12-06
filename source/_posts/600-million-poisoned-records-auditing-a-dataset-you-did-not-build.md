@@ -63,7 +63,7 @@ A threshold of 0.8 catches templated output while leaving genuinely similar pros
 
 ## Canary strings and provenance
 
-Two cheaper checks come before any clustering. The first is a canary: seed your own published text, your internal docs, and a handful of nonsense sentences with unique tokens, then grep the candidate dataset for them. If your canary appears, the dataset contains your data, which tells you the seller's provenance claim is false and gives you a legal argument.
+Two cheaper checks come before any clustering. The first is a canary: seed your own published text, your internal docs, and a handful of nonsense sentences with unique tokens, then grep the candidate dataset for them. If your canary appears, the dataset contains your data, which tells you the seller's [provenance claim is false](/posts/e082785a/) and gives you a legal argument.
 
 The second is a provenance chain. Every row should carry a URL, a fetch timestamp and a hash of the fetched bytes. Rows without a URL are not data, they are assertions. When a supplier cannot produce a URL for a row, that row costs you more in risk than it returns in signal.
 

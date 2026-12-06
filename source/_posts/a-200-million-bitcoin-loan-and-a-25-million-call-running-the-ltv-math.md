@@ -66,7 +66,7 @@ The check that works is the filing, not the tweet. Look for the credit agreement
 | Lender remedies | whether selling is discretionary | default clauses |
 | Rehypothecation | whether coins can be lent out | custody agreement |
 
-Rehypothecation is the one people skip. If the custodian can lend your pledged coins to a market maker, your collateral is simultaneously someone else's short inventory, and a liquidation cascade becomes self-reinforcing.
+Rehypothecation is the one people skip. If the custodian can lend your pledged coins to a market maker, your collateral is simultaneously someone else's short inventory, and a [liquidation cascade becomes self-reinforcing](/posts/49c8c939/).
 
 ## The same math on a retail position
 

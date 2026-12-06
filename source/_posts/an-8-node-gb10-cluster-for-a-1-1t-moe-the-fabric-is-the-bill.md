@@ -77,7 +77,7 @@ These assume 0.1 GB per step at batch 1, which is the sort of figure you get fro
 
 ## Quantization is a bandwidth decision, not a quality one
 
-The reflex when a model does not fit is to drop precision. On a cluster like this, that reflex is mostly right, but for a reason people state backwards. Going from 8-bit to 4-bit halves the weight traffic, and weight traffic is what the 273 GB/s per node has to carry. Quality loss is the cost; bandwidth relief is the benefit.
+The reflex when a model does not fit is to drop precision. On a cluster like this, that reflex is mostly right, but for a reason people state backwards. Going from 8-bit to 4-bit halves the weight traffic, and weight traffic is what the [273 GB/s per node](/posts/347ebab6/) has to carry. Quality loss is the cost; bandwidth relief is the benefit.
 
 | Precision | Weight bytes per 1B params | 1.1T model footprint | Fits in 8 x 128 GB |
 |---|---|---|---|

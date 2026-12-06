@@ -66,7 +66,7 @@ CONF
 
 ## DKMS is the real dependency
 
-The module is compiled against the running kernel's headers. Every kernel upgrade is a rebuild, and the rebuild can fail for reasons that have nothing to do with the driver: missing headers, a compiler change, a kernel API change.
+The module is compiled against the running kernel's headers. Every kernel upgrade is a rebuild, and the rebuild can fail for reasons that have nothing to do with the driver: [missing headers](/posts/965693e8/), a compiler change, a kernel API change.
 
 ```bash
 # is the module built for the kernel you are about to boot

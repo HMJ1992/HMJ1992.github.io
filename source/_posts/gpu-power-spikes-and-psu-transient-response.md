@@ -26,7 +26,7 @@ Millisecond-scale captures on a 320 W card show peaks near 700 W. Average power 
 | 320 W | 700 W | 850 W |
 | 450 W | 1,000 W | 1,200 W |
 
-These assume a modern unit with a genuine single 12 V rail and credible transient response. Age and capacitor degradation cut the real figure — a five-year-old 750 W is not a new 750 W.
+These assume a modern unit with a genuine [single 12 V rail](/posts/7be1c566/) and credible transient response. Age and capacitor degradation cut the real figure — a five-year-old 750 W is not a new 750 W.
 
 ## Symptoms of an undersized supply
 

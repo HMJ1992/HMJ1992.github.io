@@ -15,7 +15,7 @@ abbrlink: 2e140964
 
 Phoronix reported on December 4 that Alpine Linux 3.25 has shipped with the Linux 7.3 kernel and PostgreSQL 19 as the default database package. For a distribution that lives in containers and small VMs, that combination is the whole point of the release. For anyone who has a persistent Alpine box running the previous default, it is also a data-loss trap, because Alpine's packaging makes it very easy to end up with two PostgreSQL versions installed and one of them pointed at your data.
 
-The failure is not exotic, and it does not announce itself as a version problem at first. You run `apk upgrade`, the postgresql package resolves to 19, the old binaries are replaced, and the service refuses to start because the data directory was initialized by 18. On a good day you get a clear error about an incompatible catalog version. On a bad day you get a partially started server, a monitoring alert, and a backup job that has been silently failing since the upgrade.
+The failure is not exotic, and it does not announce itself as a version problem at first. You run `apk upgrade`, the [postgresql package resolves to 19](/posts/d82423d5/), the old binaries are replaced, and the service refuses to start because the data directory was initialized by 18. On a good day you get a clear error about an incompatible catalog version. On a bad day you get a partially started server, a monitoring alert, and a backup job that has been silently failing since the upgrade.
 
 ## What actually changes in the package
 

@@ -54,7 +54,7 @@ stress-ng --cpu 0 --cpu-method matrixprod --timeout 600 &
 watch -n2 'for z in /sys/class/thermal/thermal_zone*; do printf "%s " "$z"; cat $z/temp; done'
 ```
 
-Run the same workload for ten minutes and record package watts at the plateau. Then remount the cooler, same paste, same cross-pattern torque, and run it again. A 5 degree swing between two mounts means the contact was uneven and the first mount was leaving performance on the table.
+Run the same workload for ten minutes and record [package watts at the plateau](/posts/9df42e6d/). Then remount the cooler, same paste, same cross-pattern torque, and run it again. A 5 degree swing between two mounts means the contact was uneven and the first mount was leaving performance on the table.
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
@@ -63,7 +63,7 @@ Run the same workload for ten minutes and record package watts at the plateau. T
 | Package power caps early | VRM limit or thermal limit | check board power limits |
 | Fan at 100% at idle | curve written for the old chip | rebuild the curve |
 
-The second row is the one that wastes people's money. Paste pump-out is a mechanical failure of the interface, not a bad product, and it gets worse with every heat cycle on a die that flexes more than the last one did.
+The second row is the one that wastes people's money. Paste pump-out is a mechanical failure of the interface, not a bad product, and it gets worse with every heat cycle on a [die that flexes more than the last one did](/posts/c412fa5c/).
 
 ## What a reused cooler will and will not do
 

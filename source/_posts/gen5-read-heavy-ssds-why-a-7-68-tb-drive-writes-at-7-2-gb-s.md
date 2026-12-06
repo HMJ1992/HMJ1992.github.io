@@ -27,7 +27,7 @@ PCIe 5.0 runs at 32 gigatransfers per second per lane with 128b/130b encoding, s
 | Random 4K read, QD256 | bandwidth-bound | 2.5 to 3.5 M IOPS | n/a |
 | Random 4K write | n/a | 200k to 400k IOPS | n/a |
 
-Reads get the whole link because reads are the easy direction. Writes have to program NAND, and programming is limited by how many dies you can drive in parallel, how much SLC cache you can afford to reserve, and the thermal budget in an E3.S shell that has to dissipate 20 to 25 watts in a 7 mm slot.
+Reads get the whole link because reads are the easy direction. Writes have to program NAND, and programming is limited by how many dies you can drive in parallel, how much SLC cache you can afford to reserve, and the [thermal budget in an E3.S shell](/posts/cb7f4a4c/) that has to dissipate 20 to 25 watts in a 7 mm slot.
 
 ## Why read-heavy drives exist
 
@@ -41,7 +41,7 @@ Enterprise drives are binned into product lines with the same controller family 
 
 Those TBW figures are derived from the DWPD convention, which is capacity times 365 days times 5 years times the DWPD number. They are arithmetic, not measurements, and you should confirm against the datasheet because vendors sometimes rate over three years instead.
 
-The practical consequence: a 1 DWPD 7.68 TB drive tolerates about 4.2 TB of host writes per day for five years. If your workload is a backup target that ingests 2 TB nightly, you are at half the rating before deduplication, and the drive will be the thing that fails first.
+The practical consequence: a [1 DWPD 7.68 TB drive](/posts/2f81b025/) tolerates about 4.2 TB of host writes per day for five years. If your workload is a backup target that ingests 2 TB nightly, you are at half the rating before deduplication, and the drive will be the thing that fails first.
 
 ## Test the write path, not the marketing number
 

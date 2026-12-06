@@ -32,7 +32,7 @@ Wine still expects an X server for anything with a window. `Xvfb` provides one i
 
 Prefix size is the number nobody plans for. A bare 64-bit prefix is a few hundred megabytes; add `dotnet48`, a browser engine, or a large application and it passes two gigabytes quickly. On a small VPS that is the difference between a container that fits and one that fills the disk during an install, and Wine does not fail gracefully when it runs out of space, it leaves a half-written prefix that refuses to boot.
 
-The prefix is the unit of state. Back it up before an upgrade and the app survives anything; lose it and you reinstall.
+The prefix is the unit of state. [Back it up before an upgrade](/posts/044ff407/) and the app survives anything; lose it and you reinstall.
 
 ## Building the container
 
@@ -98,7 +98,7 @@ WINEDLLOVERRIDES="mscoree=d;mshtml=d;wininet=n" wine /app/program.exe
 
 ## Proving it ran, not just that it started
 
-A headless app that exits immediately looks identical to one that is running, from the outside. The cheapest evidence is a screenshot of the virtual display.
+A [headless app that exits immediately](/posts/593b9375/) looks identical to one that is running, from the outside. The cheapest evidence is a screenshot of the virtual display.
 
 ```bash
 # is the window there, and what does it say

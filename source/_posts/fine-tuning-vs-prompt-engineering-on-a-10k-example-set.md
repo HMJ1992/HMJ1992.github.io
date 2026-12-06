@@ -81,7 +81,7 @@ Below a 5-point improvement the maintenance burden is not repaid. Below zero it 
 
 Label noise caps the ceiling: 8% disagreement between annotators means roughly 80 wrong targets per 1,000 and the model will learn them. Audit 300 and measure agreement before spending on training.
 
-Volume decides economics. The saving is a shorter prompt, roughly $18 per 1,000 calls at current prices; under 20k calls a month the break-even is beyond a year. Above 100k it pays in weeks.
+[Volume decides economics](/posts/5589d21c/). The saving is a shorter prompt, roughly $18 per 1,000 calls at current prices; under 20k calls a month the break-even is beyond a year. Above 100k it pays in weeks.
 
 ## Failure triage
 

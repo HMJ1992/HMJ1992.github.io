@@ -34,7 +34,7 @@ RateLimitBurst=5000
 
 ## Rate limiting matters
 
-A service logging in a loop fills 1 GB in minutes. The defaults (10,000 per 30 s) are too generous; 5,000 per 30 s with a note in the config is usually right. Suppressed messages are counted and reported, so nothing is silently lost.
+A service [logging in a loop](/posts/a0e39a49/) fills 1 GB in minutes. The defaults (10,000 per 30 s) are too generous; 5,000 per 30 s with a note in the config is usually right. Suppressed messages are counted and reported, so nothing is silently lost.
 
 ## Querying efficiently
 
