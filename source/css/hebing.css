@@ -270,7 +270,10 @@ div#archive {
     white-space: nowrap;
   }
 
-  #post-meta .meta-secondline .post-meta-separator {
+  /* Only the group's own leading pipe — the one between "Word Count" and
+     "Reading Time" lives inside .post-meta-wordcount and must stay, or the two
+     values run together as "Word Count:769Reading Time:4mins". */
+  #post-meta .meta-secondline > .post-meta-separator {
     display: none;
   }
 
