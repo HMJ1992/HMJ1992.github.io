@@ -260,6 +260,20 @@ div#archive {
     padding: 54px 0 22px;
   }
 
+  /* The two meta groups are inline, so on a phone they wrap *inside* a group and
+     split a phrase down the middle ("Word / Count: 769"). Keep each group whole
+     and let the break happen between them instead; the leading pipe of the second
+     group is then dangling at the start of a line, so drop it. */
+  #post-meta .meta-firstline,
+  #post-meta .meta-secondline {
+    display: inline-block;
+    white-space: nowrap;
+  }
+
+  #post-meta .meta-secondline .post-meta-separator {
+    display: none;
+  }
+
   #page-header.not-home-page {
     height: 150px;
   }
