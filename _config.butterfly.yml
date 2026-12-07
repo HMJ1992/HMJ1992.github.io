@@ -62,7 +62,13 @@ social:
 favicon: /img/ast.webp
 avatar:
   img: /img/ast.webp
-index_img: /img/astronaut.webp
+# index_img left empty on purpose: `background` below already paints
+# /img/astronaut.webp as a fixed full-viewport layer (#web_bg). Setting both
+# made the home page paint the same photo twice — #page-header with
+# background-attachment:fixed, #web_bg as a fixed div — two independent crops
+# of one image, which on iOS (where background-attachment:fixed is ignored)
+# no longer line up and read as two different pictures.
+index_img:
 background: /img/astronaut.webp
 
 cover:

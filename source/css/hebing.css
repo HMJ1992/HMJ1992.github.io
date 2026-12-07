@@ -169,6 +169,30 @@ div#archive {
   background-color: transparent !important;
 }
 
+/* ---------- one continuous background on the home page ---------- */
+/* Home used to paint /img/astronaut.webp twice: #page-header carried it via
+ * index_img with background-attachment:fixed, and #web_bg carried it again as a
+ * fixed full-viewport div. Two painters of one photo means two independent
+ * crops — and on iOS, which ignores background-attachment:fixed, the crops
+ * differ outright. On top of that the header sat under a rgba(0,0,0,.3)
+ * ::before veil while #web_bg did not, so scrolling produced a brightness jump
+ * that read as a second image.
+ *
+ * index_img is now empty, so #web_bg is the only painter and the header is
+ * simply transparent over it. That leaves exactly one image at one exposure —
+ * nothing to misalign, nothing to seam. */
+#page-header.full_page::before {
+  background: transparent !important;
+}
+
+/* With the veil gone the hero type sits straight on the photo, so give it its
+   own contrast instead of dimming the whole picture. */
+#page-header.full_page #site-info h1,
+#page-header.full_page #site-info .site-subtitle,
+#page-header.full_page #site-info .site-data {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8), 0 2px 20px rgba(0, 0, 0, 0.6);
+}
+
 /* The theme reserves 400px for a post header whose background is transparent,
    so the body copy starts ~526px down. Trimming it roughly doubles the amount
    of text visible on a 813px viewport. */
