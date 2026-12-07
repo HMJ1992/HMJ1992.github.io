@@ -3,9 +3,7 @@ title: "The Rial at 3.03 Million: When the Exchange Becomes the Risk"
 date: 2026-12-07 10:21:05
 updated: 2026-12-07 10:21:05
 tags:
-  - currency
-  - capital-controls
-  - risk
+  - investing
 categories:
   - Investing
 keywords: "currency, capital-controls, risk, the rial at 3 03 million when the exchange becomes the risk"
@@ -65,7 +63,7 @@ Stablecoin pricing gives a third reading. USDT on a domestic exchange trades at 
 | Bank withdrawal limits | convertibility | 3-day freeze at 8 venues |
 | Inflation | erosion rate | 74.5% annual |
 
-A suppressed quote is itself information. When the price display is the first thing removed, the constraint is the price, not the liquidity.
+A suppressed quote is itself information. When the price display is the first thing removed, [the constraint is the price](/posts/ab6c555f/), not the liquidity.
 
 ## What this means outside Iran
 
@@ -118,3 +116,25 @@ A freeze that ends on schedule is a liquidity measure. A freeze that is extended
 The other thing a short freeze does is give the central bank a clean read on flows, because every withdrawal request is now a data point about who wants out and how much. That is useful for the next decision, which is rarely looser.
 
 Do the three-question check on any account that holds a currency you do not spend. If the answer to the withdrawal-limit question is "we can change it", the position is not hedged, it is lent.
+
+## FAQ
+
+**What happened to crypto exchanges in Iran in December?**
+
+Iran's central bank suspended online bank withdrawals at eight crypto exchanges for three days, from Saturday until noon on Tuesday, December 8. The central bank cited regulatory violations without naming the offenses. The affected platforms include AbanTether, Exonix, BitBarg, ArzPlus, Ramzinex, Nipoto, Affex and Iran Exchange.
+
+**What was the rial exchange rate at the time?**
+
+The rial traded at 3,032,000 per dollar on Friday, December 4. That market rate sits far above Iran's official rate, which has been kept well below the market rate for years. The market rate is the number that matters for anyone actually trying to move money.
+
+**Why does a three-day withdrawal freeze matter?**
+
+A three-day freeze is short enough to avoid a formal capital-control regime but long enough to break a run, and it produces information on queued withdrawals and leaking venues. A freeze that ends on schedule is a liquidity measure; one that is extended is a policy change. The extension is the signal to watch.
+
+**Why do people in Iran buy stablecoins instead of holding local currency deposits?**
+
+At 74.5 percent annual inflation, a deposit earning 30 percent is a 25 percent annual loss in real terms. A 74.5 percent inflation rate reduces one unit to 0.573 of its nominal value after twelve months, a 42.7 percent loss. That erosion is the case for dollar tokens, and it is why the government treats the on-ramp as a monetary policy problem.
+
+**Which hedges still work when a currency freezes?**
+
+A local currency forward works in a devaluation but not in a freeze, because settlement is blocked. USD assets held abroad and stablecoins held in self-custody work in both, provided you can exit. The freeze is a reminder that the exit is the part governments control.

@@ -63,7 +63,7 @@ Both LANs route to each other through the relay. Traffic is decrypted at the rel
 - `AllowedIPs` per peer, never `0.0.0.0/0` on a peer that should only reach one subnet
 - Private keys in files with mode 600, never in the repo
 - A separate `wg` interface per peer group; one interface shares the routing table
-- MTU 1420 or lower if PPPoE is in the path — a black hole is the classic symptom of 1500
+- [MTU 1420 or lower](/posts/a1e4f04c/) if PPPoE is in the path — a black hole is the classic symptom of 1500
 
 ## Verify
 

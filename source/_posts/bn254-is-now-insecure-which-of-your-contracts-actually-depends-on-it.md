@@ -3,9 +3,7 @@ title: "BN254 Is Now Insecure: Which of Your Contracts Actually Depends On It"
 date: 2026-12-07 09:46:05
 updated: 2026-12-07 09:46:05
 tags:
-  - bn254
   - ethereum
-  - snarks
 categories:
   - Crypto & Web3
 keywords: "bn254, ethereum, snarks, bn254 is now insecure which of your contracts actually depends on it"
@@ -15,7 +13,7 @@ abbrlink: 95fb6771
 ---
 **Bottom line:** The Ethereum Foundation declared BN254 insecure on December 6, and the exposure is not in your wallet — it is in any contract whose funds can only be moved by a BN254 proof. L1 and ordinary ETH balances are unaffected, and the dependency is detectable from bytecode with one regex.
 
-The warning came from Justin Drake and Antonio Sanso on the foundation's blog. BN254, the pairing-friendly curve that Ethereum exposes through three precompiles, "should now be treated as insecure, including against classical, non-quantum attackers." Tornado Cash users were told to withdraw calmly over the coming weeks, one transaction per deposit, to a fresh address each time. RAILGUN and Privacy Pools also depend on the curve and were pointed at their own teams for guidance. Rollups, bridges and applications using BN254 proofs, on any chain, were told to re-examine their defence in depth.
+The warning came from Justin Drake and Antonio Sanso on the foundation's blog. BN254, the pairing-friendly curve that Ethereum exposes through three precompiles, "should now be treated as insecure, including against classical, non-quantum attackers." [Tornado Cash users](/posts/80df45d8/) were told to withdraw calmly over the coming weeks, one transaction per deposit, to a fresh address each time. RAILGUN and Privacy Pools also depend on the curve and were pointed at their own teams for guidance. Rollups, bridges and applications using BN254 proofs, on any chain, were told to re-examine their defence in depth.
 
 The sentence that matters for most readers is the one in the middle: Ethereum L1 is not at risk, and ETH and tokens held in ordinary wallets need no action. Consensus runs on BLS12-381, not BN254. Your balance is a state entry, not a proof.
 
@@ -96,3 +94,25 @@ In a privacy pool, the verifier is the withdrawal check. Satisfy it without a va
 That last case is why the foundation's language shifted from "unaffected" to "defence in depth" in the same paragraph. A rollup that relies on a single BN254 verifier and a sequencer that is always up has no fallback if both assumptions fail at once. The systems that survive this month are the ones whose escape hatch does not need the sequencer, whose bridge has a rate limiter, and whose admin keys are not held by one person with a laptop.
 
 If the scan comes back empty, you are done in an hour. If it comes back with three verifiers you had forgotten about, that is exactly the kind of finding that is cheap today and expensive in a month.
+
+## FAQ
+
+**What is BN254 and why is it insecure?**
+
+BN254 is a pairing-friendly elliptic curve that makes SNARKs cheap to verify inside a block, and it has been in the EVM since 2017 through three precompiles. The Ethereum Foundation declared it insecure on December 6, stating it "should now be treated as insecure, including against classical, non-quantum attackers."
+
+**Does the BN254 insecurity affect my ETH or ERC-20 tokens?**
+
+No. Ethereum L1 is not at risk, and ETH and tokens held in ordinary wallets need no action. Consensus runs on BLS12-381, not BN254, and your balance is a state entry rather than a proof. The exposure sits in contracts whose funds can only be moved by a BN254 proof.
+
+**How can I check whether a contract depends on BN254?**
+
+You need the deployed code and a pattern match for a push of 0x08 followed by a static or regular call. The ecPairing precompile at address 0x08 is where anything verifying a proof on Ethereum ends up. A hit is a lead, not a verdict, so resolve the implementation address and trace a real verification transaction.
+
+**Why is a forged BN254 proof dangerous for a bridge or rollup?**
+
+A broken curve does not hand someone your keys; it lets them satisfy a verifier without knowing the witness. In a bridge, a forged proof mints unbacked assets on the far side. In a rollup, it could finalize a state nobody computed correctly, making the escape hatch the only way out for users.
+
+**What should Tornado Cash users do about their deposits?**
+
+They were told to withdraw calmly over the coming weeks, one transaction per deposit, to a fresh address each time. Gas costs scale with the number of deposits, so estimate the total before starting. Never share the note, and only enter it into an interface you trust, since fake sites and fake recovery services will appear.

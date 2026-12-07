@@ -50,7 +50,7 @@ Most decommissioned laptops give you one of two storage paths:
 | USB 3.0 via BOT (no UAS) | 5 Gb/s | 250-300 MB/s sequential | same | Higher CPU overhead, worse queueing |
 | USB 2.0 fallback | 480 Mb/s | 35-40 MB/s | same | Fine for one stream, useless for parity rebuilds |
 
-The internal SATA bay is almost always the better home for your primary drive: native command queueing, proper power management, and no bridge chip to misbehave. Use USB for the second drive, and put it on a port that shares a root hub with as little else as possible.
+The internal SATA bay is almost always the better home for your primary drive: native command queueing, [proper power management](/posts/4c127b02/), and no bridge chip to misbehave. Use USB for the second drive, and put it on a port that shares a root hub with as little else as possible.
 
 Check what the bridge actually negotiated:
 

@@ -4,8 +4,6 @@ date: 2026-12-07 10:00:05
 updated: 2026-12-07 10:00:05
 tags:
   - gpu
-  - vram
-  - inference
 categories:
   - Hardware
 keywords: "gpu, vram, inference, 32 gb and 226 tops what the arc pro b65 super cannot fit"
@@ -100,3 +98,25 @@ That gap is the honest cost of the value play. You are buying 32 GB per dollar a
 | Multi-card | PCIe peer access | capacity, not speed |
 
 Buy the card for the memory, not the TOPS. Then decide between B65 and Super by measuring time-to-first-token on your own prompts at your own context length, because that is the only place the extra clock shows up. If your workload is 8B models and short chats, none of this matters and the cheapest 32 GB card is the right one. If it is a 32B model with 30k-token documents, the Super's clock is worth the watts, and the KV budget is what you should be computing before you order.
+
+## FAQ
+
+**How many tokens per second can the Arc Pro B65 Super generate?**
+
+The card's 608 GB/s of bandwidth gives a theoretical ceiling of 38 tokens per second for a 32B model at 4-bit, and 17.4 for a 70B at 4-bit. Real engines reach 60 to 70 percent of those ceilings, so a 32B 4-bit model lands at roughly 23 to 27 tokens per second. The 226 TOPS figure describes prefill, not the token loop.
+
+**Can the Arc Pro B65 Super run a 70B model at 4-bit?**
+
+No. A 70B model at 4-bit needs about 35 GB just for weights, which exceeds the card's 32 GB before any KV cache is added. With 32k of context the total is roughly 45.7 GB. Pooling four cards reaches 128 GB and can hold it, but that is a capacity use, not a speed one.
+
+**How much context can a 32B model fit on the Arc Pro B65 Super?**
+
+A 32B model at 4-bit uses 16 GB for weights and 8.6 GB of fp16 KV cache at 32k, totaling 24.6 GB, so 32k fits comfortably. The same model at 128k needs 34.4 GB of cache and totals 50.4 GB, which does not fit. Using `--kv-cache-dtype fp8` halves the cache and buys roughly 64k context on the same card.
+
+**Does the Arc Pro B65 Super scale linearly across four cards?**
+
+No. Tensor parallelism requires an all-reduce between cards for every token, and PCIe latency makes decode the bottleneck. Prefill scales close to linearly, but decode scales at maybe 2 to 2.5 times on four cards for a model that fits on one. The honest use of four cards is a model that does not fit on a single card.
+
+**Is the Arc Pro B65 Super more efficient than the B65?**
+
+No. The Super is 15 percent faster on paper than the B65 for 30 percent more power, giving 0.87 TOPS per watt against the B65's 0.99. The B65 at 200 W is the efficiency pick, while the Super is the latency pick, and the extra 29 TOPS show up in time-to-first-token on long prompts.

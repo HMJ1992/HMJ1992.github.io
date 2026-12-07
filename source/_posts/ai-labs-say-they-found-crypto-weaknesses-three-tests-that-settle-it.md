@@ -35,7 +35,7 @@ There is a reason to expect more of the second category from a model than from a
 
 ## Test two: does it touch the parameters you actually deploy
 
-Most deployed cryptography is boring and well past the margin. The interesting question is where your stack sits close to an edge: legacy RSA-1024 certificates in an internal CA, secp256k1 in wallets, 2048-bit DH groups inherited from an old VPN profile, or a firmware image signed with something nobody has rotated since 2016.
+Most deployed cryptography is boring and well past the margin. The interesting question is where your stack sits close to an edge: legacy RSA-1024 certificates in an internal CA, [secp256k1 in wallets](/posts/95fb6771/), 2048-bit DH groups inherited from an old VPN profile, or a firmware image signed with something nobody has rotated since 2016.
 
 ```bash
 # what key exchange does the endpoint actually negotiate

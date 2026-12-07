@@ -3,9 +3,7 @@ title: "Orbital Data Centers Hit a Wall at 1.4 Square Meters per GPU"
 date: 2026-12-07 09:32:05
 updated: 2026-12-07 09:32:05
 tags:
-  - space
   - thermal
-  - ai-infra
 categories:
   - AI
 keywords: "space, thermal, ai-infra, orbital data centers hit a wall at 1 4 square meters per gpu"
@@ -104,3 +102,25 @@ Strip the gigawatt language and a narrower idea survives. A few hundred kilowatt
 What kills the small version is not physics, it is economics. Radiation-tolerant compute costs more per FLOP, refurbishment is impossible, and the five-year replacement cycle means you amortize hardware over a shorter life than a terrestrial rack. The orbital premium has to be paid by someone who cannot get fiber.
 
 Take the next orbital compute pitch you see and run the two functions above against its published megawatts and its claimed radiator temperature. If the deck does not state a radiator temperature, that is the answer. Ask for the areal density in kilograms per square meter, multiply by area, multiply by launch price, and compare the result to the cost of a terrestrial 100 MW campus with a grid connection and a water contract. The comparison usually ends the conversation in one page.
+
+## FAQ
+
+**Why can't a spacecraft dump waste heat the way a terrestrial data center does?**
+
+In vacuum the only way out for waste heat is radiation, and radiated power is limited by surface area. A chip's heat must cross a coolant loop to a radiator, and each kelvin lost in that loop costs area as the fourth power. Terrestrial data centers can dump 40 kW through a rack-sized coil using conduction and convection; orbit cannot.
+
+**How much radiator area does one H100 GPU actually need?**
+
+Cavalier's figure is about 1.4 square meters per 700 W H100, which corresponds to a radiator running near 310 K. That is well below the chip's own temperature because heat has to cross a coolant loop first. At 300 K the same 700 W needs 1.65 square meters; at 333 K it drops to 1.09.
+
+**How big would the radiator be for a 5 GW orbital data center?**
+
+At 310 K a 5 GW campus needs roughly 10 square kilometers of radiator, and Starcloud's own 16 square kilometers of solar array comes on top, for more than 26 square kilometers combined. Cavalier's degradation model adds about 40 percent over a five-year life, taking the radiator to roughly 14 square kilometers.
+
+**Why does the article say launch mass decides whether orbital data centers close?**
+
+Nobody in these decks publishes an areal density for flight-qualified radiator panels. At Falcon 9 list pricing of roughly $2,700 per kilogram, 10 square kilometers of panel at even 5 kg/m² is 50,000 tonnes, or about $135 billion before the first watt is sold. That is the number the launch price has to beat.
+
+**Why do orbital compute pitches describe training rather than inference?**
+
+Training consumes data and emits weights, which is a tiny uplink and a tiny downlink. Inference emits the product itself, and the article's estimate for a 5 GW campus is roughly 690 Gbps of payload against demonstrated optical inter-satellite links in the 100 Gbps class. That gap is why the pitches stay on training.

@@ -123,7 +123,7 @@ purchase is the part people skip during a downturn, which is exactly when it mat
 ## Records you will need later
 
 Keep a running record of every purchase lot: date, amount, price, and the fund. Not
-because you will optimise around it, but because capital gains tax on a 20-year-old
+because you will optimise around it, but because [capital gains tax](/posts/afea3f03/) on a 20-year-old
 position requires the cost basis, and brokers' records do not survive that long.
 
 A plain CSV is enough, backed up like anything else:

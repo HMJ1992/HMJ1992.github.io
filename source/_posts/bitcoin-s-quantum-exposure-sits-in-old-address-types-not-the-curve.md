@@ -4,8 +4,6 @@ date: 2026-12-07 09:53:05
 updated: 2026-12-07 09:53:05
 tags:
   - bitcoin
-  - quantum
-  - wallets
 categories:
   - Crypto & Web3
 keywords: "bitcoin, quantum, wallets, bitcoin s quantum exposure sits in old address types not the curve"
@@ -97,3 +95,25 @@ The cost of optional migration is that the exposure stays concentrated in the co
 Saylor's argument is that the first row is enough because the curve is not yet broken and quantum hardware is not yet close. The counterargument is that the migration window has to open before the attacker exists, since the coins that need moving are precisely the ones whose owners are not watching.
 
 Run the loop above, count the P2PK and P2TR lines, and convert the exposed ones to a fresh native segwit address the next time the mempool is quiet. That single action moves your coins from the exposed column to the unexposed one, and it does not require anyone's protocol upgrade, foundation statement, or laptop-sized shield to ship first.
+
+## FAQ
+
+**What makes a Bitcoin UTXO exposed to a quantum attacker?**
+
+A quantum attacker using Shor's algorithm needs a public key on chain to recover the private key. Outputs that publish the full key at creation are exposed at rest, while outputs that publish only a hash stay safe until they are spent. Exposure is therefore a function of script type, not of the signature algorithm itself.
+
+**Which Bitcoin script types are exposed to quantum attack right now?**
+
+P2PK and P2TR are exposed at rest. P2PK outputs publish the full public key at creation, and taproot outputs publish a tweaked x-only key rather than a hash. P2PKH, P2SH, P2WPKH and P2WSH reveal the key only when spent, leaving just a few minutes between broadcast and confirmation.
+
+**Does moving old P2PK coins increase their quantum exposure?**
+
+No, it reduces it. Those coins' public keys have already been visible on chain for fifteen years, so the exposure exists whether or not they move. Spending them into a fresh P2PKH or P2WPKH address puts the coins behind a hash, which Shor's algorithm does not break.
+
+**What is Espresso Systems' method for protecting coins from quantum attack?**
+
+Espresso says its experimental method lets holders lock coins against future quantum attacks without a network upgrade. It works by pre-commitment: coins go to an output whose spend condition can be tightened later, so the holder is not racing a quantum computer to move funds at an unknown future date. It helps most for coins already in P2PK or taproot.
+
+**How do I check which of my Bitcoin outputs are exposed?**
+
+Bitcoin Core can report the script type of every output you control. Running a loop over `bitcoin-cli listunspent` and matching each `scriptPubKey` against the known patterns prints a label per output. Anything listed as P2PK or P2TR is exposed at rest today; everything else is exposed only during a spend.

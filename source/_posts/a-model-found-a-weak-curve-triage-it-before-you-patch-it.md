@@ -3,8 +3,7 @@ title: "A Model Found a Weak Curve. Triage It Before You Patch It"
 date: 2026-12-07 09:39:05
 updated: 2026-12-07 09:39:05
 tags:
-  - llm
-  - cryptography
+  - local llm
   - security
 categories:
   - AI
@@ -118,3 +117,25 @@ openssl s_client -connect example.com:443 -groups X25519 -brief < /dev/null 2>&1
 ```
 
 Run the four commands above today, paste the output into one file, and count the distinct key types. If the number is above five, the migration is a project with an owner, not a weekend. Put the date you can actually defend in writing, then check whether any of your vendors will contract to it. The labs just showed what happens to a schedule that was set before the inventory existed.
+
+## FAQ
+
+**What did OpenAI and Anthropic announce on December 5?**
+
+The two labs said unreleased models found weaknesses in internet cryptography that have always existed. The findings were described as mathematical and pre-existing, reported to the US government, and the methods and timelines were not published. Both labs moved their own migration target to the first half of 2027, with critical systems earlier.
+
+**Are the NIST post-quantum standards affected by the findings?**
+
+No. The statement says the NIST PQC standards are unaffected, so ML-KEM, ML-DSA and SLH-DSA remain sound. They are built on lattices and hashes rather than discrete logarithms, so a weakness in the elliptic-curve family would not be shared. The guidance is to accelerate that rollout, not replace the standards.
+
+**Should I rotate keys or open an emergency change window?**
+
+Neither. The weaknesses have always existed, so there is no new attacker capability today and no emergency window is warranted. The statement also says the weaknesses are in "some" cryptography, not a blanket break. Do inventory work first rather than panic-rotating.
+
+**How do I find out which curves and key types my systems use?**
+
+Four commands cover most of a Linux estate. Use `ssh -Q key` plus `ssh-keygen -lf` on host and user keys, `nmap --script ssl-enum-ciphers` on TLS endpoints, `openssl s_client` with `x509 -noout -text` across a host list for key algorithms, and a grep for `secp256k1`, `P-256`, `prime256v1`, `ed25519` and `RSA` in your own code. Typical output is RSA-2048, P-256, Ed25519 and secp256k1.
+
+**What did the Ethereum Foundation say about BN254?**
+
+It published a warning on December 6 saying BN254 should be treated as insecure against classical attackers. It told Tornado Cash users to withdraw calmly over the coming weeks. Because the curve is used inside SNARK verifiers, the exposure lives in applications rather than in the base chain.

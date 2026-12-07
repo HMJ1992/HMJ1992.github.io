@@ -3,9 +3,7 @@ title: "A $3.5 Billion Stablecoin Inflow Moves T-Bill Yields 4 Basis Points"
 date: 2026-12-07 10:14:05
 updated: 2026-12-07 10:14:05
 tags:
-  - stablecoins
-  - treasuries
-  - yields
+  - investing
 categories:
   - Investing
 keywords: "stablecoins, treasuries, yields, a 3 5 billion stablecoin inflow moves t bill yields 4 basis points"
@@ -114,3 +112,25 @@ For a non-US investor holding unhedged US assets, that is a tailwind on the curr
 | EM local currency saver | currency weaker | negative |
 
 If you hold a money market fund, the effect is already inside the fund's yield and there is nothing to do. If you hold stablecoins as working capital, understand that your yield-bearing balance is now part of the Treasury market's demand curve, and that a regulatory change in one jurisdiction can move both your yield and your redemption terms at once. The paper's quiet warning is that the same flow which lowers government borrowing costs also gives a foreign regulator a lever on them.
+
+## FAQ
+
+**How much does a $3.5 billion stablecoin inflow move Treasury bill yields?**
+
+According to the BIS working paper, a $3.5 billion five-day stablecoin inflow cut three-month Treasury bill yields by about 4 basis points within ten days. That works out to roughly 1.1 basis points of yield per billion of inflow. The effect is small per event but meaningful for anyone running a bill ladder.
+
+**How long does the stablecoin effect on Treasury yields last?**
+
+The effect builds for about ten days, peaks around thirteen days after the inflow, and is gone within a month. Yields then re-price around the flow shock. The paper measures the marginal effect of a five-day flow, not a permanent level effect from the total stock of stablecoins.
+
+**Why don't $278 billion of stablecoins suppress yields by hundreds of basis points?**
+
+Most of that stock was accumulated over years and has already been absorbed by the market. The BIS paper measures the marginal effect of a five-day flow, not the level effect of the total stock. Extrapolating linearly from the 4 basis point result would be wrong.
+
+**How does a stablecoin inflow affect the dollar?**
+
+The same $3.5 billion inflow lifted the dollar 0.3 percent against a broad basket and 0.6 percent against the euro, per the paper and Reuters. A stablecoin issuer buying bills acts as a foreign buyer of dollar assets, so each step strengthens the dollar. For non-US holders of unhedged US assets, that is a currency tailwind.
+
+**What should a Treasury bill buyer do differently?**
+
+Check the ten-day stablecoin supply change before rolling a maturing bill. If a large inflow above a few billion is visible, waiting about a fortnight for the decay costs nothing and captures a few basis points. The rule is worth single-digit basis points a year and requires only a calendar reminder.

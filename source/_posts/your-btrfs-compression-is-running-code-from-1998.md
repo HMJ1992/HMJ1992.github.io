@@ -3,8 +3,6 @@ title: "Your Btrfs Compression Is Running Code From 1998"
 date: 2026-12-07 10:28:05
 updated: 2026-12-07 10:28:05
 tags:
-  - btrfs
-  - zstd
   - storage
 categories:
   - Self-Hosted
@@ -107,3 +105,25 @@ Kroah-Hartman's patch description is unusually blunt about this: he is not maint
 The practical question for a self-hoster is what else in the box is on a frozen import. Check the versions your kernel reports for zstd and xz, compare them to the upstream release notes, and look at whether the difference includes anything with a CVE in the last five years.
 
 Check what your volumes are actually using with `compsize`, and if the answer is `zlib`, schedule the remount and the defrag. Measure before and after with the three commands above on a directory you care about, and keep the numbers, because "compression is on" and "compression is helping" are different claims and only one of them is measurable.
+
+## FAQ
+
+**How much faster is zstd than gzip on Btrfs?**
+
+On 150 MB of text measured on an i5-12400, zstd at level 3 compressed to 38.32 MB in 0.19 seconds, while gzip at level 6 produced 42.43 MB in 3.6 seconds. That makes zstd both smaller and roughly nineteen times faster at those settings.
+
+**Why doesn't raising the Btrfs compression level help as much as expected?**
+
+Btrfs compresses in 128 KB extents, so a compressor never sees more than one extent at a time and cannot use a multi-megabyte window. That is why zstd level 19 buys a 5.11 ratio on a 150 MB stream but much less on 128 KB chunks. The useful setting on a NAS is `zstd:3`.
+
+**Does changing the compression mount option recompress existing files?**
+
+No. Compression is a per-file property, so changing the mount option affects new writes only, and existing files keep whatever they were written with until rewritten. To recompress existing data you run `btrfs filesystem defragment -r -czstd`, which rewrites the files.
+
+**What are the risks of defragmenting a Btrfs volume to recompress it?**
+
+Defragmenting breaks reflinks, so snapshot-heavy setups lose shared extents and can grow on disk before they shrink. It also rewrites every file it touches, meaning a large dataset spends hours in I/O. Run it in a maintenance window and check free space first.
+
+**Is there any reason to keep `compress=zlib` on Btrfs?**
+
+Almost never on a modern CPU. The old argument that zlib decompresses faster than zstd no longer holds, since zstd decompression runs at gigabytes per second and Btrfs read costs dwarf decompression anyway. The honest reasons are a very old kernel or a distro kernel predating Btrfs zstd support.

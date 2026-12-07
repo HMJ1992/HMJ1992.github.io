@@ -3,8 +3,6 @@ title: "A 33 KB Open Firmware Replaces the MT7601U Blob"
 date: 2026-12-07 10:07:05
 updated: 2026-12-07 10:07:05
 tags:
-  - firmware
-  - wifi
   - linux
 categories:
   - Hardware
@@ -90,3 +88,25 @@ The second cost is diagnostics. When a dongle associates and then drops every ni
 The third is end of life. MediaTek stopped caring about this part years ago, and the kernel driver has been in maintenance mode for most of that time. A firmware you can rebuild is the difference between a device that keeps working on a new kernel and one that goes in the e-waste bin because nobody can reproduce its init sequence.
 
 The build itself is the expensive part: it bootstraps GCC 16.2.1 and binutils 2.47 for `nds32be-elf` from local source trees, so budget an hour and a few gigabytes. Then `make -j`, `make check`, and a diff of the two images before you put anything in `/lib/firmware`. Start on a machine you can unplug, keep the original firmware path untouched, and treat the first successful "Firmware running!" as the milestone rather than the point where you deploy it to the box that matters.
+
+## FAQ
+
+**How big is the MT7601U firmware image built from source?**
+
+The default build with LTO and `-Os` comes out at 32,808 bytes. Without LTO it is 35,360 bytes, and the previous layout was 52,968 bytes. The small size is what makes the project reviewable at all.
+
+**Do I need to worry about bricking my dongle when testing a custom firmware build?**
+
+No. The driver uploads the image to RAM on every cold boot, so a bad build costs you an unplug rather than a dead device. To roll back, delete the override in `/lib/firmware/updates/` and replug — nothing is written to the device.
+
+**How do I install and confirm a custom MT7601U firmware load?**
+
+Copy `mt7601u.bin` into `/lib/firmware/updates/`, keeping the original path untouched, then unplug and replug the adapter. The kernel confirms a cold load by polling mailbox register 0x0730 for 1 and emitting "Firmware running!" through dynamic debug. Run `modinfo -F firmware mt7601u` to see which filename the kernel requests.
+
+**What throughput can I expect from an open-firmware MT7601U in access point mode?**
+
+In practice you will see 40 to 70 Mbps of TCP throughput in a quiet band, and much less in a flat full of neighbours. The radio is one spatial stream, 2.4 GHz only, with a 150 Mbps PHY at 40 MHz and short guard interval, or 72 Mbps at 20 MHz, behind USB 2.0.
+
+**What is the difference between mt7601u.bin and mt7601u-verbose.bin?**
+
+`mt7601u.bin` carries binary calibration and runtime events, while `mt7601u-verbose.bin` carries human-readable calibration records. The verbose image prints the calibration records the vendor kept to itself, which helps when diagnosing a dongle that associates slowly and stays there. Diff the two images before installing either.

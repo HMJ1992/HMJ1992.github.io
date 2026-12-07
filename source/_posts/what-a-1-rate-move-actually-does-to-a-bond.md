@@ -15,7 +15,7 @@ abbrlink: f11b1962
 
 ## Duration is not a synonym for maturity
 
-Macaulay duration is the present-value-weighted time to cash flows. A 10-year 2% coupon at a 5% yield has duration ~8.4; a 10-year zero has 10. The coupon shortens it.
+Macaulay duration is the [present-value-weighted time to cash flows](/posts/5f51f442/). A 10-year 2% coupon at a 5% yield has duration ~8.4; a 10-year zero has 10. The coupon shortens it.
 
 | Bond | Duration | Price change, +1% |
 |---|---|---|

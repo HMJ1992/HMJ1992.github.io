@@ -3,9 +3,7 @@ title: "Local Search Grounding Costs More Tokens Than It Saves"
 date: 2026-12-07 10:35:05
 updated: 2026-12-07 10:35:05
 tags:
-  - local-llm
-  - searxng
-  - context
+  - cost
 categories:
   - Self-Hosted
 keywords: "local-llm, searxng, context, local search grounding costs more tokens than it saves"
@@ -125,3 +123,25 @@ The second is prompt injection. Retrieved pages are untrusted input, and a page 
 | Context overflow | truncated history, repetition | cap retrieved tokens |
 
 Start with snippets, three results, and a 512-token cap per source. Add full-page fetching only for the queries where snippets demonstrably fail, and keep a small eval set of twenty questions with known answers so the change is measured rather than felt. The stale-knowledge problem is real, and the fix is cheap as long as you treat the context window as the budget it is.
+
+## FAQ
+
+**Why does adding local search grounding make my local model slower?**
+
+Prefill runs a matrix multiply over the whole prompt, so it scales with token count; decode is bandwidth-bound and scales with model size. On a 32B model at 4-bit, prefill runs at roughly 500 to 1,500 tokens per second on a consumer card, so 6,400 tokens of context costs 4 to 13 seconds before the first output token. Decode speed is unchanged — the model itself is fine.
+
+**How many turns of context do I lose by turning grounding on?**
+
+A 400-token question becomes a 6,000-token prefill with three retrieved pages. On a 32,768-token context that is five turns before compaction, compared with 27 turns at 1,200 tokens per turn. On an 8,192-token context it drops to a single turn.
+
+**How do I cut the retrieved tokens without hurting answer quality?**
+
+Fetch fewer pages: three is usually enough for a factual question and two is often enough. Use SearXNG content snippets instead of full pages, which costs 200 to 400 tokens per result and mostly drops navigation and boilerplate. If you must fetch full pages, split into 512-token chunks, embed, rerank, and keep the top three — about 1,500 tokens instead of 6,000.
+
+**Why does my SearXNG API call return a parse error?**
+
+The JSON output format is disabled by default in SearXNG, so an API client receives an HTML page and fails to parse it. Enable `json` under the `search.formats` list in `settings.yml`. Some engines also need explicit enabling before they return results at all.
+
+**What should I log to tell whether my retrieval is too fat?**
+
+Log prompt tokens, retrieved token count, prefill time and answer tokens per turn. If retrieved tokens exceed 70 percent of the prompt, you are paying for boilerplate. If prefill time exceeds half the total latency, the answer is fine and the retrieval is fat.
