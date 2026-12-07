@@ -193,29 +193,13 @@ div#archive {
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8), 0 2px 20px rgba(0, 0, 0, 0.6);
 }
 
-/* A post header with a fixed height clips its own title. The title here wraps to
-   three lines on a phone (132px) and the meta row wraps to two (52px), so the
-   content block is 212px tall while `#post-info` is absolutely positioned at
-   `top: calc(50% + 30px)` with `translateY(-50%)` — it hangs 6px below the
-   header's background image (measured: #post-info bottom 231px vs header bottom
-   225px) and the last meta line is painted over by the article card. On a longer
-   title the overflow grows; on a shorter one the 260px box is just dead space.
-   So stop tuning a pixel height per breakpoint and let the header size itself to
-   its content: a longer title simply makes a taller header, and the image grows
-   with it because it is a background on the same box. */
+/* The theme reserves 400px for a post header whose background is transparent,
+   so the body copy starts ~526px down. Trimming it roughly doubles the amount
+   of text visible on a 813px viewport. Desktop keeps the fixed height and the
+   theme's absolute centring — a one-line title sits centred in the band, which
+   is the look this layout is built around. */
 #page-header.post-bg {
-  height: auto !important;
-  min-height: 260px;
-  /* the fixed nav overlays the top 60px, so keep the text block clear of it */
-  padding: 60px 0 26px;
-  box-sizing: border-box;
-}
-
-/* In flow, not absolutely centred: an absolutely positioned block cannot make
-   its container grow, which is what made the clipping possible. */
-#page-header.post-bg #post-info {
-  position: static;
-  transform: none;
+  height: 260px;
 }
 
 /* Archive, category and tag pages have no banner image, so a 400px empty band is
@@ -252,12 +236,23 @@ div#archive {
 }
 
 @media (max-width: 768px) {
-  /* height is `auto !important` at the base rule — a min-height here is the only
-     thing that can still apply, and the padding keeps the taller phone title off
-     the fixed nav. */
+  /* Phone only: a fixed height clips the title. On a 390px viewport the title
+     wraps to three lines (132px) and the meta row to two (52px), a 212px block
+     inside a 210px box — `#post-info` is absolutely centred, so it hung below the
+     photo and the article card painted over the last meta line (measured:
+     bottom 231px vs header bottom 225px). An absolutely positioned block cannot
+     make its container grow, so put it back in flow and let the header size
+     itself. Desktop keeps the fixed height and the centred look. */
   #page-header.post-bg {
+    height: auto !important;
     min-height: 210px;
     padding: 54px 0 22px;
+    box-sizing: border-box;
+  }
+
+  #page-header.post-bg #post-info {
+    position: static;
+    transform: none;
   }
 
   /* The two meta groups are inline, so on a phone they wrap *inside* a group and
