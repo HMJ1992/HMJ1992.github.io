@@ -255,6 +255,19 @@ div#archive {
     transform: none;
   }
 
+  /* The theme's mask is `position: absolute; height: 100%`, and this header now
+     has vertical padding. `height: 100%` on the pseudo-element resolves against
+     the padding box (287px) while `top: 0` starts at the content box (54px), so
+     the veil ran from y=54 to y=340 — 54px past the header, painting a grey band
+     across the top of the article card (measured: the card's first 30px read
+     luminance 171 instead of 245, and cleared to white when the veil was
+     disabled). Pin it to all four edges instead of a percentage height. */
+  #page-header.post-bg::before {
+    height: auto !important;
+    top: 0;
+    bottom: 0;
+  }
+
   /* The two meta groups are inline, so on a phone they wrap *inside* a group and
      split a phrase down the middle ("Word / Count: 769"). Keep each group whole
      and let the break happen between them instead; the leading pipe of the second
