@@ -33,7 +33,7 @@ Raptor Lake's stock voltage curve is generous for high bins. Reducing the curve 
 
 ## Stability testing that catches it
 
-Cinebench loops alone miss it. Watch WHEA-Logger event 19 and 18 in the Windows log across a 24-hour idle-plus-load soak — an unstable undervolt usually throws WHEA errors long before it bluescreens. Zero WHEA after 24 hours is the acceptance bar, not "it boots".
+Cinebench loops alone miss it. Watch WHEA-Logger event 19 and 18 in the Windows log across a 24-hour idle-plus-load soak — an unstable [undervolt](/posts/a75160f1/) usually throws WHEA errors long before it bluescreens. Zero WHEA after 24 hours is the acceptance bar, not "it boots".
 
 ## Load-line calibration
 

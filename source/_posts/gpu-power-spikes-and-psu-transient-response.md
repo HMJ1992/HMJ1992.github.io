@@ -41,7 +41,7 @@ Random reboots only in games, driver timeouts (`Event 4101`), coil whine that sc
 
 ## Measuring
 
-A wattmeter with peak hold, or a shunt on the 12 V line. Average-only meters are useless for this. Play the worst-case scene for 10 minutes and read the peak.
+A wattmeter with peak hold, or a shunt on the 12 V line. [Average-only meters](/posts/9924248d/) are useless for this. Play the worst-case scene for 10 minutes and read the peak.
 
 ## The rule that survives
 

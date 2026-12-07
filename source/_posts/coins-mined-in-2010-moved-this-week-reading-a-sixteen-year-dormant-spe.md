@@ -19,7 +19,7 @@ Reading a spend like this is a four-command exercise and it does not require [ru
 
 ## The signature of an old output
 
-Bitcoin's output format changed over time and the change is visible in the transaction itself. Coins from 2009 and 2010 are almost always pay-to-public-key, an output type that puts the full public key in the script and leaves no address in the modern sense. Wallets abandoned P2PK in 2011 in favour of pay-to-pubkey-hash, which is shorter and slightly cheaper to spend. A P2PK output being spent today is therefore a strong age signal before you look at the block height at all.
+Bitcoin's output format changed over time and the change is visible in the transaction itself. Coins from 2009 and 2010 are almost always pay-to-public-key, an [output type](/posts/395b410b/) that puts the full public key in the script and leaves no address in the modern sense. Wallets abandoned P2PK in 2011 in favour of pay-to-pubkey-hash, which is shorter and slightly cheaper to spend. A P2PK output being spent today is therefore a strong age signal before you look at the block height at all.
 
 | Era | Typical output | Spend signature | What it implies |
 |---|---|---|---|

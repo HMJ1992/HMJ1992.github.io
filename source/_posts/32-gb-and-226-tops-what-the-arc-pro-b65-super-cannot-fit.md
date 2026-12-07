@@ -15,7 +15,7 @@ abbrlink: a1e4f04c
 ---
 **Bottom line:** The Arc Pro B65 Super puts 32 GB of GDDR6 and 608 GB/s behind 20 Xe cores at 260 W, which fits a 4-bit 32B model with a 32k context and does not fit a 70B one. The 226 TOPS number describes prefill; the token loop runs at roughly 33 tokens per second on bandwidth alone.
 
-Intel added the card this week without a launch event, and ServeTheHome picked it up: the B65 Super is the B65 with the B70's clock. 2.75 GHz instead of 2.4, a 15 percent bump, and a TBP ceiling raised to 260 W to feed it. Memory is unchanged at 32 GB of 19 Gbps GDDR6 on a 256-bit bus, which is where the interesting number lives.
+Intel added the card this week without a launch event, and ServeTheHome picked it up: the B65 Super is [the B65 with the B70's clock](/posts/b8f48ac6/). 2.75 GHz instead of 2.4, a 15 percent bump, and a TBP ceiling raised to 260 W to feed it. Memory is unchanged at 32 GB of 19 Gbps GDDR6 on a 256-bit bus, which is where the interesting number lives.
 
 The pitch is for buyers who want B70 clocks without B70 core count. That is a real niche, because in local inference the core count matters less than people assume and the memory capacity matters more than almost anything else.
 
@@ -83,7 +83,7 @@ Tensor parallelism splits every layer across cards, so every token requires an a
 
 ## The power and the price of the last 15 percent
 
-260 W is a real number in a workstation: two of these plus a CPU is a 700 W system at the wall, and four is a different PSU and a different case. The B65 at 200 W is the efficiency pick. The Super is the latency pick, and the difference shows up in time-to-first-token on long prompts, where prefill is compute-bound and the extra 29 TOPS actually land.
+260 W is a real number in a workstation: two of these plus a CPU is a 700 W system at the wall, and four is [a different PSU and a different case](/posts/3a81017a/). The B65 at 200 W is the efficiency pick. The Super is the latency pick, and the difference shows up in time-to-first-token on long prompts, where prefill is compute-bound and the extra 29 TOPS actually land.
 
 ## The software stack is the real constraint
 

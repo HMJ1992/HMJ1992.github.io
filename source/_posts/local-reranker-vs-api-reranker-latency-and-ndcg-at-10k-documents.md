@@ -72,7 +72,7 @@ Three candidate counts per model is twelve runs; that is the whole grid.
 
 Cross-encoder cost is linear in candidates and quadratic in sequence length. Pairs longer than 512 tokens are re-truncated internally and lose the tail of the document — put the relevant paragraph first in the pair, not the document head.
 
-CPU reranking at 38 pairs/second means 100 candidates is 2.6 s: fine for nightly, unusable interactively. Model size and hardware must be chosen together, not separately.
+CPU reranking at 38 pairs/second means 100 candidates is 2.6 s: fine for nightly, unusable interactively. [Model size and hardware must be chosen together](/posts/347ebab6/), not separately.
 
 ## Failure triage
 

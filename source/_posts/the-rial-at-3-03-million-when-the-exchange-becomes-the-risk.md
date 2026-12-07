@@ -53,7 +53,7 @@ A deposit earning 30 percent in a 74.5 percent inflation environment is a 25 per
 
 ## The two prices
 
-When a currency has an official rate and a market rate, the gap is the honest measure of convertibility risk. Iran's official rate has been kept far below the market rate for years, which means the market rate is the number that matters for anyone actually trying to move money.
+When a currency has an official rate and a [market rate](/posts/5d34ba5e/), the gap is the honest measure of convertibility risk. Iran's official rate has been kept far below the market rate for years, which means the market rate is the number that matters for anyone actually trying to move money.
 
 Stablecoin pricing gives a third reading. USDT on a domestic exchange trades at a premium when demand for dollars exceeds supply, and that premium is a real-time convertibility indicator. This week the premium became hard to observe: AbanTether's site tells visitors that displaying the Tether price chart is not possible until further notice, by order of the regulator.
 
@@ -69,7 +69,7 @@ A suppressed quote is itself information. When the price display is the first th
 
 ## What this means outside Iran
 
-Most readers of this site are not holding rials. The transferable lesson is about how convertibility risk shows up in a portfolio, and it shows up in the instruments people use to hedge it.
+Most readers of this site are not holding rials. The transferable lesson is about how convertibility risk shows up in a portfolio, and it shows up in the instruments people use to [hedge it](/posts/8e57885b/).
 
 A forward contract, an NDF, a local-currency bond fund, a foreign custodian account: each one assumes you can settle, and settlement requires a counterparty who can move money across a border. In a capital-control event, that assumption fails at the same moment the hedge is supposed to pay. The hedge marks up in value and cannot be monetized.
 

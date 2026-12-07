@@ -39,7 +39,7 @@ The exposure is not uniform. What matters is whether a public key is already sit
 | P2TR (Taproot) | yes, tweaked key in output | yes | highest |
 | P2SH multisig, spent | yes, in redeem script | yes | high |
 
-The Taproot row is the one people miss. A P2TR output commits to a tweaked public key directly, so every Taproot output exposes a key from the moment it is created, whether or not it has ever been spent. The same is true of the old P2PK outputs that Satoshi-era miners used, which is why the early coins are always named first in these discussions.
+The Taproot row is the one people miss. A P2TR output commits to a tweaked public key directly, so [every Taproot output exposes a key](/posts/395b410b/) from the moment it is created, whether or not it has ever been spent. The same is true of the old P2PK outputs that Satoshi-era miners used, which is why the early coins are always named first in these discussions.
 
 Everything in the low rows becomes high the moment you spend from it with a reused address. Address reuse converts a hash-protected output into a key-exposed one, permanently, in public.
 

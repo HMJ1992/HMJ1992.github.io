@@ -81,7 +81,7 @@ sudo dkms autoinstall -k $(uname -r)
 
 A module built for the wrong kernel is invisible until the reboot, and the reboot is usually the moment you are not in front of the machine. The check above takes two seconds and should be part of the same script that installs the kernel.
 
-The rollback itself should be a command, not a procedure. Keep the last known-good driver packages in the apt cache, or download them once and keep the `.deb` files in a directory that survives a reinstall. Rolling back from a working console takes one `dpkg -i`; rolling back from a black screen takes a rescue boot, and a rescue boot on a machine in another room takes an evening.
+The rollback itself should be a command, not a procedure. Keep the last known-good driver packages in the apt cache, or download them once and keep the `.deb` files in a directory that [survives a reinstall](/posts/044ff407/). Rolling back from a working console takes one `dpkg -i`; rolling back from a black screen takes a rescue boot, and a rescue boot on a machine in another room takes an evening.
 
 If the box is remote and you cannot afford a bad boot, keep the previous kernel installed and make GRUB show the menu. The cost is a few seconds of boot time and a menu you will never look at; the benefit is a way back that does not involve a serial console.
 

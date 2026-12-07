@@ -81,7 +81,7 @@ cast call 0xE592427A0AEce92De3Edee1F18E0157C05861564 \
   --rpc-url "$RPC_URL"
 ```
 
-**Patching the pool's slot0.** The V3 pool stores `sqrtPriceX96`, `tick`, and protocol fee state in `slot0`. Moving the price before your call simulates the state a sandwich leaves behind. You need the storage layout; `slot0` is slot 0 in `UniswapV3Pool`, packed as `uint160 sqrtPriceX96 | int24 tick | uint16 observationIndex | uint16 observationCardinality | uint16 observationCardinalityNext | uint8 feeProtocol | bool unlocked`. Writing a raw word is fiddly, so the practical approach is to fork, impersonate a large holder, execute the sandwich swap for real on the fork, then call your swap. That gets you the exact post-sandwich state without hand-packing bits.
+**Patching the pool's slot0.** The V3 pool stores `sqrtPriceX96`, `tick`, and protocol fee state in `slot0`. Moving the price before your call simulates the state a [sandwich leaves behind](/posts/7a389009/). You need the storage layout; `slot0` is slot 0 in `UniswapV3Pool`, packed as `uint160 sqrtPriceX96 | int24 tick | uint16 observationIndex | uint16 observationCardinality | uint16 observationCardinalityNext | uint8 feeProtocol | bool unlocked`. Writing a raw word is fiddly, so the practical approach is to fork, impersonate a large holder, execute the sandwich swap for real on the fork, then call your swap. That gets you the exact post-sandwich state without hand-packing bits.
 
 If you do want the raw override, the shape is:
 

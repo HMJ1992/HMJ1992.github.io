@@ -97,7 +97,7 @@ Streaming and strict schemas conflict on some providers — the validator needs 
 1. One field retries → make the prompt name the field's format explicitly
 2. All fields retry → schema too wide; split the call
 3. Validation passes, business rules fail → the model cannot see the rules; put them in the prompt
-4. Only on long inputs → truncation is cutting the schema anchor; move the schema above the document
+4. Only on [long inputs](/posts/010d3dd1/) → truncation is cutting the schema anchor; move the schema above the document
 
 Retry rate above 10% on any field means the prompt is under-specified. The schema guarantees shape, never meaning.
 

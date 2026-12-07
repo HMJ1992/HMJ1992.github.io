@@ -17,7 +17,7 @@ A MarketWatch reader with a $700,000 account asked this week whether the adviser
 
 ## The trade the adviser is proposing
 
-To harvest a loss, you have to own something that has fallen. If the account is a set of mutual funds bought over twenty years, most lots are up. Selling them to build a harvestable book realizes the gains, and realized gains are taxed now at long-term rates. The loss you then harvest offsets those gains, and you are roughly where you started, minus the spread and minus a lower cost basis.
+To harvest a loss, you have to own something that has fallen. If the account is a set of mutual funds bought over twenty years, most lots are up. Selling them to build a harvestable book realizes the gains, and realized gains are taxed now at long-term rates. The loss you then harvest offsets those gains, and you are roughly where you started, minus the spread and minus a [lower cost basis](/posts/9ad66aa5/).
 
 | Item | Sell-and-reharvest | Do nothing |
 |---|---|---|

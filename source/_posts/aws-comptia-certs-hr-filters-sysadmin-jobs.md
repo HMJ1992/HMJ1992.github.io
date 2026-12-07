@@ -87,7 +87,7 @@ If either of those took you more than five minutes to recall, you're not ready.
 
 ## Why AWS SAA survives the filter
 
-AWS SAA is a multiple-choice exam, so the "hands-on" argument doesn't apply. What makes it survive is different: it's the most widely recognized cloud cert in recruiter keyword lists, and it appears in sysadmin postings because so many on-prem roles now include "hybrid" or "cloud-adjacent" responsibilities. The cert signals you understand IAM, VPC, storage classes, and cost tradeoffs — the vocabulary a hiring manager needs you to have before you touch their account.
+AWS SAA is a multiple-choice exam, so the "hands-on" argument doesn't apply. What makes it survive is different: it's the most widely recognized cloud cert in recruiter keyword lists, and it appears in sysadmin postings because so many on-prem roles now include "hybrid" or "cloud-adjacent" responsibilities. The cert signals you understand IAM, VPC, storage classes, and [cost tradeoffs](/posts/9924248d/) — the vocabulary a hiring manager needs you to have before you touch their account.
 
 The trap is treating it as a checkbox. Passing SAA without ever having built a VPC, configured a security group, or debugged a route table gets you the keyword and nothing else. In interviews, the follow-up question is always "tell me about a time you..." and the cert doesn't answer it.
 

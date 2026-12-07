@@ -85,7 +85,7 @@ None of this says orbital compute is impossible forever. It says the current fil
 
 ## The downlink is the second wall
 
-Even if the radiators flew, the results have to come down. A 5 GW campus is about 7.1 million H100-equivalents at 700 W each. Suppose each one emits a modest 3,000 tokens per second of small-model inference, four bytes per token. That is 86 GB/s, or roughly 690 Gbps, of payload.
+Even if the radiators flew, the results have to come down. A 5 GW campus is about 7.1 million H100-equivalents at 700 W each. Suppose each one emits a modest 3,000 [tokens per second](/posts/9f1ef007/) of small-model inference, four [bytes per token](/posts/5a2dad84/). That is 86 GB/s, or roughly 690 Gbps, of payload.
 
 | Quantity | Value | Note |
 |---|---|---|

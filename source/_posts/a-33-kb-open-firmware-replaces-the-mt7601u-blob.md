@@ -71,7 +71,7 @@ The kernel confirms a cold load by polling mailbox register 0x0730 for 1 and emi
 
 Two features justify the build beyond curiosity. The companion driver patch adds a single 2.4 GHz hotspot interface using the existing firmware, and NetworkManager recognises the AP capability once the patched module is loaded. The firmware also handles WPA/RSN group rekey during wake-on-WLAN, with EAPOL group messages 1 and 2 processed on-chip.
 
-Wake on WLAN is the more useful one for a self-hosted box. The driver arms a magic packet match while the adapter is associated, and the firmware signals USB remote wake when a frame matches the station MAC. That is a low-power always-on node without a second Ethernet run.
+Wake on WLAN is the more useful one for [a self-hosted box](/posts/122b1095/). The driver arms a magic packet match while the adapter is associated, and the firmware signals USB remote wake when a frame matches the station MAC. That is a low-power always-on node without a second Ethernet run.
 
 The limits are honest and worth stating. One spatial stream, 2.4 GHz only, 150 Mbps PHY at 40 MHz with short guard interval, 72 Mbps at 20 MHz, USB 2.0 behind it. In practice you will see 40 to 70 Mbps of TCP throughput in a quiet band, and much less in a flat full of neighbours.
 

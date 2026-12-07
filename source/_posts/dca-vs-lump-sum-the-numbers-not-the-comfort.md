@@ -37,7 +37,7 @@ Time in market. DCA holds cash for an average of six months in a rising market, 
 
 ## Structuring it
 
-Twelve monthly tranches, fixed dates, no discretion. Shorter than 6 months captures less protection; longer than 12 lets the cash drag dominate.
+Twelve monthly tranches, fixed dates, [no discretion](/posts/9d2c5e18/). Shorter than 6 months captures less protection; longer than 12 lets the cash drag dominate.
 
 ## The hybrid
 

@@ -26,7 +26,7 @@ These are three different legal animals with three different failure modes, and 
 | Exchange, custodial | no | no | depends on terms, often yes | contract terms |
 | Self-custody | n/a | n/a | no | yours |
 
-The third row is the one that matters. On an exchange, your coins are frequently commingled with the firm's own inventory, and in an insolvency you are an unsecured creditor standing in line with everyone else. In a trust arrangement the assets are supposed to be segregated and outside the estate. Supposed to be is doing work in that sentence, and the work is done by the custody agreement and by whether the segregation is operationally true.
+The third row is the one that matters. On an exchange, your coins are frequently commingled with the firm's own inventory, and in an insolvency you are an unsecured creditor standing in line with everyone else. In a trust arrangement the assets are supposed to be segregated and outside the estate. Supposed to be is doing work in that sentence, and the work is done by the [custody agreement](/posts/56d73ad5/) and by whether the segregation is operationally true.
 
 ## What the charter does not do
 

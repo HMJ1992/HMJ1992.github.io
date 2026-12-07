@@ -31,7 +31,7 @@ kv_cache_GB = 2 * layers * kv_heads * head_dim * ctx_len * bytes_per_elem / 1e9
 total_GB    = weights_GB + kv_cache_GB + overhead_GB
 ```
 
-The `2` in the KV formula is for key and value. `kv_heads * head_dim` is the KV width per layer — for grouped-query models this is much smaller than the attention width, which is why modern architectures are cheap to run at long context. `bytes_per_elem` is 2 for fp16 KV cache, 1 for q8_0.
+The `2` in the KV formula is for key and value. `kv_heads * head_dim` is the KV width per layer — for grouped-query models this is much smaller than the attention width, which is why modern architectures are cheap to run [at long context](/posts/010d3dd1/). `bytes_per_elem` is 2 for fp16 KV cache, 1 for q8_0.
 
 A worked example: a 70B model at 4 bits is `70 * 4 / 8 = 35 GB` of weights. With 80 layers, 8 KV heads, head_dim 128, at 8192 context in fp16: `2 * 80 * 8 * 128 * 8192 * 2 / 1e9 ≈ 2.7 GB`. Total around 38 GB, so it fits on a 48 GB card with room for the compute buffer, but [not on two 24 GB cards unless you shard](/posts/5a7b3c21/).
 

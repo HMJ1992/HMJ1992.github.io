@@ -76,7 +76,7 @@ Under 3% is fine for an office monitor. Above 10% on an idle desktop, something 
 
 ## What the Vino episode changes
 
-Vino mattered because it was the first credible attempt to talk to modern DisplayLink chips without the vendor's binary blob, written in Rust and, notably, partly written with AI assistance. A working open driver would have meant a mainline-able path and no DKMS. Synaptics' position is that it holds rights over the interface, and the project has removed the parts that drew the letters.
+Vino mattered because it was the first credible attempt to talk to modern DisplayLink chips [without the vendor's binary blob](/posts/b58acc25/), written in Rust and, notably, partly written with AI assistance. A working open driver would have meant a mainline-able path and no DKMS. Synaptics' position is that it holds rights over the interface, and the project has removed the parts that drew the letters.
 
 For a buyer, the lesson is to treat DisplayLink as a compatibility tax and price it in. For someone already holding the hardware, the lesson is that the module is a dependency like any other: pin it, monitor it, and know the recovery path.
 

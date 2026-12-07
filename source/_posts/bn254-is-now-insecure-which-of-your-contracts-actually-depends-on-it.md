@@ -81,7 +81,7 @@ The foundation's own framing is defence in depth, which is a polite way of sayin
 
 Any event that tells thousands of users to move funds within weeks produces a second wave of losses that has nothing to do with cryptography. The foundation listed the four rules because they are the ones people break: withdraw to a wallet you control, use a fresh address per withdrawal, never share the note, and only enter a note into an interface you trust. Expect fake sites and fake "recovery services" offering to move a deposit for a fee.
 
-Two operational details are worth writing down before you touch anything. One transaction per deposit means gas costs scale with the number of deposits, so estimate the total before you start rather than after the third one. And a fresh address per withdrawal means you need somewhere to put the funds that is not itself a contract with the same dependency.
+Two operational details are worth writing down before you touch anything. One transaction per deposit means [gas costs scale with the number of deposits](/posts/59ee7c04/), so estimate the total before you start rather than after the third one. And a fresh address per withdrawal means you need somewhere to put the funds that is not itself a contract with the same dependency.
 
 ## What to do this week
 

@@ -56,7 +56,7 @@ Reserve by fraction, not by character count. If the system prompt and tools take
 
 ## Cost estimation
 
-Store `prompt_tokens` and `completion_tokens` from the response and multiply by a per-model price table. Never estimate before the call for billing purposes; estimate only for pre-flight rejection, and always with the real tokenizer.
+Store `prompt_tokens` and `completion_tokens` from the response and [multiply by a per-model price table](/posts/5a2dad84/). Never estimate before the call for billing purposes; estimate only for pre-flight rejection, and always with the real tokenizer.
 
 ## Language-aware routing
 

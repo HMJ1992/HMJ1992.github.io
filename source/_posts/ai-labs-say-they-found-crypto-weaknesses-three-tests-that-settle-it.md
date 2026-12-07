@@ -29,7 +29,7 @@ Every few years a decades-old observation about a hardness assumption gets redis
 | "Lattice problems are weaker" | A reduction with a concrete gate count | The estimate was already revised downward by NIST in 2022 |
 | "The standard is broken" | A forgery or a decryption on standard parameters | A break of a toy parameter set in a paper's appendix |
 
-The cheapest version of this test is to ask what would have to be published for the claim to be checkable, and then look for that artifact. A model transcript is not an artifact. A model transcript plus a verification script that a second party can run is.
+The cheapest version of this test is to ask [what would have to be published](/posts/e082785a/) for the claim to be checkable, and then look for that artifact. A model transcript is not an artifact. A model transcript plus a verification script that a second party can run is.
 
 There is a reason to expect more of the second category from a model than from a human. A model can enumerate the parameter space of a family of curves in an afternoon, which is exactly the kind of search that produces statements true for a subset of weak parameters and false for the standard ones. That makes the findings useful as a filter on what to deploy and unhelpful as a claim about what is broken, and the two readings are one sentence apart in the same press release.
 

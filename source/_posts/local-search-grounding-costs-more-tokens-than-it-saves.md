@@ -15,7 +15,7 @@ abbrlink: 5f51f442
 ---
 **Bottom line:** Wiring a local model to a self-hosted search engine fixes stale answers and multiplies the prompt: three retrieved pages of 2,000 tokens turn a 400-token question into a 6,400-token prefill, which on a 32k-context model is five turns of headroom instead of twenty. Grounding is a context budget decision before it is a quality decision.
 
-XDA published a walkthrough this week of Vane, a free app that gives local models live web access through a self-hosted SearXNG instance. The author's problem is familiar: a local model trained months ago cannot help with a kernel change that shipped last week, and the alternative is uploading private configs to a cloud model. Vane ships a Docker image that bundles SearXNG, and pairs with local providers and local embedding models.
+XDA published a walkthrough this week of Vane, a free app that gives local models live web access through a self-hosted SearXNG instance. The author's problem is familiar: a local model trained months ago cannot help with a kernel change that shipped last week, and the alternative is uploading private configs to a cloud model. Vane ships a [Docker image](/posts/044ff407/) that bundles SearXNG, and pairs with local providers and local embedding models.
 
 The part worth doing arithmetic on is what happens to the prompt when you turn this on.
 
@@ -91,7 +91,7 @@ engines:
     disabled: false
 ```
 
-Run SearXNG behind your existing reverse proxy with authentication if it is reachable from the internet; an open instance is a free scraping proxy for anyone who finds it, and the rate limits land on your IP.
+Run SearXNG behind your existing [reverse proxy](/posts/f60389bc/) with authentication if it is reachable from the internet; an open instance is a free scraping proxy for anyone who finds it, and the rate limits land on your IP.
 
 ## Where the local version actually wins
 

@@ -41,7 +41,7 @@ The reranker dominates. At 20 candidates it drops to $16 and the total to $40 â€
 ## The cheap wins, in order
 
 1. Cut reranker candidates to 20
-2. Enable prompt caching on the static system prompt
+2. Enable [prompt caching](/posts/5a2dad84/) on the static system prompt
 3. Cap retrieved chunks at 5 and rerank before truncating
 4. [Cache query embeddings](/posts/ddeafdab/) for repeat questions
 5. Only then consider a cheaper generator

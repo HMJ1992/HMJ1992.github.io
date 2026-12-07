@@ -32,7 +32,7 @@ cat /sys/class/powercap/intel-rapl:0/energy_uj 2>/dev/null || echo "no RAPL on A
 sudo turbostat --quiet --show PkgWatt,CorWatt,GFXWatt,Busy% --interval 5
 ```
 
-`turbostat` reads the SMU's running average power limit counters and is the closest thing to a trustworthy package-power figure on Zen 3. Cross-check against a inline wall meter (a Kill-A-Watt or a smart plug with energy reporting) at the PSU input. Expect a 15–25% gap between package power and wall power from VRM losses, the PSU's own idle draw, and any BMC/NIC/storage.
+`turbostat` reads the SMU's running average power limit counters and is the closest thing to a trustworthy package-power figure on Zen 3. Cross-check against a [inline wall meter](/posts/9924248d/) (a Kill-A-Watt or a smart plug with energy reporting) at the PSU input. Expect a 15–25% gap between package power and wall power from VRM losses, the PSU's own idle draw, and any BMC/NIC/storage.
 
 Record three states before touching anything: idle (no containers, NIC link up, disks spun down), light load (one or two services), and sustained all-core (`stress-ng --cpu 16 --timeout 300s`). Run each for at least five minutes and take the median, not the first sample.
 

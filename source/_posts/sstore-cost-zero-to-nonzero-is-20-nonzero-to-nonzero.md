@@ -62,7 +62,7 @@ Mapping writes never share a slot: each iteration is a cold access plus a fresh 
 
 ## Refund ceiling
 
-Since EIP-3529 refunds cap at 20% of consumed gas. Clearing ten slots in a transaction recovers 48,000 of refundable value but only 20% of the total is payable — build the refund into the estimate rather than assuming all of it.
+Since EIP-3529 refunds cap at 20% of [consumed gas](/posts/873292b4/). Clearing ten slots in a transaction recovers 48,000 of refundable value but only 20% of the total is payable — build the refund into the estimate rather than assuming all of it.
 
 ## What to watch in review
 

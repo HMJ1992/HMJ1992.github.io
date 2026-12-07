@@ -14,7 +14,7 @@ abbrlink: e082785a
 ---
 **Bottom line:** A medical claim in a video is only worth what its paper is worth, and most AI-narrated health content has no paper at all. Resolve each claim to a DOI, check that DOI for a retraction, and you throw out most of the feed in under two minutes.
 
-Brazil's consumer protection secretariat has moved to hold Google accountable for AI-generated doctors on YouTube, according to reporting from Latin American Post on December 5. The details of the bill matter less than the shape of the problem: a synthetic presenter, a confident voice, a citation-free script, and an audience that cannot tell the difference between a summary of a trial and a summary of a summary of a tweet about a trial. Platform enforcement arrives years after the harm and covers one jurisdiction at a time.
+Brazil's consumer protection secretariat has moved to hold Google accountable for AI-generated doctors on YouTube, according to reporting from Latin American Post on December 5. The details of the bill matter less than the shape of the problem: a synthetic presenter, a confident voice, a [citation-free script](/posts/dc7052ae/), and an audience that cannot tell the difference between a summary of a trial and a summary of a summary of a tweet about a trial. Platform enforcement arrives years after the harm and covers one jurisdiction at a time.
 
 The check you can run yourself is boring and fast. Take the claim, not the video. Turn it into a search string, resolve the top hit to a persistent identifier, then ask a second database whether that identifier has been retracted, corrected, or superseded. Three requests, two of which are free and rate-limit friendly.
 

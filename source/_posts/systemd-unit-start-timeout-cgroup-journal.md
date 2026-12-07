@@ -54,7 +54,7 @@ journalctl -f -b -o short-precise \
 
 The gap pattern is the evidence. If the journal shows `Starting myapp.service...` and then nothing for the full timeout window, the unit never reached `ExecStart=` — it is blocked in dependency resolution or in `ExecStartPre=`. If you see the `ExecStartPre=` command's own output and then silence, the block is inside that command. If you see the main binary's first log line and then silence, the binary is running but not signalling readiness, which points at `Type=notify` without a `sd_notify()` call or `Type=forking` with a parent that will not exit.
 
-One detail the man pages bury: units whose stdout or stderr is connected to the journal automatically acquire an `After=` dependency on `systemd-journald.socket`. If journald is slow to come up or is itself restarting, your unit's start is ordered behind it, and the delay shows up as a start timeout with no application log lines at all. Check `systemctl status systemd-journald` before blaming the service.
+One detail the man pages bury: [units whose stdout or stderr is connected to the journal](/posts/b4820271/) automatically acquire an `After=` dependency on `systemd-journald.socket`. If journald is slow to come up or is itself restarting, your unit's start is ordered behind it, and the delay shows up as a start timeout with no application log lines at all. Check `systemctl status systemd-journald` before blaming the service.
 
 ## Use cgroup accounting to see what the process is waiting on
 

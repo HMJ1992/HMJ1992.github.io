@@ -16,7 +16,7 @@ abbrlink: 374e2caf
 
 **Bottom line:** Almost every 502 and 504 on a WebSocket upgrade behind Nginx comes down to two things: the hop-by-hop `Upgrade` and `Connection` headers are not forwarded to the backend, and `proxy_read_timeout` is still sitting at its 60-second default. Fix the headers, raise the timeout, and add a ping keepalive on the backend.
 
-WebSocket proxying in Nginx has been supported since 1.3.13, but the configuration is not something you get for free. A plain `proxy_pass` block that works fine for HTTP will silently break the upgrade: the client sends `Upgrade: websocket`, Nginx strips it because it is a hop-by-hop header, the backend never sees the protocol switch request, and the connection either hangs until a timeout fires (504) or the upstream closes it and Nginx reports 502. Both symptoms point at the same root cause, and both are fixed in the same `location` block.
+[WebSocket proxying in Nginx](/posts/f60389bc/) has been supported since 1.3.13, but the configuration is not something you get for free. A plain `proxy_pass` block that works fine for HTTP will silently break the upgrade: the client sends `Upgrade: websocket`, Nginx strips it because it is a hop-by-hop header, the backend never sees the protocol switch request, and the connection either hangs until a timeout fires (504) or the upstream closes it and Nginx reports 502. Both symptoms point at the same root cause, and both are fixed in the same `location` block.
 
 ## Why the upgrade fails in the first place
 

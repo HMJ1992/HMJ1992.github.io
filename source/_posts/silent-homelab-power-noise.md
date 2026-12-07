@@ -18,7 +18,7 @@ abbrlink: 1e4f7a63
 
 **Bottom line:** Most homelab noise and power draw comes from three things: enterprise
 server [fan curves](/posts/4f7c2dfb/) that assume a 40 °C datacenter, spinning disks that never spin down,
-and a UPS plus switch plus PoE injector stack that adds 30–60 W of always-on load. On my
+and a UPS plus switch plus PoE injector stack that adds 30–60 W of [always-on load](/posts/7be1c566/). On my
 rack, four changes took it from 412 W and 58 dBA to 196 W and 41 dBA. None of them
 involved buying a new server.
 
@@ -158,7 +158,7 @@ runs 2 hours a week instead of 168.
 A 21% reduction, not the half I claimed in the title — the honest number. Getting to
 half requires replacing the R730 with a desktop platform, which is a hardware purchase,
 not a tuning exercise. If you are starting from scratch, do that: a Ryzen 9 box with
-128 GB and eight drives idles at 45–60 W and is inaudible from a metre away.
+128 GB and eight drives idles at [45–60 W](/posts/3c2a3ce9/) and is inaudible from a metre away.
 
 ## The measurement discipline
 

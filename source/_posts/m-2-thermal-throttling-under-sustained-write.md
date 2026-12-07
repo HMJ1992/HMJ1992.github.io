@@ -30,7 +30,7 @@ Only if the clearance allows — the motherboard's own heatsink plate is often b
 
 ## The bounded cases
 
-Laptops with a metal bottom panel: use the panel as the heatsink via a full-width pad. SFF builds: a low-profile heatsink is the only option, and airflow across it matters more than its size.
+Laptops with a metal bottom panel: use the panel as the heatsink via a full-width pad. SFF builds: a low-profile heatsink is the only option, and [airflow across it](/posts/4f7c2dfb/) matters more than its size.
 
 ## Testing properly
 
