@@ -3,9 +3,7 @@ title: "A Rebadged Raptor Lake: What the Core 2000 Leak Means for DDR4 Holdouts"
 date: 2026-12-08 10:17:10
 updated: 2026-12-08 10:17:10
 tags:
-  - intel
-  - ddr4
-  - cpus
+  - hardware
 categories:
   - Hardware
 keywords: "intel, ddr4, cpus, a rebadged raptor lake what the core 2000 leak means for ddr4 holdouts"
@@ -92,3 +90,25 @@ The other competitor is AMD's AM4, which is still being supplied with new parts 
 If your board already runs a 13th or 14th generation part, the Core 2000 is a 2 percent clock bump and not worth the swap. If you are on 12th generation with DDR4 and the board has a BIOS, it is a cheap way to add E-cores and cache without buying memory. If you are building new, wait for Nova Lake and buy DDR5, because the platform you keep is the one that gets the next two upgrades.
 
 Record your board model and BIOS date today, and set a reminder to check the vendor page in April. The chip will be reviewed on its clocks; your decision turns on a file you can download now.
+
+## FAQ
+
+**What is the Core 2000 series?**
+
+The Core 2000 desktop lineup is four leaked SKUs based on 13th and 14th generation Raptor Lake silicon, reportedly launching in the second quarter of 2027 alongside Nova Lake. There is no Core 9 part. Clocks rise by 100 to 300 MHz over the chips they replace, and the platform keeps LGA1700 with DDR4 support.
+
+**Does the Core 2000 work with DDR4?**
+
+Yes. The memory controller is unchanged and supports both DDR4 and DDR5. DDR4-3200 dual channel delivers 51.2 GB/s, which is enough for mid-range gaming at 1440p and for latency-sensitive work like compilers and containers. What it rules out is memory-hungry workloads such as local model inference, where bandwidth is the whole game.
+
+**Will my Z690 or B760 board support the Core 2000?**
+
+It depends on whether your board vendor ships a BIOS with the new CPU ID, so check the support page for your exact model rather than the chipset. Gigabyte has already published BIOS updates for Z790, B760 and H610 boards. A Z690 running a 12th generation chip needs a microcode update that may never arrive.
+
+**How much faster is the Core 7 2700 than the i7-14700?**
+
+Roughly two percent in single-thread benchmarks, and close to nothing in workloads that are already memory bound. Both are 20-core parts with 33 MB of L3 cache and 65 W base power. The 2700's only gains are a 100 MHz higher P-core boost at 5.5 GHz and 100 MHz higher all-P boost at 5.4 GHz.
+
+**Is the Core 5 2400 worth upgrading to from a 12th generation i5?**
+
+It is the only part in the lineup where a 12th generation i5 owner would feel the change. The 2400 has 24 MB of L3 cache against the i5-14400's 20 MB, plus 300 MHz more boost at 5.0 GHz, on the same 10 cores and 65 W base power. Whether it makes sense depends on launch price versus a used 14400.

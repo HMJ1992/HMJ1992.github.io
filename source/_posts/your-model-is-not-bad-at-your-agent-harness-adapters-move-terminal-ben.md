@@ -3,9 +3,7 @@ title: "Your Model Is Not Bad at Your Agent Harness: Adapters Move Terminal-Benc
 date: 2026-12-08 09:35:10
 updated: 2026-12-08 09:35:10
 tags:
-  - agents
-  - lora
-  - evaluation
+  - ai
 categories:
   - AI
 keywords: "agents, lora, evaluation, your model is not bad at your agent harness adapters move terminal ben"
@@ -95,3 +93,25 @@ Count your failures before you train anything. Take the last fifty failed agent 
 Then measure tokens per solved task, not tokens per run. The adapter that does not improve your pass rate can still cut your bill by 40 percent, and on a workload that runs thousands of tasks a month that is the difference between a hobby and a product.
 
 Start with the smallest model you would actually deploy, train against the harness you actually use, and keep the base model around as the control. The adapter is a file, not a fork, and the only way to know whether it earned its place is to run both.
+
+## FAQ
+
+**What is the difference between an adapter and fine-tuning the whole model?**
+
+An adapter is a LoRA trained with the harness loop held fixed, which teaches the calling convention rather than the domain. Fine-tuning the whole model is expensive and unnecessary here, because the failure being corrected is a formatting and sequencing behaviour, not knowledge. A LoRA with rank 16 or 32 leaves the base weights frozen, so you can ship several adapters against one base model and swap them per harness.
+
+**How much does it cost to train a harness adapter?**
+
+On Hugging Face Jobs, training an adapter for LFM3-1.7B on the Pi harness cost about ten dollars of compute. The article frames this as roughly ten dollars on a small model. The smallest end-to-end version is a 1.7B model and one harness.
+
+**Why did the Hermes adapter not raise the Terminal-Bench pass rate?**
+
+On Terminal-Bench 2.1 the Hermes adapter held the pass rate at 60.9 percent for both base and adapter across three attempts. Instead it cut output tokens by 40 percent on tasks both versions solved every time. Two adapters on the same model can produce a pass-rate gain and a cost gain respectively, depending on where the base model is failing.
+
+**How do I know whether my agent failures need an adapter?**
+
+Count your failures before training anything. Take the last fifty failed runs, read the trajectories, and label each as protocol (wrong tool, bad arguments, loop) or capability (wrong plan, wrong edit, gives up). If more than a third are protocol, an adapter is the cheap fix and switching models is the expensive one.
+
+**What is the zero-advantage rate and why does it matter?**
+
+GRPO needs variance within a group of rollouts; if all eight attempts pass or all eight fail, the group teaches the model nothing. Hugging Face measured a zero-advantage rate of 53.4 percent on unfiltered coding data and 45.5 percent on unfiltered hard tasks, and filtering brought it to 23.2 percent. Half your compute can go to rollouts with no learning signal.

@@ -37,7 +37,7 @@ cpupower idle-info
 
 If `powertop` shows the package sitting in C2 rather than C6/C7, something is waking it constantly — usually a USB device, a timer, or a NIC interrupt. That is your first clue that the idle figure will be worse than expected.
 
-What I measured on a Haswell-era laptop (i5-4300U, 8GB, one 2.5" drive in a USB 3.0 enclosure, gigabit Ethernet): 11-14W at the wall with the panel off and the drive spun down, 16-19W with the drive spinning. A newer low-power platform will land lower; an old quad-core workstation laptop will land higher. Treat those as a range, not a spec.
+What I measured on a Haswell-era laptop (i5-4300U, 8GB, one 2.5" drive in a USB 3.0 enclosure, [gigabit Ethernet](/posts/427794a0/)): 11-14W at the wall with the panel off and the drive spun down, 16-19W with the drive spinning. A newer low-power platform will land lower; an old quad-core workstation laptop will land higher. Treat those as a range, not a spec.
 
 ## The port reality: one USB 3.0 or one SATA III
 

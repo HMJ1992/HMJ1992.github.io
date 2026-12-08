@@ -4,8 +4,6 @@ date: 2026-12-08 10:31:10
 updated: 2026-12-08 10:31:10
 tags:
   - linux
-  - networking
-  - tunnels
 categories:
   - Self-Hosted
 keywords: "linux, networking, tunnels, big tcp reaches ip tunnels in linux 7 5 raising gso max size without b"
@@ -104,3 +102,25 @@ Memory is the other side. A 192 KB skb is 192 KB of kernel memory per in-flight 
 Set up the namespace pair, run iperf3 with and without the setting, and write both numbers into your notes with the kernel version attached. When 7.5 lands in your distribution, you will know within ten minutes whether the tunnel in front of you benefits, instead of reading a Phoronix comment thread and guessing.
 
 Then enable it on one link, watch `nstat` for retransmits for a day, and only roll it out further if the retransmit rate did not move. The setting is two numbers; the discipline is the part that keeps the link up.
+
+## FAQ
+
+**What is the throughput gain from BIG TCP on IP tunnels?**
+
+The article reports 20 to 39 percent depending on the tunnel. Between two network namespaces on an Intel Core i7 host, IPIP went from 97.2 to 130.5 Gbit/s, GRE from 93.0 to 123.3, and the IPv6 tunnel path with IPv4 traffic from 83.3 to 112.8. These are benchmark numbers from veth pairs, not your hardware.
+
+**Does enabling BIG TCP change the MTU on the wire?**
+
+No. BIG TCP does not put a 64 KB packet on an Ethernet segment. The kernel hands a larger buffer to the stack as a single GSO unit, and the stack segments it down to the path MTU before anything reaches the wire. Path MTU discovery, MSS clamping and fragment-handling middleboxes behave exactly as before.
+
+**Which tunnel types are covered in the Linux 7.5 series?**
+
+The series extends BIG TCP to ipip, gre, gretap, sit, ip6tnl, ip6gre and ip6gretap, including their FOU and GUE encapsulation. vxlan and geneve already had support, while vti, erspan and ip6erspan are left alone. WireGuard is not in this series at all.
+
+**How do I enable BIG TCP on a tunnel interface?**
+
+Raise the device setting with `ip link set dev <tunnel> gso_max_size 196608`, and set `gso_ipv4_max_size` too if the kernel exposes it. Defaults stay at 64 KB, so nothing changes until you raise them. Values are per interface and do not survive a reboot unless you persist them with a systemd unit or a networkd `.network` file.
+
+**When can BIG TCP make a tunnel slower?**
+
+Lossy paths are the main exception: larger GSO units mean larger retransmission units, so a link with one percent loss can get slower rather than faster. Small flows like a single SSH session or a DNS query will not notice. A receive path that cannot aggregate, such as a driver lacking GRO cells or out-of-order packets across a bond, returns the segmentation cost without the savings.

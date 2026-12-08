@@ -3,9 +3,7 @@ title: "Intel's PISA Landed in LLVM: What a Portable GPU ISA Changes in Your Bui
 date: 2026-12-08 09:28:10
 updated: 2026-12-08 09:28:10
 tags:
-  - compilers
   - gpu
-  - llvm
 categories:
   - AI
 keywords: "compilers, gpu, llvm, intel s pisa landed in llvm what a portable gpu isa changes in your bu"
@@ -86,3 +84,25 @@ Pin your compiler. LLVM 24.1 will arrive in distributions at different times, an
 Then write down the answer to one question per kernel: does this need to survive a hardware generation, or does it need to be fast on the card in the rack today? The first answer points at IR that a future compiler can retarget. The second points at vendor binaries and a rebuild schedule.
 
 Run the five commands above on your build machine now, paste the output into the repository, and note which kernels would break if you had to change GPU vendor next quarter. That list is the actual cost of the lock-in, and it is smaller than most people assume until they count it.
+
+## FAQ
+
+**When does Intel's PISA back end ship in LLVM?**
+
+PISA began landing in mainline LLVM in early December and is aimed at LLVM 24.1, which is due around the end of February. The initial enablement covers target registration, IR intrinsics, the register file and instruction set with an MC layer, GlobalISel lowering, an instruction selector, the code generation pipeline, and an assembly printer.
+
+**Does PISA mean one binary will run on AMD or NVIDIA GPUs?**
+
+No. PISA is described as portable across Intel GPU models and families, which is a narrower claim than portable across vendors. Nothing in the LLVM landing suggests a kernel compiled to PISA will run on an AMD or NVIDIA part. The promise is that one binary targets several generations of Intel GPU instead of being recompiled per SKU.
+
+**How can I tell what IR my GPU binaries actually contain?**
+
+Run five commands on the build machine. Check which GPU targets your clang knows with `clang --print-targets`, then inspect an existing object with `llvm-objdump -h` or `cuobjdump -lelf`. For SPIR-V, disassemble with `spirv-dis`. If you see only SASS, you are shipping vendor-compiled binaries and every driver update is an unscheduled recompile.
+
+**Why would a new PISA kernel run slower than expected?**
+
+A back end without a cost model produces code that is correct and slow, because LLVM needs to know how expensive each instruction is before it can schedule sensibly. The cost model is not in the pull requests that landed. If your first PISA kernel runs at half the expected throughput, that is the first place to look, not the hardware.
+
+**Should I deploy PISA output in production this quarter?**
+
+No. The pull requests landing now include a back-end stub and a code generation pipeline, the stage where a compiler produces correct-looking assembly that is wrong in the corners. Put PISA in a side toolchain, compile a known-good kernel, and diff the assembly against what you get today. The runtime, math libraries and profiling tools are still being built in Intel's Compute Runtime.

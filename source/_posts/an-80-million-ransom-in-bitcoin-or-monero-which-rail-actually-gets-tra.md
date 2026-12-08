@@ -3,8 +3,6 @@ title: "An $80 Million Ransom in Bitcoin or Monero: Which Rail Actually Gets Tra
 date: 2026-12-08 09:42:10
 updated: 2026-12-08 09:42:10
 tags:
-  - ransomware
-  - monero
   - bitcoin
 categories:
   - Crypto & Web3
@@ -111,3 +109,25 @@ That table is derived from the demand, not from any published payment. The point
 Eighty million dollars is roughly 1,684 BTC at the $47,500 level quoted alongside the Decrypt report, and that is the smallest number in this story. The larger one is the cost of the recovery: rebuilding systems, notifying regulators, and explaining to a board why the file server was reachable from a hotel network.
 
 Write the payment policy now, name the rail you will refuse, and put the person who will make the call on the document. The decision is free today.
+
+## FAQ
+
+**Why would a ransom crew offer both Bitcoin and Monero?**
+
+Offering both rails lets the crew signal it cares about the dollar value rather than the asset, since the demand is quoted in dollars and paid in coins. Bitcoin is the liquid rail with deep order books, while Monero hides amounts and recipients by default. The victim is choosing between a payment that can be followed and one that cannot be converted easily.
+
+**Does Monero make a ransom payment untraceable?**
+
+No. Monero hides the transfer, not the conversion. Turning eight figures of Monero into spendable money requires a counterparty, and counterparties handling that size are either regulated, which means they file reports, or criminal, which means they are the people most likely to be arrested.
+
+**How was the Colonial Pipeline Bitcoin payment recovered?**
+
+Roughly $4.4 million in Bitcoin was paid, and US authorities recovered a substantial part of it by following the coins to a wallet whose private key they obtained. The payment did not stay anonymous for long. Bitcoin's traceability comes from the public permanent ledger, address clustering heuristics, and exchange know-your-customer choke points.
+
+**How much Bitcoin is $80 million at the quoted price?**
+
+At the $47,500 level quoted alongside the Decrypt report, $80 million is roughly 1,684 BTC. The coin quantity is not fixed because the demand is denominated in dollars, so it is really a demand for whatever the market will bear on the day of payment.
+
+**What should a company do before a ransom demand arrives?**
+
+Write a payment policy now that names which currencies you will not pay and why. That written policy is worth more during an incident than any technical control because it removes a decision that otherwise has to be made at two in the morning. Also put the person who will make the call on the document.

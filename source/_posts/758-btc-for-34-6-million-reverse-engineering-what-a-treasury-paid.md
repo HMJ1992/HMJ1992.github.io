@@ -4,8 +4,6 @@ date: 2026-12-08 09:56:10
 updated: 2026-12-08 09:56:10
 tags:
   - bitcoin
-  - treasury
-  - dilution
 categories:
   - Investing
 keywords: "bitcoin, treasury, dilution, 758 btc for 34 6 million reverse engineering what a treasury paid"
@@ -45,7 +43,7 @@ So the arithmetic that matters is not dollars per coin. It is coins per share, m
 | Funded by 758,000 new shares at $45.65 | 100,758,000 | 44,210 | 0.000439 |
 | Funded by 1,000,000 new shares at $34.60 | 101,000,000 | 44,210 | 0.000438 |
 
-Those share counts are illustrative, not Strive's. The pattern is not. Issuing at a price above the coins-per-share value is accretive; issuing below it is a transfer from new holders to old ones, dressed up as growth. The 8-K tells you the coins and the dollars. It does not tell you the share count, the issuance price, or whether the cash came from an at-the-market programme, a convertible, or the balance sheet — and those three facts decide whether the purchase helped or hurt the people who already owned the stock.
+Those share counts are illustrative, not Strive's. The pattern is not. Issuing at a price above the coins-per-share value is accretive; issuing below it is a transfer from new holders to old ones, dressed up as growth. The 8-K tells you the coins and the dollars. It does not tell you the [share count](/posts/edc3d0ef/), the issuance price, or whether the cash came from an at-the-market programme, a convertible, or the balance sheet — and those three facts decide whether the purchase helped or hurt the people who already owned the stock.
 
 ## What the filing does not say
 
@@ -99,3 +97,25 @@ The honest benchmark for a treasury company is not another treasury company. It 
 Against that benchmark, a treasury stock has to earn its premium through accretion — issuing equity above coin value, buying below it, or running an operating business that throws off cash. Strive's latest purchase was made below the mark, which is the good half of that equation. The other half is what it issued to pay for it, and that number is on the cover page of the filing rather than in the press coverage.
 
 Pull the 8-K, compute coins per share for the last four quarters, and write the trend down. If it is flat while the holdings grow, the growth belongs to the people who sold you the shares.
+
+## FAQ
+
+**How much did Strive pay per bitcoin?**
+
+Strive paid an average of about $45,650 per coin across the 758 BTC acquired between 28 November and 6 December. That figure comes from the summary in the 8-K filed with the SEC, and it sits roughly 3.9% below the implied mark of about $47,500 at the time of filing.
+
+**Why did the purchase show a discount to the market price?**
+
+Because the buying was spread over nine days during a drawdown, the average of the fills landed below the price on the day the filing was published. Had the price rallied instead, the same purchase would have shown as a premium. The gap is arithmetic, not a sign of anything special.
+
+**What is coins per share and why does it matter more than dollars per coin?**
+
+Coins per share is the BTC held divided by shares outstanding, and it is the only metric that compounds for a holder who is not selling. Issuing shares to buy bitcoin pushes coins per share down. A purchase is accretive only if the shares are issued above the coins-per-share value.
+
+**What does the 8-K leave out that would change the conclusion?**
+
+It does not disclose the share count, the issuance price, or whether the cash came from an at-the-market programme, a convertible, or the balance sheet. Those three facts decide whether the purchase helped or hurt existing holders. Custody arrangements and remaining issuance capacity are also typically absent.
+
+**What should a treasury company be compared against?**
+
+Spot bitcoin, which has no management team, no dilution and no operating losses, and tracks the coin one for one. A treasury stock has to earn any premium through accretion — issuing equity above coin value, buying below it, or running an operating business that generates cash. Everything else is narrative.

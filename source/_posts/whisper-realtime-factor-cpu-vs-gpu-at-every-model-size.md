@@ -23,7 +23,7 @@ audio_s = r["segments"][-1]["end"] if r["segments"] else 0
 print(f"RTF {elapsed/audio_s:.2f}")
 ```
 
-RTF below 1 is faster than realtime. RTF of 2 means a 10-minute recording takes 20 minutes.
+RTF below 1 is [faster than realtime](/posts/7f7f1e45/). RTF of 2 means a 10-minute recording takes 20 minutes.
 
 ## Representative results
 

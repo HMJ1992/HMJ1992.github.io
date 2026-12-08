@@ -3,9 +3,7 @@ title: "Tokenized Stocks Get a Proxy Vote in 2027: The Rights That Still Sit Off
 date: 2026-12-08 10:03:10
 updated: 2026-12-08 10:03:10
 tags:
-  - equities
-  - proxy-voting
-  - tokenization
+  - investing
 categories:
   - Investing
 keywords: "equities, proxy-voting, tokenization, tokenized stocks get a proxy vote in 2027 the rights that still sit of"
@@ -95,3 +93,25 @@ That is why the DTCC announcement is framed around asset servicing rather than t
 The first test is not the launch, it is the first annual meeting where a tokenized holder tries to vote and finds out whether the pipe works. That will happen in the spring of 2027, and the failure will be visible: a quorum that does not add up, or a holder who receives materials a day before the deadline.
 
 Find the record date for the next annual meeting of anything you hold in token form. If there is no record date, you are holding a price feed with a logo, and the 2027 announcement is about someone else's shares.
+
+## FAQ
+
+**When will tokenized stocks get proxy voting?**
+
+Proxy voting for equities issued through DTCC's Tokenization Service is planned for the first half of 2027, subject to regulatory review. It uses Broadridge's proxy-voting smart contracts to verify shareholder eligibility, reconcile positions and record votes across traditional and tokenized holdings. Until it launches, a tokenized share is a claim on price rather than a claim on the company.
+
+**Why can't a token holder vote today even though the token settles instantly?**
+
+Voting depends on the record date, typically set a month or two before the meeting, and only positions held at that close count. A token that settles instantly does not solve this: the chain knows your balance at a block height, but the issuer's tabulator tracks positions in a different ledger. Reconciling the two ledgers is the work Broadridge's contracts are meant to do.
+
+**What happens if the same share is wrapped on two networks?**
+
+Two balances would claim one vote, a double-counting problem. The smart contracts verify eligibility against the custody record rather than counting tokens, which is how the announcement describes them. The same issue arises if a share is both wrapped and lent, since a borrowed share usually carries the vote with it.
+
+**What can I check today to see what my token entitles me to?**
+
+You can query the token contract for your balance and total supply at a given block, and check whether the venue publishes proxy materials at all. If you get a balance but no governance data, you own price exposure and nothing else. You can also ask the venue in writing who the holder of record is and whether you can direct a vote without moving the token.
+
+**Why are corporate actions harder than voting?**
+
+Splits, mergers, tender offers, spin-offs and rights issues each require the wrapper to act at a specific moment, with a failure mode where the token keeps trading while the underlying has changed. In a two-for-one split, every price on the venue is wrong by a factor of two until the contract or ratio is adjusted. In a merger, the token represents a share that no longer exists.

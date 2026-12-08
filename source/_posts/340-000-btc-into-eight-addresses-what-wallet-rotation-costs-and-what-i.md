@@ -4,8 +4,6 @@ date: 2026-12-08 09:49:10
 updated: 2026-12-08 09:49:10
 tags:
   - bitcoin
-  - custody
-  - quantum
 categories:
   - Crypto & Web3
 keywords: "bitcoin, custody, quantum, 340 000 btc into eight addresses what wallet rotation costs and what i"
@@ -17,7 +15,7 @@ abbrlink: 555eed1b
 
 Decrypt reported on 7 December that Binance moved 340,525.76 BTC, about $15 billion, out of nine cold-storage addresses and into eight new SegWit addresses whose public keys had never appeared on chain, according to Galaxy Research. The exchange had announced a post-quantum strategy the day before, including at least $10 million for research and migration work. One source address held 248,597 BTC, 73 percent of the total. The first transfer was a 0.1 BTC test, followed by eight large moves the next day, the biggest of them 66,000 BTC.
 
-Galaxy traced the source addresses to Binance's 31 October proof-of-reserves disclosure, which is the part that makes the whole exercise auditable. The coins did not appear from nowhere and they did not go to a mystery counterparty; they moved between addresses the exchange had already published.
+Galaxy traced the source addresses to Binance's 31 October [proof-of-reserves disclosure](/posts/d7da0a7b/), which is [the part that makes the whole exercise auditable](/posts/466162c5/). The coins did not appear from nowhere and they did not go to a mystery counterparty; they moved between addresses the exchange had already published.
 
 ## What the move costs
 
@@ -102,3 +100,25 @@ For an individual, the equivalent is a hardware wallet, a written address list, 
 Rotation is cheap and it is not urgent, which is an unusual combination and the reason to do it now rather than during a panic. Pick the three addresses holding the most, verify their type, and move them. Leave a note in the repository saying what you moved, when, and where the new keys live.
 
 The part that is urgent is the signature scheme, and you cannot fix that yourself. What you can do is stop treating "we moved to fresh addresses" as a completed migration, because the exchange that just did it said the same thing in its own announcement: the underlying algorithm is unchanged.
+
+## FAQ
+
+**How much did Binance pay in fees to move 340,000 BTC?**
+
+Transaction fees depend on transaction weight, not the value moved. A native SegWit input is about 68 virtual bytes and an output 31 to 43. Even at 50 sat/vB with 500 inputs, the whole rotation comes in under a tenth of a bitcoin, which is a few thousand dollars.
+
+**Does moving Bitcoin to a fresh address make it quantum-safe?**
+
+No. The move only keeps the public key off chain until the coins are spent. Bitcoin still spends with ECDSA or Schnorr over secp256k1, and a quantum computer running Shor's algorithm could derive the private key from a published one. Full resistance requires changing Bitcoin itself.
+
+**How long is a Bitcoin public key exposed after spending from a fresh address?**
+
+From the moment a spending transaction enters the mempool, the public key is visible, and an attacker has until confirmation to derive the key and broadcast a competing spend. At ten minute blocks that is a race rather than a certainty, and it gets easier for the attacker as hardware improves.
+
+**Which Bitcoin address types have their public key exposed on chain?**
+
+P2PK outputs are exposed from creation, which is why early mining outputs are the oldest exposure. P2PKH, P2WPKH and P2TR keys are exposed only on first spend, so an address that received coins and never sent any is in better shape than one that has spent.
+
+**Can an individual do the same wallet rotation as an exchange?**
+
+Yes, with the same steps at a smaller scale: a hardware wallet, a written address list and a test transaction. Move the largest balances to fresh native SegWit or taproot addresses, one transaction per destination, and use a fresh change address every time.

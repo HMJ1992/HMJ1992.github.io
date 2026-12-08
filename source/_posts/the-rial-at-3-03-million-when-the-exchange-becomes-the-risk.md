@@ -15,7 +15,7 @@ abbrlink: afea3f03
 
 The order took effect Saturday and runs until noon on Tuesday, December 8, according to CoinDesk. The central bank cited regulatory violations without naming the offenses. The affected platforms, as reported by Iran International, include AbanTether, Exonix, BitBarg, ArzPlus, Ramzinex, Nipoto, Affex and Iran Exchange. It follows a November 28 decision that limited six exchanges' access to their bank accounts, and a November 23 US Treasury action against more than two dozen Iranian exchanges, front companies and individuals.
 
-The sequence is the interesting part. Currency weakness, then sanctions, then a squeeze on the crypto-to-bank rail, then a withdrawal freeze. Each step is a response to the previous one, and each one makes the next more likely.
+The sequence is the interesting part. Currency weakness, then sanctions, then a squeeze on the [crypto-to-bank rail](/posts/78ce13fc/), then a withdrawal freeze. Each step is a response to the previous one, and each one makes the next more likely.
 
 ## The numbers on the board
 

@@ -3,9 +3,7 @@ title: "128 GB of Unified Memory at 273 GB/s: What a GB10 Desk Box Cannot Run"
 date: 2026-12-08 10:10:10
 updated: 2026-12-08 10:10:10
 tags:
-  - gb10
-  - memory-bandwidth
-  - inference
+  - hardware
 categories:
   - Hardware
 keywords: "gb10, memory-bandwidth, inference, 128 gb of unified memory at 273 gb s what a gb10 desk box cannot run"
@@ -90,3 +88,25 @@ Check the power supply before you blame the cooling. A [watt meter at the wall](
 Take your model, work out the bytes it reads per token at your quantisation, and divide 273 by it. If the answer is under fifteen, this box is a prefill and batch machine that you will drive from a queue rather than a chat window. If the answer is over thirty, it is a desktop assistant that runs entirely on your desk with no per-token bill.
 
 Do that arithmetic for the three models you actually use, not for the largest one you can imagine, and write the three numbers down. The GB10's memory is generous and its bandwidth is not, and which of those two facts binds depends entirely on what you plan to run.
+
+## FAQ
+
+**What is the theoretical token rate for a 70B dense model on a GB10 box?**
+
+A 70B dense model at 4-bit is roughly 35 GB, which at 273 GB/s gives a ceiling of about 7.8 tokens per second. Real throughput lands between half and three quarters of that, putting it in the three to five token per second range. That is usable for batch work but painful for conversation.
+
+**Why does a 120B mixture-of-experts model decode faster than a 70B dense model?**
+
+A 120B MoE with 12B active parameters reads roughly a tenth of its weights per token, so it decodes several times faster than a 70B dense model despite being much larger. Its theoretical ceiling is about 45 tokens per second. This is the workload a 128 GB box is built for.
+
+**Why does a GB10 system show four network interfaces for two 200G ports?**
+
+The ConnectX-7 needs PCIe 5.0 x8 to be fully fed, but GB10 root ports provide x4 at most. The NIC is wired to two x4 links, giving the right aggregate bandwidth but presenting the device as four network interfaces. Any bonding or routing scheme has to account for that.
+
+**Why does a GB10 box feel slow on long-context agent workloads?**
+
+Decode is a memory problem, but prefill is a compute problem, and the 48-SM GPU is a small slice of a data centre part. At 100,000 tokens the KV cache being built competes with weights for memory bandwidth. The first token, not the decode, is what disappoints.
+
+**What should I check before blaming cooling for throttling on a GB10 box?**
+
+The whole system shares a 240 W USB-C adapter between the SoC, memory, NIC and SSD, so sustained inference runs close to the adapter's limit. A cheap brick that cannot hold its rating under load causes throttling that looks thermal. A watt meter at the wall during a long generation should sit steady rather than sawtooth.

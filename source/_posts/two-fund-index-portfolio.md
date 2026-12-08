@@ -21,7 +21,7 @@ abbrlink: 9d2c5e18
 **Bottom line:** A two-fund portfolio — one global equity index fund, one bond fund —
 beats most active management over long horizons, mainly because it costs almost nothing
 and requires no decisions. The hard part is not picking the funds. It is not touching
-them. Every study of retail underperformance lands on the same cause: investors buy after
+them. [Every study of retail underperformance](/posts/77900e9b/) lands on the same cause: investors buy after
 gains and sell after losses, and the round trips cost more than the fees ever did.
 
 This post is about the mechanics: how to pick the two funds in your jurisdiction, how
@@ -64,7 +64,7 @@ wrapper decides this, not the fund.
 **Domicile matters more than the index.** An S&P 500 ETF domiciled in Ireland and one
 domiciled in the US hold the same stocks but produce different [withholding tax outcomes](/posts/38ee7644/)
 for a non-US investor. The difference is roughly 15% of the dividend yield per year,
-compounding. Before buying, check the fund's domicile, not just its ticker.
+compounding. Before buying, check the [fund's domicile](/posts/26d784d7/), not just its ticker.
 
 ## Allocation: the only real decision
 
