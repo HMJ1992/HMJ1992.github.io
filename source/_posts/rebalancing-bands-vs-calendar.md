@@ -38,7 +38,7 @@ Absolute bands on a small allocation behave badly — a 5% band on a 5% sleeve i
 
 ## Use flows first
 
-Direct new contributions to the underweight sleeve and dividends likewise. Most band triggers can be satisfied with money already entering the account, at zero tax cost.
+Direct [new contributions](/posts/6c639f25/) to the underweight sleeve and dividends likewise. Most band triggers can be satisfied with money already entering the account, at zero tax cost.
 
 ## In taxable accounts
 

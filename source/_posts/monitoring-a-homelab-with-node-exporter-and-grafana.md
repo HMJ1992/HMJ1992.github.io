@@ -38,7 +38,7 @@ abbrlink: 593b9375
   for: 10m
 ```
 
-`predict_linear` on the *available bytes* is the one people skip and the one that prevents the outage: it fires on trend, days before the [disk is full](/posts/044ff407/).
+`predict_linear` on the *available bytes* is the one people skip and the one that [prevents the outage](/posts/6793bd06/): it fires on trend, days before the [disk is full](/posts/044ff407/).
 
 ## SMART specifically
 

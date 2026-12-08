@@ -25,7 +25,7 @@ That choice is not really about the coins. It is about where the money stops bei
 
 Bitcoin's traceability is a property of the ledger rather than of the asset, and it has three parts.
 
-Every transaction is public and permanent. Address clustering heuristics link inputs that are spent together, so a wallet that consolidates is a wallet that announces its own boundaries. Timing correlations link an on-chain payment to an off-chain event, which is why a ransom demand that names a deadline produces a very narrow window. And the deposit addresses at exchanges are the choke point: converting a large balance into a bank transfer requires a venue with know-your-customer obligations, and those venues cooperate.
+Every transaction is public and permanent. [Address clustering heuristics](/posts/0cbd2185/) link inputs that are spent together, so a wallet that consolidates is a wallet that announces its own boundaries. Timing correlations link an on-chain payment to an off-chain event, which is why a ransom demand that names a deadline produces a very narrow window. And the deposit addresses at exchanges are the choke point: converting a large balance into a bank transfer requires a venue with know-your-customer obligations, and those venues cooperate.
 
 The 2021 Colonial Pipeline case is the clean illustration. Roughly $4.4 million in Bitcoin was paid, and US authorities recovered a substantial part of it by following the coins to a wallet whose private key they obtained. The payment did not stay anonymous for long.
 

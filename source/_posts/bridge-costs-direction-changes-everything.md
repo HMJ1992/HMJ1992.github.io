@@ -15,7 +15,7 @@ abbrlink: 8dcad3f5
 
 ## Why the asymmetry exists
 
-Deposits are an L1 transaction that mints on L2 — one L1 gas payment. Withdrawals submit a state root and a proof on L1, then a claim, which is two L1 transactions plus a 7-day optimistic challenge window on rollups without fast bridges.
+Deposits are an L1 transaction that mints on L2 — [one L1 gas payment](/posts/59ee7c04/). Withdrawals submit a state root and a proof on L1, then a claim, which is two L1 transactions plus a 7-day optimistic challenge window on rollups without fast bridges.
 
 ## Measured, 10 USDC, 12 gwei, ETH at $3,000
 

@@ -70,7 +70,7 @@ A fifth clause is worth reading even though it is not in the custody section: th
 
 ## Proof of reserves is a weaker instrument than it looks
 
-A reserves attestation proves a point-in-time snapshot of assets, not liabilities, unless the firm also publishes customer balances. Most do not, and the ones that do use a Merkle tree so you can verify your own leaf without seeing anyone else's.
+A reserves attestation proves a point-in-time snapshot of assets, not liabilities, unless the firm also publishes customer balances. Most do not, and the ones that do use a Merkle tree so you can [verify your own leaf](/posts/e5098697/) without seeing anyone else's.
 
 ```python
 import json, hashlib

@@ -38,7 +38,7 @@ The Block reported this week that about $414 million of the earliest mined bitco
 
 Here is the part that reads backwards until you think about it: moving those coins does not increase their exposure, it reduces it. The keys were already public. Spending them into a fresh P2PKH or P2WPKH address puts the coins behind a hash, and a hash is the one part of the stack that Shor's algorithm does not touch.
 
-That is also the shape of the migration everyone argues about. A "quantum transition" is mostly a mass consolidation from exposed script types to unexposed ones, executed before the attacker exists, and it has to happen without anyone losing coins to a forged signature in the meantime.
+That is also the shape of the migration everyone argues about. A "quantum transition" is mostly a [mass consolidation](/posts/555eed1b/) from exposed script types to unexposed ones, executed before the attacker exists, and it has to happen without anyone losing coins to a forged signature in the meantime.
 
 ## Espresso's laptop claim, read carefully
 

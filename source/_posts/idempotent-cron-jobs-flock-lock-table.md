@@ -42,7 +42,7 @@ flock -w 30 /var/lock/report.lock -c '/usr/local/bin/report.sh'
 
 `-n` is the right default for a scheduled job. If the previous run is still going, you want this run to exit fast and log a skip, not queue up behind it and start a backlog. `-w` is useful when the previous run is expected to finish imminently.
 
-The lock file is created if it does not exist, assuming permissions allow it. Put it somewhere with a predictable owner — `/var/lock` or `/run/lock` if your distribution supports it, otherwise a path under `/var/lib` owned by the cron user.
+The [lock file](/posts/dacf1510/) is created if it does not exist, assuming permissions allow it. Put it somewhere with a predictable owner — `/var/lock` or `/run/lock` if your distribution supports it, otherwise a path under `/var/lib` owned by the cron user.
 
 Two flags worth knowing:
 

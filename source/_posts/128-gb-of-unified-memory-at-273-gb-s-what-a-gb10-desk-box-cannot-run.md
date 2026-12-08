@@ -81,9 +81,9 @@ The practical consequence is that a two-box cluster over a single 200G cable wor
 
 ## Power, noise and the adapter
 
-240 W over USB-C is the extended power range limit, and the whole system shares it between the SoC, the memory, the NIC and the SSD. That is why the box is quiet: there is no room in the budget for a 400 W burst. It also means sustained inference runs close to the adapter's limit, and a cheap 240 W brick that cannot hold its rating under load will cause throttling that looks like a thermal problem.
+[240 W over USB-C](/posts/af2bdd88/) is the extended power range limit, and the whole system shares it between the SoC, the memory, the NIC and the SSD. That is why the box is quiet: there is no room in the budget for a 400 W burst. It also means sustained inference runs close to the adapter's limit, and a cheap 240 W brick that cannot hold its rating under load will cause throttling that looks like a thermal problem.
 
-Check the power supply before you blame the cooling. A watt meter at the wall during a long generation is the fastest diagnostic, and it should sit steady rather than sawtoothing.
+Check the power supply before you blame the cooling. A [watt meter at the wall](/posts/9924248d/) during a long generation is the fastest diagnostic, and it should sit steady rather than sawtoothing.
 
 ## The number to compute before buying
 

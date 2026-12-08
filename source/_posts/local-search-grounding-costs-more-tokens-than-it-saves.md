@@ -89,7 +89,7 @@ engines:
     disabled: false
 ```
 
-Run SearXNG behind your existing [reverse proxy](/posts/f60389bc/) with authentication if it is reachable from the internet; an open instance is a free scraping proxy for anyone who finds it, and the rate limits land on your IP.
+Run SearXNG behind your existing [reverse proxy](/posts/f60389bc/) with authentication if it is reachable from the internet; an open instance is a free scraping proxy for anyone who finds it, and the [rate limits](/posts/a0e39a49/) land on your IP.
 
 ## Where the local version actually wins
 

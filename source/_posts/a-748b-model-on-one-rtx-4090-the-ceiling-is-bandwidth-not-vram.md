@@ -62,7 +62,7 @@ The published run also includes a second number that people skip: 18 shorter pro
 
 All ceilings derived from the same formula with stated bandwidth. The point of the table is not that one row wins. It is that the 4090 row is not 10× slower than the H100 row for a sparse model, because the 4090 row is not the one moving the weights. The host is.
 
-That also explains why adding GPUs to a host-bound setup buys so little. Four cards give you 192 GB of VRAM, but the experts still live in host RAM, and now every token crosses PCIe. PCIe 4.0 x16 is 32 GB/s in each direction. At 4 GB per token and 350 GB/s of host bandwidth, you were already at 87 tokens per second; inserting a 32 GB/s link in the path makes the link the bottleneck, not the host.
+That also explains why [adding GPUs to a host-bound setup](/posts/8933ab1b/) buys so little. Four cards give you 192 GB of VRAM, but the experts still live in host RAM, and now every token crosses PCIe. PCIe 4.0 x16 is 32 GB/s in each direction. At 4 GB per token and 350 GB/s of host bandwidth, you were already at 87 tokens per second; inserting a 32 GB/s link in the path makes the link the bottleneck, not the host.
 
 ## What to measure on your own box
 

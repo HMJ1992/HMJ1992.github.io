@@ -86,7 +86,7 @@ Run the same test twice, once with the default `gso_max_size` and once with 196,
 
 ## Where it will not help
 
-WireGuard is not in this series. It is a UDP-based virtual interface rather than an IP tunnel device, and its throughput is bounded by encryption cost rather than by per-packet stack overhead. If your site-to-site link is wg0, this patch does nothing for you, and the MTU advice in every WireGuard guide still applies unchanged.
+[WireGuard is not in this series](/posts/8368f554/). It is a UDP-based virtual interface rather than an IP tunnel device, and its throughput is bounded by encryption cost rather than by per-packet stack overhead. If your site-to-site link is wg0, this patch does nothing for you, and the MTU advice in every WireGuard guide still applies unchanged.
 
 Lossy paths are the second exception. Larger GSO units mean larger retransmission units, so a link with one percent loss can get slower rather than faster. Measure on the link you have, not on the one in the benchmark.
 

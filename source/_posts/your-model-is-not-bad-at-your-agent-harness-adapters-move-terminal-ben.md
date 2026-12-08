@@ -30,7 +30,7 @@ The mechanism is not mysterious. A harness gives the model a system prompt, a to
 | Qwen4-35B-A3B, four harnesses | Median output tokens at xhigh | 100% | 41–65% |
 | LFM3-1.7B, Pi | Training cost on Hugging Face Jobs | — | about $10 |
 
-Read the fourth row twice. On Terminal-Bench 2.1 the Hermes adapter did not raise the pass rate at all; it cut output tokens by 40 percent on the tasks both versions solved every time. Two different adapters on the same model produced a pass-rate gain and a cost gain respectively. Which one you get depends on where the base model is failing.
+Read the fourth row twice. On Terminal-Bench 2.1 the Hermes adapter did not raise the pass rate at all; it cut [output tokens](/posts/5a2dad84/) by 40 percent on the tasks both versions solved every time. Two different adapters on the same model produced a pass-rate gain and a cost gain respectively. Which one you get depends on where the base model is failing.
 
 ## Why token count moves before accuracy
 

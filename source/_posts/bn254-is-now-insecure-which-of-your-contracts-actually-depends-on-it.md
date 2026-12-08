@@ -83,7 +83,7 @@ Two operational details are worth writing down before you touch anything. One tr
 
 ## What to do this week
 
-Run the scan against every contract you have interacted with in the last year, starting with the ones holding value. Pull the list from your own transaction history rather than from memory. For each hit, find out what the proof gates: a withdrawal, a trade, a bridge release, or nothing at all. Then write down the exit path and the date you would use it, because the honest answer for most of these systems is that the exit is the only control you have.
+Run the scan against every contract you have interacted with in the last year, starting with the ones holding value. Pull the list from your own [transaction history](/posts/7a389009/) rather than from memory. For each hit, find out what the proof gates: a withdrawal, a trade, a bridge release, or nothing at all. Then write down the exit path and the date you would use it, because the honest answer for most of these systems is that the exit is the only control you have.
 
 ## What a forged proof buys an attacker
 

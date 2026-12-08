@@ -33,7 +33,7 @@ Two of those rows are doing quiet work. Inflation fell from 88.7 to 74.5 percent
 
 ## What a 74.5 percent inflation rate does to a balance
 
-Real returns are unforgiving arithmetic, and they are the reason people in these economies reach for dollar assets in the first place.
+[Real returns are unforgiving arithmetic](/posts/f11b1962/), and they are the reason people in these economies reach for dollar assets in the first place.
 
 | Inflation, annual | Value of 1 unit after 12 months | Loss |
 |---|---|---|

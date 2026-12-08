@@ -15,7 +15,7 @@ abbrlink: 4c127b02
 
 Phoronix reported this week that Greg Kroah-Hartman has taken over the in-tree Zlib code, added himself as maintainer, and pushed it from 1.1.3 through 1.1.4, 1.2.0 and onward to 1.2.3. That is the version from 2005, so the code is not modern, it is merely less ancient. The work sits in char-misc-next and should merge when the Linux 7.5 window opens in late December.
 
-The reason this is a self-hosting story rather than a kernel trivia story is that `lib/zlib_deflate` is what Btrfs and F2FS call when you ask for zlib compression. It is also used by the crypto API's deflate wrapper and by crash-dump compression. If you mount a NAS volume with `compress=zlib`, you have been paying 1998 prices in CPU for a ratio that a 2016 algorithm beats.
+The reason this is a self-hosting story rather than a kernel trivia story is that `lib/zlib_deflate` is what Btrfs and F2FS call when you ask for zlib compression. It is also used by the crypto API's deflate wrapper and by crash-dump compression. If you mount [a NAS volume](/posts/b0f70441/) with `compress=zlib`, you have been paying 1998 prices in CPU for a ratio that a 2016 algorithm beats.
 
 ## What was actually old
 
@@ -54,7 +54,7 @@ gzip -6 -c c.tar | wc -c; gzip -9 -c c.tar | wc -c
 
 Btrfs compresses in 128 KB extents. That single fact explains most of the confusing advice about compression levels on Btrfs: a compressor with a multi-megabyte window cannot use that window, because it is never handed more than one extent at a time. zstd level 19 buys you a 5.11 ratio on a 150 MB stream and much less on 128 KB chunks.
 
-That is why the useful setting on a NAS is `zstd:3`, not `zstd:15`. The default level captures most of the ratio, costs a fraction of the CPU, and leaves the CPU for the things a NAS actually does, like checksums and network.
+That is why the useful setting on a NAS is `zstd:3`, not `zstd:15`. The default level captures most of the ratio, costs a fraction of the CPU, and leaves the CPU for the things a NAS actually does, like [checksums and network](/posts/593b9375/).
 
 | Mount option | Level range | Relative CPU | Good for |
 |---|---|---|---|

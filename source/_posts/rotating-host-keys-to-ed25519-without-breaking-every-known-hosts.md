@@ -17,7 +17,7 @@ A guide to finding and upgrading 256-bit curve keys made the rounds on Hacker Ne
 
 ## What the key types actually cost
 
-SSH authentication happens once per connection, and the server's signature over the exchange hash is on the critical path. RSA-4096 with SHA-512 does that signature with a big-integer operation; Ed25519 does it with a curve operation that fits in cache.
+SSH authentication happens once per connection, and the server's signature over the exchange hash is on [the critical path](/posts/8f8b8e94/). RSA-4096 with SHA-512 does that signature with a big-integer operation; Ed25519 does it with a curve operation that fits in cache.
 
 | Host key type | Public key bytes | Signature bytes | Relative sign cost |
 |---|---|---|---|

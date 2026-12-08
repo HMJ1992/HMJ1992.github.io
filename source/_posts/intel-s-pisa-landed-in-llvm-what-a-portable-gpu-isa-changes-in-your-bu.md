@@ -34,9 +34,9 @@ The last row is the one that traps people. SASS is what actually runs, it is und
 
 ## What "portable" means here
 
-PISA is described as portable across GPU models and families, which is a narrower claim than portable across vendors. Nothing in the LLVM landing suggests a kernel compiled to PISA will run on an AMD or NVIDIA part. The promise is that one binary can target several generations of Intel GPU with close-to-metal performance, instead of being recompiled per SKU or falling back to a slower generic path.
+PISA is described as portable across GPU models and families, which is a narrower claim than portable across vendors. Nothing in the LLVM landing suggests a kernel compiled to PISA will run on an AMD or NVIDIA part. The promise is that one binary can target several generations of Intel GPU with [close-to-metal performance](/posts/9f1ef007/), instead of being recompiled per SKU or falling back to a slower generic path.
 
-For a homelab or a small shop with a mixed fleet of Intel GPUs, that is worth something concrete: one build artifact, fewer per-machine toolchains, and the ability to add a new card without a rebuild. For a shop with one GPU model, it buys almost nothing today.
+For a homelab or a small shop with a [mixed fleet of Intel GPUs](/posts/347ebab6/), that is worth something concrete: one build artifact, fewer per-machine toolchains, and the ability to add a new card without a rebuild. For a shop with one GPU model, it buys almost nothing today.
 
 There is a second, quieter benefit. A documented ISA can be disassembled and inspected. When a kernel runs 30 percent slower than the roofline says it should, being able to read the emitted instructions is the difference between a hypothesis and a guess.
 

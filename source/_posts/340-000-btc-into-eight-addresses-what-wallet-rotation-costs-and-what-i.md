@@ -48,7 +48,7 @@ Bitcoin spends with ECDSA or Schnorr signatures over the secp256k1 curve. A suff
 
 The minutes matter. Once a transaction spending from a fresh address enters the mempool, the public key is visible, and an attacker with a fast enough machine would have until confirmation to derive the key and broadcast a competing spend. At ten minute blocks that is a race, not a certainty, and it is a race that gets easier for the attacker as hardware improves.
 
-Binance said as much in its own announcement: there is no public evidence that a quantum computer can break these signatures today, and full resistance requires changing Bitcoin itself. Nine Bitcoin Core developers committed last week to drafting proposals for post-quantum signatures by the end of January 2027. Proposals are not activation, and activation is not deployment.
+Binance said as much in its own announcement: there is no public evidence that a quantum computer can break these signatures today, and full resistance requires changing Bitcoin itself. Nine Bitcoin Core developers committed last week to drafting proposals for [post-quantum signatures by the end of January 2027](/posts/b85576da/). Proposals are not activation, and activation is not deployment.
 
 ## The exposure number that moved
 
@@ -61,7 +61,7 @@ Galaxy's other figure is the one to write down. The amount of Bitcoin with an ex
 | P2WPKH | On first spend | After any outgoing tx | Modern wallets, exchanges |
 | P2TR | On first spend | After any outgoing tx | Taproot wallets |
 
-The distinction that matters for planning: a P2PK output is exposed whether or not it has ever moved, while a P2PKH output is exposed only after it has been spent from. An address that received coins in 2013 and never sent any is in better shape than one that received and sent in 2015.
+The distinction that matters for planning: a [P2PK output is exposed whether or not it has ever moved](/posts/395b410b/), while a P2PKH output is exposed only after it has been spent from. An address that received coins in 2013 and never sent any is in better shape than one that received and sent in 2015.
 
 ## The audit you can run on your own wallet
 

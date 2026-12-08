@@ -34,7 +34,7 @@ The 3.9 percent is not alpha. It is what happens when you buy over nine days dur
 
 ## Why a discount on the coins is not a discount for you
 
-The purchase was funded by selling something, and for a treasury company that something is usually equity. Every share issued to buy bitcoin moves the coins per share down, and the coins per share is the only metric that compounds for a holder who is not selling.
+The purchase was funded by selling something, and for a treasury company that something is usually equity. Every share issued to buy bitcoin moves the [coins per share](/posts/8f5c0c4f/) down, and the coins per share is the only metric that compounds for a holder who is not selling.
 
 So the arithmetic that matters is not dollars per coin. It is coins per share, measured quarter over quarter.
 

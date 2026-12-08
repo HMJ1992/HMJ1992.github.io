@@ -40,7 +40,7 @@ Most of the time it does not. A ClientHello under 1460 bytes fits one Ethernet f
 | HTTP/3 behind a tunnel | 1200 B | anti-amplification budget matters |
 | Mobile link, 100 ms RTT | n/a | one extra RTT hurts |
 
-The QUIC row is the one people miss. QUIC requires the client's Initial packet to fit 1200 bytes, and a hybrid key share eats most of that budget on its own, so clients either split the ClientHello across packets or fall back to a classical group. If you run HTTP/3 on a proxy [behind a WireGuard tunnel](/posts/8368f554/) with a reduced MTU, this is where handshakes start failing rather than slowing down.
+The QUIC row is the one people miss. QUIC requires the client's Initial packet to fit 1200 bytes, and a hybrid key share eats most of that budget on its own, so clients either split the ClientHello across packets or fall back to a classical group. If you run [HTTP/3 on a proxy](/posts/a0e39a49/) [behind a WireGuard tunnel](/posts/8368f554/) with a reduced MTU, this is where handshakes start failing rather than slowing down.
 
 ## Enable it and read the negotiation
 
