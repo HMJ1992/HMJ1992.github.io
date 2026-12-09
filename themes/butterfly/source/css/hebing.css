@@ -628,3 +628,77 @@ body {
 .card-tag-cloud a:hover {
   color: #1f7fc4 !important;
 }
+
+/* 版权卡标签、文章标签、页脚文字：Lighthouse 复测后仍剩这几处对比度不足。
+   post-copyright-meta #1f7fc4 在白底是 4.29，差一点点不到 4.5，再压一档。 */
+.post-copyright-meta {
+  color: #1a6fb0;
+}
+
+.post-meta__tags,
+a.post-meta__tags {
+  color: #1a6fb0;
+}
+
+/* 页脚原来用 #eeeeee 叠在浅色底上，对比度只有 1.16，几乎看不见 */
+#footer .copyright,
+#footer .footer_custom_text,
+#footer .footer_custom_text span,
+#footer .framework-info,
+#footer .framework-info a {
+  color: #5f686f;
+}
+
+/* 主题原规则是 `#post .post-copyright .post-copyright-meta` 这种带 id 的高优先级，
+   单写类名压不住，必须同级别选择器才生效（踩过：改了 CSS 但页面颜色没变）。 */
+#post .post-copyright .post-copyright-meta {
+  color: #1a6fb0;
+}
+
+#post .tag_share .post-meta__tags {
+  color: #1a6fb0;
+  border-color: #1a6fb0;
+}
+
+#post .tag_share .post-meta__tags:hover {
+  background: #1a6fb0;
+  border-color: #1a6fb0;
+  color: #fff;
+}
+
+/* 页脚是 #49b1f5 蓝底 + #eee 浅灰字，对比度只有 1.16（几乎看不见）。
+   把底色压深成同色系深蓝，白字对比度约 5.3，观感不变、可读性达标。 */
+#footer {
+  background-color: #1a6fb0;
+}
+
+#footer > *,
+#footer a,
+#footer .copyright,
+#footer .footer_custom_text,
+#footer .footer_custom_text span {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* 首页列表页剩下的对比度问题：文章标题链接、日期/分类、分页数字，
+   以及封面图上的站点标题/副标题（白字叠在照片上，没阴影时读不清）。 */
+#recent-posts .post-title-link,
+#recent-posts .recent-post-info .post-meta-date,
+#recent-posts .recent-post-info .post-meta-categories,
+#recent-posts .recent-post-info .article-meta-wrap,
+#recent-posts .recent-post-info .article-meta-wrap a {
+  color: #5f686f;
+}
+
+#pagination .page-number,
+#pagination .extend,
+#pagination .page-number.current {
+  color: #5f686f;
+}
+
+#page-header.full_page #site-info h1,
+#page-header.full_page #site-info #site-subtitle,
+#site-title,
+#site-subtitle {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85), 0 0 3px rgba(0, 0, 0, 0.7);
+}
