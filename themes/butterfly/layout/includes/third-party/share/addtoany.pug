@@ -7,8 +7,9 @@
     a.a2a_dd(href="https://www.addtoany.com/share")
 //- Share buttons sit at the bottom of the article; the first screen never needs them.
 //- Loading async up front pulled core + locale + one icon per platform (~11 requests)
-//- into the critical path. Load on first scroll, with a 3s fallback so the buttons
-//- are always ready by the time a reader actually reaches them.
+//- into the critical path. Load on first scroll/touch only — no timer, no mousemove:
+//- a mouse move fires almost immediately and defeats the purpose. If nobody scrolls,
+//- nobody sees the share row, so nothing needs loading.
 script.
   (function () {
     var loaded = false;
@@ -20,8 +21,7 @@ script.
       s.src = 'https://static.addtoany.com/menu/page.js';
       document.head.appendChild(s);
     }
-    ['scroll', 'mousemove', 'touchstart'].forEach(function (e) {
+    ['scroll', 'touchstart'].forEach(function (e) {
       window.addEventListener(e, loadA2A, { once: true, passive: true });
     });
-    setTimeout(loadA2A, 3000);
   })();
