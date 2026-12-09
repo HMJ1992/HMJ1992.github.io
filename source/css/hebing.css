@@ -193,6 +193,19 @@ div#archive {
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8), 0 2px 20px rgba(0, 0, 0, 0.6);
 }
 
+/* ---------- fixed nav: one opaque bar, no see-through ---------- */
+/* The theme ships the "scrolled" nav at rgba(255,255,255,.7) with a 7px blur,
+   so the starfield shows through the bar as a blurred second copy of the
+   background — the photo reads as two layers (sharp below, smeared behind the
+   bar). macin.top paints it at .88 and looks like a single flat surface, which
+   is the look this site is supposed to share. Keep the blur off as well: with
+   nothing showing through it costs a compositing layer and buys nothing. */
+#page-header.nav-fixed #nav {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
 /* The theme reserves 400px for a post header whose background is transparent,
    so the body copy starts ~526px down. Trimming it roughly doubles the amount
    of text visible on a 813px viewport. Desktop keeps the fixed height and the
