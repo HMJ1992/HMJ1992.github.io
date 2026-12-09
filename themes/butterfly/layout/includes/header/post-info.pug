@@ -130,7 +130,9 @@
                   i.fa-solid.fa-spinner.fa-spin
           when 'Twikoo'
             +countBlock
-              a(href=url_for(page.path) + '#post-comment')
+              //- 这个 a 里的数字是 Twikoo 脚本加载后才填的，静态 HTML 里是空的，
+              //- Lighthouse 判「链接没有可辨识名称」。加 aria-label + 隐藏文本兜底。
+              a(href=url_for(page.path) + '#post-comment' aria-label=_p('post.comments'))
                 span#twikoo-count
                   i.fa-solid.fa-spinner.fa-spin
           when 'Facebook Comments'

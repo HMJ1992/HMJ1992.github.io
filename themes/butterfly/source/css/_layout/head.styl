@@ -227,7 +227,9 @@
 
     #post-meta,
     #post-meta a
-      color: #78818a
+      // #78818a 在白底上只有 3.96:1，低于 WCAG AA 的 4.5:1，
+      // Lighthouse 的无障碍分就是被这几行标题下的元信息拉下来的。
+      color: #5f686f
 
 #post-info
   .post-title

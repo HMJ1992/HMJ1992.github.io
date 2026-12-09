@@ -593,3 +593,38 @@ body {
     display: none;
   }
 }
+
+/* ============================================================
+   无障碍对比度修正（Lighthouse a11y 用）
+   头部标题下的元信息、站点副标题都是 rgba(255,255,255,.7) 叠在封面图上，
+   实测对比度不足 4.5:1。提到 .92 在深色蒙版上仍清晰，不影响观感。
+   必须放在 hebing.css 末尾：要盖过主题默认的 var(--light-grey)。
+   ============================================================ */
+#post-info #post-meta,
+#post-info #post-meta a,
+#site-subtitle {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* 页头副标题再压一层文字阴影，保证亮封面图上也能读 */
+#site-subtitle {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+/* 版权卡里的链接和「文章作者/文章链接」标签，原来是浅蓝和浅灰 */
+.post-copyright-meta {
+  color: #1f7fc4;
+}
+
+.post-copyright-info a {
+  color: #5f6b7a;
+}
+
+/* 标签云/侧栏的普通链接色在 var.styl 里已调深，这里只补 hover 态 */
+.card-tag-cloud a {
+  color: #5f6b7a;
+}
+
+.card-tag-cloud a:hover {
+  color: #1f7fc4 !important;
+}

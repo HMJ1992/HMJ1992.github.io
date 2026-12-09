@@ -28,10 +28,13 @@ jobs:
       - name: Install dependencies
         run: npm ci || npm install
 
+      # 必须走 package.json 的 build:fast，不能直接 npx hexo generate：
+      # 压缩和 Font Awesome 子集化都是 generate 之后的后处理，直接跑 generate
+      # 会把这些改动全丢掉，线上又变回未压缩版本（中文站踩过同样的坑）。
       - name: Generate site
         env:
           NODE_OPTIONS: --max-old-space-size=4096
-        run: npx hexo generate
+        run: npm run build:fast
 
       - name: Report output
         run: |

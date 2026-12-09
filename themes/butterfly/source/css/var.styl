@@ -54,7 +54,9 @@ $blockquote-padding-color = $themeColorEnable && hexo-config('theme_color.blockq
 $blockquote-background-color = $themeColorEnable && hexo-config('theme_color.blockquote_background_color') ? alpha(convert(hexo-config('theme_color.blockquote_background_color')), .1) : alpha($blockquote-padding-color, .1)
 // page
 $body-bg = #fff
-$a-link-color = #99a9bf
+// #99a9bf 在白底上只有 2.6:1，正文里所有未访问链接都算「对比度不足」，
+// 这是 Lighthouse 无障碍扣分最大的一处。改成深灰蓝，仍有别于正文黑色。
+$a-link-color = #5f6b7a
 $sticky-color = $light-orange
 $theme-meta-color = $themeColorEnable && hexo-config('theme_color.meta_color') ? convert(hexo-config('theme_color.meta_color')) : #858585
 // sidebar

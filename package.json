@@ -3,13 +3,18 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "npx hexo generate && npm run audit",
+    "build": "node node_modules/hexo/bin/hexo generate && node tools/minify-assets.js && node tools/fa-css-slim.js && npm run audit",
+    "build:fast": "rm -f public/search.json && node node_modules/hexo/bin/hexo generate && node tools/minify-assets.js && node tools/fa-css-slim.js && node tools/seo-audit.js && node tools/quality-audit.js",
     "clean": "node node_modules/hexo/bin/hexo clean",
     "server": "node node_modules/hexo/bin/hexo server",
     "audit": "node tools/seo-audit.js && node tools/quality-audit.js"
   },
   "hexo": {
     "version": "8.1.2"
+  },
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "terser": "^5.36.0"
   },
   "dependencies": {
     "hexo": "^8.1.2",

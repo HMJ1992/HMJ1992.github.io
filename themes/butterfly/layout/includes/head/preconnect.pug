@@ -33,3 +33,12 @@ if theme.blog_title_font && theme.blog_title_font.font_link && theme.blog_title_
 
 if !theme.asset.busuanzi && (theme.busuanzi.site_uv || theme.busuanzi.site_pv || theme.busuanzi.page_pv)
   link(rel="preconnect" href="//busuanzi.ibruce.info")
+//- 首屏大图预加载：文章页的 LCP 就是页头背景图（= page.cover），
+//- 但它是写在 style="background-image" 里的，浏览器要等解析到那儿才发现，
+//- 比 <link rel=preload> 晚几百毫秒。这里提前用高优先级拉。
+//- 封面由 head.pug 通过 lcpImg 传进来（带 cache 的 partial 拿不到外层 page）。
+//- 只处理文章页：列表页页头走 #web_bg 背景层，且 inject 已给首页预加载过。
+if lcpImg
+  if typeof lcpImg === 'string' && !/^(#|rgb|hsl|linear-gradient|radial-gradient)/i.test(lcpImg.trim())
+    link(rel="preload" as="image" href=url_for(lcpImg) fetchpriority="high")
+

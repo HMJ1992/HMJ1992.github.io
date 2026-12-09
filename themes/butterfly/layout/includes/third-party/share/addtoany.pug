@@ -1,10 +1,27 @@
 .addtoany
   .a2a_kit.a2a_kit_size_32.a2a_default_style
-    - let addtoanyItem = theme.share.addtoany.item.split(',')
+    -
+      const addtoanyItem = theme.share.addtoany.item.split(',')
+      const shareUrl = encodeURIComponent(full_url_for(page.path))
+      const shareTitle = encodeURIComponent(page.title || config.title)
+      // Real href + aria-label on every button:
+      //   href — the addtoany script loads lazily, so before it arrives these anchors
+      //          are empty, which Lighthouse flags as non-crawlable links (SEO).
+      //          Real share URLs also make a no-JS fallback.
+      //   aria-label — the label is an icon font, so screen readers and Lighthouse
+      //          see no accessible name.
+      const shareMap = {
+        facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + shareUrl,
+        twitter: 'https://twitter.com/intent/tweet?url=' + shareUrl + '&text=' + shareTitle,
+        sina_weibo: 'https://service.weibo.com/share/share.php?url=' + shareUrl + '&title=' + shareTitle,
+        email: 'mailto:?subject=' + shareTitle + '&body=' + shareUrl,
+        wechat: 'https://www.addtoany.com/share?linkurl=' + shareUrl
+      }
+      const shareFallback = 'https://www.addtoany.com/share?linkurl=' + shareUrl
     each name in addtoanyItem
-      a(class="a2a_button_" + name)
+      a(class="a2a_button_" + name, href=shareMap[name] || shareFallback, target="_blank", rel="noopener nofollow", aria-label=name)
 
-    a.a2a_dd(href="https://www.addtoany.com/share")
+    a.a2a_dd(href=shareFallback, target="_blank", rel="noopener nofollow", aria-label="More sharing options")
 //- Share buttons sit at the bottom of the article; the first screen never needs them.
 //- Loading async up front pulled core + locale + one icon per platform (~11 requests)
 //- into the critical path. Load on first scroll/touch only — no timer, no mousemove:

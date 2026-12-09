@@ -38,7 +38,8 @@ include ./head/structured_data.pug
 link(rel="canonical" href=urlNoIndex(null,config.pretty_urls.trailing_index,config.pretty_urls.trailing_html))
 
 //- 預解析
-!=partial('includes/head/preconnect', {}, {cache: true})
+//- lcpImg 作为局部变量传进去：带 cache 的 partial 拿不到外层的 page
+!=partial('includes/head/preconnect', {lcpImg: page.top_img || page.cover}, {cache: false})
 
 //- 網站驗證
 !=partial('includes/head/site_verification', {}, {cache: true})
