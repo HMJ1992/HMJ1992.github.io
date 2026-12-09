@@ -105,4 +105,4 @@ If the address is an externally owned account with on-chain activity, look at wh
 
 If the address has never moved and holds nothing else, assume the key is lost. Funds sent there are burned in every sense that matters.
 
-Do the cheap thing now: run your saved addresses through a checksum validator, delete any that fail, and set your wallet to reject non-checksummed input. It takes a minute and it is the only step in this article that changes the outcome.
+Do the cheap thing now: run your saved addresses through a checksum validator, delete any that fail, and set your wallet to reject non-checksummed input. It takes a minute and it is the only step that changes the outcome.
