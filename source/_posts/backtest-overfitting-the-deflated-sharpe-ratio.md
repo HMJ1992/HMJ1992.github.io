@@ -65,7 +65,7 @@ emc = sqrt(2 * log(n_trials)) if n_trials > 1 else 0
 print(f"expected max under zero skill: {emc:.2f} SE")
 ```
 
-If the raw Sharpe is under that, the strategy is indistinguishable from luck.
+If the [raw Sharpe](/posts/58ae996c/) is under that, the strategy is indistinguishable from luck.
 
 ## Plateau over peak
 

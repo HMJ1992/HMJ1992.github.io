@@ -44,7 +44,7 @@ Establish your own scaling factor; it will be consistent for a given build.
 
 ## What the delta tells you
 
-A delta far above the expected VRM and PSU loss points at something unaccounted for — a disk that never spins down, a NIC at full link, an idle dGPU woken by a driver poll. Isolating those is usually worth more than any CPU setting.
+A delta far above the expected VRM and PSU loss points at something unaccounted for — [a disk that never spins down](/posts/e23df6d3/), a NIC at full link, an idle dGPU woken by a driver poll. Isolating those is usually worth more than any CPU setting.
 
 ## Reduction, ordered by value
 

@@ -3,9 +3,7 @@ title: "Swapping an Embedding Model Rebuilds More Than Your Index"
 date: 2026-12-09 09:30:17
 updated: 2026-12-09 09:30:17
 tags:
-  - embeddings
-  - vector-index
-  - retrieval
+  - ai
 categories:
   - AI
 keywords: "embeddings, vector-index, retrieval, swapping an embedding model rebuilds more than your index"
@@ -127,3 +125,25 @@ If the new model is wider than the old one and RAM is the constraint, store vect
 Quantisation does not fix a mixed-space index. It only makes a correct one affordable. Do the rebuild first, then compress.
 
 Write the rebuild as a script in the repo, not a notebook. The second time you swap models you will want the same steps, and the third time the person running it will not be you.
+
+## FAQ
+
+**How much RAM does a 3072-dimension vector index need for 10 million documents?**
+
+At 10 million documents, 3072-dimension float32 vectors require 122.88 GB of raw vector storage, plus roughly 1.44 GB of graph overhead at M=16. The article's table rounds this to 124.3 GB total. Serving cost scales with width times count, so a 4× wider model roughly quadruples RAM and CPU query latency.
+
+**Why does my similarity threshold stop working after swapping embedding models?**
+
+Cosine similarity is not on an absolute scale across models. One model might place true paraphrases at 0.82 and unrelated text at 0.61, while another puts them at 0.94 and 0.88. A threshold like 0.78 tuned on the old model's geometry will either admit junk or reject everything in the new space.
+
+**How do I know if my documents will be truncated by the new model's token limit?**
+
+Run a script over your corpus counting documents whose token count exceeds the model's window, such as 8,192 tokens. If that number is not near zero, the new model needs chunking, which changes the retrieval unit. A truncated 90-page patent loses its claims, the part people actually search for.
+
+**What is a shadow index and why do I need one before flipping?**
+
+A shadow index embeds a representative sample with both old and new models, keeping both live so you can score the same labelled queries against each. It is the only honest comparison. Flip reads only when recall on the shadow index beats the baseline on the same query set.
+
+**Does quantization fix a mixed-space index after a model swap?**
+
+No. Quantization only makes a correct index affordable by reducing storage, such as int8 at 4× reduction or binary at 32×. It does not repair an index where half the documents sit in one vector space and half in another. Do the rebuild first, then compress.

@@ -3,9 +3,7 @@ title: "430 TB in 1U: The Endurance Math Behind All-Flash Backup"
 date: 2026-12-09 10:22:40
 updated: 2026-12-09 10:22:40
 tags:
-  - ssd
-  - qlc
-  - backup
+  - hardware
 categories:
   - Hardware
 keywords: "ssd, qlc, backup, 430 tb in 1u the endurance math behind all flash backup"
@@ -118,3 +116,25 @@ grep -h "bytes written" /var/log/backup/*.log | awk '{s+=$4} END {print s/1e12, 
 ```
 
 If that number is close to your full dataset size every night, your software is doing fulls and no flash array will save the endurance budget. Fix the backup schedule first, then buy the hardware that fits the schedule you actually run.
+
+## FAQ
+
+**Does QLC flash have enough endurance for backup storage?**
+
+A 30.72 TB QLC drive rated at 0.6 DWPD absorbs about 18.4 TB per day, or 33.6 PB over five years. Whether that is enough depends on write pattern: incremental-forever at a 2% daily change rate writes about 0.15 PB per drive per year, well inside budget. Weekly fulls of the whole array consume the margin much faster.
+
+**How many drive writes per day does the CX10K's QLC handle?**
+
+The article's endurance table lists read-intensive QLC at 0.6 DWPD and mixed-use QLC at 1.0 DWPD, both on 30.72 TB drives. At 0.6 DWPD the five-year write budget is 33.6 PB per drive; at 1.0 DWPD it is 56.1 PB. The TLC drives are rated far higher, at 3.0 DWPD.
+
+**Why does the appliance include two TLC drives alongside the QLC drives?**
+
+QLC has slow random writes and a limited program/erase budget, so the TLC pair acts as metadata store, write buffer and journal. The appliance absorbs bursts into the faster tier and drains them to QLC in large sequential chunks. That means the QLC drives see a friendlier write pattern than the raw workload suggests.
+
+**How long does it take to restore 10 TB from a flash backup array?**
+
+At 5 GB/s, restoring 10 TB takes about 33 minutes; at 2 GB/s it takes 1.4 hours; at 500 MB/s it takes 5.6 hours. These are arithmetic ceilings with no contention, metadata overhead or network limit. A 10 GbE link caps any restore at 1.25 GB/s regardless of flash speed.
+
+**How long does rebuilding a 30.72 TB drive take?**
+
+At 500 MB/s a 30.72 TB rebuild takes 17 hours; at 2 GB/s it takes 4.3 hours. During that window the array runs degraded and surviving drives absorb extra writes, because a rebuild writes a full drive's worth of data across the remaining members. An array at 80% utilization has room for this; one at 95% does not.

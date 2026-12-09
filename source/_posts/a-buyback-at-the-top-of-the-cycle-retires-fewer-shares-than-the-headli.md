@@ -3,9 +3,7 @@ title: "A Buyback at the Top of the Cycle Retires Fewer Shares Than the Headline
 date: 2026-12-09 10:05:17
 updated: 2026-12-09 10:05:17
 tags:
-  - buybacks
-  - semiconductors
-  - valuation
+  - investing
 categories:
   - Investing
 keywords: "buybacks, semiconductors, valuation, a buyback at the top of the cycle retires fewer shares than the headli"
@@ -104,3 +102,25 @@ Build three scenarios for the share count two years out: buyback at the current 
 Then decide what you are actually underwriting. If the thesis is HBM pricing staying tight through 2028, the buyback is a second-order detail and the share count barely matters. If the thesis is that the shares are cheap, the buyback is the thesis, and you should be able to state the earnings yield you are buying at and why that earnings level is durable.
 
 Sell-side targets are not inputs to this. An 80% upside case is a price target, not a cash flow, and the buyback that would justify it has to be executed at prices that make the math work. Write down the price at which you would stop wanting the company to buy back stock. If that number is below today's price, the program is already past the point where it adds value.
+
+## FAQ
+
+**How many shares does a $10 billion buyback actually retire?**
+
+A $10 billion buyback retires 66.7 million shares at $150, 50.0 million at $200, and 40.0 million at $250. On a base of roughly 1.1 billion shares, that is 6.1% at $150 and 3.6% at $250. The share reduction depends entirely on the price paid at execution, not on the size of the authorization.
+
+**At what P/E does a debt-funded buyback stop making sense?**
+
+The after-tax cost of debt in the article's comparison is 3.1%, assuming a 22% tax rate on 4% pre-tax interest. At 30× earnings the earnings yield is 3.3%, barely above that cost, and the article calls it value-destructive. At 25× the 4.0% yield is described as thin, and at 20× it is marginal.
+
+**Why do cyclical buybacks have a poor record?**
+
+Memory earnings swing with contract pricing, inventory and capacity additions, and the market capitalizes them at a low multiple because it does not believe the current number persists. A buyback executed at the top of the cycle retires shares at a price based on peak earnings, and those shares are worth less when earnings normalize. The error is accepting peak earnings as a base.
+
+**How do I check whether a buyback is actually shrinking the share count?**
+
+Look at the actual repurchase pace in the 10-Q rather than the announced authorization size. The quarterly cash flow statement shows shares actually retired and the average price paid, and the article weights authorization size as low and actual repurchase pace as high. Also check the diluted share count trend across four quarters: if it is flat while the company reports billions in repurchases, the buyback is mostly offsetting stock-based compensation.
+
+**How much of a buyback goes to offsetting stock-based compensation?**
+
+Most large buybacks are designed to offset stock-based compensation rather than shrink the share count. In the article's example, a company repurchasing $2.0 billion a year while issuing $1.6 billion of stock to employees has a net reduction of $0.4 billion, or 2.0 million shares at $200. That is 0.2% of the share count a year.

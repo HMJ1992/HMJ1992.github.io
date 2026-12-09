@@ -37,7 +37,7 @@ RTF below 1 is [faster than realtime](/posts/7f7f1e45/). RTF of 2 means a 10-min
 | medium | 769M | 7.8 | 3.4% |
 | large-v3 | 1.55B | 24 | 2.9% |
 
-[GPU (RTX 3060 12GB, float16)](/posts/347ebab6/) puts `large-v3` at RTF 0.12 — faster than realtime by 8×, and 200× the CPU throughput for the same model.
+[GPU (RTX 3060 12GB, float16)](/posts/347ebab6/) puts `large-v3` at RTF 0.12 — faster than realtime by 8×, and [200× the CPU throughput](/posts/54b457dc/) for the same model.
 
 ## The three knobs that change RTF without changing model
 
@@ -52,7 +52,7 @@ Greedy with no conditioning typically lands within 1–2 WER points of the defau
 
 ## Where CPU is still right
 
-Bulk offline transcription of already-published podcasts, overnight batch jobs with no latency requirement, and single-user desktop dictation of short clips at `base`. Where it is wrong: live captioning (`base` at RTF 0.72 leaves 28% headroom, which one thermal throttle eats), and any queue that arrives faster than it drains.
+Bulk offline transcription of already-published podcasts, [overnight batch jobs](/posts/123e7830/) with no latency requirement, and single-user desktop dictation of short clips at `base`. Where it is wrong: live captioning (`base` at RTF 0.72 leaves 28% headroom, which one thermal throttle eats), and any queue that arrives faster than it drains.
 
 ## Quantisation
 

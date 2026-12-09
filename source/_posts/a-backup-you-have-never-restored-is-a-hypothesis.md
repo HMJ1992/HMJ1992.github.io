@@ -3,9 +3,7 @@ title: "A Backup You Have Never Restored Is a Hypothesis"
 date: 2026-12-09 10:36:40
 updated: 2026-12-09 10:36:40
 tags:
-  - backups
-  - restore
-  - monitoring
+  - cost
 categories:
   - Self-Hosted
 keywords: "backups, restore, monitoring, a backup you have never restored is a hypothesis"
@@ -118,3 +116,25 @@ Do not begin with the 4 TB media library. Pick the dataset whose loss would actu
 Write the restore command into the same repository as the backup command, with the repository password stored somewhere the drill can read and a human can find during an incident. A backup system whose recovery instructions live in someone's memory has an RTO measured in days.
 
 Schedule the drill before you change anything else about your backup setup. The configuration you have now is either verified or unverified, and after tonight you will know which.
+
+## FAQ
+
+**What is the difference between a backup and a restore?**
+
+A backup job reporting success only proves that bytes were written somewhere. The only claim that survives an outage is a restore you have performed and timed, on a machine that did not host the original. Until you run that drill, your backup is a hypothesis rather than a verified asset.
+
+**What are the four levels of restore proof?**
+
+Level one confirms an archive exists with a plausible size, proving only that the job ran. Level two extracts one file and compares a hash, catching truncated snapshots and lost encryption keys. Level three restores the whole dataset and diffs trees, catching hardlink, sparse file, and ownership failures. Level four starts the service on restored data.
+
+**Why does restore take longer than backup?**
+
+Restore throughput is usually a third to a half of backup throughput, because the target disk is cold and the repository is read sequentially while being decompressed and decrypted. At 200 MB/s effective, a 2 TB dataset takes about 2.8 hours to restore.
+
+**Which failures does a restore find that a backup log never will?**
+
+Hardlinks become separate files, so a 500 GB mail store becomes 2 TB. Sparse files are written out in full, so a 40 GB VM disk that used 6 GB fills the target. POSIX ACLs and extended attributes vanish if the archive format does not carry them, and database files copied while the engine was running come back torn.
+
+**How do I make sure the restore drill actually runs?**
+
+Wire the drill to the scheduler, then expose the result as a metric by pushing a timestamp and status to node_exporter's textfile collector. Alert when the timestamp is older than eight days. That single alert covers the drill silently stopping because the repository password changed, the target disk filled, or the tool's CLI changed its flags after an update.

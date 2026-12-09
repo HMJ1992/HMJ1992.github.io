@@ -63,7 +63,7 @@ A nightly job comparing `allowance(me, spender)` for every known spender against
 
 ## Operating notes
 
-Scan `Approval` events per token, not per router — approvals live on the token contract and a router-only scan misses most of them. Resolve `topic3` into a spender address and join against creation block for age.
+Scan `Approval` events per token, not per router — approvals live on the token contract and a router-only scan misses most of them. Resolve `topic3` into a [spender address](/posts/7eec822b/) and join against creation block for age.
 
 ```bash
 cast logs --from-block 0 --address $TOKEN \

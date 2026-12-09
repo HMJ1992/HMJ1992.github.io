@@ -3,9 +3,7 @@ title: "Upgrading to TrueNAS 27 Is a One-Way Door for Your Pool"
 date: 2026-12-09 10:29:40
 updated: 2026-12-09 10:29:40
 tags:
-  - zfs
-  - truenas
-  - upgrades
+  - cost
 categories:
   - Self-Hosted
 keywords: "zfs, truenas, upgrades, upgrading to truenas 27 is a one way door for your pool"
@@ -125,3 +123,25 @@ Keep at least two known-good environments on separate disks if the hardware allo
 If you run a single pool of mirrors with no dedup and no raidz expansion plans, the upgrade buys you kernel and driver updates and nothing else. Do the OS upgrade, skip the pool upgrade, and revisit when a feature you actually want appears.
 
 If you have been waiting to expand a raidz vdev or to clone VMs without doubling storage, the pool upgrade is the point of the release, and the right preparation is a verified replica plus a snapshot plus a scrub — in that order, with the replica tested by reading a file out of it. Do the read test. A replica that has never been mounted is a hope.
+
+## FAQ
+
+**Is the TrueNAS pool upgrade reversible?**
+
+No. A boot environment can roll back the operating system, kernel, middleware, and UI, but it does not touch the pool. A pool upgrade enables feature flags and changes the on-disk format, and once a flag is enabled an older ZFS cannot import the pool. The boot environment is therefore not a rollback plan for the pool.
+
+**How can I see which ZFS features a pool upgrade will enable?**
+
+Run `zpool upgrade -v`. It lists every feature the running ZFS supports and whether your pool has it enabled; anything not marked `ENABLED` is a feature you gain. That feature pins the pool to this ZFS version or newer. Filter the long output before reading it.
+
+**What happens if I roll back TrueNAS after upgrading the pool?**
+
+The old release will refuse to import the pool. The error is `cannot import 'tank': pool is formatted using a newer ZFS version`. The data is fine; the software is too old to read it. Recovery means booting the newer release again, which is possible only if you kept it and impossible if the newer release would not boot.
+
+**What should I do before upgrading a TrueNAS pool?**
+
+Record the pre-upgrade state, snapshot everything that matters, verify the last replication is current, and run a scrub and wait for it. Then upgrade, verify, and upgrade the pool as a separate deliberate step. The scrub is not optional: if the upgrade surfaces a checksum error that existed beforehand, you want it repaired on the old, known-good release.
+
+**What should I verify after upgrading to TrueNAS 27?**
+
+Verify NIC link speed, SMB share auth and ACL inheritance, NFS client mounts, jails and containers starting with volumes mounted, and SMART and temperature output with drives enumerated. Capture the pre-upgrade output of those commands and diff it after reboot. A common surprise is a 10 GbE link negotiating at 1 GbE because

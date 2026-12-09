@@ -3,9 +3,7 @@ title: "Crypto in a 401(k) Is a Fee Problem Before It Is a Volatility Problem"
 date: 2026-12-09 09:58:17
 updated: 2026-12-09 09:58:17
 tags:
-  - 401k
-  - fees
-  - allocation
+  - cost
 categories:
   - Investing
 keywords: "401k, fees, allocation, crypto in a 401 k is a fee problem before it is a volatility problem"

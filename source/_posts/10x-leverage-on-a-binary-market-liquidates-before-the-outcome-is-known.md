@@ -3,9 +3,7 @@ title: "10x Leverage on a Binary Market Liquidates Before the Outcome Is Known"
 date: 2026-12-09 09:51:17
 updated: 2026-12-09 09:51:17
 tags:
-  - prediction-markets
-  - leverage
-  - liquidation
+  - cost
 categories:
   - Crypto & Web3
 keywords: "prediction-markets, leverage, liquidation, 10x leverage on a binary market liquidates before the outcome is known"
@@ -104,3 +102,25 @@ Check whether liquidation is automatic and at what buffer, whether the venue soc
 Then size the position so that the liquidation price is outside the range the book has traded in the last month. If the contract has moved 12 cents in a week and you are liquidated at 6 cents of adverse movement, you are not expressing a view, you are donating to whoever can push the quote.
 
 If you still want the exposure, take it at 2× or 3×, where the liquidation level sits below the recent range, and put the rest of the capital in the unlevered contract. The upside is smaller and the position survives the news that arrives before the news you are waiting for.
+
+## FAQ
+
+**Why does 10× leverage on a binary contract liquidate at a 10% adverse move?**
+
+Liquidation distance is 1/leverage, so 10× wipes margin at a 10% adverse price move. On a 0.60 contract that means liquidation near 0.54. Real venues add maintenance requirements and liquidation penalties, which shrink that distance further.
+
+**How can a correct probability view still lose money at 10× leverage?**
+
+Leverage turns a probability bet into a path bet. If you think a 0.60 contract is really worth 0.70, the outcome being right does not matter if the price touches your liquidation level first. A preview note, an early supplier report, or one large seller can move the quote before resolution.
+
+**What do spread and borrow cost add to a leveraged binary position?**
+
+A binary quoted 0.58 bid and 0.62 ask costs four cents to round-trip, which is 6.7% of notional, paid on ten times the notional at 10×. Borrow cost at 20% annualised adds about 1.7% a month, roughly 2.3% of notional over six weeks. Together they eat a meaningful share of a 10-point edge.
+
+**How do I calculate the maximum leverage I should actually use?**
+
+Work backwards from the liquidation price you are willing to accept. If the contract has traded between 0.48 and 0.72 over the past month, a liquidation level at 0.48 sits on the range low where wicks happen. Putting it below the range drops maximum leverage to 2.5× or less.
+
+**What should I check about a prediction market before posting margin?**
+
+Read how the market resolves, not how it trades: the resolution source must name the filing, segment, and treatment of one-off items. Check whether liquidation is automatic and at what buffer, whether the venue socialises losses beyond posted margin, and whether the oracle is a single reporter.

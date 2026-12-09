@@ -3,9 +3,7 @@ title: "When Agents Talk in Embeddings, Your Audit Log Goes Blind"
 date: 2026-12-09 09:37:17
 updated: 2026-12-09 09:37:17
 tags:
-  - agents
-  - logging
-  - observability
+  - ai
 categories:
   - AI
 keywords: "agents, logging, observability, when agents talk in embeddings your audit log goes blind"
@@ -135,3 +133,25 @@ Since you cannot read the channel, measure its properties. Volume, direction, an
 A run type that previously used zero latent hops and now uses hundreds has changed its behaviour, and you found out from a counter rather than a post-mortem.
 
 Do the boring version this week: add the schema check to the message bus, make it fail closed, and add a counter for rejected message types. If the counter stays at zero, you have documented that your system talks in text, which is a stronger safety statement than any claim about what the model understands.
+
+## FAQ
+
+**What does an embedding-based agent message look like in the audit log?**
+
+It appears as a record with type "embedding," no character count, and a shape such as [1, 4096]. You know that 4,096 floats moved between two agents, but not what the sender encoded or why the receiver acted. That single line is the entire audit trail for the decision.
+
+**Why do agents exchange embeddings instead of text?**
+
+Passing latent state is a cost optimisation. A 4,096-dimension float32 vector is 16 KB on the wire, while the same vector written as JSON with full precision is closer to 40 KB, on the order of ten thousand tokens per message. Cost optimisations are exactly what get shipped without a logging story.
+
+**Can I decode a logged embedding after the fact to see what was said?**
+
+No. You can record the bytes, but you cannot reconstruct the proposition they encode without the encoder, and even with it you get a neighbourhood, not a sentence. Ordinary embeddings are already unreadable enough to defeat an audit, without any stronger claim about model languages.
+
+**How do I block latent messages between agents?**
+
+Constrain the schema at the bus so every message must be a JSON object with a declared type and a text or tool-call payload. Reject anything else with an error that pages someone, and make the check fail closed. Add a counter for rejected message types and watch whether it stays at zero.
+
+**If I can't read the vectors, what should I log or measure instead?**
+
+Log every tool call at the boundary with the calling agent, arguments, result, and run id, since side effects cross there. Measure the channel's properties: latent hops per run, bytes per hop, which agent pairs use latent messages, and tool calls per latent hop. Keep SHA-256 digests of payloads rather than the payloads themselves.

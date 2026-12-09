@@ -64,7 +64,7 @@ Run `alltoall_perf` at the message sizes your hidden dimension produces, not at 
 
 ## The batch size that pays for the hop
 
-Serving MoE across nodes is a search for the batch size where per-token compute time exceeds per-token communication time. Below that point you are paying latency for nothing. Above it, you amortize the hop.
+Serving MoE across nodes is a search for [the batch size where per-token compute time exceeds per-token communication time](/posts/1daf089d/). Below that point you are paying latency for nothing. Above it, you amortize the hop.
 
 | Batch | Cross-node bytes per step (derived) | Fabric time at 25 GB/s | Verdict |
 |---|---|---|---|

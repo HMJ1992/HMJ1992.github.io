@@ -4,8 +4,6 @@ date: 2026-12-09 09:44:17
 updated: 2026-12-09 09:44:17
 tags:
   - ethereum
-  - usdc
-  - addresses
 categories:
   - Crypto & Web3
 keywords: "ethereum, usdc, addresses, a one character typo locked 1m in usdc and no court reversed it"
@@ -106,3 +104,25 @@ If the address is an externally owned account with on-chain activity, look at wh
 If the address has never moved and holds nothing else, assume the key is lost. Funds sent there are burned in every sense that matters.
 
 Do the cheap thing now: run your saved addresses through a checksum validator, delete any that fail, and set your wallet to reject non-checksummed input. It takes a minute and it is the only step that changes the outcome.
+
+## FAQ
+
+**Can a USDC transfer be reversed after it confirms?**
+
+No. Once a transfer confirms on Ethereum, no party can reverse it — not Circle, not a court, not the sender. USDC's issuer can freeze an address via blacklist, but freezing only blocks sending and receiving; it does not create a withdrawal function over user balances. A frozen address is stuck, not refundable.
+
+**What is EIP-55 checksum validation and how does it catch typos?**
+
+EIP-55 encodes a checksum in the capitalisation of an address's letters by hashing the lowercase address with keccak-256 and uppercasing letters where the corresponding hash nibble is 8 or above. Changing any character re-randomises the case of every letter, so a typo passes only if all letters land on the same case as before — roughly a 2^-n chance.
+
+**Why isn't a checksum enough to prevent sending funds to the wrong address?**
+
+Two failure modes produce valid-but-wrong addresses: a correct address belonging to someone else, and a clipboard-swapped address from malware. Both pass checksum validation because they are well-formed addresses. Only an allowlist written once and read many times catches these cases, which is why exchange forms that validate only checksums still lose money.
+
+**What is address poisoning and how does it work?**
+
+An attacker generates an address whose first and last four characters match one you have transacted with, then sends your wallet a zero-value token transfer from it. Your history now shows two nearly identical addresses, and copying from history instead of your address book becomes a coin flip. The defence is never copying from transaction history and keeping an allowlist.
+
+**What can I actually do to recover funds sent to a wrong address?**
+
+If it's an exchange or custodial deposit address, contact the operator immediately with the transaction hash — custodians can credit internal transfers that arrived without the expected memo, often for a fee. If the address has on-chain activity, a polite message with a recovery bounty occasionally works as a negotiation. If it has never moved and holds nothing else, assume the key is lost.

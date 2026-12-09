@@ -83,7 +83,7 @@ while read -r addr; do
 done < addresses.txt > wallet-types.csv
 ```
 
-Sort that file by balance, and the top of it is your migration list. Move the largest balances to fresh native SegWit or taproot addresses that have never been spent from, and do it in one transaction per destination rather than consolidating everything into a single output, because consolidation is what makes the new cluster easy to identify.
+Sort that file by balance, and the top of it is your migration list. Move the largest balances to fresh native SegWit or taproot addresses that have never been spent from, and do it [in one transaction per destination](/posts/bea48ae9/) rather than consolidating everything into a single output, because consolidation is what makes the new cluster easy to identify.
 
 Then record the date. A migration is a snapshot, not a state: the coins become exposed again the moment you spend from the new address, and any change output goes to an address whose key you have just published. Use a fresh change address every time — most modern wallets do this by default, and the ones that do not are the ones to replace.
 

@@ -3,9 +3,7 @@ title: "An NPU Score Is a Queue Depth You Will Never Run"
 date: 2026-12-09 10:12:17
 updated: 2026-12-09 10:12:17
 tags:
-  - npu
-  - memory-bandwidth
-  - inference
+  - hardware
 categories:
   - Hardware
 keywords: "npu, memory-bandwidth, inference, an npu score is a queue depth you will never run"
@@ -111,3 +109,25 @@ Then change one variable — quantisation, context length, batch size — and me
 Treat the 4950K NPU figure as a signal about Intel's roadmap, not as a reason to wait for a desktop upgrade. If your work is chat with an 8B model, buy bandwidth: fast dual-channel memory, a model that fits in it, and a runtime that keeps it there. If your work is batch inference on a small model, the NPU number is the one to watch, and you should ask for the vendor's own batch-one latency before believing it.
 
 When the chip ships, run the two commands above on a borrowed machine before you buy. The benchmark that decides the purchase is the one you ran, with your model, at your context length, on your battery.
+
+## FAQ
+
+**Why does a higher NPU TOPS score not make chat responses faster?**
+
+Single-stream token generation is limited by memory bandwidth, not compute. A decode step reads every weight once to produce one token, so arithmetic intensity is roughly one to two operations per byte for a quantised model. An NPU rated at 48 TOPS paired with 100 GB/s of bandwidth is idle by a factor of several hundred against that workload.
+
+**How many tokens per second can I expect from an 8B int8 model?**
+
+The article's ceilings are 11.2 tok/s on DDR5-5600 dual channel, 34.1 tok/s on LPDDR5X unified memory, and 125 tok/s on 8-channel DDR5. These are ceilings, not measurements, and real throughput lands below them because of attention, KV cache traffic and scheduling overhead.
+
+**Which workloads actually benefit from a faster NPU?**
+
+Three: small always-on models like wake word, transcription and OCR, where efficiency per operation matters more than peak throughput; batch scoring such as embedding a corpus or classifying a support queue, which is throughput-bound and can saturate the NPU; and prefill-heavy workloads with long prompts, though the bandwidth wall returns as context grows.
+
+**How do I check whether my machine can use the NPU at all?**
+
+Run `lspci -nn | grep -i -E "neural|npu|vpu"` and `ls /dev/accel*` to see whether a device exists. If OpenVINO is installed, `python -c "from openvino import Core; print(Core().available_devices)"` lists available devices. If that last line does not list NPU, nothing else in the benchmark matters for you.
+
+**How do I benchmark my own workload instead of trusting a chip score?**
+
+With Ollama, run `ollama run llama3.2:8b --verbose` on a fixed prompt and grep the "eval rate" line. With llama.cpp, run `./llama-cli -m model.Q8_0.gguf -p "hello" -n 128 --no-display-prompt` and grep "prompt eval" and "eval time". Run each three times, take the median, and compare against the bandwidth ceiling.

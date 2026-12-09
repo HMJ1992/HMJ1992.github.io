@@ -51,7 +51,7 @@ A deposit earning 30 percent in a 74.5 percent inflation environment is a 25 per
 
 ## The two prices
 
-When a currency has an official rate and a [market rate](/posts/5d34ba5e/), the gap is the honest measure of convertibility risk. Iran's official rate has been kept far below the market rate for years, which means the market rate is the number that matters for anyone actually trying to move money.
+When a currency has an official rate and a [market rate](/posts/5d34ba5e/), the gap is the honest measure of [convertibility risk](/posts/6c90509c/). Iran's official rate has been kept far below the market rate for years, which means the market rate is the number that matters for anyone actually trying to move money.
 
 Stablecoin pricing gives a third reading. USDT on a domestic exchange trades at a premium when demand for dollars exceeds supply, and that premium is a real-time convertibility indicator. This week the premium became hard to observe: AbanTether's site tells visitors that displaying the Tether price chart is not possible until further notice, by order of the regulator.
 
