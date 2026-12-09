@@ -1,8 +1,10 @@
 if page.total !== 1
   -
+    //- Prev/next buttons are icon-only, so screen readers and Lighthouse find no
+    //- accessible name (a11y: link-name). Put the label on the icon.
     var options = {
-      prev_text: '<i class="fas fa-chevron-left fa-fw"></i>',
-      next_text: '<i class="fas fa-chevron-right fa-fw"></i>',
+      prev_text: '<i class="fas fa-chevron-left fa-fw" aria-label="' + _p('pagination.prev') + '"></i>',
+      next_text: '<i class="fas fa-chevron-right fa-fw" aria-label="' + _p('pagination.next') + '"></i>',
       mid_size: 1,
       escape: false
     }
