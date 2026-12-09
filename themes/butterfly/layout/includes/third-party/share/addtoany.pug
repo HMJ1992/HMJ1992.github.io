@@ -5,6 +5,23 @@
       a(class="a2a_button_" + name)
 
     a.a2a_dd(href="https://www.addtoany.com/share")
-script(async src='https://static.addtoany.com/menu/page.js')
-
-
+//- Share buttons sit at the bottom of the article; the first screen never needs them.
+//- Loading async up front pulled core + locale + one icon per platform (~11 requests)
+//- into the critical path. Load on first scroll, with a 3s fallback so the buttons
+//- are always ready by the time a reader actually reaches them.
+script.
+  (function () {
+    var loaded = false;
+    function loadA2A() {
+      if (loaded) return;
+      loaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://static.addtoany.com/menu/page.js';
+      document.head.appendChild(s);
+    }
+    ['scroll', 'mousemove', 'touchstart'].forEach(function (e) {
+      window.addEventListener(e, loadA2A, { once: true, passive: true });
+    });
+    setTimeout(loadA2A, 3000);
+  })();
