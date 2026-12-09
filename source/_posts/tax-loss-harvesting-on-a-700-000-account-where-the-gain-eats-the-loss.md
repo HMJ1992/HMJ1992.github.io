@@ -30,7 +30,7 @@ To harvest a loss, you have to own something that has fallen. If the account is 
 
 The example is derived from round numbers, not from the reader's account, but the shape is general: harvesting a loss inside a book you had to liquidate to create is a deferral, not a saving, and the deferral only pays if the deferral period is long enough for the money to compound.
 
-Where the harvest is unambiguously good: new contributions, positions already near cost, and any lot that is genuinely down. Those losses offset ordinary income up to $3,000 a year, which is taxed at a much higher rate than long-term gains, and the excess carries forward indefinitely.
+Where the harvest is unambiguously good: new contributions, positions already near cost, and any lot that is genuinely down. Those losses offset ordinary income up to $3,000 a year, which is taxed at a much higher rate than [long-term gains](/posts/38ee7644/), and the excess carries forward indefinitely.
 
 ## The wash-sale rule, precisely
 

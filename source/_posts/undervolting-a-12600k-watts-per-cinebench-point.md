@@ -61,7 +61,7 @@ At −120 mV the multi-core loss is real but the 18 °C drop delays the thermal 
 
 ## Acceptance bar
 
-No WHEA events across a 24-hour idle-and-load soak. Cinebench loops alone pass an undervolt that crashes in an hour of gaming.
+No WHEA events across a 24-hour idle-and-load soak. Cinebench loops alone pass an [undervolt](/posts/3c2a3ce9/) that crashes in an hour of gaming.
 
 ## FAQ
 

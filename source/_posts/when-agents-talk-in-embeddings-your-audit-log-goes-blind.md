@@ -31,7 +31,7 @@ Multi-agent systems exchange information through a small number of channels, and
 
 Text and tool calls are auditable because they are discrete symbols with a schema. Embeddings and hidden states are auditable only in the sense that you can record the bytes; you cannot reconstruct the proposition they encode without the encoder, and even with it you get a neighbourhood, not a sentence.
 
-The economics explain why people build the blind channel. A 4,096-dimension float32 vector is 16 KB on the wire. Written as JSON with full precision it is closer to 40 KB, which at typical tokenizer ratios is on the order of ten thousand tokens — for one message. Two agents that exchange a thousand such messages have spent ten million tokens saying something a 300-token summary would have carried. Latent passing is a cost optimisation, and cost optimisations are exactly what get shipped without a logging story.
+The economics explain why people build the blind channel. A [4,096-dimension float32 vector](/posts/ddeafdab/) is 16 KB on the wire. Written as JSON with full precision it is closer to 40 KB, which at typical tokenizer ratios is on the order of ten thousand tokens — for one message. Two agents that exchange a thousand such messages have spent ten million tokens saying something a 300-token summary would have carried. Latent passing is a [cost optimisation](/posts/f960b89a/), and cost optimisations are exactly what get shipped without a logging story.
 
 ## Your log of a multi-agent run
 

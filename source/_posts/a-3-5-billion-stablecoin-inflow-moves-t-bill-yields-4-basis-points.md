@@ -19,7 +19,7 @@ The size of the market is what makes it matter. DefiLlama puts stablecoins at ro
 
 ## The numbers, and what they scale to
 
-Four basis points sounds like noise. It is not noise if you are the one [buying the bill](/posts/f11b1962/).
+Four basis points [sounds like noise](/posts/a9a9e0d1/). It is not noise if you are the one [buying the bill](/posts/f11b1962/).
 
 | Quantity | Value | Source |
 |---|---|---|

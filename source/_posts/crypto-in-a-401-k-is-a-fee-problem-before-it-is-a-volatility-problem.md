@@ -76,7 +76,7 @@ gap = (monday_nav / friday_nav) - 1
 print(f"weekend tracking gap: {gap:+.2%}")
 ```
 
-If you are rebalancing into or out of the sleeve on a Monday, you transact at a price that already includes two days of movement you could not act on. That is not a scandal; it is the cost of fitting a continuous market into a daily-valued account. It matters most for rebalancing bands, which by design trigger after large moves — exactly the moves that happen over a weekend.
+If you are rebalancing into or out of the sleeve on a Monday, you transact at a price that already includes two days of movement you could not act on. That is not a scandal; it is the cost of fitting a continuous market into a daily-valued account. It matters most for [rebalancing bands](/posts/d62a45fa/), which by design trigger after large moves — exactly the moves that happen over a weekend.
 
 ## Stress the sleeve against the rest of the menu
 

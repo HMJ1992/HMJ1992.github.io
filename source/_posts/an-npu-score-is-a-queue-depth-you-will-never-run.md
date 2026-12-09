@@ -15,7 +15,7 @@ abbrlink: 54b457dc
 ---
 **Bottom line:** An NPU's TOPS figure is throughput at a batch size and a duty cycle you will never reproduce in a chat window. Single-stream token generation is limited by memory bandwidth, so a chip with four times the NPU throughput can generate tokens at the same speed as the one it replaces.
 
-Tom's Hardware reported this week that an Intel Core Ultra 9 4950K from the Nova Lake family appeared in Geekbench AI results with an NPU several times faster than Arrow Lake's. The leak is plausible — Arrow Lake shipped a 13 TOPS NPU, Lunar Lake moved to 48, and the industry has been sprinting since. The question worth asking is what a bigger NPU number changes for a workload you actually run.
+Tom's Hardware reported this week that an Intel [Core Ultra 9 4950K](/posts/26d784d7/) from the Nova Lake family appeared in Geekbench AI results with an NPU several times faster than Arrow Lake's. The leak is plausible — Arrow Lake shipped a 13 TOPS NPU, Lunar Lake moved to 48, and the industry has been sprinting since. The question worth asking is what a bigger NPU number changes for a workload you actually run.
 
 ## What the benchmark is measuring
 

@@ -16,7 +16,7 @@ abbrlink: e082785a
 
 Brazil's consumer protection secretariat has moved to hold Google accountable for AI-generated doctors on YouTube, according to reporting from Latin American Post on December 5. The details of the bill matter less than the shape of the problem: a synthetic presenter, a confident voice, a [citation-free script](/posts/dc7052ae/), and an audience that cannot tell the difference between a summary of a trial and a summary of a summary of a tweet about a trial. Platform enforcement arrives years after the harm and covers one jurisdiction at a time.
 
-The check you can run yourself is boring and fast. Take the claim, not the video. Turn it into a search string, resolve the top hit to a persistent identifier, then ask a second database whether that identifier has been retracted, corrected, or superseded. Three requests, two of which are free and rate-limit friendly.
+The check you can run yourself is boring and fast. Take the claim, not the video. Turn it into a search string, resolve the top hit to a persistent identifier, then ask a second database whether that identifier has been retracted, corrected, or superseded. [Three requests, two of which are free](/posts/5c1599ee/) and rate-limit friendly.
 
 ## What a claim has to produce before it counts
 

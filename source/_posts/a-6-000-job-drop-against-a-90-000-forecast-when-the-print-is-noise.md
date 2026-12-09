@@ -38,7 +38,7 @@ BLS publishes a 90 percent confidence interval on the monthly change of roughly 
 | Annual benchmark | 100,000+ | often downward in expansions |
 | Birth-death model error | 20,000 to 40,000 | worst at turning points |
 
-Derived from those, a reading of -6,000 is statistically indistinguishable from +40,000 and from -50,000. What it is not indistinguishable from is the twelve-month trend, which is what the Fed actually reacts to.
+Derived from those, a reading of -6,000 is [statistically indistinguishable](/posts/f1db2aa9/) from +40,000 and from -50,000. What it is not indistinguishable from is the twelve-month trend, which is what the Fed actually reacts to.
 
 ```python
 import math

@@ -66,7 +66,7 @@ def safe_recipient(w3, raw, book):
     return addr
 ```
 
-Four conditions, each catching a different mistake. The checksum catches keystroke errors. The allowlist catches the case where a correct-looking address belongs to someone else, which is what clipboard malware produces. The code check catches the exchange deposit address that needs a memo or a different chain. The history check is a heuristic: a brand new address with zero transactions is more likely to be a typo target than an active one, though plenty of legitimate fresh addresses exist.
+Four conditions, each catching a different mistake. The checksum catches keystroke errors. The [allowlist](/posts/56d73ad5/) catches the case where a correct-looking address belongs to someone else, which is what clipboard malware produces. The code check catches the exchange deposit address that needs a memo or a different chain. The history check is a heuristic: a brand new address with zero transactions is more likely to be a typo target than an active one, though plenty of legitimate [fresh addresses](/posts/c2cc401f/) exist.
 
 Two failure modes produce a valid-but-wrong address. The first is a single-character substitution, which the checksum catches. The second is truncation and paste, where the user copies 40 characters of a longer string or drops the last character and types a plausible one. Some tools pad a short address with zeros, producing a well-formed address that is not anyone's.
 

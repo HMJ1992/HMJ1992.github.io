@@ -42,7 +42,7 @@ Anything that verifies a proof on Ethereum ends up at 0x08. That is the whole re
 
 ## Finding it in your own bytecode
 
-You do not need a security audit to answer "does this contract verify BN254 proofs". You need the deployed code and a pattern match for a push of 0x08 followed by a static or regular call.
+You do not need a security audit to answer "does this contract verify BN254 proofs". You need the [deployed code](/posts/5cf7aa0c/) and a pattern match for a push of 0x08 followed by a static or regular call.
 
 ```python
 import json, re, urllib.request

@@ -54,7 +54,7 @@ Those figures are derived, not disclosed. The point is not that 6,150 is the rea
 
 ## Why the collateral number is the missing input
 
-A bitcoin treasury company publishes its holdings monthly, sometimes weekly. It does not publish the lien on those holdings. The gap between "we hold 11,000 BTC" and "6,000 of those are pledged" is where the risk lives, and it is legal to leave it out of a press release.
+A [bitcoin treasury company](/posts/555eed1b/) publishes its holdings monthly, sometimes weekly. It does not publish the lien on those holdings. The gap between "we hold 11,000 BTC" and "6,000 of those are pledged" is where the risk lives, and it is legal to leave it out of a press release.
 
 The check that works is the filing, not the tweet. Look for the credit agreement exhibit, the collateral schedule, and the maintenance LTV covenant. If the lender has discretion to sell collateral or demand additional bitcoin, that sentence is the one that matters, and CoinDesk's earlier piece noted exactly that discretion in this loan.
 
@@ -70,7 +70,7 @@ Rehypothecation is the one people skip. If the custodian can lend your pledged c
 
 ## The same math on a retail position
 
-Retail margin on crypto is the same equation with worse terms. Exchanges typically quote maintenance margin in tiers, and the tier boundary moves as position size grows.
+[Retail margin on crypto](/posts/c2cc401f/) is the same equation with worse terms. Exchanges typically quote maintenance margin in tiers, and the tier boundary moves as position size grows.
 
 | Position size | Typical maintenance margin | Effective max LTV |
 |---|---|---|

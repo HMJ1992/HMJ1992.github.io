@@ -35,7 +35,7 @@ The middle band is boring and the edges are where the drama is. A company tradin
 
 ## Why a sale can be good news
 
-A bitcoin sale by a treasury company is usually read as a loss of faith. It can equally be the correct response to a discount. If the company trades at 0.8 times NAV, selling $320 million of coins and buying back stock with the proceeds retires more NAV than it sells, because each dollar of stock bought back removes $1.25 of market value for $1.00 of coin.
+A bitcoin sale by a treasury company is usually read as a loss of faith. It can equally be the correct response to a discount. If the company trades at 0.8 times NAV, selling $320 million of coins and [buying back stock](/posts/ee76ae3b/) with the proceeds retires more NAV than it sells, because each dollar of stock bought back removes $1.25 of market value for $1.00 of coin.
 
 ```python
 def sale_buyback(nav_usd, mcap_usd, sale_usd):
@@ -86,7 +86,7 @@ The rows are the reason the equity is not a substitute for the coin. It is the c
 
 ## How to run the check yourself
 
-Three inputs, all public: coins held, shares outstanding, and price. Pull them quarterly from the disclosure, not from a tweet, and recompute the ratio. If it has been under 1 for two quarters and the company is still issuing shares, you are being diluted into someone else's fee stream.
+Three inputs, all public: [coins held](/posts/d7da0a7b/), shares outstanding, and price. Pull them quarterly from the disclosure, not from a tweet, and recompute the ratio. If it has been under 1 for two quarters and the company is still issuing shares, you are being diluted into someone else's fee stream.
 
 ```bash
 # one line per disclosure: date, coins, market cap in USD, NAV in USD

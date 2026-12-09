@@ -27,7 +27,7 @@ Tom's Hardware reported this week that Cohesity's new CX10K puts about 430 TB of
 | Usable after parity | ~70–80% of raw | depends on scheme |
 | Interface | PCIe 5.0 NVMe | per-drive bandwidth |
 
-The TLC pair is the tell. QLC has slow random writes and a limited program/erase budget, so the appliance absorbs bursts into a faster tier and drains them to QLC in large sequential chunks. That is the standard design, and it means the QLC drives see a friendlier write pattern than the raw workload suggests.
+The TLC pair is the tell. [QLC has slow random writes](/posts/a5e25fde/) and a limited program/erase budget, so the appliance absorbs bursts into a faster tier and drains them to QLC in large sequential chunks. That is the standard design, and it means the QLC drives see a friendlier write pattern than the raw workload suggests.
 
 ## The endurance budget
 
@@ -77,7 +77,7 @@ for size in (1, 10, 100):
 
 Those are arithmetic ceilings with no contention, no metadata overhead and no network limit. A 10 GbE link caps any restore at 1.25 GB/s, which puts the 100 TB row at 22 hours regardless of how fast the flash is. Before buying flash for restore speed, confirm the network path can carry it.
 
-Flash rebuilds are faster than spinning disk rebuilds because there is no seek penalty, but the numbers are still large. A 30.72 TB drive rebuilt at 500 MB/s takes 17 hours; at 2 GB/s, 4.3 hours.
+[Flash rebuilds are faster than spinning disk rebuilds](/posts/da6166dd/) because there is no seek penalty, but the numbers are still large. A 30.72 TB drive rebuilt at 500 MB/s takes 17 hours; at 2 GB/s, 4.3 hours.
 
 ```python
 print(30.72e12 / (500e6) / 3600)   # hours at 500 MB/s

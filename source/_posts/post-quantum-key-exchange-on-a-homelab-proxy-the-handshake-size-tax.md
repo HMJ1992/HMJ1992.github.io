@@ -88,7 +88,7 @@ done | awk '{c+=$1; a+=$2; t+=$3; n++} END {printf "connect %.3f appconnect %.3f
 | Certificate warnings unchanged | key exchange is not authentication | migrate the signature algorithm separately |
 | Monitoring probes fail | old curl or openssl in the container | update the probe image |
 
-The fourth row is the one that matters for the NSA's actual advice. Hybrid key exchange protects traffic captured today from being decrypted later by a quantum computer. It does nothing about the signature on your certificate, which is a separate migration with a separate timeline. Doing the key exchange now is cheap; doing signatures now is not, because the CA ecosystem has to move first.
+The fourth row is the one that matters for the NSA's actual advice. Hybrid key exchange protects traffic captured today from being decrypted later by a quantum computer. It does nothing about the [signature on your certificate](/posts/f644f327/), which is a separate migration with a separate timeline. Doing the key exchange now is cheap; doing signatures now is not, because the CA ecosystem has to move first.
 
 ## The half that has to wait: signatures
 

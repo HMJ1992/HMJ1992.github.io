@@ -57,7 +57,7 @@ PhotoPrism: SQLite sidecar, originals untouched
 
 ## Backups differ
 
-Immich: `pg_dump` plus `library/` in one consistent pass — the vector index is not rebuildable without re-running recognition over every file. PhotoPrism: originals only, sidecar rebuildable at the cost of days.
+Immich: `pg_dump` plus `library/` in [one consistent pass](/posts/f5fee6c6/) — the vector index is not rebuildable without re-running recognition over every file. PhotoPrism: originals only, sidecar rebuildable at the cost of days.
 
 ## Choose by use
 

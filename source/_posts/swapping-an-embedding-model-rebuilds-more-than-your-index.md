@@ -47,7 +47,7 @@ for dim in (384, 768, 1024, 3072):
     print(f"{dim:>5}d  vectors {v/1e9:6.2f} GB  graph {g/1e6:5.0f} MB")
 ```
 
-At one million documents that prints 1.54 GB for 384 dimensions, 3.07 GB for 768, 4.10 GB for 1024 and 12.29 GB for 3072. Multiply by ten for ten million documents and the 3072-dimension index lands at 122.88 GB of raw vectors before any graph overhead. The graph is small by comparison, roughly 144 MB per million at M=16, which is why HNSW memory planning is really a vector-width problem.
+At [one million documents](/posts/ddeafdab/) that prints 1.54 GB for 384 dimensions, 3.07 GB for 768, 4.10 GB for 1024 and 12.29 GB for 3072. Multiply by ten for ten million documents and the 3072-dimension index lands at 122.88 GB of raw vectors before any graph overhead. The graph is small by comparison, roughly 144 MB per million at M=16, which is why HNSW memory planning is really a vector-width problem.
 
 | Dimensions | 1M vectors | 10M vectors | Re-embed cost index |
 |---|---|---|---|

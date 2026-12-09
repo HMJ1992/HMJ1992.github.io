@@ -31,7 +31,7 @@ On a base of roughly 1.1 billion shares, a $10 billion program retires 6.1% at $
 
 ## The earnings yield test
 
-Buying back stock is an investment decision, and the return on it is the earnings yield at the price paid — earnings divided by market cap. Compare that with the after-tax cost of the debt or the opportunity cost of the cash.
+Buying back stock is an investment decision, and the return on it is the earnings yield at the price paid — earnings divided by market cap. Compare that with the [after-tax cost of the debt](/posts/f11b1962/) or the opportunity cost of the cash.
 
 | P/E at purchase | Earnings yield | After-tax debt cost at 4% pre-tax | Verdict |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Buying back stock is an investment decision, and the return on it is the earning
 | 25× | 4.0% | 3.1% | thin |
 | 30× | 3.3% | 3.1% | value-destructive |
 
-The comparison assumes a 22% tax rate on interest, which is where the 3.1% comes from. At 30× earnings, a debt-funded buyback borrows at 3.1% after tax to buy a 3.3% yield — barely positive, and negative the moment the cycle turns and the E in the denominator collapses.
+The comparison assumes a 22% tax rate on interest, which is where the 3.1% comes from. At 30× earnings, a [debt-funded buyback](/posts/ab35df90/) borrows at 3.1% after tax to buy a 3.3% yield — barely positive, and negative the moment the cycle turns and the E in the denominator collapses.
 
 ```python
 def accretion(net_income, shares, buyback, price, after_tax_debt=0.031):

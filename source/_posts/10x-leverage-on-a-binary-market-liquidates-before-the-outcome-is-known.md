@@ -54,7 +54,7 @@ At 10× on a 0.60 entry with a 2% maintenance buffer and half a percent in fees,
 
 Suppose you believe a company will beat its revenue consensus, the market prices that at 0.60, and you think the true probability is 0.70. Unlevered, the expected return on a $1,000 position is 0.70 × $667 − 0.30 × $1,000 ≈ $167, or 16.7%. At 10×, the same view has an expected return near 167% if you survive, and a total loss if the price touches your liquidation level first.
 
-Whether the price touches it is not about the outcome. It is about how the book behaves when a preview article, a supplier's earnings call or a single large seller moves the quote. On a market whose entire volume might be a few hundred thousand dollars, one market maker widening a spread can move the mid several cents.
+Whether the price touches it is not about the outcome. It is about how the book behaves when a preview article, a supplier's earnings call or [a single large seller moves the quote](/posts/49c8c939/). On a market whose entire volume might be a few hundred thousand dollars, one market maker widening a spread can move the mid several cents.
 
 | Event | Typical price move | 10× position outcome |
 |---|---|---|

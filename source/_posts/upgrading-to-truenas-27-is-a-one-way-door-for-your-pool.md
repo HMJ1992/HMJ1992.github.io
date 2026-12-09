@@ -93,7 +93,7 @@ The dedup row is the one that still bites. Fast dedup reduces the memory require
 
 ## The kernel jump has its own traps
 
-Linux 6.18 is a long way from whatever the previous TrueNAS shipped, and the storage stack is not the only thing that moved. Network drivers, the SMB server, and the container runtime all changed under the middleware.
+Linux 6.18 is a long way from whatever the previous TrueNAS shipped, and the storage stack is not the only thing that moved. Network drivers, the SMB server, and the [container runtime](/posts/044ff407/) all changed under the middleware.
 
 | Area | What to verify | Command |
 |---|---|---|

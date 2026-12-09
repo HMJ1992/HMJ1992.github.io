@@ -105,7 +105,7 @@ Settlement, corporate actions and halts all keep their old clocks, and each one 
 | Trading halt | LULD bands, any session | no auction until the primary opens |
 | Margin call | broker's own cutoff | often before the overnight session ends |
 
-The halt row is the sharp one. If a stock trips a limit-up or limit-down band overnight, the overnight session has no reopening auction of its own, and your position waits for the primary market to open. That is a real overnight gap risk that a limit order does not protect you from, because a limit order that cannot execute is not a hedge.
+The halt row is the sharp one. If a stock trips a limit-up or limit-down band overnight, the overnight session has no reopening auction of its own, and your position waits for the primary market to open. That is a real [overnight gap risk](/posts/f11b1962/) that a limit order does not protect you from, because a limit order that cannot execute is not a hedge.
 
 ## What to do with the new hours
 

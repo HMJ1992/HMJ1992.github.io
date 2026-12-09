@@ -44,7 +44,7 @@ There is also a liquidity argument that gets ignored. An $80 million Monero posi
 
 ## How a payment actually gets followed
 
-Chain analysis on a Bitcoin ransom payment is not magic. It is bookkeeping, and the first pass can be done with a public API and forty lines of Python.
+Chain analysis on a Bitcoin ransom payment is not magic. It is bookkeeping, and the first pass can be done with a [public API](/posts/3b8e1d07/) and forty lines of Python.
 
 ```python
 import json, urllib.request

@@ -44,7 +44,7 @@ Prune monthly, not weekly: it rewrites packs and costs egress. B2 egress is free
 
 ## The offline leg
 
-`rsync` to an [external HDD](/posts/044ff407/) that is unmounted except during the job, and rotated off-site monthly. A permanently mounted USB disk shares the enclosure, the PSU and the power surge with the machine.
+`rsync` to an [external HDD](/posts/044ff407/) that is unmounted except during the job, and rotated off-site monthly. A permanently mounted USB disk [shares the enclosure, the PSU](/posts/6793bd06/) and the power surge with the machine.
 
 ## The drill
 

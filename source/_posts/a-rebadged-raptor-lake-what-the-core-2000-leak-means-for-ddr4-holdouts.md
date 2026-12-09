@@ -34,7 +34,7 @@ The one row with a real difference is cache on the 2400: 24 MB against 20 MB, pl
 
 Four things, none of them architectural.
 
-Clocks went up by 100 MHz on the top part and by up to 300 MHz on the entry part. Cache grew on the 2400 only. The low-frequency clock floor drops to 300 MHz from 800 MHz, which matters for idle efficiency and for laptops more than desktops. And the Core 9 disappeared from the desktop stack, which tells you Intel does not intend to sell this as a flagship.
+Clocks went up by 100 MHz on the top part and by up to 300 MHz on the entry part. Cache grew on the 2400 only. The low-frequency clock floor drops to 300 MHz from 800 MHz, which matters for [idle efficiency](/posts/9df42e6d/) and for laptops more than desktops. And the Core 9 disappeared from the desktop stack, which tells you Intel does not intend to sell this as a flagship.
 
 Everything else is the same silicon: Raptor Cove P-cores, Gracemont E-cores, the same ring bus, the same memory controller with DDR4 and DDR5 support. A 5.5 GHz boost on the same core is worth roughly two percent in a single-thread benchmark and close to nothing in a workload that is already memory bound.
 
