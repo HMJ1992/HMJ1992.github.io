@@ -50,7 +50,10 @@ if (theme.pwa && theme.pwa.enable)
 
 //- main css
 link(rel='stylesheet', href=url_for(theme.asset.main_css))
-link(rel='stylesheet', href=url_for(theme.asset.fontawesome))
+//- 圖示字體不參與首屏：用 media=print 先下載不阻塞，載入後再切成 all。
+link(rel='stylesheet', href=url_for(theme.asset.fontawesome), media="print", onload="this.media='all'")
+noscript
+  link(rel='stylesheet', href=url_for(theme.asset.fontawesome))
 
 if (theme.snackbar && theme.snackbar.enable)
   link(rel='stylesheet', href=url_for(theme.asset.snackbar_css) media="print" onload="this.media='all'")
