@@ -11,7 +11,7 @@ categories:
 keywords: "ethereum, quantum, wallets, eip 8141 puts signature choice in the account what hegota leaves for y"
 description: "Hegota makes quantum-resistant signatures possible on Ethereum but not automatic, and every existing wallet stays on elliptic curves until moved"
 cover: /img/covers/329333e9.webp
-abbrlink: 329333e9
+abbrlink: "329333e9"
 ---
 **Bottom line:** Hegotá's Frame Transactions make quantum-resistant signatures possible on Ethereum, not automatic — the upgrade changes what an account can accept, and every existing externally owned wallet stays on elliptic-curve signatures until its owner moves it.
 
