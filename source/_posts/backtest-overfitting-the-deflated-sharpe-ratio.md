@@ -49,7 +49,7 @@ Hold out the last 30% of the period untouched until the parameter choice is fina
 
 ## Walk-forward
 
-Rolling re-optimisation on a window, evaluated on the next window, repeated. It measures the process rather than one fitted parameter set, and it degrades the way live trading does.
+[Rolling re-optimisation on a window](/posts/d62a45fa/), evaluated on the next window, repeated. It measures the process rather than one fitted parameter set, and it degrades the way live trading does.
 
 ## What the curve looks like
 
@@ -73,7 +73,7 @@ Sweep one parameter across a range and plot it. A peak at 12.0 that dies at 11.5
 
 ## Hold-out discipline
 
-Reserve the last 30% chronologically and do not touch it until the parameter set is final. One clean run on it. If you look twice, deflate by the looks as additional trials.
+Reserve the last 30% chronologically and do not touch it until the [parameter set is final](/posts/9d2c5e18/). One clean run on it. If you look twice, deflate by the looks as additional trials.
 
 ## Walk-forward
 

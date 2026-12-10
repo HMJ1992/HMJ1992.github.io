@@ -39,7 +39,7 @@ There is a second number hidden in the projections that matters more than the sp
 
 ## What another 50 basis points does to a ladder
 
-Duration is the only thing that matters here, and it is measurable per rung. The table below uses typical modified durations for on-the-run Treasuries. They are approximations — pull the actual figure from the security's own page before you size a position.
+Duration is the only thing that matters here, and it is measurable per rung. The table below uses typical [modified durations](/posts/f11b1962/) for on-the-run Treasuries. They are approximations — pull the actual figure from the security's own page before you size a position.
 
 | Rung | Typical modified duration | Price change, +25 bp | +50 bp | +75 bp |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@ The gap between the 4.50-4.75% camp and the 4.75-5% camp is 25 basis points at t
 | Short only | Reinvestment risk if hikes stop | Give up term premium |
 | Floating-rate margin loan | Cost rises with every hike | Cost stabilizes near 4.5% |
 
-The margin loan row is the one people forget. A margin loan priced off a benchmark moves with every one of those hikes, and the cost is not a percentage you can ignore at size.
+The [margin loan](/posts/ab35df90/) row is the one people forget. A margin loan priced off a benchmark moves with every one of those hikes, and the cost is not a percentage you can ignore at size.
 
 ```python
 # Derived. 25 bp on a margin balance, annualized.

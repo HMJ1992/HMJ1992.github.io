@@ -77,7 +77,7 @@ RateLimitBurst=5000
 
 ## Rate limiting
 
-A service logging in a loop fills 1 GB in minutes. 5,000 per 30 s instead of the 10,000 default; suppressed lines are counted, so nothing is lost silently.
+A service [logging in a loop](/posts/ec1b1897/) fills 1 GB in minutes. 5,000 per 30 s instead of the 10,000 default; suppressed lines are counted, so nothing is lost silently.
 
 ## Verify
 

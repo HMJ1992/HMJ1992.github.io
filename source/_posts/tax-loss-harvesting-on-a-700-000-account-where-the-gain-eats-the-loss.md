@@ -77,7 +77,7 @@ That table explains the standard advice to harvest small losses every year rathe
 
 ## Why the sell-then-harvest plan usually underperforms
 
-Three costs eat the harvest. The first is the gain you realize to get there. The second is the tracking error from being out of the market or in a substitute for 31 days, which is small in expectation and occasionally large in fact. The third is the basis you give up: every dollar of loss harvested today is a dollar of gain that comes back when you eventually sell, unless the asset gets a step-up at death or you donate it.
+Three costs eat the harvest. The first is the gain you realize to get there. The second is the [tracking error](/posts/d62a45fa/) from being out of the market or in a substitute for 31 days, which is small in expectation and occasionally large in fact. The third is the basis you give up: every dollar of loss harvested today is a dollar of gain that comes back when you eventually sell, unless the asset gets a step-up at death or you donate it.
 
 The step-up is the dominant variable for a $700,000 account held by someone in their sixties. If the plan is to hold until death, harvested losses are pure gain, because the lower basis is erased. If the plan is to spend the money in ten years, the deferral is worth the time value of the tax, and the calculation is the same as any other deferral: the discount rate times the years.
 
@@ -96,7 +96,7 @@ The first line returns about $5,370. The second returns about $1,610. Same loss,
 
 ## What to actually do with this account
 
-Start with the lots, not the strategy. Export the cost basis for every position, sort by unrealized gain, and count how many lots are underwater. If the answer is a handful in recently bought funds and the rest are twenty-year positions with a low basis, the harvest is a small annual exercise on new money and nothing else. If the answer is a broad set of lots near cost, a systematic annual harvest is worth an hour a year.
+Start with the lots, not the strategy. Export the [cost basis](/posts/ab35df90/) for every position, sort by unrealized gain, and count how many lots are underwater. If the answer is a handful in recently bought funds and the rest are twenty-year positions with a low basis, the harvest is a small annual exercise on new money and nothing else. If the answer is a broad set of lots near cost, a systematic annual harvest is worth an hour a year.
 
 Then check whether the adviser's fee is on assets or on the harvest. A 1% fee on $700,000 is $7,000 a year; the annual value of harvesting $3,000 of losses against ordinary income is at most about $1,100. The strategy cannot pay for the advice that recommends it, which is not an argument against the advice, only against treating it as the reason for the relationship.
 

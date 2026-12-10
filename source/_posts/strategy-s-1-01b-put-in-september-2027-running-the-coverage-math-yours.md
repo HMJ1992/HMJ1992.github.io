@@ -55,7 +55,7 @@ print(f"dividend-only runway: {liq/pref_year:.1f} years")
 
 The last line is the one worth internalizing. With no asset sales and no capital raises, $4.5 billion covers about 3.3 years of the current preferred dividend. That is a real cushion and it is also finite, and it shrinks if the dividend rate on new preferred issuance rises.
 
-Note what the math does not include: taxes, operating costs, and any further buybacks. Strategy is not a passive holder; it has raised and deployed capital continuously. A coverage ratio computed on today's dividend is a snapshot, not a projection.
+Note what the math does not include: taxes, operating costs, and any [further buybacks](/posts/ee76ae3b/). Strategy is not a passive holder; it has raised and deployed capital continuously. A coverage ratio computed on today's dividend is a snapshot, not a projection.
 
 ## Why the share price is the actual variable
 

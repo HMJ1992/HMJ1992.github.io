@@ -104,7 +104,7 @@ def validate(msg):
 
 Log the tool boundary, not the reasoning. Whatever happens inside, a side effect crosses a tool call with arguments. Record every one with the calling agent, the arguments, the result, and a run id. That log answers the question that matters in an incident — what did the system do — even when it cannot answer why.
 
-Treat the vector store as an input, not a channel. If agents share retrieval through a database, the rows are at least queryable after the fact. If they share a mutable in-process buffer, nothing survives the process.
+[Treat the vector store as an input](/posts/561a42db/), not a channel. If agents share retrieval through a database, the rows are at least queryable after the fact. If they share a mutable in-process buffer, nothing survives the process.
 
 Sandbox egress. An agent that can reach the network can move latent state out through an HTTP body your logging does not parse. Deny by default and allowlist destinations; the proxy log then becomes a complete record of everything that left.
 

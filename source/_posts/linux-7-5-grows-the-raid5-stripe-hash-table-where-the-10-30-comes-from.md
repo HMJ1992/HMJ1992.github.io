@@ -15,7 +15,7 @@ abbrlink: 1465a1ad
 ---
 **Bottom line:** The Linux 7.5 patch does not change how RAID5 and RAID6 compute parity; it changes the size of the lock-protected hash table that every stripe lookup walks, which is why the gains land on random writes and degraded reads rather than on sequential streaming.
 
-Phoronix reported on December 9 that a patch queued for the Linux MD code lets the stripe hash table grow with the stripe cache. It lands in Linux 7.5 alongside a separate RAID6 improvement for x86-64. The author is Miroslav Cimerman, and the commit message is unusually clear about the mechanism, which makes this one of the few kernel performance changes you can reason about without a profiler.
+Phoronix reported on December 9 that a patch queued for the Linux MD code lets the stripe hash table grow with the [stripe cache](/posts/4c127b02/). It lands in [Linux 7.5](/posts/427794a0/) alongside a separate RAID6 improvement for x86-64. The author is Miroslav Cimerman, and the commit message is unusually clear about the mechanism, which makes this one of the few kernel performance changes you can reason about without a profiler.
 
 The short version: every read or write to a software RAID5 or RAID6 array has to find the stripe it belongs to, and it finds it by hashing into a table and walking a linked chain. That walk happens with interrupts disabled and the hash lock held. The table was one page. One page does not scale with a cache that holds thirty-two thousand stripes.
 

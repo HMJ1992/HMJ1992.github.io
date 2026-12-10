@@ -29,7 +29,7 @@ The TLC pair is the tell. [QLC has slow random writes](/posts/a5e25fde/) and a l
 
 ## The endurance budget
 
-QLC endurance is quoted in drive writes per day. A 30.72 TB drive at 0.6 DWPD absorbs about 18.4 TB per day, or 33.6 PB over five years.
+QLC endurance is quoted in [drive writes per day](/posts/2f81b025/). A 30.72 TB drive at 0.6 DWPD absorbs about 18.4 TB per day, or 33.6 PB over five years.
 
 | Drive | Capacity | DWPD | Five-year write budget |
 |---|---|---|---|

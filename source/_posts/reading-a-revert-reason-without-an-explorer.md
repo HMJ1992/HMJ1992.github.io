@@ -47,7 +47,7 @@ Custom errors need the ABI: `cast 4byte <selector>` when the source is verified,
 
 ## The common causes, ranked
 
-1. `TRANSFER_FROM_FAILED` — allowance or balance, nearly always allowance
+1. `TRANSFER_FROM_FAILED` — [allowance or balance](/posts/873292b4/), nearly always allowance
 2. `INSUFFICIENT_OUTPUT_AMOUNT` — slippage too tight for current pool state
 3. `EXPIRED` — deadline passed, usually a clock or a slow signing step
 4. Panic 0x11 — [arithmetic overflow](/posts/13e2c47a/) in a fee calculation with a bad input

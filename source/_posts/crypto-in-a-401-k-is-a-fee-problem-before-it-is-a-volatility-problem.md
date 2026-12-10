@@ -49,7 +49,7 @@ for fee in (0.0005, 0.0025, 0.0075, 0.01):
     print(f"{fee:.4%}", f"{balance(100_000, 0.07, fee, 30):,.0f}")
 ```
 
-A one percent fee does not cost one percent. It costs about 23% of the terminal balance over thirty years, because it is charged on a number that grows. A crypto sleeve with a 2% wrapper inside a plan that already charges 0.4% in recordkeeping has a 2.4% hurdle before the asset does anything, and the historical gross return of the asset class is the only thing that can clear it.
+A [one percent fee](/posts/9ad66aa5/) does not cost one percent. It costs about 23% of the terminal balance over thirty years, because it is charged on a number that grows. A crypto sleeve with a 2% wrapper inside a plan that already charges 0.4% in recordkeeping has a 2.4% hurdle before the asset does anything, and the historical gross return of the asset class is the only thing that can clear it.
 
 ## Volatility drag is a real line item
 

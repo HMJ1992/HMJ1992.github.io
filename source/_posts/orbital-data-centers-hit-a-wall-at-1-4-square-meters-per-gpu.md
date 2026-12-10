@@ -28,7 +28,7 @@ Stefan-Boltzmann gives the ceiling. A surface at temperature T radiates εσT⁴
 | 333 K (60 °C) | 0.92 | 641 | 1.09 m² |
 | 353 K (80 °C) | 0.92 | 810 | 0.86 m² |
 
-Cavalier's figure of 1.4 m² per 700 W H100 sits at about 310 K, which tells you something useful: the radiator cannot run at the chip's temperature. Heat has to cross a coolant loop, and every kelvin you lose in that loop costs area as the fourth power. Doubling the temperature of a radiator cuts the required area by 16. That lever is why terrestrial data centers can dump 40 kW through a rack-sized coil and orbit cannot.
+Cavalier's figure of 1.4 m² per [700 W H100](/posts/dad30d21/) sits at about 310 K, which tells you something useful: the radiator cannot run at the chip's temperature. Heat has to cross a coolant loop, and every kelvin you lose in that loop costs area as the fourth power. Doubling the temperature of a radiator cuts the required area by 16. That lever is why terrestrial data centers can dump 40 kW through a rack-sized coil and orbit cannot.
 
 Run it upward. A 32-GPU rack at 40 kW needs 80 m² at 310 K, which the IEEE Spectrum analysis compares to a pickleball court for one rack. A 100 MW facility needs 200,000 m². Starcloud proposed 5 GW, fifty times that, and the radiator alone lands near 10 km².
 

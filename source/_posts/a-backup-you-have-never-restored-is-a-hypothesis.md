@@ -26,7 +26,7 @@ Restores are not binary. Each level costs more and proves more, and most homelab
 | 3 | restore the whole dataset, diff trees | permissions, links, xattrs | hours |
 | 4 | start the service on restored data | the app can use it | hours + a spare host |
 
-Level two catches the most common silent failure: a snapshot that was truncated when the disk filled, or an encrypted archive whose key you no longer have. Level three catches the failures that only appear in a full tree — hardlinks materialised as copies, sparse files inflated, ownership flattened to root. Level four catches what nobody tests until an incident, which is whether the database files were consistent when they were copied.
+Level two catches the most common silent failure: a snapshot that was truncated when the disk filled, or an encrypted archive whose key you no longer have. Level three catches the failures that only appear in a full tree — hardlinks materialised as copies, sparse files inflated, ownership flattened to root. Level four catches what nobody tests until an incident, which is whether the [database files were consistent](/posts/2e140964/) when they were copied.
 
 ## The drill, as a script
 
@@ -64,7 +64,7 @@ Recovery point objective is how much data you can lose; recovery time objective 
 
 The RTO column stays empty until you run the drill, and that empty cell is the honest state of most homelabs. Fill it with a number from a real restore, including the time to find the repository password and the time to provision the target disk.
 
-A rough planning figure: restore throughput is usually a third to a half of backup throughput, because the target disk is cold and the repository is being read sequentially while being decompressed and decrypted. At 200 MB/s effective, 2 TB takes about 2.8 hours. That arithmetic is the reason to keep a copy on local disk rather than only in object storage across a 100 Mbit link, where the same restore takes 44 hours.
+A rough planning figure: restore throughput is usually a third to a half of backup throughput, because the target disk is cold and the repository is being read sequentially while being decompressed and decrypted. At 200 MB/s effective, 2 TB takes about 2.8 hours. That arithmetic is the reason to [keep a copy on local disk](/posts/f5fee6c6/) rather than only in object storage across a 100 Mbit link, where the same restore takes 44 hours.
 
 ## Failures a restore finds and a backup log never will
 

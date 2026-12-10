@@ -15,7 +15,7 @@ abbrlink: 77900e9b
 
 Hugging Face published the recipe on 7 December, with numbers attached. Their Inkling 2 Mini adapter for the Pi harness solved 70.8 percent of the 89 Terminal-Bench 2.1 tasks in at least one of three attempts, against 56.2 percent for the base model, both at high reasoning effort with a one-hour limit per attempt. That is a 14.6 point swing from a set of weights small enough to distribute as a file.
 
-The mechanism is not mysterious. A harness gives the model a system prompt, a tool schema, a calling convention, and a way to recover from a bad call. An open-weight model that has never seen that particular convention spends its turns learning the convention instead of doing the task. Training a LoRA with the harness loop held fixed teaches the convention, not the domain, which is why the same base model can improve on a benchmark it was never trained on.
+The mechanism is not mysterious. A harness gives the model a system prompt, a [tool schema](/posts/1daf089d/), a calling convention, and a way to recover from a bad call. An open-weight model that has never seen that particular convention spends its turns learning the convention instead of doing the task. Training a LoRA with the harness loop held fixed teaches the convention, not the domain, which is why the same base model can improve on a benchmark it was never trained on.
 
 ## The published numbers
 

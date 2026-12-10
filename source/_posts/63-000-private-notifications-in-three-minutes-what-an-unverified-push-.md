@@ -80,7 +80,7 @@ Consider what a leaked liquidation price does over a month of trading. You do no
 | Orders front-run | No, shows as slippage | Only in aggregate over months |
 | Account targeted for phishing | No, until it succeeds | Only if you log inbound contact |
 
-Nobody opens a support ticket for that. It is the same class of harm as a front-run order, which is why the researchers framed it as a market advantage rather than a theft.
+Nobody opens a support ticket for that. It is the same class of harm as a [front-run order](/posts/5b0f7f6a/), which is why the researchers framed it as a market advantage rather than a theft.
 
 This is also why the fix is architectural rather than procedural. Verifying identity on a notification subscription is a one-line authorization check that should have been there from the first commit. The reason it was not is that notification feeds get built as a convenience feature by a team that thinks of them as read-only, and read-only sounds harmless until you remember that reading someone's positions is not harmless.
 

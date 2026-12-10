@@ -37,7 +37,7 @@ Smith's examples lean on the second and third. The word "neuralese" suggests the
 
 The reason this keeps coming up is a well-known result from adversarial neural cryptography: when you put two networks on either end of a channel and train them jointly against an adversary, they will invent an encoding. That is not emergence in any mysterious sense. It is gradient descent finding the cheapest representation that satisfies the objective, and text is an expensive representation because text has to be unambiguous to a reader that is not in the loop.
 
-Give two agents a shared objective and a channel that is not required to be human-readable, and the channel will drift toward whatever minimizes loss. Vector embeddings are the obvious case, and it is why the audit-log problem is real: if agent A sends agent B a 1,536-dimensional vector instead of a sentence, your log contains a wall of floats and your reviewer contains no information.
+Give two agents a shared objective and a channel that is not required to be human-readable, and the channel will drift toward whatever minimizes loss. Vector embeddings are the obvious case, and it is why the [audit-log problem is real](/posts/1daf089d/): if agent A sends agent B a 1,536-dimensional vector instead of a sentence, your log contains a wall of floats and your reviewer contains no information.
 
 The fix is boring and it works. Constrain the channel at the bus, not at the model.
 

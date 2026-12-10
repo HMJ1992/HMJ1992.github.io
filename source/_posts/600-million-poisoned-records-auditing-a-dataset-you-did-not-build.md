@@ -80,7 +80,7 @@ Domain entropy is the underrated one. Count distinct registrable domains per 10,
 
 ## The evaluation set you have to own
 
-Contamination is the failure that hurts quietly. If two percent of your eval set appears in training data, your scores are inflated by an amount you cannot estimate, and every decision downstream inherits the error. The defense is boring: write the eval set yourself, keep it out of every pipeline, and version it with a hash so you notice when it changes.
+[Contamination is the failure that hurts quietly](/posts/dc7052ae/). If two percent of your eval set appears in training data, your scores are inflated by an amount you cannot estimate, and every decision downstream inherits the error. The defense is boring: write the eval set yourself, keep it out of every pipeline, and version it with a hash so you notice when it changes.
 
 | Contamination | Effect on a 70% baseline | Detectable? |
 |---|---|---|

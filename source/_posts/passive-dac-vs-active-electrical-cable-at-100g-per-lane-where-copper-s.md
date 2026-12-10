@@ -36,7 +36,7 @@ That is the gap active electrical cables fill. A DSP at each end equalizes the r
 
 ## The power arithmetic nobody puts on the datasheet
 
-Every active cable is a powered device, and power in a dense rack is not free. Run the numbers before you assume AEC is the cheap option.
+Every active cable is a powered device, and [power in a dense rack](/posts/9924248d/) is not free. Run the numbers before you assume AEC is the cheap option.
 
 ```python
 # Derived. Assumptions are explicit so you can swap in datasheet values.
@@ -58,7 +58,7 @@ for name, per_link in (("passive DAC", passive_watts),
 
 The absolute numbers are small, which is the point. The decision between an active electrical cable and an optical module is not a power decision at 32 links. It is a power decision at 3,000 links, and at that scale the AEC's 2 W per end versus an optic's 3.5 W per end is a real delta on the facility budget.
 
-The number that actually bites at homelab scale is thermal, not electrical. A 2 W cable end sits inside a switch port cage with no airflow of its own, and a rack full of them raises the port-side ambient temperature. That is why Marvell runs oven tests — the company says it stress-tests the assemblies across temperatures because the firmware has to hold timing margins when the cable is hot, not just at room temperature.
+The number that actually bites at homelab scale is thermal, not electrical. A 2 W cable end sits inside a switch port cage with [no airflow of its own](/posts/4f7c2dfb/), and a rack full of them raises the port-side ambient temperature. That is why Marvell runs oven tests — the company says it stress-tests the assemblies across temperatures because the firmware has to hold timing margins when the cable is hot, not just at room temperature.
 
 ## Why a chip vendor selling cables is a bring-up story
 

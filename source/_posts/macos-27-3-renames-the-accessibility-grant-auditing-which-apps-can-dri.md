@@ -31,7 +31,7 @@ The grant loads the app into the accessibility API surface. In practice that mea
 | Read protected files | no | needs Full Disk Access |
 | Install software, change settings | no | needs admin authorization |
 
-That last column is the part the dialog omits. The grant is powerful, it is not total, and it cannot be scoped. Apple gives developers no way to request "keyboard only" or "this one app only". It is one boolean per binary, which is why the warning reads like a nuclear launch confirmation and why auditing it has to be binary too.
+That last column is the part the dialog omits. The grant is powerful, it is not total, and it cannot be scoped. Apple gives developers no way to request "keyboard only" or "this one app only". It is one boolean per binary, which is why the warning reads like a nuclear launch confirmation and why [auditing it has to be binary too](/posts/5c1599ee/).
 
 ## Finding every binary that holds it
 

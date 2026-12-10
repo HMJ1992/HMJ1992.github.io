@@ -75,7 +75,7 @@ zpool status -x
 zfs get all tank | grep feature@ | grep enabled
 ```
 
-The scrub before the upgrade is not optional. If the upgrade surfaces a checksum error that existed beforehand, you want to know it was there, and you want it repaired on the old, known-good release rather than argued about on the new one.
+[The scrub before the upgrade](/posts/123e7830/) is not optional. If the upgrade surfaces a checksum error that existed beforehand, you want to know it was there, and you want it repaired on the old, known-good release rather than argued about on the new one.
 
 ## The features worth the one-way door
 

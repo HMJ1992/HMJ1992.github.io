@@ -85,7 +85,7 @@ The last row is why the demand exists, and the freeze this week is a reminder th
 
 Three questions, answered from your broker's documents rather than its marketing page.
 
-Which currency does the account actually settle in, and where is the custodian domiciled? What is the withdrawal limit per day, in the local currency and in hard currency, and does it change under stress? If you hold a local-currency fund, what is the redemption gate and who can invoke it?
+Which currency does the account actually settle in, and where is the custodian domiciled? What is the [withdrawal limit per day](/posts/ab35df90/), in the local currency and in hard currency, and does it change under stress? If you hold a local-currency fund, what is the redemption gate and who can invoke it?
 
 ```python
 # implied one-year forward from an inflation differential, rough PPP view

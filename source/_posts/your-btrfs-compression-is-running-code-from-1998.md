@@ -13,7 +13,7 @@ abbrlink: 4c127b02
 ---
 **Bottom line:** Until Linux 7.5, the kernel's in-tree deflate code was zlib 1.1.3, released in July 1998, and Btrfs `compress=zlib` ran it for every write. Measured on 150 MB of text here, zstd at its default level compresses 10 percent smaller than gzip at six times the speed, which makes the choice between them a settings change rather than a preference.
 
-Phoronix reported this week that Greg Kroah-Hartman has taken over the in-tree Zlib code, added himself as maintainer, and pushed it from 1.1.3 through 1.1.4, 1.2.0 and onward to 1.2.3. That is the version from 2005, so the code is not modern, it is merely less ancient. The work sits in char-misc-next and should merge when the Linux 7.5 window opens in late December.
+Phoronix reported this week that Greg Kroah-Hartman has taken over the in-tree Zlib code, added himself as maintainer, and pushed it from 1.1.3 through 1.1.4, 1.2.0 and onward to 1.2.3. That is the version from 2005, so the code is not modern, it is merely less ancient. The work sits in char-misc-next and should merge [when the Linux 7.5 window opens](/posts/1465a1ad/) in late December.
 
 The reason this is a self-hosting story rather than a kernel trivia story is that `lib/zlib_deflate` is what Btrfs and F2FS call when you ask for zlib compression. It is also used by the crypto API's deflate wrapper and by crash-dump compression. If you mount [a NAS volume](/posts/b0f70441/) with `compress=zlib`, you have been paying 1998 prices in CPU for a ratio that a 2016 algorithm beats.
 

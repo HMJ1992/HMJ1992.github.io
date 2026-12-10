@@ -13,7 +13,7 @@ abbrlink: 3a34752f
 ---
 **Bottom line:** Reusing an LGA1851 cooler on Nova Lake saves the price of a block and changes nothing about the physics. A cooler that was adequate at 200 watts of spread-out heat is marginal at 200 watts concentrated into less silicon, and the mount is where that shows up first.
 
-Tom's Hardware reported this week that Intel's Nova Lake processors will need a new motherboard but will keep cooler compatibility with existing LGA1851 hardware, with manufacturers confirming support. That is genuinely good news for anyone who bought a big tower cooler in the last two years. It is also the kind of compatibility claim that survives right up until someone runs a 250 watt sustained load on a cold plate designed for a different die layout.
+Tom's Hardware reported this week that Intel's [Nova Lake processors](/posts/26d784d7/) will need a new motherboard but will keep cooler compatibility with existing LGA1851 hardware, with manufacturers confirming support. That is genuinely good news for anyone who bought a big tower cooler in the last two years. It is also the kind of compatibility claim that survives right up until someone runs a 250 watt sustained load on a cold plate designed for a different die layout.
 
 ## What compatible means mechanically
 
@@ -31,7 +31,7 @@ The hole pattern is the cheap part. The cold plate is where compatibility stops 
 
 ## Heat flux, not wattage
 
-The number on the box is watts. The number that decides whether your cooler copes is watts per square centimeter.
+The number on the box is watts. The number that decides whether your cooler copes is [watts per square centimeter](/posts/af2bdd88/).
 
 | Package | Rough active die area | 200 W load | Heat flux |
 |---|---|---|---|

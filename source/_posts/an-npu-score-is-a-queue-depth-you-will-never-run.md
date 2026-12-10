@@ -44,7 +44,7 @@ for bw, name in ((89.6, "DDR5-5600, 2 channels"), (273, "LPDDR5X on GB10"), (100
     print(f"{name:28s} {decode_ceiling(bw, 8):6.1f} tok/s  (8B at int8)")
 ```
 
-At 8 billion parameters and int8 weights, a dual-channel desktop tops out near 11 tokens per second, a 273 GB/s unified-memory box near 34, and an eight-channel server near 125. Those are ceilings, not measurements; real throughput lands below them because of attention, KV cache traffic and scheduling overhead.
+At 8 billion parameters and int8 weights, a dual-channel desktop tops out near 11 tokens per second, a [273 GB/s unified-memory box](/posts/7f7f1e45/) near 34, and an eight-channel server near 125. Those are ceilings, not measurements; real throughput lands below them because of attention, KV cache traffic and scheduling overhead.
 
 | Platform memory | Bandwidth | Ceiling, 8B int8 | Ceiling, 32B int8 |
 |---|---|---|---|

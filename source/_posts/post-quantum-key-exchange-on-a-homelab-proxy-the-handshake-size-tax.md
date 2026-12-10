@@ -76,7 +76,7 @@ for i in $(seq 1 20); do
 done | awk '{c+=$1; a+=$2; t+=$3; n++} END {printf "connect %.3f appconnect %.3f ttfb %.3f\n", c/n, a/n, t/n}'
 ```
 
-`time_appconnect` is the handshake. Compare it before and after the group change on the same client and network. On a LAN the delta should be under a millisecond. On a 100 ms mobile link, expect one to two extra round trips' worth of time on the first connection and nothing on resumption, because TLS 1.3 session resumption skips the key exchange entirely.
+`time_appconnect` is the handshake. Compare it before and after the group change on the same client and network. On a LAN the delta should be under a millisecond. On a 100 ms mobile link, expect one to two extra round trips' worth of time on the first connection and nothing on resumption, because TLS 1.3 [session resumption](/posts/ec1b1897/) skips the key exchange entirely.
 
 ## What breaks, in order of likelihood
 

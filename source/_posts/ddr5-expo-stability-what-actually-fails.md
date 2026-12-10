@@ -31,7 +31,7 @@ EXPO raises VDDQ and VDD to 1.35–1.45 V, and the DIMMs run 12–18 °C hotter 
 1. Set SoC/VCCSA to a fixed sane value (roughly 1.25 V) instead of Auto — Auto overvolts at high speeds and is a common instability source
 2. Two-DIMM kits only in slots A2/B2; four DIMMs at EXPO speeds is a different, much harder problem
 3. Relax tREFI last, not first — it multiplies temperature sensitivity
-4. Update the BIOS; DDR5 training improvements land in AGESA updates continuously
+4. Update the BIOS; [DDR5 training improvements](/posts/26d784d7/) land in AGESA updates continuously
 
 ## Testing
 
