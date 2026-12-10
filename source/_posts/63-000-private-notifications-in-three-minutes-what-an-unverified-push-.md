@@ -3,9 +3,7 @@ title: "63,000 Private Notifications in Three Minutes: What an Unverified Push F
 date: 2026-12-10 09:43:59
 updated: 2026-12-10 09:43:59
 tags:
-  - exchange
   - security
-  - trading
 categories:
   - Crypto & Web3
 keywords: "exchange, security, trading, 63 000 private notifications in three minutes what an unverified push "
@@ -104,3 +102,25 @@ def verified(body: bytes, header_sig: str) -> bool:
 Require a shared secret or a signature on the receiver, reject anything without it, and log the rejections. If the reject count is zero for a week, your endpoint was probably not reachable; if it is high, you were being probed and you now have evidence.
 
 Finally, treat position data as a secret with the same care as a password. Most people do not, which is exactly why a feed that broadcasts it is worth more to an attacker than a feed that broadcasts balances.
+
+## FAQ
+
+**What exactly was the Binance push notification flaw?**
+
+Binance's push notification system was not properly verifying who was requesting a subscription, so anyone who knew where to look could subscribe to other users' notifications without holding an account or a session. The Global Cybersecurity Alliance reported it on December 8, and Binance patched it the same day. Researchers pulled more than 63,000 private notifications in roughly three minutes.
+
+**Were user funds at risk in the Binance notification leak?**
+
+No. The flaw was missing authorization on a notification feed, not a key compromise, and Binance stated it resolved the issue immediately with no user funds affected. What was exposed was order flow: order details, fills, positions, deposits, withdrawals, and security alerts. The damage from an information leak shows up as worse fills, not a debit on your statement.
+
+**Why is a leaked liquidation price valuable to an attacker?**
+
+A liquidation price is a private risk parameter the exchange computes and stores, and a feed that broadcasts it turns it into public information. A counterparty who knows someone's liquidation level and the size behind it can take a smaller position and push the market into that level when the book is thin. They do not need to know the strategy.
+
+**Does a read-only API key with withdrawals disabled protect my account?**
+
+It protects funds but not information. A read-only key can still read positions, orders, and balances, and the common configuration of `enableReading` true with `enableWithdrawals` false is the one that leaks positions. Re-scope keys to the narrowest permission set that keeps your automation running, and disable futures scope you do not use.
+
+**How do I check whether my trading tooling exposes data without authentication?**
+
+Request every URL your tooling touches without credentials. Anything that returns data instead of a 401 or 403 is a leak, regardless of what the vendor calls it. Public market data is supposed to return 200; a read endpoint that answers without a signature is the same class of bug one layer down.

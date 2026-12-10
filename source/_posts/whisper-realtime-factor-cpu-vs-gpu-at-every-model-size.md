@@ -52,7 +52,7 @@ Greedy with no conditioning typically lands within 1–2 WER points of the defau
 
 ## Where CPU is still right
 
-Bulk offline transcription of already-published podcasts, [overnight batch jobs](/posts/123e7830/) with no latency requirement, and single-user desktop dictation of short clips at `base`. Where it is wrong: live captioning (`base` at RTF 0.72 leaves 28% headroom, which one thermal throttle eats), and any queue that arrives faster than it drains.
+Bulk offline transcription of already-published podcasts, [overnight batch jobs](/posts/123e7830/) with no latency requirement, and single-user desktop dictation of short clips at `base`. Where it is wrong: live captioning (`base` at RTF 0.72 leaves 28% headroom, which one thermal throttle eats), and [any queue that arrives faster than it drains](/posts/c1d1b19c/).
 
 ## Quantisation
 

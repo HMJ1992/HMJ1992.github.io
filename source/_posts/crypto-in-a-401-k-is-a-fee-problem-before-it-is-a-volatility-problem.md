@@ -104,3 +104,25 @@ Compare the total cost against the cheapest alternative in the menu, including t
 Set a review trigger before you launch: if the sleeve's tracking difference exceeds a stated threshold for two consecutive quarters, or if assets stay below a stated floor after a year, the sleeve comes out. Deciding the exit criteria in advance is the difference between a monitored product and an accumulating one.
 
 Start with the fee stack, not the price chart. Ask the recordkeeper for the all-in cost per participant, ask the wrapper for its tracking difference over the last year, and put both numbers next to the menu's cheapest index fund. If the sleeve cannot clear that comparison on a five-year horizon you are willing to underwrite, do not add it.
+
+## FAQ
+
+**What fees does a crypto sleeve add to a 401(k)?**
+
+A crypto sleeve adds the wrapper's expense ratio plus any per-participant recordkeeping fee the plan charges to administer it. Wrapper expense ratios range from 0.19–0.25% for a spot crypto ETF to 1.5–2.5% for older crypto trust structures. A 2% wrapper inside a plan already charging 0.4% in recordkeeping creates a 2.4% hurdle before the asset does anything.
+
+**How much does a 1% fee cost over 30 years?**
+
+On a $100,000 balance growing at 7% gross for thirty years, a 1.00% annual fee ends at $574,349 versus $750,626 at 0.05% — a cost of $176,277. That is about 23% of the terminal balance, because the fee is charged on a number that grows. The cheapest and most expensive wrappers differ by more than a full percentage point a year, and that gap compounds for decades.
+
+**What is volatility drag and how much does it cost a 5% crypto allocation?**
+
+Volatility drag is the return lost to variance in a rebalanced allocation, roughly the arithmetic mean minus σ²/2. At 60% annual volatility, the drag on the sleeve itself is 18 percentage points of arithmetic return. For a 5% allocation, the drag on the total portfolio is about 0.9% a year, on top of fees.
+
+**Why does daily valuation matter for crypto in a 401(k)?**
+
+401(k) plans value daily and trade at a 4pm cutoff, while crypto trades continuously, including weekends when the plan is closed. The wrapper prices at a fixed time, but the mismatch appears as tracking difference. Rebalancing on a Monday means transacting at a price that already includes two days of movement you could not act on.
+
+**How should a plan cap a crypto allocation?**
+
+Cap the allocation at a level the plan can defend if the asset falls 70%. A 5% cap loses 3.5% of the portfolio in that scenario, which is survivable and explainable; a 20% cap loses 14%, which invites litigation. Set a review trigger before launch, such as a tracking difference threshold for two consecutive quarters or an asset floor after a year.

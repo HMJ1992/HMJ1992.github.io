@@ -3,9 +3,7 @@ title: "Nine Members at 4.50-4.75%, Eight at 4.75-5%: Pricing a Bond Ladder Off 
 date: 2026-12-10 10:11:59
 updated: 2026-12-10 10:11:59
 tags:
-  - rates
-  - bonds
-  - duration
+  - investing
 categories:
   - Investing
 keywords: "rates, bonds, duration, nine members at 4 50 4 75 eight at 4 75 5 pricing a bond ladder off th"
@@ -105,3 +103,21 @@ for bp in (25, 50, 75):
 A position that only survives the benign path is not a position, it is a forecast.
 
 Then check the financing side separately from the asset side. Every hike raises the cost of a benchmark-linked loan immediately and lowers the mark-to-market of a long bond immediately, and those two effects compound in the same direction. If you are running both, compute the combined sensitivity before the next meeting rather than after.
+
+## FAQ
+
+**How much does a 30-year Treasury lose if yields rise another 75 basis points?**
+
+A 30-year rung with modified duration of about 17.0 loses roughly 12.75% of principal at +75 basis points, before any coupon is collected. At +50 basis points the loss is about 8.50%, and at +25 basis points about 4.25%. The article notes the arithmetic understates losses on the long end because convexity works against you when yields rise.
+
+**What is the real policy rate after the December hike?**
+
+Take the midpoint of the 4.00-4.25% target range, 4.125%, and subtract the 3.8% inflation rate for the year to October. That gives roughly 0.33% real, which is barely positive. A committee facing a barely positive real rate and 3.8% inflation has reason to keep tightening.
+
+**How many more rate increases do most committee members expect?**
+
+Most members expect two or three more increases, which implies six to nine months of tightening. The distance from the current 4.00-4.25% to the median peak of roughly 4.625% is about 50 basis points, or two moves. The projections split nine members at a 4.50-4.75% peak and eight at 4.75-5%.
+
+**Should the long end of a ladder be sized against the 25 or 75 basis point scenario?**
+
+Size long duration against the 75 basis point scenario, not the 25. The article states the 30-year loses roughly 12.75% at +75 bp, and two or three more hikes from here fall within the committee's own published expectation. A position that only survives the benign path is a forecast, not a position.

@@ -50,7 +50,7 @@ SELECT sum(blks_read)/sum(blks_hit+blks_read) AS miss_ratio FROM pg_stat_databas
 SELECT query, calls, mean_exec_time FROM pg_stat_statements ORDER BY mean_exec_time DESC LIMIT 10;
 ```
 
-A cache miss ratio above 2% or a `work_mem` spill count rising in the log means the settings are wrong, not the query.
+A [cache miss ratio](/posts/d9156aab/) above 2% or a `work_mem` spill count rising in the log means the settings are wrong, not the query.
 
 ## What to change first when it is slow
 

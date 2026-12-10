@@ -67,7 +67,7 @@ A suppressed quote is itself information. When the price display is the first th
 
 ## What this means outside Iran
 
-Most readers of this site are not holding rials. The transferable lesson is about how convertibility risk shows up in a portfolio, and it shows up in the instruments people use to [hedge it](/posts/8e57885b/).
+Most readers of this site are not holding rials. The transferable lesson is about how [convertibility risk](/posts/da51b839/) shows up in a portfolio, and it shows up in the instruments people use to [hedge it](/posts/8e57885b/).
 
 A forward contract, an NDF, a local-currency bond fund, a foreign custodian account: each one assumes you can settle, and settlement requires a counterparty who can move money across a border. In a capital-control event, that assumption fails at the same moment the hedge is supposed to pay. The hedge marks up in value and cannot be monetized.
 

@@ -88,7 +88,7 @@ The `:u` flag tells the kernel to ignore UAS for that device. The trade-off is r
 
 ## Spin-down: the setting that decides reliability
 
-A NAS that idles at 12W only idles at 12W if the drive is asleep. Laptop drives and most 2.5" NAS drives support APM and standby timers; 3.5" drives in a powered enclosure usually do too. The question is whether your bridge passes the commands through and whether the drive wakes cleanly.
+A NAS that idles at 12W only idles at 12W if the drive is asleep. Laptop drives and most [2.5" NAS drives](/posts/0ba5afbd/) support APM and standby timers; 3.5" drives in a powered enclosure usually do too. The question is whether your bridge passes the commands through and whether the drive wakes cleanly.
 
 ```bash
 # Install smartmontools and check current APM/standby state

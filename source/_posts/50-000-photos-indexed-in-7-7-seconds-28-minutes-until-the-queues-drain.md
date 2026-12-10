@@ -3,9 +3,7 @@ title: "50,000 Photos Indexed in 7.7 Seconds, 28 Minutes Until the Queues Draine
 date: 2026-12-10 10:25:59
 updated: 2026-12-10 10:25:59
 tags:
-  - immich
-  - selfhosting
-  - performance
+  - cost
 categories:
   - Self-Hosted
 keywords: "immich, selfhosting, performance, 50 000 photos indexed in 7 7 seconds 28 minutes until the queues drain"
@@ -87,3 +85,25 @@ docker stats --no-stream --format '{{.Name}} {{.CPUPerc}} {{.MemUsage}}' \
 The first command tells you whether the queues are actually empty. The second tells you whether the container is at its memory ceiling, which is the failure mode that produces a slow crawl rather than a clean error. Run the second one while importing, not after, because the peak is what kills the container.
 
 The practical planning rule that comes out of this test: budget four to six times the original library size in free space, budget at least 8 GiB of RAM for a library in the hundreds of thousands, and expect the first scan of a large archive to occupy an afternoon rather than a coffee break. Then open Explore before you invite anyone to use the library, because that is the view that will disappoint them.
+
+## FAQ
+
+**How long does Immich actually take to process 50,000 photos?**
+
+Indexing 50,000 files took 7.7 seconds, but the background queues ran another 28 minutes and 28 seconds before going idle. The queue drain time includes the indexing time, so the two figures are not added together. The queue clock is the one that determines when the library is actually usable.
+
+**Why is there such a large gap between index time and queue drain time?**
+
+Indexing stays nearly flat as the library grows, while queue drain scales almost linearly with library size. Metadata and thumbnail generation are the real work, and they are proportional to the number of files. Four workers handle metadata and thumbnails at 192-pixel WebP thumbnails and 640-pixel previews.
+
+**How much RAM does Immich need for a large photo library?**
+
+In the 500,000-photo run, the container averaged 7.84 GiB against an 8 GiB limit and peaked at 7.94 GiB, with swap full at 504 of 512 MiB. No out-of-memory kills were logged and the final batch finished in the same hour as earlier ones. The article states a machine with 4 GiB would not have finished this run.
+
+**Why is the Explore view so slow after a bulk import?**
+
+Explore → View All took 19.2 and 18.9 seconds to show first thumbnails, with a single long task of roughly 13 seconds freezing the tab each run. The server median response was only 97 ms at 500,000 photos, so the delay is client-side rendering, not server latency. The view asks for a very large set at once and the browser does the layout work.
+
+**How much free disk space should I budget for a large Immich library?**
+
+At 50,000 photos, 3.21 GiB of total footprint against 981 MiB of originals works out to roughly 2.3 bytes of derived data per byte of original. At 500,000, 9.59 GiB of originals coincided with a 28.63 GiB drop in free space, roughly 3 bytes per byte including database growth. The article's planning rule is to budget four to six times the original library size in free space.

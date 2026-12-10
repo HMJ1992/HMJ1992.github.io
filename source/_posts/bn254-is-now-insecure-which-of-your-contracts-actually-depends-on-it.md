@@ -69,7 +69,7 @@ A hit is a lead, not a verdict. Compilers reuse constants, proxies hide the impl
 
 ## Why "L1 is fine" is not the same as "you are fine"
 
-The distinction is between consensus and application logic. Consensus signs blocks with BLS12-381, so a break in BN254 does not let anyone rewrite history. Application logic verifies proofs with BN254, so a break there can let someone satisfy a verifier without knowing the witness.
+The distinction is between consensus and application logic. [Consensus signs blocks with BLS12-381](/posts/329333e9/), so a break in BN254 does not let anyone rewrite history. Application logic verifies proofs with BN254, so a break there can let someone satisfy a verifier without knowing the witness.
 
 That difference decides who has a problem. If your funds sit behind a proof, the proof is now a weaker lock than it was last week. If your funds sit in an address you control, the proof never mattered.
 

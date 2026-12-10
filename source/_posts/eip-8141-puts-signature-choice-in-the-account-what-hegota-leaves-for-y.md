@@ -4,8 +4,6 @@ date: 2026-12-10 09:50:59
 updated: 2026-12-10 09:50:59
 tags:
   - ethereum
-  - quantum
-  - wallets
 categories:
   - Crypto & Web3
 keywords: "ethereum, quantum, wallets, eip 8141 puts signature choice in the account what hegota leaves for y"
@@ -120,3 +118,25 @@ for a in addrs:
 Migrate the empty-but-exposed addresses first because they cost nothing, then the funded ones in descending order of value.
 
 Then check your wallet, not the protocol. The question that decides whether you are protected is not "is Ethereum post-quantum" but "does my wallet support account-defined verification, and does it default to a hash-based scheme". If the answer is no, the March target changes nothing about your exposure, and you should be asking the wallet vendor for a date rather than the Foundation.
+
+## FAQ
+
+**Does Hegotá make my existing Ethereum wallet quantum-safe?**
+
+No. Installing the Hegotá upgrade does not change what your existing address accepts, because that address was created under the old rules and its owner key is an elliptic-curve key. To get post-quantum protection you must move your assets into an account that has adopted a new verification rule. That is a user action performed by a wallet, not something the protocol does for you.
+
+**What are Frame Transactions in EIP-8141?**
+
+Frame Transactions let an Ethereum account define its own transaction verification rules instead of inheriting a fixed signature scheme from the protocol. Once verification is account-defined, a wallet can accept signatures from hash-based schemes like leanSPHINCS or leanXMSS, which have no elliptic-curve assumption to break. The mechanism changes what an account can accept; it does not migrate anyone.
+
+**Which of my addresses are already exposed to a quantum attacker?**
+
+Any address that has sent at least one transaction has published its public key on chain, and that is queryable with eth_getTransactionCount over a public RPC. A non-zero result means the key is already recoverable from a signature. An address that has only ever received has never revealed its public key, which is a real but temporary advantage.
+
+**Does Hegotá also fix quantum risk at the consensus layer?**
+
+No. Frame Transactions address account-layer signatures only. A validator's signing key is also elliptic-curve, and a quantum attacker who can forge a validator signature can produce blocks without needing your wallet. The Foundation says a consensus-layer design is expected at an upcoming All Core Devs meeting, and that proposal is not yet scheduled.
+
+**When will Ethereum be quantum-safe, and is the March 2027 date confirmed?**
+
+The March 2027 mainnet release is described by the Foundation as a target, not a confirmed date. Only one item carries a commitment with a date attached: finalization of the leanSPHINCS and leanXMSS signature parameters within days of December 8. Anyone saying Ethereum will be quantum-safe in March is reading a target as a schedule.

@@ -3,7 +3,6 @@ title: "Linux 7.5 Grows the RAID5 Stripe Hash Table: Where the 10-30% Comes From
 date: 2026-12-10 10:32:59
 updated: 2026-12-10 10:32:59
 tags:
-  - raid
   - linux
   - storage
 categories:
@@ -91,3 +90,25 @@ echo 32768 > /sys/block/md0/md/stripe_cache_size
 Two things to check before you raise that number. The default is typically 256, and on a large chunk size each cached stripe pins chunk-sized pages of memory, so 32768 stripes on a 512K chunk is a lot of RAM. The commit's own note says stripe pages alone take 768 MiB on a RAID-6 4+2 layout at that setting. Second, if your array is built on NVMe rather than spinning disks, the hash table may not be your bottleneck at all, which is exactly what the EPYC result suggests.
 
 The useful experiment is to benchmark your own workload at two `stripe_cache_size` values on the kernel you run today, then again after upgrading. If the delta is small on your hardware, the patch is not the reason to upgrade. If you run small random writes on a degraded array, it is.
+
+## FAQ
+
+**Does the Linux 7.5 RAID5 patch change how parity is computed?**
+
+No. The patch does not change how RAID5 and RAID6 compute parity. It changes the size of the lock-protected hash table that every stripe lookup walks. The gains therefore land on random writes and degraded reads rather than on sequential streaming.
+
+**Why does the stripe hash table patch help random I/O more than sequential I/O?**
+
+Sequential I/O hits the cache and walks a short chain even in the old table, because the stripes you need are the ones you just used. Random I/O misses constantly, and every miss paid the full walk of 64 entries instead of roughly 2. That walk happens with interrupts disabled and the hash lock held.
+
+**How much memory does the larger stripe hash table use?**
+
+At a `stripe_cache_size` of 32768, the table grows from 4 KiB to 128 KiB. That works out to eight bytes per stripe, against stripe pages alone consuming 768 MiB on a RAID-6 4+2 layout. The table is never shrunk, so lowering the cache leaves the larger allocation in place.
+
+**What happens if the hash table resize fails or the cache size is lowered?**
+
+The new table is allocated before any hash lock is taken, so allocation failure cannot deadlock the I/O path. If allocation fails, the old table stays and you keep the old behaviour. The resize is optional and never fatal, and the table never shrinks after a resize.
+
+**How long does the resize pause last when writing stripe_cache_size?**
+
+Moving about 24,000 stripes took roughly 2 milliseconds with interrupts off on the test machine. That is a one-time pause, and resizes only happen when someone writes the sysfs file, not on every I/O. Stripes are moved with all hash locks held, so concurrent lookups see either the old or new table.

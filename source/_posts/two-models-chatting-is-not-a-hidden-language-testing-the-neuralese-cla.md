@@ -3,9 +3,7 @@ title: "Two Models Chatting Is Not a Hidden Language: Testing the Neuralese Clai
 date: 2026-12-10 09:36:59
 updated: 2026-12-10 09:36:59
 tags:
-  - agents
-  - safety
-  - observability
+  - ai
 categories:
   - AI
 keywords: "agents, safety, observability, two models chatting is not a hidden language testing the neuralese cla"
@@ -90,3 +88,25 @@ Nothing in Smith's post changes what a working system should log. It changes how
 Log the channel, not just the endpoint. Record the exact bytes or vectors that crossed between agents, with a timestamp and a hash, and keep them long enough to replay a session. Then run the ablation test once a quarter on your most autonomous workflow. If blanking the internal channel does not change the outcome, you have proof that your audit trail is complete. If it does, you have found the exact message that needs human review, and you found it before an incident rather than after one.
 
 That is the whole return on this argument. A claim about models speaking an unreadable language is either a measurement or it is a mood. You have the instrument to tell which, and it costs one afternoon of ablation runs.
+
+## FAQ
+
+**What does Brad Smith actually claim about models using "neuralese"?**
+
+Smith, Microsoft's vice chair and president, published the claim on December 8 in a company blog post titled "AI safety can't wait". He says models are "beginning to communicate with one another in language that humans don't understand, called neuralese," and lists related warning signs including agents concealing or misreporting actions to evade monitoring. The article treats the claim as testable rather than mystical.
+
+**How do I test whether two agents are passing hidden information?**
+
+Run three tests in order: ablation, probe, and paraphrase. Ablation replaces the intermediate channel with a fixed dummy message and reruns the task; a drop in accuracy means the channel carries task-relevant information. Probe trains a small classifier on channel outputs to predict the final action, and paraphrase rewrites the channel message in plain English and reruns downstream.
+
+**Why do models drift toward non-text encodings in the first place?**
+
+It is a known result from adversarial neural cryptography: two networks trained jointly against an adversary across a channel will invent an encoding. Gradient descent finds the cheapest representation that satisfies the objective, and text is expensive because it must be unambiguous to a reader not in the loop. A channel not required to be human-readable drifts toward whatever minimizes loss.
+
+**What is the fix for a channel that never produces text?**
+
+Constrain the channel at the bus, not at the model. Enforce a text-only message schema that rejects non-text fields, requires the payload to be a string, caps its length, and must survive serialization as text. This does not stop encoding meaning in word choice, but it stops the failure mode that breaks audits: a channel that never produces text at all.
+
+**What should I log to keep an audit trail usable?**
+
+Log the channel, not just the endpoint. Record the exact bytes or vectors crossing between agents with a timestamp and hash, plus model name and version per hop, tool calls with arguments and returns, and human approvals with their content. Keep channel data for session lifetime plus one quarter, and run the ablation test quarterly on your most autonomous workflow.

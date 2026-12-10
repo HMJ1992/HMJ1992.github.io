@@ -20,7 +20,7 @@ abbrlink: 9d2c5e18
 
 **Bottom line:** A two-fund portfolio — one global equity index fund, one bond fund —
 beats most active management over long horizons, mainly because it costs almost nothing
-and requires no decisions. The hard part is not picking the funds. It is not touching
+and requires [no decisions](/posts/f50c35eb/). The hard part is not picking the funds. It is not touching
 them. [Every study of retail underperformance](/posts/77900e9b/) lands on the same cause: investors buy after
 gains and sell after losses, and the round trips cost more than the fees ever did.
 
@@ -57,7 +57,7 @@ the choice is driven by tax treaties and what is actually purchasable.
 Two rules that apply everywhere:
 
 **Accumulating vs distributing.** In most of Europe, an accumulating fund reinvests
-dividends inside the fund, which defers the tax event. In the UK, accumulating funds
+dividends inside [the fund](/posts/1af5b19e/), which defers the tax event. In the UK, accumulating funds
 inside an ISA are fine but outside it you owe tax on the notional distribution. The
 wrapper decides this, not the fund.
 

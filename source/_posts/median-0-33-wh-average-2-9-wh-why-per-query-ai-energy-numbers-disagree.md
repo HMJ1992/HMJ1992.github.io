@@ -3,9 +3,7 @@ title: "Median 0.33 Wh, Average 2.9 Wh: Why Per-Query AI Energy Numbers Disagree
 date: 2026-12-10 09:29:59
 updated: 2026-12-10 09:29:59
 tags:
-  - energy
-  - inference
-  - datacenter
+  - ai
 categories:
   - AI
 keywords: "energy, inference, datacenter, median 0 33 wh average 2 9 wh why per query ai energy numbers disagree"
@@ -87,3 +85,25 @@ It stops being useful the moment the question changes from "what does a request 
 The per-query number is a communication device. It is good for telling a general audience that a chat message is closer to a light bulb for a few minutes than to a kettle, and it is bad for every engineering decision, because engineering decisions need the distribution and the boundary, not the point estimate.
 
 So ask three questions of any per-query figure before you repeat it. Which boundary — meter, facility, or generation. Which statistic — median, mean, or tail. And what date, because a number measured on July 2026 hardware is a historical document the moment a new serving stack ships. If the source will not answer all three, the figure is not wrong. It is unfalsifiable, which is worse.
+
+## FAQ
+
+**What is the difference between the median and average energy per AI query?**
+
+The median query used 0.33 watt-hours while the average used 2.9 watt-hours. The gap comes from a long right tail: a small number of very long agentic jobs pull the mean far above the typical request. The ninetieth percentile, at 2.7 watt-hours, sits below the average for the same reason.
+
+**Why is the 90th percentile lower than the average?**
+
+A small number of very long agentic jobs, such as screening lab data for a drug candidate, pull the mean above the ninetieth percentile of the same distribution. The three statistics are separate medians of separate distributions and must not be added together. The spread reflects the shape of a workload with a long right tail.
+
+**Why do published per-query AI energy estimates disagree so much?**
+
+Each study draws a different boundary: data-center draw alone, generation-side fuel included, training amortized or not. Two studies can both be honest and still land a factor of ten apart because one counts the power plant and the other does not. A number without a stated boundary and percentile is not a measurement.
+
+**Does the per-query figure include water used to generate the electricity?**
+
+The report lists data-center water and generation water separately, and only U.S. sites appear in the generation row. Generation-side water can exceed data-center water by an order of magnitude. The grid mix that sets generation water does not exist as a single number globally.
+
+**When does a per-query energy figure stop being useful?**
+
+It stops being useful when the question changes from what a request costs to what you need to buy. Sizing a rack needs sustained kW per accelerator plus PUE, and per-seat pricing needs cost per active user per month. Per-query figures are location-blind and say nothing about concurrent load.

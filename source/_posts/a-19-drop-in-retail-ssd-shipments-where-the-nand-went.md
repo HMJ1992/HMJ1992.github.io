@@ -3,9 +3,7 @@ title: "A 19% Drop in Retail SSD Shipments: Where the NAND Went"
 date: 2026-12-10 09:57:59
 updated: 2026-12-10 09:57:59
 tags:
-  - ssd
-  - nand
-  - pricing
+  - hardware
 categories:
   - Hardware
 keywords: "ssd, nand, pricing, a 19 drop in retail ssd shipments where the nand went"
@@ -33,7 +31,7 @@ Which reframes the causality. The 19% is not primarily a demand number. It is th
 
 ## Reading the price you are quoted
 
-The practical consequence is that consumer SSD pricing now tracks a market you do not participate in. Watch the enterprise contract price, not the retail listing, because the retail listing is downstream of it with a lag of roughly a quarter.
+The practical consequence is that consumer SSD pricing now tracks a market you do not participate in. Watch the enterprise [contract price](/posts/f65fdc25/), not the retail listing, because the retail listing is downstream of it with a lag of roughly a quarter.
 
 | Signal | Where it shows up | Lag to retail shelf |
 |---|---|---|
@@ -100,3 +98,25 @@ So do not plan around it. Plan around what you can observe.
 | Retail clearance SKUs | Continuous | Old stock clearing, not a price regime change |
 
 Check the enterprise contract price each quarter, because that is the number that decides your retail price next quarter. Price your build per usable terabyte rather than per drive, because the layout decision dominates the timing decision. And if you are buying for a homelab rather than a workstation, buy the redundancy you actually need before you buy the capacity you want — a 19% shipment drop is a price event, and price events punish the layout that spends the most drives on parity.
+
+## FAQ
+
+**What does the 19% drop in retail SSD shipments actually measure?**
+
+It measures retail channel SSD units worldwide in 2025 versus 2024, year on year. It excludes enterprise and hyperscaler SSD shipments, OEM drives bundled into prebuilt PCs, and NAND wafer output. It is a unit count, not revenue or bytes.
+
+**If retail SSD shipments fell 19%, why is NAND still expensive?**
+
+Because the bits moved to enterprise. A fab cares about dollars per wafer, and enterprise drives have carried a better margin for several quarters. When capacity is reallocated toward a customer with a twelve-month contract, the retail channel gets a smaller allocation because it lost the bidding, not because demand fell.
+
+**Which price should I watch to predict retail SSD prices?**
+
+Watch the enterprise SSD contract price, published quarterly by TrendForce. It leads retail by one to two quarters, and the retail listing is downstream of it. NAND wafer spot price is the fastest signal, but it only affects spot-bought SKUs.
+
+**Why are seven of the top ten retail SSD brands now Chinese?**
+
+Because large brands with contracted NAND supply can hold a shelf price through a quarter while spot buyers cannot. Small brands buy on the spot market, so when spot prices spike they either raise prices immediately or exit the SKU. That lets contracted brands take their shelf space.
+
+**Should I buy a smaller SSD now or wait for prices to fall?**
+
+Price your build per usable terabyte rather than per drive, because the layout decision dominates the timing decision. A mirror layout doubles your cost per usable terabyte, which is often larger than the difference between buying this quarter and next. Buying small in a mirror is the most expensive per usable terabyte you can get.

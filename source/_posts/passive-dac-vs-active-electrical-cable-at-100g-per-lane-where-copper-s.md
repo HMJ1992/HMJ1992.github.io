@@ -3,9 +3,7 @@ title: "Passive DAC vs Active Electrical Cable at 100G per Lane: Where Copper St
 date: 2026-12-10 10:04:59
 updated: 2026-12-10 10:04:59
 tags:
-  - networking
-  - copper
-  - cables
+  - hardware
 categories:
   - Hardware
 keywords: "networking, copper, cables, passive dac vs active electrical cable at 100g per lane where copper s"
@@ -90,3 +88,25 @@ Confirm the reach at your actual lane rate, not at the rate the marketing page q
 Confirm the power per end against your switch's per-port power budget, since a port that cannot supply the module budget will not train an active cable. Confirm that the firmware version the vendor pre-tunes is the one that ships, and ask what happens when you update switch firmware — retuning may be required.
 
 Then ask the question that decides most deployments: is the run actually longer than passive copper allows. A three-metre in-rack link at 56 Gb/s does not need a DSP, and buying one adds a failure domain, a firmware dependency, and a support relationship to solve a problem you did not have. The AEC earns its place when the run is longer than the channel allows, or when the cable diameter has to shrink to keep airflow — which is the constraint Marvell is really selling against, because a thinner cable at the same reach is a rack-design decision, not a cable decision.
+
+## FAQ
+
+**At what lane rate does passive copper stop working?**
+
+Passive DAC runs out of signal around 100 Gb/s per lane, where it becomes marginal in-rack and signal loss dominates. At 56 Gb/s per lane it works comfortably past three metres and is common at three metres in production. At 25 Gb/s per lane it reaches 5 m and often further.
+
+**How much power does an active electrical cable draw compared with an optical module?**
+
+Marvell's linear equalizer version is rated at 2 W per cable end pair. A typical 400G DR4 optical module draws about 3.5 W per end. At 32 links the difference is small, but at 3,000 links the gap becomes a real delta on the facility budget.
+
+**Why does an active cable need pre-tuning, and what happens without it?**
+
+AEC firmware carries equalizer settings, and a cable tuned for one host-switch pair is not automatically correct for another. An untuned link may train at a reduced rate without throwing an error, so it silently performs below the port's rating. Pre-tuning matches the settings before shipping and skips a bring-up loop.
+
+**What should I check before specifying an active electrical cable?**
+
+Confirm reach at your actual lane rate, since a figure quoted at 56 Gb/s tells you nothing about 100 Gb/s. Check power per end against the switch's per-port power budget, the firmware version shipped, cable diameter at your bend radius, and interop with your exact switch and NIC.
+
+**When is a passive DAC still the right choice over an AEC?**
+
+A three-metre in-rack link at 56 Gb/s does not need a DSP. Buying one adds a failure domain, a firmware dependency, and a support relationship to solve a problem you did not have. The AEC earns its place when the run exceeds what the channel allows or the cable must be thinner for airflow.
