@@ -50,7 +50,7 @@ while read -r h; do
 done < hosts.txt
 ```
 
-Run that over your estate once and you have the real list. On this machine the output is X25519 for key exchange and an RSA-2048 signature, which is the boring case and the one that most of the internet is in. X25519 offers roughly 128-bit security against classical attackers; RSA-2048 offers about 112. Both are far from a 2026-vintage break and neither is post-quantum.
+Run that over your estate once and you have the real list. On this machine the output is X25519 for key exchange and an RSA-2048 signature, which is the boring case and the one that most of the internet is in. X25519 offers roughly [128-bit security against classical attackers](/posts/4625b861/); RSA-2048 offers about 112. Both are far from a 2026-vintage break and neither is post-quantum.
 
 | Primitive | Where it usually lives | Post-quantum today | Action |
 |---|---|---|---|

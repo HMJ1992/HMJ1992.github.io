@@ -3,9 +3,7 @@ title: "A 4,000 MB/s Portable SSD Meets a 20 Gbps Port: Where the P7 Falls Off"
 date: 2026-12-11 10:22:04
 updated: 2026-12-11 10:22:04
 tags:
-  - usb4
-  - ssd
-  - sustained-write
+  - hardware
 categories:
   - Hardware
 keywords: "usb4, ssd, sustained-write, a 4 000 mb s portable ssd meets a 20 gbps port where the p7 falls off"
@@ -100,3 +98,25 @@ Heat is the third. Portable SSDs have no fan and a metal shell, and a sustained 
 If the workload is moving files between machines and running a game library, the P7 at its price is a reasonable buy and the burst number is the one you will experience. If the workload is continuous ingest, a camera offload, or a backup target, buy the drive the reviewer says is better at sustained writes even if it costs more, because the tail is what you will sit through.
 
 Run the write test on the drive you already own before you buy another one, and run it through the cable and port you will actually use. If the tail is below 400 MB/s and your workload is continuous, the capacity and the burst number are both irrelevant, and the drive you need is the one the reviewer says is better at sustained writes. Keep the fio log next to the invoice so the next purchase is a comparison rather than a guess, and re-run it whenever the cable or the hub changes.
+
+## FAQ
+
+**Does a 4,000 MB/s portable SSD actually hit 4,000 MB/s on a 20 Gbps port?**
+
+No. A 20 Gbps link carries 2.5 GB/s before overhead, with practical sequential throughput of about 2,000 MB/s. That means a 4,000 MB/s drive on a 20 Gbps link tops out near 2,000 MB/s. Only a 40 Gbps link has enough headroom to approach the drive's burst speed.
+
+**How do I check what link speed my SSD actually negotiated?**
+
+Ask the kernel rather than trusting the port label. Run `lsusb -t` for a tree view with negotiated speeds, or read the per-device speed files under `/sys/bus/usb/devices/*/speed` in Mbps. `dmesg` with a SuperSpeed filter shows what the kernel reported at enumeration.
+
+**Why does my portable SSD slow down after copying a few gigabytes?**
+
+Portable SSDs use a pseudo-SLC cache, writing part of the NAND in single-bit mode so short bursts look very fast. When the cache fills, the drive must fold and write simultaneously, and throughput drops to the raw TLC rate. That is why a drive can manage a fast first 20 GB and then fall to 300 MB/s.
+
+**Why does a 1 TB portable SSD show less than 1,000 GiB?**
+
+Drive vendors sell decimal terabytes while operating systems report binary units, a gap of about 7%. A 1 TB drive therefore shows as roughly 931 GiB. Controller over-provisioning takes a little more on top of that.
+
+**What causes a "40 Gbps" drive to run at about 2,000 MB/s?**
+
+Usually the cable or port negotiated 20 Gbps instead of 40. Passive USB4 and Thunderbolt 4 cables at 40 Gbps are typically limited to about 0.8 metres, and longer passive cables fall back to 20 Gbps. A charge-only or damaged cable, or a hub splitting one 10 Gbps uplink, produces the same result; check with `lsusb -t`.

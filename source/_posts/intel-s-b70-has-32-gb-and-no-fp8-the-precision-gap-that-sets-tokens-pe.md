@@ -3,9 +3,7 @@ title: "Intel's B70 Has 32 GB and No FP8: The Precision Gap That Sets Tokens per
 date: 2026-12-11 10:15:04
 updated: 2026-12-11 10:15:04
 tags:
-  - intel-arc
-  - inference
-  - vram
+  - hardware
 categories:
   - Hardware
 keywords: "intel-arc, inference, vram, intel s b70 has 32 gb and no fp8 the precision gap that sets tokens pe"
@@ -90,3 +88,25 @@ Soft ECC is worth a note because it is not the same as ECC memory on a server. I
 ServeTheHome describes the card as undercutting Nvidia at the same memory capacity, which is the right way to read it. The purchase decision is not "is this the fastest card" but "does my model fit, and does my runtime have a good path for the precision I can afford".
 
 Before buying, load the exact model you intend to serve in the runtime you intend to use, at the quantisation you can tolerate, and measure tokens per second at your real context length. If the runtime falls back to FP16 for the layers it cannot quantise, the ceiling above is the one you will hit, and no amount of TOPS changes it.
+
+## FAQ
+
+**Does the Intel Arc Pro B70 support FP8?**
+
+No. The lowest floating-point format on the card is FP16/TF16, though it can go down to INT2 on the integer side. AMD's competing workstation parts support FP8 and Nvidia's go down to FP4. The practical effect is that one byte per weight on the B70 means INT8 rather than FP8.
+
+**Can the B70 run a 70B model?**
+
+No. A 70B model at four bits is 35 GB of weights, which is just over the card's 32 GB before any cache, and at eight bits it is 70 GB. The honest framing is "30B at four bits with room for context," not "70B card." Multi-card sharding is listed as depending on interconnect and runtime support.
+
+**Why does memory bandwidth decide tokens per second on the B70?**
+
+Generation is memory-bound: each token requires reading every weight once, so the ceiling is bandwidth divided by bytes read per token. The card has 608 GB/s of bandwidth, and because its lowest floating-point precision is FP16, decoding reads twice the bytes an FP8 card would. That halves the token ceiling for the same bandwidth.
+
+**How much KV cache does long context use?**
+
+The per-token KV cache is 2 x layers x kv_heads x head_dim x bytes_per_element. In the article's example of 32 layers, 8 KV heads, 128 head dim and FP16, that is 128 KiB per token, so 32,768 tokens of context is 4 GiB before batching. A 30B model at 8 bits leaves only 2 GB, while at 4 bits it leaves about 17 GB.
+
+**How much power does a four-card B70 node draw?**
+
+At the 230 W reference board power, four cards plus a server is a 1.5 kW node before drives and fans. Partners may raise board power to 310 W, which pushes it closer to 1.8 kW. That difference decides whether you need a 30 A circuit or a 60 A one.

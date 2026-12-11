@@ -15,7 +15,7 @@ abbrlink: da51b839
 
 MarketWatch reported on December 9 that Nvidia finally filed its quarterly report, adding risk factors about chief executive Jensen Huang's relationships, the risks of insufficient succession planning, and a warning that the stock "has been volatile and may experience further declines and substantial volatility". The filing reiterates the material weaknesses the company identified the previous week. Tom's Hardware reported that the delay itself was caused by those weaknesses in internal control over financial reporting, and that a disclosed relationship between Nvidia and Supermicro executives was under scrutiny. The BBC reported separately that Huang's salary was cut to one dollar and that the company warned of potential fines following investigations into its China business.
 
-Four different stories are stacked in that paragraph and they trade on different information. The demand story — AI accelerators still selling — is unchanged by any of it. The control story is what the filing actually updates.
+Four different stories are stacked in that paragraph and they trade on different information. The demand story — [AI accelerators still selling](/posts/337af8a2/) — is unchanged by any of it. The control story is what the filing actually updates.
 
 ## Material weakness is a specific term, and it is not fraud
 

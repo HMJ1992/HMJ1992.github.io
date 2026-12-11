@@ -3,8 +3,6 @@ title: "When 1.1.1.1 Leaves Your Country: Standing Up Unbound With DNSSEC"
 date: 2026-12-11 10:29:04
 updated: 2026-12-11 10:29:04
 tags:
-  - dns
-  - unbound
   - privacy
 categories:
   - Self-Hosted
@@ -105,7 +103,7 @@ Most routers offer a DNS setting that looks like a local resolver and is actuall
 
 That design is fine for a household that wants nothing to do with DNS, and it is the wrong answer when the point is to stop depending on a vendor. A forwarder inherits every jurisdiction problem of its upstream and adds one more party that can see the full query list.
 
-If you want encrypted transport without running a full resolver, the middle path is Unbound forwarding to [a DNS-over-TLS upstream](/posts/f60389bc/) you have chosen, with `forward-zone` and `tls-cert-bundle`. You keep the local cache, you get a single place to change upstreams, and you still depend on that upstream. Write down which one, and put the date next to it.
+If you want encrypted transport without [running a full resolver](/posts/e817effe/), the middle path is Unbound forwarding to [a DNS-over-TLS upstream](/posts/f60389bc/) you have chosen, with `forward-zone` and `tls-cert-bundle`. You keep the local cache, you get a single place to change upstreams, and you still depend on that upstream. Write down which one, and put the date next to it.
 
 ## Running two so you can lose one
 
@@ -121,3 +119,25 @@ unbound-control stats_noreset | grep -E "cachehits|cachemiss|num.query"
 The hit ratio is the number to watch. A residential resolver typically lands between 60% and 85% after a week, depending on how much of the household uses the same domains. A ratio near zero means something upstream is bypassing the cache or the clients are using a different resolver than you think, and both are worth a ten-minute check.
 
 Point one VLAN at the new resolver for a week before you move the whole house. If the only complaints are about a streaming service that geo-blocks, that is the resolver working as intended rather than failing, and it is worth knowing before the change affects everyone who shares your network, including the people who will not read the changelog.
+
+## FAQ
+
+**Why did Cloudflare remove 1.1.1.1 from Belgium?**
+
+Tom's Hardware reported on December 11 that Cloudflare is set to remove the 1.1.1.1 resolver from Belgium following complaints from soccer streaming firms, with the threat of a daily 100,000 euro fine behind the decision. Devices configured to use that address stopped resolving.
+
+**What is the difference between a forwarder and a recursive resolver?**
+
+A recursive resolver answers queries itself by walking the DNS hierarchy and validates DNSSEC locally. A forwarder takes your query and passes it to whatever upstream the firmware or administrator chose, often the ISP. A forwarder inherits every jurisdiction problem of its upstream and adds one more party that can see the full query list.
+
+**How do I test whether my Unbound resolver actually validates DNSSEC?**
+
+Query `dnssec-failed.org` with `dig @10.0.0.1 dnssec-failed.org +dnssec`. That domain is deliberately broken, so a validating resolver must reject it. If the query succeeds, your resolver is forwarding to something that strips DNSSEC and you have validation in name only. The article calls this the test that has caught more misconfigured homelab resolvers than any log review.
+
+**Why should rrset-cache-size be larger than msg-cache-size in Unbound?**
+
+The rrset cache holds individual records, while the message cache holds assembled answers and duplicates pointers into the rrset cache. That is why the rrset cache should be the larger of the two. Unbound's defaults are 4 MB each, which is fine for a laptop but too small for a household that browses constantly.
+
+**What cache hit ratio should a residential Unbound resolver reach?**
+
+A residential resolver typically lands between 60% and 85% after a week, depending on how much of the household uses the same domains. A ratio near zero means something upstream is bypassing the cache or clients are using a different resolver than you think. Both are worth a ten-minute check.

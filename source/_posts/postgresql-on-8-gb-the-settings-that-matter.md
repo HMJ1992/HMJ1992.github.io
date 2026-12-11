@@ -33,7 +33,7 @@ effective_io_concurrency = 200
 wal_compression = on
 ```
 
-`random_page_cost = 1.1` tells the planner SSDs are not seek-bound; leaving the default 4.0 makes it refuse index scans on fast storage.
+`random_page_cost = 1.1` tells the planner [SSDs are not seek-bound](/posts/711540c3/); leaving the default 4.0 makes it refuse index scans on fast storage.
 
 ## work_mem is per node, not per connection
 

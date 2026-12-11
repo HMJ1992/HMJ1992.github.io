@@ -17,7 +17,7 @@ abbrlink: f15face8
 
 **Bottom line:** DNS-over-HTTPS encrypts the query payload and nothing else that matters at the network edge — your ISP still sees which IP you talk to, which hostname you asked for via TLS SNI, and the resolver you chose still sees every name you look up in plaintext at its end.
 
-I ran a local resolver, pointed a client at it over DoH, and captured both legs with `tcpdump`. The query contents disappeared from the wire between client and resolver. Everything else — [destination IP](/posts/820077b8/), port 443, SNI, connection timing, query volume — stayed visible. Below is what I measured, what RFC 8484 actually specifies, and where the privacy claims outrun the protocol.
+I ran a local resolver, pointed a client at it over DoH, and captured both legs with `tcpdump`. The query contents disappeared from the wire between client and resolver. Everything else — [destination IP](/posts/820077b8/), port 443, SNI, [connection timing, query volume](/posts/6d0ad688/) — stayed visible. Below is what I measured, what RFC 8484 actually specifies, and where the privacy claims outrun the protocol.
 
 ## What DoH actually wraps
 

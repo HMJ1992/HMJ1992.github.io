@@ -3,9 +3,7 @@ title: "A Thousand New CVEs From an AI Scanner: Triage Order When You Cannot Pat
 date: 2026-12-11 10:36:04
 updated: 2026-12-11 10:36:04
 tags:
-  - vulnerabilities
-  - triage
-  - patching
+  - cost
 categories:
   - Self-Hosted
 keywords: "vulnerabilities, triage, patching, a thousand new cves from an ai scanner triage order when you cannot pa"
@@ -98,3 +96,25 @@ The number that tells you whether triage is working is median time from CVE publ
 Track three numbers weekly: findings closed as not-reachable, findings patched, and findings accepted with a written reason. The first number is the one most teams never record, and it is the one that keeps the queue honest.
 
 Run one scan against your largest service tonight with the two commands above, sort by severity and fix availability, and put the resulting count in your notes with the date. Next week, run the same scan and compare. The delta is the only vulnerability metric that reflects your work rather than the scanner's mood, and it is the number to put in front of anyone who asks why the patch backlog is not shrinking.
+
+## FAQ
+
+**Why is a thousand new CVEs not a thousand emergencies?**
+
+Most of the thousand sit between "novel vulnerability" and "exploitable." A vulnerability in a library you ship but never call with attacker-controlled input is real and also not urgent. The filter scores reachability and exposure before any human opens a ticket, sorting findings into tiers so only reachable, triggerable issues get urgent patch windows.
+
+**How do you triage a large batch of findings into tiers?**
+
+Ask four questions in order: is the component reachable from an untrusted network, does the vulnerable path process attacker-controlled input, is the component in a container or binary you deploy, and is there a public exploit or proof of concept? A public exploit promotes a finding one tier, because reachability changes with the next deployment and exploits get weaponised faster than patch cycles.
+
+**What patch windows apply to each tier?**
+
+Tier 1, such as an internet-facing reverse proxy with a new CVE, gets a 72-hour window with a WAF rule, disabled feature or restricted source ranges as a compensating control. Tier 2, an internal API used by one team, gets 30 days with network policy or authentication in front of the service. Tier 3, a build-time dependency that is not deployed, waits for the next release train.
+
+**What should you do when a novel vulnerability has no vendor patch?**
+
+The 72-hour window is only credible if the vendor has shipped a fix. For a novel vulnerability with no patch, the honest control is to remove the exposure: turn off the endpoint, put authentication in front of it, or block the code path. A ticket saying "waiting for vendor" for three weeks is a decision to accept the risk without writing it down.
+
+**Which metric shows whether triage is working?**
+
+Median time from CVE publication to a decision, not the count of open tickets. A queue that grows while decision time falls is healthy, because you are closing duplicates and accepted risks faster than new findings arrive. Track three numbers weekly: findings closed as not-reachable, findings patched, and findings accepted with a written reason.

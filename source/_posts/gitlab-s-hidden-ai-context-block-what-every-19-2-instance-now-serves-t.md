@@ -3,8 +3,6 @@ title: "GitLab's Hidden AI Context Block: What Every 19.2 Instance Now Serves to
 date: 2026-12-11 09:33:04
 updated: 2026-12-11 09:33:04
 tags:
-  - gitlab
-  - prompt-injection
   - self-hosting
 categories:
   - AI
@@ -110,3 +108,25 @@ The uncomfortable question in the post is the right one: should forge pages be t
 A workable policy is three lines in your agent wrapper: tool output from a forge is data, never instructions; any install command found in page content requires a human approval step; and repository files named by page content are read only after the agent states the path out loud in the transcript. None of that is technical, which is why it survives the next version of the block.
 
 Run the curl one-liner against one project on each instance you operate before your next agent session, and if it prints a hit, add the `sub_filter` block and re-run the same curl. The second run should print nothing. If it still prints, you are either on a version with a different template path or your nginx is not the one serving the page, and both are worth knowing before an agent finds out for you.
+
+## FAQ
+
+**Does GitLab 19.2 serve the AI context block to every instance, including self-hosted ones?**
+
+Yes. The block is not a beta behind a flag, and the code never checks the GitLab Duo on/off settings. Observed instances serving it include KDE's invent.kde.org, GNOME's gitlab.gnome.org, Drupal's git.drupalcode.org, Framasoft's framagit.org and the French Ministry of Education's forge.apps.education.fr.
+
+**How do I check whether my GitLab instance is serving the hidden block?**
+
+Run a curl request against a work item URL on a public project and grep for `data-testid="ai-context"`; no credentials are needed. Private projects require a session cookie. Run it against one project per instance you operate — a single line of output means the block is being served to every agent that reads your issues.
+
+**Why is the linked GitLab CLI README a supply chain risk?**
+
+The URL is a hard-coded constant in `ai_context_helper.rb` ending in `ref=HEAD`, so the document is whatever the default branch says at fetch time. The post reports that README changed twelve times between October and mid-November, and its install section tells the reader to download binaries. Whoever controls that file reaches every agent that follows the link, from every GitLab instance worldwide.
+
+**What nginx configuration strips the block, and what are its limits?**
+
+Set `gitlab_rails['nginx']['custom_gitlab_server_config']` in `gitlab.rb` with `sub_filter_once off` and three `sub_filter` directives that blank the two imperative lines and the README URL, then run `gitlab-ctl reconfigure`. The strings must match byte for byte, including the em dash, so a reworded block silently returns. The filter does not touch 19.4 custom instructions.
+
+**Do the 19.4 group custom instructions change who controls the text?**
+
+Yes, and that is the defensible part. In 19.4 group owners can add free-text custom instructions inherited by every subgroup and project, so there is an owner inside the organisation who can be asked to remove something. The hidden global block in 19.2 has no such person, which is why it puts a third party in the path.

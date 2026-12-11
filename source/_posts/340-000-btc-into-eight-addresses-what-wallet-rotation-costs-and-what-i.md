@@ -44,7 +44,7 @@ bitcoin-cli getaddressinfo bc1q...
 
 Bitcoin spends with ECDSA or Schnorr signatures over the secp256k1 curve. A sufficiently capable quantum computer running Shor's algorithm derives the private key from the public key. The address formats Binance moved into — P2WPKH and P2TR — hash the public key, so the key is not on chain until the coins are spent. That is the entire benefit: it removes a static, decades-long exposure and replaces it with an exposure measured in minutes.
 
-The minutes matter. Once a transaction spending from a fresh address enters the mempool, the public key is visible, and an attacker with a fast enough machine would have until confirmation to derive the key and broadcast a competing spend. At ten minute blocks that is a race, not a certainty, and it is a race that gets easier for the attacker as hardware improves.
+The minutes matter. Once a transaction spending from a fresh address enters [the mempool](/posts/88f5687c/), the public key is visible, and an attacker with a fast enough machine would have until confirmation to derive the key and broadcast a competing spend. At ten minute blocks that is a race, not a certainty, and it is a race that gets easier for the attacker as hardware improves.
 
 Binance said as much in its own announcement: there is no public evidence that a quantum computer can break these signatures today, and full resistance requires changing Bitcoin itself. Nine Bitcoin Core developers committed last week to drafting proposals for [post-quantum signatures by the end of January 2027](/posts/b85576da/). Proposals are not activation, and activation is not deployment.
 

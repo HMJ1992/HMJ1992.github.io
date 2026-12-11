@@ -3,9 +3,7 @@ title: "Nvidia Will Keep Ownership of the Systems It Sells: What That Does to Bu
 date: 2026-12-11 10:08:04
 updated: 2026-12-11 10:08:04
 tags:
-  - nvidia
-  - export-controls
-  - capex
+  - investing
 categories:
   - Investing
 keywords: "nvidia, export-controls, capex, nvidia will keep ownership of the systems it sells what that does to b"
@@ -85,3 +83,25 @@ There is also a tax and customs dimension. A system that crosses a border and st
 The last row is the one that gets negotiated late and matters most in a downturn. If you cannot assign the capacity, your utilisation risk is unhedged.
 
 Read the next 10-Q with three line items in mind: inventory, property and equipment, and the revenue recognition note. If the retained-ownership model is material, you will see capex rise and a leasing or services revenue line appear. If neither shows up within two quarters, the announcement was mostly a congressional answer rather than a business model, and the supply agreement you sign will still be a sale. Ask your account team which structure your next order will use, and get the answer in writing before the purchase order is signed.
+
+## FAQ
+
+**Does Nvidia actually own the systems it sells now?**
+
+Under the plan Nvidia described to Congress, yes: Jensen Huang said Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life. That gives Nvidia visibility into where every system is and who is using it. The structure only takes effect if it survives procurement and accounting review.
+
+**What happens to my hardware costs if Nvidia keeps ownership?**
+
+The capex moves onto Nvidia's balance sheet and your payment becomes an operating expense. That flatters your return on invested capital but hurts the vendor's free cash flow in the year of deployment. When the workload ends, contracted capacity simply ends, and there is no secondary market to soften your exit.
+
+**Why is Nvidia doing this?**
+
+The context is a smuggling investigation. Huang conceded in a public hearing that Nvidia chips had been diverted to China, and Megaspeed, the largest buyer of Nvidia chips in South East Asia, has been under investigation since 2024. Nvidia also said it will share intelligence with the US government to detect unauthorised end use.
+
+**What data does Nvidia collect under retained ownership?**
+
+The model gives Nvidia visibility into location, identity and utilisation. That is a reasonable anti-diversion measure and also a permanent audit channel into your facility. Whether it is acceptable depends on your tenant agreements, your own customers' data residency terms, and whether you compete with Nvidia's downstream partners.
+
+**Is a retained-ownership contract a lease for accounting purposes?**
+
+Yes. A finance lease puts an asset and a liability on the balance sheet and front-loads interest expense, while an operating lease keeps the asset off the lessee's balance sheet and spreads the cost evenly. For the vendor, the distinction decides whether revenue arrives at delivery or over four years.

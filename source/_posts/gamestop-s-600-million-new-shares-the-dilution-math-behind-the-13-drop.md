@@ -3,9 +3,7 @@ title: "GameStop's 600 Million New Shares: The Dilution Math Behind the 13% Drop
 date: 2026-12-11 10:01:04
 updated: 2026-12-11 10:01:04
 tags:
-  - dilution
-  - equity-offering
-  - valuation
+  - investing
 categories:
   - Investing
 keywords: "dilution, equity-offering, valuation, gamestop s 600 million new shares the dilution math behind the 13 drop"
@@ -84,3 +82,25 @@ The dilution table is the one most retail holders skip. It gives net tangible bo
 One more structural point. A shelf registration of 600 million shares is a permission, not an event. Companies register capacity and never use it. The 13% move is the market repricing the probability that this management team uses it, given the eBay comment. If the company files a prospectus supplement for a specific number of shares, you will get a second repricing, and that one will be about the actual price rather than the possibility.
 
 Before you add to a position, compute your own fully diluted share count: 505 million plus 600 million plus any convertible notes, options and restricted stock in the last 10-Q. Divide the market capitalisation by that number, not by the reported count, and compare the result with what you think the business earns. If the answer only works at the old share count, the position is a bet on management not using the shelf, which is not the same bet as owning a retailer. Write the diluted number on the first line of your notes and update it once the prospectus supplement tells you the actual price.
+
+## FAQ
+
+**Why did GameStop stock drop 13% after announcing the share offering?**
+
+The drop reflects the market repricing the probability that management uses the shelf, not the certainty of 600 million shares being sold at once. The article attributes the move to some probability of issuance, some use of proceeds that destroys value, and some delay. A shelf registration is a permission, not an event, so the 13% is the market's estimate rather than a mechanical calculation.
+
+**How much would the share count increase if GameStop sold all 600 million shares?**
+
+GameStop currently has about 505 million shares outstanding, according to FactSet data cited by MarketWatch. Selling the full 600 million would bring the pro forma count to up to 1,105 million, an increase of about 119%. The new shares also equal roughly 143% of the current 421 million public float.
+
+**Does doubling the share count cut the stock price in half?**
+
+No. If the company sells 600 million shares at the market price, it receives cash roughly equal to the market value of those shares, so enterprise value is unchanged and per-share value falls only by the dilution. With $150 million of annual net income and the full 600 million shares sold, however, earnings per share falls by more than half regardless of price.
+
+**How much cash would the offering raise at different share prices?**
+
+The article's sensitivity script prices the full 600 million shares at $20, $30, $40 and $50, and the proceeds scale with price; at $30 the raise is $18 billion. The price only changes how much cash arrives, not the dilution itself. Dilution is a claim on future earnings, while the cash raised is a separate question about whether management can earn more with it than the shares cost.
+
+**What should I look for in the prospectus filing?**
+
+The dilution table is the section most retail holders skip: it gives net tangible book value per share before and after the offering, plus the dilution per share to existing holders. Also extract the maximum aggregate offering price from the cover page, whether the plan of distribution is an at-the-market programme or a firm commitment, and the percentage of proceeds allocated to acquisitions versus general corporate purposes.

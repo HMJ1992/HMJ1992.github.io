@@ -4,8 +4,6 @@ date: 2026-12-11 09:47:04
 updated: 2026-12-11 09:47:04
 tags:
   - bitcoin
-  - leverage
-  - liquidations
 categories:
   - Crypto & Web3
 keywords: "bitcoin, leverage, liquidations, ten billion in longs liquidated and open interest rose 9 reading q4 le"
@@ -100,3 +98,25 @@ That is a strange sentence to read in a leverage note, and it is the honest desc
 | Basis, 3-month annualised | futures vs spot | whether leverage is expensive |
 
 Before the next rate decision, record those six fields once a day for two weeks. The value is not in any single day. It is in the first day when open interest rises while price falls, which is the pattern that preceded both the Q4 2025 record and this quarter, and which you will only recognise if you have your own series instead of a headline.
+
+## FAQ
+
+**How much bitcoin long liquidation happened in Q4 2026?**
+
+The Block's liquidation dashboard, sourced from Coinalyze across Binance, Bybit, OKX and Hyperliquid, put Q4 2026 long liquidations at $9.97 billion as of December 10. That ranks second only to the $12.66 billion recorded in Q4 2025, the quarter containing the October 10 liquidation event. For comparison, Q3 2026 recorded $3.09 billion.
+
+**Why did open interest rise after the crash?**
+
+Glassnode said bitcoin futures open interest increased 9% following the crash, unlike during previous market bottoms. Because price fell nearly 30% while dollar open interest rose, coin-denominated open interest rose far more, which is a derived figure rather than a published one. The direction is unambiguous: traders re-leveraged at lower prices instead of deleveraging.
+
+**How do Q4 2026 liquidations differ from the Q4 2025 record?**
+
+Q4 2025's $12.66 billion was dominated by the October 10 liquidation event, a single cascade in a single day. Q4 2026 is three months of steady forced selling: $2.12 billion in October, $4.39 billion in November, and $3.46 billion in the first ten days of December. Repeated shocks are worse for market structure than one big one.
+
+**Were short liquidations large enough to trigger a squeeze?**
+
+No. Short liquidations sit at $3.8 billion for the quarter, down from $5.46 billion in Q3 and the smallest quarterly figure in the dataset's recent history. There was no short squeeze to rescue the market, so every rally had to come from new buying. Longs accounted for about 72% of the $13.77 billion in combined liquidations.
+
+**What moves bitcoin after the Q4 crash?**
+
+The Fed raised rates by 25 basis points on Wednesday to a range of 4% to 4.25%, and bitcoin came under renewed pressure after recovering some of the crash. CryptoQuant said the same day that bitcoin's outlook depends largely on progress toward quantum-resistant cryptography, with new signatures potentially taking all of 2027 or longer.

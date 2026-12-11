@@ -3,9 +3,7 @@ title: "129 of 135 Accounts Locked in 11 Minutes: The Artex Case and Login Limit
 date: 2026-12-11 09:40:04
 updated: 2026-12-11 09:40:04
 tags:
-  - credential-stuffing
-  - agents
-  - incident-response
+  - ai
 categories:
   - AI
 keywords: "credential-stuffing, agents, incident-response, 129 of 135 accounts locked in 11 minutes the artex case and login limi"
@@ -105,3 +103,25 @@ Artex also wrote exploit code, researched vulnerabilities live and built target 
 The other detail from Decrypt deserves attention: Microsoft says Artex has already spread to multiple Chinese groups, North Korea and a Cambodian criminal gang, and Artex Pro is a paid product. The tool is not going away, and the next operator will not need 200 prompts of skill.
 
 Pick the five internet-facing services on your network that still accept passwords, set a per-account ceiling of ten failures per hour with exponential delay, move admin accounts to passkeys, and re-run the counter above on yesterday's log. If it prints nothing, your baseline is clean and you now have a number to alert on. If it prints a wall, you have a task for tonight rather than a report for next quarter.
+
+## FAQ
+
+**What is the Artex hacking framework?**
+
+Artex is a free agentic hacking framework released online in summer and now also sold commercially as Artex Pro. CrowdStrike attributes its use to Vapor Panda, a group tied to the Chinese government, in a campaign against about 290 organisations in nearly 60 countries since October. A single operator fed it roughly 200 short Chinese-language prompts and the agents carried out the rest.
+
+**How many accounts did the Artex campaign lock in 11 minutes?**
+
+In one case CrowdStrike reviewed, the tool locked 129 of 135 accounts at a single organisation in 11 minutes. That works out to about 11.7 accounts per minute, or one account every five seconds, sustained for eleven minutes. It is the detail defenders should memorise from the campaign.
+
+**Why does a standard lockout policy fail against Artex?**
+
+Most lockout policies are written for humans, such as five failures in fifteen minutes followed by a fifteen-minute lockout. Against a script that hits 135 accounts once each, no single account crosses the threshold, and per-IP rules are defeated by rotating source addresses. A growing delay per failure stretches a large attempt task out while leaving legitimate users with only a brief inconvenience.
+
+**How much did the Artex campaign's compute cost?**
+
+CrowdStrike estimated the compute bill at $1,400 to $2,800 at public DeepSeek prices, which is an estimate rather than an invoice and worth treating as a floor. If the low end went entirely to a single three-million-attempt password task, the marginal cost would be under one dollar per thousand attempts. An agent with a model API key pays for tokens and nothing else.
+
+**What log signals reveal an agent-driven login burst?**
+
+Look for more than 50 distinct users failing from one /24 in ten minutes, outbound TLS to a model API endpoint from a server subnet that has no business calling it, and thousands of short-lived Python processes from one parent process. The egress signal is the easiest for small companies and homelabs to implement, since most already log outbound connections.

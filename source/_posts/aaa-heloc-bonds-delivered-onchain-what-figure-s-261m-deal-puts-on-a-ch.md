@@ -3,9 +3,7 @@ title: "AAA HELOC Bonds Delivered Onchain: What Figure's $261M Deal Puts on a Ch
 date: 2026-12-11 09:54:04
 updated: 2026-12-11 09:54:04
 tags:
-  - rwa
-  - securitization
-  - custody
+  - cost
 categories:
   - Crypto & Web3
 keywords: "rwa, securitization, custody, aaa heloc bonds delivered onchain what figure s 261m deal puts on a ch"
@@ -89,3 +87,25 @@ curl -s "$POOL_REPORT_URL" | jq '.delinquency, .cumulative_loss, .wa_cltv'
 If those fields are not available as a feed, the token is a private placement with a blockchain receipt, and any DeFi pool lending against it is underwriting on a PDF. Ask for the feed before the pool, not after.
 
 Get the offering document for the deal, find the attachment point of the tranche you would hold, and compute the pool loss at which it first takes a dollar. If the number is above the worst cumulative loss on Figure's comparable HELOC pools, the structure is doing its job. If nobody will give you the number, the rating is the only thing you have, and a rating is an opinion with a date on it.
+
+## FAQ
+
+**What does it mean that Figure's HELOC bonds were issued onchain?**
+
+It means the bond's issuance, delivery, custody and financing happened natively on Provenance, with the senior bonds held in Navra MPC wallets under tZERO qualified custody and financed through Figure's Prime lending marketplace. The HELOC origination and servicing, the securitisation trust and waterfall, and the payments remain offchain.
+
+**What is the attachment point of a AAA tranche?**
+
+The attachment point is the cumulative pool loss at which the AAA tranche first takes a dollar, and it is the only number that answers how safe AAA is without reading the rating agency's model. Losses flow through the waterfall, so the senior tranche only takes a loss after everything below it is wiped out. In an illustrative 8% equity and 12% mezzanine stack, the senior tranche attaches at a 20% cumulative pool loss.
+
+**Why does qualified custody not make the bond safer?**
+
+MPC custody splits a signing key into shares so no single machine can move the asset, and qualified custody adds a regulated entity with segregated accounts and audited controls. Both improve on a single hot wallet, but neither tells you what happens if the servicer stops reporting or the trustee resigns. Credit risk still sits in the HELOC pool, not in the keys.
+
+**What should I check about the signing quorum?**
+
+Ask how shares are held, what the policy engine allows without a second approver, and whether the signing quorum is spread across legal entities or just across machines in one data centre. A three-of-five quorum that all sits behind one cloud account is a single point of failure with a compliance certificate attached.
+
+**Who financed the investors' positions, and why does that matter?**
+
+Both investors financed their positions through Figure's Prime lending marketplace, meaning the same group originated the loans, issued the bonds, provided the marketplace and lent against the position. That is not fraud, and Figure has done it for years offchain. It does mean the "onchain" label describes the rails, not the independence of the parties.
