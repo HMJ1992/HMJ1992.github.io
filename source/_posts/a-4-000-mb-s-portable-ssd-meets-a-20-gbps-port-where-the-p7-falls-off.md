@@ -15,7 +15,7 @@ abbrlink: "711540c3"
 ---
 **Bottom line:** A portable SSD that bursts at 4,000 MB/s is making a statement about the drive, not about your port; on a 20 Gbps link the same drive tops out near 2,000 MB/s, and after the cache drains the sustained write can fall below what a spinning disk did a decade ago.
 
-Tom's Hardware published its review of the Samsung Portable SSD P7 1TB on December 11. The measured burst speeds are near 4,000 MB/s, the drive costs less than its P9 sibling, and the verdict is blunt: good for games and basic storage tasks, with the P9 much better at sustained writes.
+Tom's Hardware published its review of the Samsung Portable SSD P7 1TB on December 11. The measured burst speeds are near 4,000 MB/s, the drive costs less than its P9 sibling, and the verdict is blunt: good for games and basic storage tasks, with the P9 much better at [sustained writes](/posts/a5e25fde/).
 
 That sentence contains the whole buying decision. Burst speed is a cache measurement. Sustained speed is a workload measurement. The two numbers can differ by a factor of five, and the link between the drive and your computer can cap both.
 

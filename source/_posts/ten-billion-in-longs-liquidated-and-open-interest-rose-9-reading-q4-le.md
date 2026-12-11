@@ -82,11 +82,11 @@ for move in (0.02, 0.05, 0.10):
     print(f"{move:.0%} down -> about ${liquidated/1e9:.2f}B of longs closed")
 ```
 
-With $30 billion of open interest and an assumed 8x average leverage, a 5% move implies roughly $8.6 billion of long liquidations. The 8x is an assumption, not a fact, and the point of writing it down is to show which input you should replace with your own venue data before you trust the output.
+With $30 billion of open interest and an assumed [8x average leverage](/posts/e51ce614/), a 5% move implies roughly $8.6 billion of long liquidations. The 8x is an assumption, not a fact, and the point of writing it down is to show which input you should replace with your own venue data before you trust the output.
 
 ## The macro input that arrived mid-quarter
 
-The Fed raised rates by 25 basis points on Wednesday to a range of 4% to 4.25%, and bitcoin came under renewed pressure after having recovered some of the crash. CryptoQuant said the same day that bitcoin's price outlook depends largely on progress toward quantum-resistant cryptography, with new signatures potentially taking all of 2027 or longer.
+The Fed raised rates by 25 basis points on Wednesday to a range of 4% to 4.25%, and bitcoin came under renewed pressure after having recovered some of the crash. CryptoQuant said the same day that bitcoin's price outlook depends largely on progress toward [quantum-resistant cryptography](/posts/b85576da/), with new signatures potentially taking all of 2027 or longer.
 
 That is a strange sentence to read in a leverage note, and it is the honest description of this market. The Q4 drawdown was triggered by cryptography warnings, extended by a rate decision, and measured by liquidation dashboards. A trader watching only funding rates would have missed two of the three inputs.
 

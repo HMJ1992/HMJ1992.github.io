@@ -52,7 +52,7 @@ def conflicts(sales, purchases, symbol):
     return out
 ```
 
-Substitutes that are safe: an S&P 500 fund for a total market fund, or a large-cap growth fund for a dividend fund. Substitutes that are not safe: two share classes of the same index fund, or an ETF and the mutual fund version of the same portfolio, which the IRS has treated as identical in practice.
+Substitutes that are safe: an S&P 500 fund for a total market fund, or a large-cap growth fund for a dividend fund. Substitutes that are not safe: [two share classes](/posts/9d2c5e18/) of the same index fund, or an ETF and the mutual fund version of the same portfolio, which the IRS has treated as identical in practice.
 
 | Pair | Substantially identical | Why |
 |---|---|---|

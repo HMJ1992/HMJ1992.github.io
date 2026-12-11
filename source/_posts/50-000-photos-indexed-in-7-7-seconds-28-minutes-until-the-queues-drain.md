@@ -30,7 +30,7 @@ The headline number people quote from that test is the index time. The number th
 
 The queue clock includes the indexing time, so the two columns must not be added. What the table actually shows is that indexing is nearly flat — 7.7 seconds at fifty thousand, 27.5 seconds at five hundred thousand, a 3.6× increase for a 10× larger library — while the queue drain scales almost linearly with library size. Metadata and thumbnail generation are the real work, and they are proportional to the number of files.
 
-That asymmetry is the thing to plan around. If you migrate a library and watch the count climb, you are watching the fast clock. The slow clock is four workers each on metadata and thumbnails, at 192-pixel WebP thumbnails and 640-pixel previews, and it will still be running after the count looks done.
+That asymmetry is the thing to plan around. If you migrate a library and watch the count climb, you are watching the fast clock. The slow clock is four workers each on [metadata and thumbnails](/posts/e1594942/), at 192-pixel WebP thumbnails and 640-pixel previews, and it will still be running after the count looks done.
 
 ## What it costs in disk and memory
 

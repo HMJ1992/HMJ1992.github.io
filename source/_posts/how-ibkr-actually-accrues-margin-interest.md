@@ -15,7 +15,7 @@ abbrlink: 4ba2e20f
 
 ## The mechanics
 
-Interest is computed on each day's closing debit balance, divided by 360, and posted monthly. Rates are benchmark + spread, [tiered by loan size](/posts/ab35df90/). Crossing a tier boundary applies the new rate to the entire debit, which makes the effective marginal cost of the last dollar much higher than the headline rate.
+Interest is computed on each day's closing debit balance, divided by 360, and posted monthly. Rates are [benchmark + spread](/posts/f11b1962/), [tiered by loan size](/posts/ab35df90/). Crossing a tier boundary applies the new rate to the entire debit, which makes the effective marginal cost of the last dollar much higher than the headline rate.
 
 Illustrative tiering:
 

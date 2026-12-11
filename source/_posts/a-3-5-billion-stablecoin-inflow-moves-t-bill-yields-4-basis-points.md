@@ -32,7 +32,7 @@ Four basis points [sounds like noise](/posts/a9a9e0d1/). It is not noise if you 
 | Dollar move vs euro | +0.6% | Reuters summary |
 | Stablecoin market size | ~$278B | DefiLlama |
 
-Per billion of inflow, that is roughly 1.1 bp of yield. Per billion of notional held, 4 bp of annual yield is $400,000 a year, or about $11,000 over a ten-day holding period. A treasurer rolling $50 million of bills sees $2,000 of annual income disappear per event, which is why the effect is invisible to individuals and visible to anyone running a ladder.
+Per billion of inflow, that is roughly 1.1 bp of yield. Per billion of notional held, 4 bp of annual yield is $400,000 a year, or about $11,000 over a ten-day holding period. A treasurer rolling $50 million of bills sees $2,000 of annual income disappear per event, which is why the effect is invisible to individuals and visible to [anyone running a ladder](/posts/f65fdc25/).
 
 ```python
 # what 4 bp of yield is worth, by position size and holding period

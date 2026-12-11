@@ -41,7 +41,7 @@ Set LLC to a mid level (roughly 4 of 8) so the offset is not fought by vdroop co
 
 ## The honest expectation
 
-−120 mV buys about 18 °C and 48 W, and costs 4% multi-core. On a machine that is thermally limited it can be net-positive because the lower temp delays the clock throttle. On a well-cooled one it is a straight 4% loss for lower bills.
+−120 mV buys about 18 °C and 48 W, and costs 4% multi-core. On a machine that is thermally limited it can be net-positive because the lower temp delays the clock throttle. On a well-cooled one it is a straight 4% loss for [lower bills](/posts/9924248d/).
 
 ## Operating notes
 

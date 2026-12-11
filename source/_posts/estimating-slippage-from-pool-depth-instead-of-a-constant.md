@@ -31,7 +31,7 @@ tol_bps = int(impact(dx, r_in) * 10_000) + 30   # 30 bps buffer
 amount_out_min = quote * (1 - tol_bps / 10_000)
 ```
 
-Read reserves with `getReserves()` on V2 or from the V3 state at the tick. Refresh immediately before sending — a stale reserve under-reports impact when someone else traded first.
+Read reserves with `getReserves()` on V2 or from the V3 state at the tick. [Refresh immediately before sending](/posts/59ee7c04/) — a stale reserve under-reports impact when someone else traded first.
 
 ## Concentrated liquidity has a curve
 

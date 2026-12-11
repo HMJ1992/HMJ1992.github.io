@@ -65,7 +65,7 @@ The telemetry row is the one buyers should read carefully. "Visibility into wher
 
 ## The accounting question decides the headline
 
-Retaining ownership for the useful life is a lease in accounting terms, and leases have two very different presentations. A finance lease puts an asset and a liability on the balance sheet and front-loads interest expense. An operating lease keeps the asset off the lessee's balance sheet and spreads the cost evenly. For the vendor, the distinction decides whether revenue arrives at delivery or over four years.
+Retaining ownership for the useful life is a lease in accounting terms, and leases have two very different presentations. A finance lease puts an asset and a liability on the balance sheet and front-loads interest expense. An [operating lease](/posts/f65fdc25/) keeps the asset off the lessee's balance sheet and spreads the cost evenly. For the vendor, the distinction decides whether revenue arrives at delivery or over four years.
 
 That matters to anyone modelling the stock. A shift from hardware sales to retained-ownership contracts moves revenue later, raises working capital, and puts residual value risk on the vendor's books. It can be the right decision for compliance reasons and still be a bad year for free cash flow, and both things will be true at once.
 

@@ -45,7 +45,7 @@ With a $250,000 debit balance, the dollars are allocated across tiers from the b
 - Tier 1 holds the first $100,000.
 - Tier 2 holds the remaining $150,000 (since $250,000 − $100,000 = $150,000, and tier 2 extends to $1,000,000).
 
-Now compute the annual interest on each slice:
+Now compute the [annual interest](/posts/f11b1962/) on each slice:
 
 - Tier 1: $100,000 × 7.33% = **$7,330**
 - Tier 2: $150,000 × 5.83% = **$8,745**

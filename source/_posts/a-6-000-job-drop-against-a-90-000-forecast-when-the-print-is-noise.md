@@ -65,7 +65,7 @@ Markets do not price the number, they price the change in expectations. A miss o
 | Dollar falls, gold up | real-rate repricing | duration trade, not equity trade |
 | Everything moves, then reverts | liquidity, not information | wait for the second hour |
 
-The fourth row is the most common and the least discussed. The first thirty minutes after payrolls are dominated by the reaction to the reaction, and the price at 10:30 is often closer to the pre-print level than the price at 8:31. If you must trade the print, the second hour is where the information is, and it is also where the spread is narrower.
+The fourth row is the most common and the least discussed. [The first thirty minutes after payrolls](/posts/42ccadc8/) are dominated by the reaction to the reaction, and the price at 10:30 is often closer to the pre-print level than the price at 8:31. If you must trade the print, the second hour is where the information is, and it is also where the spread is narrower.
 
 ## What the Fed actually looks at
 

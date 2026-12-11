@@ -105,7 +105,7 @@ Most routers offer a DNS setting that looks like a local resolver and is actuall
 
 That design is fine for a household that wants nothing to do with DNS, and it is the wrong answer when the point is to stop depending on a vendor. A forwarder inherits every jurisdiction problem of its upstream and adds one more party that can see the full query list.
 
-If you want encrypted transport without running a full resolver, the middle path is Unbound forwarding to a DNS-over-TLS upstream you have chosen, with `forward-zone` and `tls-cert-bundle`. You keep the local cache, you get a single place to change upstreams, and you still depend on that upstream. Write down which one, and put the date next to it.
+If you want encrypted transport without running a full resolver, the middle path is Unbound forwarding to [a DNS-over-TLS upstream](/posts/f60389bc/) you have chosen, with `forward-zone` and `tls-cert-bundle`. You keep the local cache, you get a single place to change upstreams, and you still depend on that upstream. Write down which one, and put the date next to it.
 
 ## Running two so you can lose one
 

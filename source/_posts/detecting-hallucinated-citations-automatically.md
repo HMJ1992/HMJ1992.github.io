@@ -31,7 +31,7 @@ def resolves(doi):
 
 arxiv ids resolve against `export.arxiv.org/api/query?id_list=`. Cache results; identifiers do not change.
 
-Real-world pass rates on model-generated reference lists run 55–75%. Roughly a third are pure invention — plausible author names, real journals, sequential volume numbers.
+Real-world pass rates on model-generated reference lists run 55–75%. Roughly a third are pure invention — plausible author names, [real journals](/posts/561a42db/), sequential volume numbers.
 
 ## Support check
 

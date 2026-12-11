@@ -31,7 +31,7 @@ The phrase gets read as "they found something wrong with the numbers". That is n
 
 A material weakness sits in the middle of that ladder. It is a statement about the reliability of the process that produces the numbers, not a statement that the numbers are wrong. Nvidia's filing reiterates the weakness and discloses new risk factors; it does not restate prior periods. Those are different disclosures and the market often prices them the same way for a day or two.
 
-The row that would actually change your model is the fourth. A restatement means a number you used in a valuation is no longer true. A material weakness means the next number might be wrong, which is a reason to widen your error bars, not to rewrite the model.
+The row that would actually change your model is the fourth. A restatement means a number you used in a valuation is no longer true. A material weakness means the next number might be wrong, which is a reason to [widen your error bars](/posts/f1db2aa9/), not to rewrite the model.
 
 ## What the new risk factors do and do not tell you
 

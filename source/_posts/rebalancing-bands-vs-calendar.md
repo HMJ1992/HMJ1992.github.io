@@ -46,7 +46,7 @@ Bands reduce trades and so reduce realised gains. Where a trade is still needed,
 
 ## What not to do
 
-Rebalance a 3% sleeve with a 1% band; commissions and spreads exceed the risk benefit. And never rebalance into a crash with a hard rule that ignores cash — hold a 5% cash buffer and spend it before selling equities into a drawdown.
+Rebalance a 3% sleeve with a 1% band; commissions and spreads exceed the risk benefit. And never rebalance into a crash with a hard rule that ignores cash — hold a [5% cash buffer](/posts/f65fdc25/) and spend it before selling equities into a drawdown.
 
 ## Review cadence
 

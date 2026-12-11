@@ -88,7 +88,7 @@ The [destination IP](/posts/fa3f83be/) row matters more than it looks. Your ISP 
 
 Here is the part that gets glossed over. DoH moves trust; it does not eliminate it. Your queries are now confidential from your ISP but fully visible to whoever runs the DoH endpoint. RFC 8484 Section 8.2 says the server can see the client's IP address, the query, and the response, and can log all of it. The RFC recommends the server minimize logging and avoid correlating queries with client identity, but that is guidance, not enforcement.
 
-To see this concretely, run a local recursive resolver and watch its logs while a DoH client queries through it. On the resolver host:
+To see this concretely, run a [local recursive resolver](/posts/fee79975/) and watch its logs while a DoH client queries through it. On the resolver host:
 
 ```
 sudo tcpdump -i eth0 -n -s 0 -A 'udp port 53 or tcp port 53'

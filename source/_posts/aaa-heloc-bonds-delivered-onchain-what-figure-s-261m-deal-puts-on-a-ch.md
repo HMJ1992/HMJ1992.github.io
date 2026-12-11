@@ -58,7 +58,7 @@ With an 8% equity piece and a 12% mezzanine piece, the senior tranche attaches a
 
 ## Qualified custody changes keys, not credit
 
-MPC custody splits a signing key into shares so that no single machine can move the asset. Qualified custody adds a regulated entity with segregated accounts and audited controls. Both are improvements over a single hot wallet. Neither tells you what happens if the servicer stops reporting or the trustee resigns.
+MPC custody splits a signing key into shares so that no single machine can move the asset. Qualified custody adds a regulated entity with segregated accounts and audited controls. Both are improvements over a [single hot wallet](/posts/873292b4/). Neither tells you what happens if the servicer stops reporting or the trustee resigns.
 
 The operational details are where these structures fail quietly. Ask how shares are held, what the policy engine allows without a second approver, and whether the signing quorum is spread across legal entities or just across machines in one data centre. A three-of-five quorum that all sits behind one cloud account is a single point of failure with a compliance certificate attached.
 

@@ -34,7 +34,7 @@ The bottom row is why this matters. A token issued against a share held in custo
 
 ## The record date is the whole game
 
-Every vote starts with a date, not a ballot. The issuer sets a record date, typically a month or two before the meeting, and only positions held at the close of that date count. Everything downstream — entitlement calculation, ballot distribution, tabulation — is bookkeeping against that snapshot.
+Every vote starts with a date, not a ballot. The issuer sets a [record date](/posts/d62a45fa/), typically a month or two before the meeting, and only positions held at the close of that date count. Everything downstream — entitlement calculation, ballot distribution, tabulation — is bookkeeping against that snapshot.
 
 | Stage | Typical timing before the meeting | Failure mode for a token holder |
 |---|---|---|

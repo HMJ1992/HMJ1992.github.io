@@ -26,7 +26,7 @@ Immich manages the tree; PhotoPrism indexes yours. That inversion is the whole t
 
 ## Faces and search
 
-Immich runs a recognition model per upload and stores embeddings in the vector column, so "photos of Anna at the beach" returns in about 200 ms at 50k assets. PhotoPrism's face clustering is comparable in quality and considerably slower to reindex after a change.
+Immich runs a recognition model per upload and stores embeddings in the vector column, so "photos of Anna at the beach" returns in about [200 ms at 50k assets](/posts/d9156aab/). PhotoPrism's face clustering is comparable in quality and considerably slower to reindex after a change.
 
 ## Resource profile at 50k photos
 

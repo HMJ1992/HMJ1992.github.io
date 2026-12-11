@@ -71,7 +71,7 @@ That jq filter is the whole trick. It drops the medium findings, keeps the ident
 | 2 | Internal API used by one team | 30 days | Network policy, auth in front of the service |
 | 3 | Build-time dependency, not deployed | next release train | Pin the version, track upstream |
 
-The 72-hour window is only credible if the vendor has shipped a fix. For a novel vulnerability with no patch, the honest control is to remove the exposure: turn off the endpoint, put authentication in front of it, or block the code path. A ticket that says "waiting for vendor" for three weeks is not a patch window, it is a decision to accept the risk without writing it down.
+The [72-hour window](/posts/b0f70441/) is only credible if the vendor has shipped a fix. For a novel vulnerability with no patch, the honest control is to remove the exposure: turn off the endpoint, put authentication in front of it, or block the code path. A ticket that says "waiting for vendor" for three weeks is not a patch window, it is a decision to accept the risk without writing it down.
 
 ## Why AI-found bugs cluster
 

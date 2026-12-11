@@ -88,7 +88,7 @@ Failure domain design matters more than drive endurance here. Fourteen drives in
 
 ## The write cliff is where the appliance design earns its price
 
-A QLC drive accepts bursts at SLC-cache speed and then drops to native QLC program speed once the cache fills. On a consumer drive that cliff is a user-visible stall; on an appliance it is a design constraint that the TLC tier exists to absorb.
+[A QLC drive accepts bursts at SLC-cache speed](/posts/3f5b5b53/) and then drops to native QLC program speed once the cache fills. On a consumer drive that cliff is a user-visible stall; on an appliance it is a design constraint that the TLC tier exists to absorb.
 
 | Phase | Typical behaviour | Consequence |
 |---|---|---|

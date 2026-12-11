@@ -28,7 +28,7 @@ Four metrics, three statistics each, all reported per query where a query means 
 | Water evaporated generating the electricity (U.S. sites) | 0.91 mL | 11 mL | 11 mL |
 | CO₂ equivalent (U.S. sites) | 0.15 g | 1.5 g | 1.5 g |
 
-Read the units before you read the values. Watt-hours per query, millilitres per query, grams per query. Not [per token](/posts/5a2dad84/), not per conversation, not per user per month. Every bad comparison you have seen in the last two years comes from someone converting one of these into another without saying so.
+Read the units before you read the values. [Watt-hours per query](/posts/347ebab6/), millilitres per query, grams per query. Not [per token](/posts/5a2dad84/), not per conversation, not per user per month. Every bad comparison you have seen in the last two years comes from someone converting one of these into another without saying so.
 
 The report also warns that the three statistics for each metric are separate medians of separate distributions and must not be added together. Data-center water and generation water are listed separately because only U.S. sites are in the second row — the grid mix that sets generation water does not exist as a single number globally.
 

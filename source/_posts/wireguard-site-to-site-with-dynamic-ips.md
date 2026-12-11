@@ -56,7 +56,7 @@ sysctl -w net.ipv4.ip_forward=1
 iptables -t nat -A POSTROUTING -o wg0 -j MASQUERADE
 ```
 
-Both LANs route to each other through the relay. Traffic is decrypted at the relay — [fine for a homelab](/posts/b1a2cd98/), not for a compliance boundary.
+Both LANs route to each other through the relay. Traffic is decrypted at the relay — [fine for a homelab](/posts/b1a2cd98/), not for a [compliance boundary](/posts/f60389bc/).
 
 ## Hardening
 

@@ -38,7 +38,7 @@ Divide the reported totals and the shape of the operation comes into focus: abou
 
 ## The egress trail an agent leaves
 
-Agents are noisy in ways human attackers are not. The traffic is bursty, the user agent strings are unusual, and the operator has to reach a model API from somewhere. None of that is proof on its own, but three signals together are enough to open a ticket.
+Agents are noisy in ways human attackers are not. The traffic is bursty, the user agent strings are unusual, and [the operator has to reach a model API from somewhere](/posts/1daf089d/). None of that is proof on its own, but three signals together are enough to open a ticket.
 
 | Signal | Where to look | What it looks like |
 |---|---|---|

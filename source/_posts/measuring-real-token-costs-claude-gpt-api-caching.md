@@ -31,7 +31,7 @@ That means a cache write costs 25% more than an uncached input token, and a cach
 | 1h cache write | $4.00 | $8.00 | $0.20 |
 | Cache hit / refresh | $0.10 | $0.20 | $0.01 |
 
-All figures USD per million tokens, from the published pricing tables. Note the Haiku row: prompts over 100,000 tokens jump to $0.50 input and $2.50 output, a 5x step change that is easy to trip with a large retrieved context.
+All figures USD per million tokens, from the published pricing tables. Note the Haiku row: prompts over 100,000 tokens jump to $0.50 input and $2.50 output, a 5x step change that is easy to trip with a [large retrieved context](/posts/010d3dd1/).
 
 ## What the usage block actually tells you
 

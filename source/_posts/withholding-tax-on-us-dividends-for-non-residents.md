@@ -32,7 +32,7 @@ The result is the same 15% either way on US-source dividends, but the Irish fund
 
 ## Estate tax
 
-US situs assets over $60,000 are exposed to US estate tax at up to 40% for non-residents without a treaty estate provision. Irish-domiciled ETFs are not US situs. For a long-horizon portfolio this is usually the deciding factor, not the 15 points of withholding.
+US situs assets over $60,000 are exposed to US estate tax at up to 40% for non-residents without a treaty estate provision. Irish-domiciled ETFs are not US situs. For a [long-horizon portfolio](/posts/9d2c5e18/) this is usually the deciding factor, not the 15 points of withholding.
 
 ## The paperwork
 

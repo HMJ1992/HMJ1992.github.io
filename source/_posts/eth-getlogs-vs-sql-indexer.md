@@ -21,7 +21,7 @@ The task was simple on paper: get every ERC-20 `Transfer` event for a specific t
 
 ## How eth_getLogs actually behaves
 
-`eth_getLogs` takes a filter object with `fromBlock`, `toBlock`, `address`, and `topics`. It returns an array of log objects — `address`, `topics`, `data`, `blockNumber`, `transactionHash`, `logIndex`, and so on. It is a stateless JSON-RPC call, so there is no cursor, no pagination, and no server-side state between requests. You ask for a range, you get everything in it or you get an error.
+`eth_getLogs` takes a filter object with `fromBlock`, `toBlock`, `address`, and `topics`. It returns an array of log objects — `address`, `topics`, `data`, `blockNumber`, `transactionHash`, `logIndex`, and so on. It is a [stateless JSON-RPC call](/posts/b7de1e45/), so there is no cursor, no pagination, and no server-side state between requests. You ask for a range, you get everything in it or you get an error.
 
 The filter is the only lever you have. For ERC-20 Transfers the topic filter is the keccak hash of `Transfer(address,address,uint256)`, which is `0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef`. The `from` and `to` addresses sit in `topics[1]` and `topics[2]` as 32-byte left-padded values; the amount is in `data`. A minimal curl call looks like this:
 

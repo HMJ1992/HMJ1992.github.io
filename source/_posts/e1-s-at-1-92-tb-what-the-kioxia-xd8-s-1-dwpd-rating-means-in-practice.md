@@ -19,7 +19,7 @@ Those numbers are a coherent design statement: this is a read-optimized drive in
 
 ## The number that matters is the write budget
 
-Endurance ratings are quoted as drive writes per day over a warranty period, and the conversion to a steady-state throughput is trivial but rarely done:
+[Endurance](/posts/bea48ae9/) ratings are quoted as drive writes per day over a warranty period, and the conversion to a steady-state throughput is trivial but rarely done:
 
 ```
 bytes/day = capacity × DWPD
