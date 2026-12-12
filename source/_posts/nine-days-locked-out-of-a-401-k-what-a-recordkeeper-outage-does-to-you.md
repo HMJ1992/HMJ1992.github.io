@@ -3,8 +3,6 @@ title: "Nine Days Locked Out of a 401(k): What a Recordkeeper Outage Does to You
 date: 2026-12-12 10:02:40
 updated: 2026-12-12 10:02:40
 tags:
-  - retirement
-  - outage
   - security
 categories:
   - Investing
@@ -85,3 +83,25 @@ Add a fourth question if you were mid-transaction when access stopped: what stat
 ## The check to run the week access returns
 
 Log in and verify four lines before you do anything else: the contribution amounts for each pay period in the outage window, the investment dates attached to them, any pending transaction that was queued, and your beneficiary designations. Then change your password if the provider has not forced it, and check that the contact email on file is still yours — an attacker who got into a recordkeeper often starts by changing where statements go.
+
+## FAQ
+
+**What still works during a recordkeeper outage?**
+
+Payroll deferrals continue because they are a payroll instruction, and your balance keeps moving with the market because holdings are custodied and priced daily. What stops is anything needing a human on the other side: rebalancing, loans, hardship withdrawals, rollovers, beneficiary updates, and usually address or bank changes. Check one payslip for the deferral line.
+
+**Who should I contact during a 401(k) recordkeeper outage?**
+
+Your first call is HR, not the provider, because your employer is the plan fiduciary and can open a case as a plan-level issue rather than as one of thousands of individual tickets. HR can ask for a plan-level status, a remediation timeline, and a written statement about contributions in transit.
+
+**Can a missed 401(k) loan payment during an outage be treated as a distribution?**
+
+Yes. An outstanding loan unpaid past the plan's cure period can be treated as a distribution, with tax and a possible early-withdrawal penalty attached. Ask HR in writing whether loan repayments in the outage window were credited and whether any cure period has been extended, and keep the payslips showing the deduction left your salary.
+
+**What should I check when portal access returns?**
+
+Verify four lines before anything else: contribution amounts for each pay period in the outage window, the investment dates attached to them, any pending transaction that was queued, and your beneficiary designations. Then change your password if the provider has not forced it, and confirm the contact email on file is still yours.
+
+**How do I protect myself from phishing during a recordkeeper outage?**
+
+Navigate to the portal by typing the address, never from a message, and treat any request for your plan PIN, one-time code, or full account number as hostile. A provider restoring service does not need your credentials to do it. Outages produce messages offering to "restore access" or "verify your identity to release your balance."

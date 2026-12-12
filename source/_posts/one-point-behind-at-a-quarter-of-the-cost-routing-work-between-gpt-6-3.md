@@ -3,9 +3,8 @@ title: "One Point Behind at a Quarter of the Cost: Routing Work Between GPT-6.3 
 date: 2026-12-12 09:34:40
 updated: 2026-12-12 09:34:40
 tags:
-  - llm
+  - local llm
   - cost
-  - routing
 categories:
   - AI
 keywords: "llm, cost, routing, one point behind at a quarter of the cost routing work between gpt 6 3"
@@ -83,3 +82,25 @@ That is a useful boundary. If your work has a verifier, whether a test suite, a 
 The last row is the one people skip. A 400K-token request billed at the high rate costs $6.40 in input alone; the same 400K split into two 200K requests costs $1.60 each at the low rate, $3.20 total. The tiered rate doubles the price of every token in the request because one token crossed a line, so the fix is to stay under the line rather than to trim a few thousand tokens above it. Split at a semantic boundary — a document, a file, a section — not at an arbitrary token count, or you trade a pricing cliff for a comprehension cliff.
 
 Log two things per task from today: total input tokens including cache reads, and whether the task had an automatic verifier. Those two fields, not a leaderboard rank, decide which of the two models should have handled it.
+
+## FAQ
+
+**Why does GPT-6.3 Astra cost more when input passes 272K tokens?**
+
+Tiered pricing applies the higher rate — $16 per million input and $60 per million output — to the entire request once input exceeds 272K tokens, not just the excess. A 270K-token request costs $2.16 in input; a 280K-token request costs $4.48. The fix is to split at a semantic boundary and stay under the line.
+
+**Is GPT-6.3 Astra worse than the older flagship?**
+
+It scores 64 on the Artificial Analysis Intelligence Index against 65 for the older flagship, a one-point gap. The gap is narrowest on production work like FrontierCode-AA (48% against 49%) and widens on hard reasoning without a verifier, such as CritPt v2 (72% against 77%). Where a test harness exists, the cheaper model can try twice for less than one attempt of the expensive one.
+
+**When should persistent reasoning mode be enabled?**
+
+Enable it per task class, only for long-horizon work where the model can iterate against an automatic check, such as coding with a test harness. It scores 63 in that mode at roughly three times the cost of max effort, about $18 per task. It gains four points on FrontierCode-AA but loses four on Terminal-Bench-Science.
+
+**What is Astra's hallucination rate compared with the older flagship?**
+
+Astra's hallucination rate on AA-Omniscience is 64%, five points above its predecessor and above the older flagship at 59%. The model abstains less often, so more answers are confident guesses. Route anything cited verbatim to the model that abstains, or add a retrieval-and-verify step behind the cheap model.
+
+**What two metrics should be logged per task to decide routing?**
+
+Log total input tokens including cache reads, and whether the task had an automatic verifier. Those two fields decide which model should handle a task, not leaderboard rank. Cache reads and writes account for $4.28 of Astra's $6.13 cost per task, so context volume drives the bill.

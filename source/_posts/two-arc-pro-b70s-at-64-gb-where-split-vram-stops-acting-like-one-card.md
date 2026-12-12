@@ -4,8 +4,6 @@ date: 2026-12-12 10:16:40
 updated: 2026-12-12 10:16:40
 tags:
   - gpu
-  - vram
-  - inference
 categories:
   - Hardware
 keywords: "gpu, vram, inference, two arc pro b70s at 64 gb where split vram stops acting like one card"
@@ -85,3 +83,25 @@ Sixty-four gigabytes across two cards is not the same product as 64 GB on one ca
 The resale picture matters too, and it is the part a build guide cannot tell you. Workstation cards hold value differently from consumer cards: fewer buyers, longer cycles, and a market that prices them against whatever the next generation costs new. Two cards also means two resale events, and a buyer who wants one card is not a buyer for your pair.
 
 The machine is at its best doing inference on one sharded model at a time, with a power budget you can measure and a price that undercuts the alternatives. Buy it for that. If the plan is to run two different models concurrently, remember that each one has to fit inside 32 GB, and the second card is no help at all.
+
+## FAQ
+
+**Why doesn't 64 GB of VRAM from two Arc Pro B70s work like one 64 GB card?**
+
+VRAM is decided per card, not in total. Each model must fit inside 32 GB, so the machine runs models that shard evenly and refuses ones that do not. Anything needing a single address space behaves worse here than the combined number suggests.
+
+**What size model fits in two 32 GB Arc Pro B70 cards?**
+
+A 70B dense model at 4-bit is about 35 GB, roughly 18 GB per card, leaving about 14 GB per card for KV cache and activations. A 120B dense model at about 60 GB is marginal, and its KV cache pushes it over.
+
+**Does the x8/x8 PCIe split bottleneck tensor parallelism?**
+
+Mostly not at batch size one. The all-reduce for an 8,192-wide hidden state in 16-bit is about 2.6 MB per token across 80 layers, well under a tenth of a millisecond at 32 GB/s against tens of milliseconds of compute. PCIe becomes the constraint when you batch, not when you chat.
+
+**Why is a 1200 W power supply needed for two Arc Pro B70s?**
+
+The two cards draw 542 W at their configured limits before the CPU, drives and fans, putting the system around 800 W at full load. A 1200 W Platinum unit runs near 67% of rating there, which is the efficient band and leaves headroom for transient spikes.
+
+**How long does a model take to load over 10GbE on this build?**
+
+Model loads over 10GbE run at roughly 1.1 GB/s, so a 40 GB model takes about 36 seconds to fetch. A cold start after a reboot is a minute rather than fifteen seconds.

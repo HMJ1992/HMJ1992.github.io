@@ -13,7 +13,7 @@ abbrlink: d7da0a7b
 ---
 **Bottom line:** Strive's 8-K puts its latest purchase at about $45,650 per coin, below the mark at the time of filing, and that gap — not the headline size of the purchase — is the number shareholders are actually paying for.
 
-The Block reported on 7 December that Strive bought 758 BTC for approximately $34.6 million between 28 November and 6 December, according to an 8-K filed with the SEC that morning. The purchase takes its treasury to 44,210 BTC once settled, which the article values at $2.1 billion. That places Strive second among public holders behind Strategy's 853,000 BTC, ahead of Twenty One at 44,035 and Metaplanet at 44,000.
+The Block reported on 7 December that Strive bought 758 BTC for approximately $34.6 million between 28 November and 6 December, according to an 8-K filed with the SEC that morning. The purchase takes its [treasury](/posts/6ccaf592/) to 44,210 BTC once settled, which the article values at $2.1 billion. That places Strive second among public holders behind Strategy's 853,000 BTC, ahead of Twenty One at 44,035 and Metaplanet at 44,000.
 
 Four numbers, and only one of them is a fact about the company rather than about the market. The coins are a fact. The dollars are a fact. The average price is a division. The $2.1 billion is a mark that moves every time the price does, which means the "discount" implied by the first three is the only part of the story that survives the week.
 
@@ -32,7 +32,7 @@ The 3.9 percent is not alpha. It is what happens when you buy over nine days dur
 
 ## Why a discount on the coins is not a discount for you
 
-The purchase was funded by selling something, and for a treasury company that something is usually equity. Every share issued to buy bitcoin moves the [coins per share](/posts/8f5c0c4f/) down, and the coins per share is the only metric that compounds for a holder who is not selling.
+The purchase was funded by selling something, and for a treasury company that something is usually equity. Every share issued to buy bitcoin moves the [coins per share](/posts/8f5c0c4f/) down, and the [coins per share](/posts/64bf2b64/) is the only metric that compounds for a holder who is not selling.
 
 So the arithmetic that matters is not dollars per coin. It is coins per share, measured quarter over quarter.
 

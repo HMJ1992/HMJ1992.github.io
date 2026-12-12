@@ -60,7 +60,7 @@ Bulk offline transcription of already-published podcasts, [overnight batch jobs]
 
 ## What to instrument
 
-Log duration, model, RTF and WER on a rolling labelled sample. A rising RTF with a flat WER is thermals or contention; a falling WER with rising RTF means someone bumped the model. Both are invisible if you only chart throughput.
+Log duration, model, RTF and WER on a rolling labelled sample. A rising RTF with a flat WER is thermals or contention; a falling WER with rising RTF means someone bumped the model. Both are invisible if you only chart [throughput](/posts/459105a4/).
 
 ## Designing the measurement
 

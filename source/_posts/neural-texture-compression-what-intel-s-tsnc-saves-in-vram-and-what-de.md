@@ -3,9 +3,7 @@ title: "Neural Texture Compression: What Intel's TSNC Saves in VRAM and What Dec
 date: 2026-12-12 10:23:40
 updated: 2026-12-12 10:23:40
 tags:
-  - textures
   - gpu
-  - compression
 categories:
   - Hardware
 keywords: "textures, gpu, compression, neural texture compression what intel s tsnc saves in vram and what de"
@@ -79,3 +77,25 @@ That has a practical consequence for adoption. You cannot drop TSNC into a pipel
 Take one material set from a project you know. Encode it with the TSNC tools, decode it, and measure three things: peak signal-to-noise on the albedo, angular error on the normals, and the shader cost of a decode-then-filter path against the sampler version. The first two decide whether it looks right; the third decides whether the bandwidth you saved survives contact with the frame budget.
 
 Intel's claim is about footprint, and footprint is the easy half. The hard half is that the hardware filtering you gave up was free, and the replacement is not.
+
+## FAQ
+
+**How much VRAM does TSNC save compared with BC7?**
+
+Intel's TSNC claims up to 18× smaller footprint than uncompressed textures, working out to roughly 1.8 bits per texel against BC7's 8. In practice, a five-map 4K PBR material set that costs about 112 MB in BC7 costs about 25 MB at the claimed ratio.
+
+**Why can't TSNC textures use hardware filtering?**
+
+Block-compressed formats are decoded in the texture units, which also perform bilinear taps, anisotropic samples and mip selection on data that stays compressed until sampling. A neural codec breaks that: the data must be decoded in a shader before it can be filtered, so filtering becomes arithmetic you write rather than a sampler state you set.
+
+**What platforms does the TSNC SDK currently support?**
+
+The build scripts target Windows 11 and Direct3D 12, with Arc B series as the focus and most functionality working on A series and on AMD and NVIDIA hardware. On Linux, the encoder and decoder tools are usable now for offline work, while the real-time path waits for a Vulkan implementation.
+
+**Why is the compression ratio measured per texture set rather than per texture?**
+
+Neural codecs win on material sets because the channels are correlated: albedo, roughness and ambient occlusion describe the same surface, so a network seeing all of them can spend bits where the set disagrees. A single albedo map has no such structure, which is why block formats plateau around four to one for colour data.
+
+**What should I measure before trusting the 18× figure?**
+
+Encode one material set from a known project with the TSNC tools, decode it, and measure peak signal-to-noise on the albedo, angular error on the normals, and the shader cost of a decode-then-filter path against the sampler version. The first two decide whether it looks right; the third decides whether the saved bandwidth survives the frame budget.

@@ -3,9 +3,7 @@ title: "PDF Text Layers Against Portable Markdown: What Page Extraction Costs in
 date: 2026-12-12 09:41:40
 updated: 2026-12-12 09:41:40
 tags:
-  - rag
-  - pdf
-  - tokens
+  - ai
 categories:
   - AI
 keywords: "rag, pdf, tokens, pdf text layers against portable markdown what page extraction costs i"
@@ -84,3 +82,25 @@ Portable Markdown's answer to this is structural rather than statistical: the ta
 If a supplier offers you a `.pmd`, ask three questions. Does the file carry its fonts and images, or does it reference paths that will break on your machine. Is the layout expressed in whole numbers, so that two renderers agree, or is it a hint that each renderer interprets differently. And can it emit a tagged PDF, because the accessibility review will happen whether or not you planned for it.
 
 A no on any of those means you have received a document with a proprietary renderer dependency, which is a worse position than a PDF. The format is only worth adopting where you control both ends.
+
+## FAQ
+
+**What is Portable Markdown and how does it differ from PDF?**
+
+Portable Markdown is a format that reads as text and prints as pages: Markdown plus a small CSS subset, with fonts and images embedded and a layout model specified in whole numbers so the same file breaks into the same lines and pages on every machine. A PDF is a print format with a text layer bolted on, so feeding a model requires an extraction step that Portable Markdown removes.
+
+**Why does extracting text from a PDF cost tokens?**
+
+Extraction from a PDF text layer is not free and not deterministic across tools. Column interleaving, running headers and footers repeated on every page, hyphenated line breaks, ligatures, and tables flattened into one token stream all add overhead. A footer of twelve words on twenty pages is 240 words of noise that lands between the sentences you care about.
+
+**How do I measure extraction overhead on my own documents?**
+
+Run a per-page token proxy on your files: count pages with pdfinfo, extract words with pdftotext, and divide. Anything above about 600 words per page on a document you know to be sparse is extraction noise, not content. Compare against the same document read as plain text and the delta is your boilerplate tax.
+
+**Why are page boundaries bad for chunking?**
+
+Retrieval quality is decided at the chunk boundary before the model sees anything, and pages are the wrong unit. A table spanning a page break becomes two fragments that each look like garbage, and a sentence hyphenated across the break loses a word in the middle. With Portable Markdown you chunk on Markdown structure — headings, list items, table rows — so fragments match what a human wrote on purpose.
+
+**Can I replace all my PDFs with Portable Markdown?**
+
+No. Signatures are reserved space with no specification yet, so anything needing a legally recognised signature stays on PDF. The build tooling targets Windows 11 and Direct3D 12 today, and a format nobody else has heard of is a format your counterparties will send you as a PDF anyway. Consume PDFs; produce Portable Markdown for documents you generate and control.

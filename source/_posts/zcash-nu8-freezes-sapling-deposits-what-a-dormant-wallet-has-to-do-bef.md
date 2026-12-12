@@ -3,9 +3,7 @@ title: "Zcash NU8 Freezes Sapling Deposits: What a Dormant Wallet Has to Do Befo
 date: 2026-12-12 09:55:40
 updated: 2026-12-12 09:55:40
 tags:
-  - zcash
   - privacy
-  - upgrade
 categories:
   - Crypto & Web3
 keywords: "zcash, privacy, upgrade, zcash nu8 freezes sapling deposits what a dormant wallet has to do bef"
@@ -87,3 +85,25 @@ The second line is the one worth keeping: the chain name tells you whether you a
 Find out where your ZEC actually is. A wallet that shows a balance without telling you which pool it is in is not answering the question; both major wallets expose the pool breakdown, and a shielded balance is either Sapling or Orchard. If it is Sapling, withdraw and re-shield into Orchard, or move to a transparent Bonsai address after activation if you are willing to trade privacy for post-quantum safety.
 
 If you run a node, update now rather than at activation. Following the test network for a week is the cheapest way to find out that your monitoring, your RPC clients, and your backup scripts all survive a version 7 transaction format, and the failure you do not want is discovering that at mainnet height with a wallet that cannot parse blocks.
+
+## FAQ
+
+**What does the NU8 upgrade change for Zcash?**
+
+NU8 activates post-quantum Bonsai signatures for transparent addresses, introduces version 7 transactions, and freezes new deposits into the old Sapling shielded pool. Withdrawals from Sapling still work. Node operators need zebrad 8.0.0-rc.0 or Zakura 1.9.3 to follow the upgraded network. The upgrade went live on public testnet on 11 December, with mainnet expected the following week.
+
+**Can I still withdraw ZEC from Sapling after NU8?**
+
+Yes. The freeze stops new deposits into Sapling, but withdrawals keep working, so the protocol does not strand your coins. What changes is the cost of waiting: a migration after the freeze is still possible, but every migration publishes the amount on-chain by design. Moving before you forget is the practical advice.
+
+**How much ZEC is still in the Sapling pool?**
+
+About 2% of all ZEC still sits in Sapling, according to a Shielded Labs post that founder Zooko Wilcox amplified. Coins there tend to be either recently received or forgotten, and the forgotten ones are the risk. That post sets out a migration path for exactly this situation.
+
+**How long does a Bonsai signature take on a hardware wallet?**
+
+About 24 seconds, according to Zakura, against nearly 11 minutes for an existing standardized alternative. That is fast for a hash-based scheme and slow for a payment. A wallet that batches many inputs into one transaction signs each input, so the wait multiplies with the number of UTXOs.
+
+**What should I do before the Zcash mainnet activation?**
+
+Find out which pool your ZEC is in, since a shielded balance is either Sapling or Orchard. If it is Sapling, withdraw and re-shield into Orchard, or move to a transparent Bonsai address after activation if you will trade privacy for post-quantum safety. If you run a node, update now and follow testnet for a week rather than updating at activation.

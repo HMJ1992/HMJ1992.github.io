@@ -90,7 +90,7 @@ PubMed adds a second signal that Crossref does not carry: the publication type f
 | Correction | Crossref `update-to` with type correction | months |
 | Silent replacement | nowhere | never |
 
-The last row is the reason you keep a copy of the PDF. If the paper you cite today is not the paper that existed when the video was made, you want the version you actually read.
+The last row is the reason you [keep a copy of the PDF](/posts/80b84253/). If the paper you cite today is not the paper that existed when the video was made, you want the version you actually read.
 
 ## Scoring a video instead of a claim
 

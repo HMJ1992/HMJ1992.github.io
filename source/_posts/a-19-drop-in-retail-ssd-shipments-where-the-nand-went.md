@@ -97,7 +97,7 @@ So do not plan around it. Plan around what you can observe.
 | Fab capacity announcements | Earnings calls | Two to four quarters before it reaches a shelf |
 | Retail clearance SKUs | Continuous | Old stock clearing, not a price regime change |
 
-Check the enterprise contract price each quarter, because that is the number that decides your retail price next quarter. Price your build per usable terabyte rather than per drive, because the layout decision dominates the timing decision. And if you are buying for a homelab rather than a workstation, buy the redundancy you actually need before you buy the capacity you want — a 19% shipment drop is a price event, and price events punish the layout that spends the most drives on parity.
+Check the enterprise [contract price](/posts/074cc73b/) each quarter, because that is the number that decides your retail price next quarter. Price your build per usable terabyte rather than per drive, because the layout decision dominates the timing decision. And if you are buying for a homelab rather than a workstation, buy the redundancy you actually need before you buy the capacity you want — a 19% shipment drop is a price event, and price events punish the layout that spends the most drives on parity.
 
 ## FAQ
 

@@ -3,8 +3,6 @@ title: "Audiobookshelf and Calibre-Web NextGen: Where Two Libraries Stop Agreein
 date: 2026-12-12 10:30:40
 updated: 2026-12-12 10:30:40
 tags:
-  - audiobookshelf
-  - calibre
   - storage
 categories:
   - Self-Hosted
@@ -100,3 +98,25 @@ Request services are the opposite of this principle and that is why the advice i
 Do not start a new installation on Readarr; it is retired. Do not add a request service on day one: Shelfmark's approval queue is worth having when somebody other than you is asking for books, and it is one more service to patch before then. And do not ask a Kindle household to switch readers because the self-hosted web reader is nicer, because the switching cost lands on the person who least wants to hear about it.
 
 Invite the listeners first. They are the ones who get a new app, and they are the ones whose complaints will tell you whether the sync is actually working.
+
+## FAQ
+
+**Do Audiobookshelf and Calibre-Web NextGen sync reading position with each other?**
+
+No. Audiobookshelf tracks position per user and per device with sync, while Calibre-Web NextGen tracks only the web reader position. Reading a chapter and then listening to the next one on a drive leaves two positions that neither system knows about. This is a product decision nobody has made for you, not a configuration detail.
+
+**How much disk space do 500 audiobooks need compared with 500 EPUBs?**
+
+At 64 kbps, a 12-hour audiobook is roughly 340 MB, so 500 titles come to about 170 GB. At 128 kbps the same library is about 345 GB. The same 500 books as EPUBs are a few gigabytes at most, so the audiobook side is the one that needs a real disk and a backup policy.
+
+**Why can't a Kindle's reading position come back to Calibre-Web NextGen?**
+
+Calibre-Web NextGen can send a DRM-free EPUB to a Kindle by email, but it cannot retrieve the Kindle's reading position. Amazon does not expose that, so the position stays on the device while the server's web reader stays wherever you left it. No amount of self-hosting fixes this because the missing piece is on Amazon's side.
+
+**How should audiobook folders be named and laid out for Audiobookshelf?**
+
+Use one directory per book with the audio files inside, because Audiobookshelf's scanner treats the folder as the book. Flatten the layout and you get one book per track. Keep the narrator in the audiobook folder name and the edition in the ebook metadata as a naming convention you apply at import and never deviate from.
+
+**What test shows whether the Audiobookshelf setup actually works?**
+
+Download a title, put the phone in airplane mode, play it, then reconnect and check whether the position appears on a second device. This exercises authentication, offline storage, sync and the conflict resolution path in one go, and it fails loudly on the parts that only break when the network is bad. Do the same for reading by sending one EPUB to a Kindle before importing anything else.

@@ -4,7 +4,6 @@ date: 2026-12-12 09:48:40
 updated: 2026-12-12 09:48:40
 tags:
   - bitcoin
-  - wallets
   - security
 categories:
   - Crypto & Web3
@@ -89,3 +88,25 @@ The recovery phrase being unaffected is worth repeating, because the instinct af
 Update the app even if you believe you never spent from Taproot, because the cost is a few minutes and the version number is the only reliable record of what your device did. Then export your addresses and count signatures per address; the script above is enough to sort the list.
 
 If you are in scope, move first and investigate second. Ledger's advisory language — treat the whole account as potentially at risk — is the correct posture for a key that has already signed sixty times, and the on-chain record shows that funds taken in this pattern have not moved, which means tracing is possible but recovery is not something to plan around.
+
+## FAQ
+
+**Does the Ledger Taproot flaw affect bc1q or legacy addresses?**
+
+No. Native SegWit (`bc1q`), nested SegWit (`3`), legacy (`1`), and receive-only Taproot addresses are all explicitly out of scope. Only Taproot accounts that were spent from using a Bitcoin app older than 2.6.0 are affected. For most Ledger users, the correct response is to update the app and stop worrying.
+
+**How many signatures put a Taproot address in the observed attack pattern?**
+
+Galaxy Research identified around 52,000 addresses that had signed roughly 55 or more inputs before the fix, and the 22 addresses actually drained between 1 and 10 December had each signed 61 or more inputs. Ledger's own threshold is stricter: any spend from `bc1p` on an old app version puts the whole account in scope, regardless of signature count.
+
+**Can I just move funds to the next address in the same Taproot account?**
+
+No. Ledger explicitly says the next address in the same Taproot account is not a safe destination, because a new address in that account still shares the same key lineage. The minimum acceptable action is a different account or a `bc1q` address; anything beyond that means moving to a new seed generated on the updated device.
+
+**What order should I update and move funds in?**
+
+Update Ledger OS first if needed, then the Bitcoin app to 2.6.0, and only then move funds. Moving funds on an old app version signs the transaction with the same code you are trying to escape. Pay enough fee to confirm within the next few blocks so the migration does not sit in the mempool.
+
+**What should Nano S owners do about Taproot funds?**
+
+The Nano S cannot run the newer app, so owners should move Taproot funds immediately to a native SegWit account, pay a fee high enough to confirm quickly, verify the destination on the device screen, and not use Taproot on that account again. Verifying on the device display protects against clipboard replacement malware during a hurried migration.

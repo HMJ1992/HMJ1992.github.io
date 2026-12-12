@@ -3,9 +3,7 @@ title: "Nvidia Retaining Ownership of Vera Rubin: What a Lease Model Does to Rep
 date: 2026-12-12 10:09:40
 updated: 2026-12-12 10:09:40
 tags:
-  - nvidia
-  - revenue
-  - leasing
+  - investing
 categories:
   - Investing
 keywords: "nvidia, revenue, leasing, nvidia retaining ownership of vera rubin what a lease model does to re"
@@ -84,3 +82,25 @@ The financial effect is a byproduct. If the goal were capital efficiency, Nvidia
 Watch four lines rather than the headline number: capital expenditures, because that is where the hardware cost lands; the depreciation expense and the assumed useful life, because a longer life flatters earnings on owned assets; any disclosure about operating lease income and its term structure; and segment margin, because a mix shift toward leasing shows up as margin compression before it shows up as revenue growth.
 
 Then compare the fiscal 2028 revenue hit against the capex added in 2027. If the deferred revenue is real, the capex line grows first, by a lot, and the revenue catches up over the following years. If the capex grows and the recurring revenue does not appear on schedule, the "modest hit" was a description of the first year of a much longer problem.
+
+## FAQ
+
+**Why would Nvidia lease chips instead of selling them?**
+
+The stated purpose is to stop chips being diverted and resold. Retaining ownership keeps the asset traceable for its entire useful life, which Jensen Huang described as an end-to-end compliance model. The financial effect is a byproduct of that control mechanism.
+
+**How does leasing change when Nvidia recognises revenue?**
+
+A sale recognises revenue when control transfers, roughly at delivery, and the buyer carries depreciation. A lease recognises revenue over the term, and the lessor carries the asset and its depreciation. Same hardware and customer, two different shapes on the income statement.
+
+**Does leasing actually reduce Nvidia's total revenue?**
+
+No, it defers and stretches it. In the first year of a lease-heavy model revenue is lower than under a sale, but in years three through five it is higher than the sale-only baseline, which has nothing left to recognise. Whether the cumulative total is higher depends on the lease rate and how long the asset stays revenue-generating.
+
+**What risks does Nvidia take on by retaining ownership?**
+
+Ownership concentrates three risks on the seller: utilization risk, because an idle leased rack still depreciates; residual value risk, because the resale market is set by the next generation's price-performance; and counterparty risk, because a regional cloud that cannot pay becomes a leasing problem rather than a lost sale.
+
+**What should readers watch for in Nvidia's filings?**
+
+Watch four lines rather than the headline number: capital expenditures, where the hardware cost lands; depreciation expense and the assumed useful life; disclosure about operating lease income and its term structure; and segment margin, because a mix shift toward leasing shows up as margin compression before revenue growth.

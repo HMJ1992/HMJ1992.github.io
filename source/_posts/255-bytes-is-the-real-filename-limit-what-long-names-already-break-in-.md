@@ -4,8 +4,6 @@ date: 2026-12-12 10:37:40
 updated: 2026-12-12 10:37:40
 tags:
   - linux
-  - filesystem
-  - backups
 categories:
   - Self-Hosted
 keywords: "linux, filesystem, backups, 255 bytes is the real filename limit what long names already break in "
@@ -84,3 +82,25 @@ Check the destination before the tree grows. A quick way is to create a file wit
 ## What to do this week
 
 Run the scan above on your two most important trees — photos and documents — and fix anything over 140 bytes by shortening the name and keeping the full title in metadata. Then check your backup tool's behaviour with one deliberately long name in a scratch directory: create it, back it up, restore it, and diff the file count. A restore that completes with fewer files than it started with is the failure this whole discussion is about, and it is better to find it on a test directory than on the night you need the archive.
+
+## FAQ
+
+**Why is the filename limit 255 bytes instead of 255 characters?**
+
+The 255 limit is measured in bytes, not characters. A Chinese filename reaches the wall at about 85 characters and an emoji at about 63, because UTF-8 uses three bytes per common Han character and four per emoji. A title that looks like 90 characters can therefore exceed the limit.
+
+**Why does Linus Torvalds propose 1 kB instead of 255 bytes?**
+
+Windows caps a component at 255 UTF-16 units, and translated to UTF-8 that can reach 765 bytes. Since 765 is an awkward number, Torvalds proposes 1 kB including the terminating zero. Enforcing 255 would make existing Windows-origin trees unreadable on Linux.
+
+**Where do long filenames break first in a backup setup?**
+
+They break in the layer that must represent the name in a different container: tar archives, zip files, rsync to an SMB share, a restic snapshot restored onto eCryptfs, or a Git checkout with a different encoding assumption. The failure modes are quiet — tar truncates and warns, and a restore can complete with fewer files than the backup had.
+
+**What filename length should I keep my files under?**
+
+Keep the longest component in any tree under 140 bytes, which survives eCryptfs and every UTF-8 filesystem in common use. That is a naming policy you can enforce today with a pre-commit check or a cron job. If a test file with a 240-byte name fails to land or restore on your backup target, your policy needs to be shorter than 240 bytes.
+
+**How do I find filenames that are risky for backups?**
+
+Run a scan that lists every path component over 200 bytes, which catches names that are legal today but will collide with the proposed limit, with eCryptfs, or with a Windows destination. Run it against your photos and documents trees and shorten anything over 140 bytes, keeping the full title in metadata. Then test one deliberately long name through a full backup and restore.
