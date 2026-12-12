@@ -34,7 +34,7 @@ The Sapling change is the one with a deadline attached. Deposits into the old sh
 
 ## The 2% problem is a dormancy problem
 
-Two percent sounds small until you ask who holds it. Coins in Sapling tend to be either recently received or forgotten, and the forgotten ones are the risk: a wallet restored once in 2021, an exchange withdrawal that went to a shielded address and was never touched again, a paper backup whose owner reads the news twice a year.
+Two percent sounds small until you ask who holds it. Coins in Sapling tend to be either recently received or forgotten, and the forgotten ones are the risk: [a wallet restored once in 2021](/posts/c2cc401f/), an exchange withdrawal that went to a shielded address and was never touched again, [a paper backup whose owner reads the news twice a year](/posts/0cbd2185/).
 
 The freeze does not confiscate anything. Withdrawals keep working, which means the coins are not at risk of being stranded by the protocol. What changes is the cost of waiting: a migration after the pool is frozen is still possible, but every migration publishes the amount on-chain by design, so that anyone can verify the balances are sound. Shielded Labs' zero-indexer tool routes migrations through a hub that publishes them in shuffled batches every 60 blocks, about 25 minutes, to stop wallet servers from linking a migration to a user's IP address.
 

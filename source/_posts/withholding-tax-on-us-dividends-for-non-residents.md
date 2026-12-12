@@ -15,7 +15,7 @@ abbrlink: 38ee7644
 
 ## The default and the treaty
 
-Without a W-8BEN, brokers withhold 30% at source on every dividend. With the form and a treaty claim, the treaty rate applies — commonly 15%, sometimes 10% or 0%.
+Without a W-8BEN, [brokers withhold 30%](/posts/ab35df90/) at source on every dividend. With the form and a treaty claim, the treaty rate applies — commonly 15%, sometimes 10% or 0%.
 
 | Situation | Rate |
 |---|---|

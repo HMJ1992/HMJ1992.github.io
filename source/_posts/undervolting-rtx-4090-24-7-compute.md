@@ -48,7 +48,7 @@ The curve editor is finicky, so follow the sequence exactly. Open Afterburner, p
 5. Back in the main window, click **Apply** (the checkmark). The card will drop to idle and re-apply.
 6. Save to a profile slot and enable **Apply at Windows startup** if this is a workstation.
 
-Validate the result by watching the Afterburner hardware monitor during a load: voltage should sit at or just under 900 mV and clock near your target, with power well under the limit.
+Validate the result by watching the Afterburner [hardware monitor](/posts/9924248d/) during a load: voltage should sit at or just under 900 mV and clock near your target, with power well under the limit.
 
 The reason for step 4 is that the curve is monotonic by construction. If you lift only one point, the points to its right remain at higher frequencies and the card will simply jump past your voltage ceiling when it has thermal headroom. Flattening the tail is what makes the cap hold.
 

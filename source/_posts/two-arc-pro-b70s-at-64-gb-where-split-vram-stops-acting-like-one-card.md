@@ -72,7 +72,7 @@ That choice has a cost that does not show up in the parts list: model loads over
 
 Two blower cards in a 4U chassis is the configuration that works, and it works for a specific reason: blowers exhaust out the back of the case rather than into it, so a pair of 300 W cards does not turn the interior into an oven the way open-air coolers do in a tower.
 
-The power budget adds up in a way worth writing down before buying. The Intel card is configured at 230 W and the ASUS card at 312 W, so 542 W of GPU against a 170 W class CPU plus drives and fans puts the system around 800 W at full load. A 1200 W Platinum unit runs near 67% of rating there, which is the efficient band, and leaves headroom for transient spikes that a power meter averages away.
+The power budget adds up in a way worth writing down before buying. The Intel card is configured at 230 W and the ASUS card at 312 W, so 542 W of GPU against a 170 W class CPU plus drives and fans puts the system around 800 W at full load. A 1200 W Platinum unit runs near 67% of rating there, which is the efficient band, and leaves headroom for [transient spikes that a power meter averages away](/posts/3a81017a/).
 
 Noise is the trade. Blowers are louder per watt than large axial fans, and a 4U case with two of them is audible from the next room under sustained inference. If the machine lives in a office rather than a rack, budget for the acoustic difference or pick a case that takes 120 mm fans and accept higher GPU temperatures.
 

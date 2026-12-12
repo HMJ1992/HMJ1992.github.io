@@ -81,7 +81,7 @@ If the apparent size and the disk usage differ by a lot on the original but not 
 
 ## Make the drill unskippable
 
-A drill that depends on someone remembering is a drill that runs once. Wire it to the scheduler and to [the monitoring you already have](/posts/593b9375/).
+A drill that depends on someone remembering is a drill that runs once. Wire it to [the scheduler](/posts/ec1b1897/) and to [the monitoring you already have](/posts/593b9375/).
 
 ```bash
 # weekly, Sunday 03:00, restore the newest snapshot and verify

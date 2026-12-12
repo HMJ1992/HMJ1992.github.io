@@ -41,7 +41,7 @@ A 400-token question becomes a 6,000-token prefill. On a 32,768-token context th
 
 The latency story is different from the capacity story, and both get blamed on the model.
 
-Prefill is a matrix multiply over the whole prompt, so it is compute-bound and scales with token count. Decode is bandwidth-bound and scales with model size. On a 32B model at 4-bit, prefill on a consumer card runs at roughly 500 to 1,500 tokens per second depending on the backend, so 6,400 tokens of context costs 4 to 13 seconds before the first output token exists.
+[Prefill is a matrix multiply](/posts/8f8b8e94/) over the whole prompt, so it is compute-bound and scales with token count. Decode is bandwidth-bound and scales with model size. On a 32B model at 4-bit, prefill on a consumer card runs at roughly 500 to 1,500 tokens per second depending on the backend, so 6,400 tokens of context costs 4 to 13 seconds before the first output token exists.
 
 ```python
 prefill_tps = 900     # tokens/s, 32B q4 on one 32 GB card, measured range

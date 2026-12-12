@@ -38,7 +38,7 @@ A one-day portal outage is an inconvenience. Nine days starts to touch things wi
 
 Most of those have relief mechanisms, and the relief runs through the plan sponsor — your employer, which is the fiduciary for the plan — not through the recordkeeper's call centre. That is the single most useful thing to know during an outage: your first call is HR, not the provider, because HR can open a case as a plan-level issue rather than as one of thousands of individual tickets.
 
-Do not assume that a missed election is automatically excused. Assume instead that the burden of showing you tried on time falls on you, and that the evidence is what you kept. Screenshots with timestamps, emails to HR, and the dates you attempted each action are the entire case.
+Do not assume that a missed election is automatically excused. Assume instead that the burden of showing you tried on time falls on you, and that [the evidence is what you kept](/posts/da51b839/). Screenshots with timestamps, emails to HR, and the dates you attempted each action are the entire case.
 
 ```bash
 # Build a timestamped evidence trail while the portal is down.

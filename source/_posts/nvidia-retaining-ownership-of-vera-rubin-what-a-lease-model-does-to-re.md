@@ -53,7 +53,7 @@ print("5-year revenue, sale:", f"{price:,.0f}",
       "| lease:", f"{lease_year*life:,.0f}")
 ```
 
-Run it and the two properties fall out immediately. The lease model's five-year revenue is 60% of the sale model's at a 12% yield, which is why the yield has to be higher than a customer's cost of capital for the model to make sense for the seller. And the gross margin per year is thin — $120,000 of lease income against $200,000 of depreciation is negative in this illustration, which is exactly why real lease rates on scarce hardware sit well above a simple cost-of-capital calculation.
+Run it and the two properties fall out immediately. The lease model's five-year revenue is 60% of the sale model's at a 12% yield, which is why the yield has to be higher than a customer's [cost of capital](/posts/f11b1962/) for the model to make sense for the seller. And the gross margin per year is thin — $120,000 of lease income against $200,000 of depreciation is negative in this illustration, which is exactly why real lease rates on scarce hardware sit well above a simple cost-of-capital calculation.
 
 The illustration is deliberately crude. Its purpose is to show that "modest hit" and "negative gross margin" can describe the same transaction from different angles, and that neither adjective survives without the yield and the depreciation schedule.
 

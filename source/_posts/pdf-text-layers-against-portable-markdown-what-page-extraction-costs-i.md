@@ -17,7 +17,7 @@ abbrlink: "80b84253"
 
 Portable Markdown surfaced on Hacker News this week with a single claim worth testing: one file that reads as text and prints as pages. A `.pmd` file is Markdown plus a small CSS subset, with fonts and images embedded as base64 or as text sections, and a layout model specified in whole numbers so that the same file breaks into the same lines and pages on every machine. It can also emit a tagged PDF with outline, links, form fields and notes.
 
-For a retrieval pipeline the interesting sentence is the boring one: "a program reads it with no extraction step and no OCR."
+For a [retrieval pipeline](/posts/ddeafdab/) the interesting sentence is the boring one: "a program reads it with no extraction step and no OCR."
 
 ## What extraction actually costs
 

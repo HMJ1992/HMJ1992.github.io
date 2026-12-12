@@ -34,7 +34,7 @@ The bandwidth figure is arithmetic rather than a benchmark: 8,533 million transf
 
 ## Decode is a division problem
 
-Generating one token requires reading every weight the model touches for that token. For a dense model that is the whole model; for a mixture of experts it is the active experts plus the attention weights. Time per token is bytes read divided by bandwidth, and tokens per second is the inverse.
+Generating one token requires reading every weight the model touches for that token. For a dense model that is the whole model; for a mixture of experts it is the active experts plus the attention weights. Time per token is bytes read divided by bandwidth, and [tokens per second](/posts/4625b861/) is the inverse.
 
 | Model | Weights at 4-bit | Theoretical ceiling at 273 GB/s | Ceiling at 1,008 GB/s (RTX 4090, 24 GB) |
 |---|---|---|---|

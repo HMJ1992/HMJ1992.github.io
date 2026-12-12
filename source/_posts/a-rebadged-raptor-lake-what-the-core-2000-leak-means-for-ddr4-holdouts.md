@@ -49,7 +49,7 @@ The reason these chips exist is the memory, so the memory is the number to look 
 | DDR5-6400 dual channel | 102.4 GB/s | gaming with EXPO/XMP |
 | DDR5-8000 dual channel | 128 GB/s | benchmark chasing |
 
-A 20-core part with 33 MB of L3 does not need 100 GB/s for most work. Games, compilers and containers are latency-sensitive more often than bandwidth-sensitive, and 51.2 GB/s is enough for a mid-range GPU at 1440p. What DDR4 costs you is not frame rate; it is the ability to run memory-hungry workloads like local model inference, where bandwidth is the whole game.
+A 20-core part with 33 MB of L3 does not need 100 GB/s for most work. Games, compilers and containers are latency-sensitive more often than bandwidth-sensitive, and 51.2 GB/s is enough for a mid-range GPU at 1440p. What DDR4 costs you is not frame rate; it is the ability to run memory-hungry workloads like [local model inference](/posts/4625b861/), where bandwidth is the whole game.
 
 That is the trade the platform is offering: keep the memory you own, accept that the machine will never be a good inference box, and put the savings into a GPU.
 

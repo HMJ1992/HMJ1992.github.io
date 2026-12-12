@@ -83,7 +83,7 @@ Audiobooks are large and books are small, and mixing them on one volume is the m
 | EPUB, text only | ~2 MB | ~1 GB |
 | EPUB with images, technical | ~15 MB | ~7.5 GB |
 
-The derived totals assume average title lengths; they are for sizing a volume, not for quoting a vendor. The point they make is that the audiobook side is the one that needs a real disk and a backup policy, and the ebook side fits anywhere.
+The derived totals assume average title lengths; they are for sizing a volume, not for quoting a vendor. The point they make is that the audiobook side is the one that needs a real disk and [a backup policy](/posts/e23df6d3/), and the ebook side fits anywhere.
 
 Put the ingest folder on the same filesystem as the Calibre library. A bind mount across filesystems makes the import a copy rather than a rename, and a copy that fails halfway leaves a partial file that the library scanner will happily index.
 

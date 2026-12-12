@@ -52,7 +52,7 @@ for loss in (0.02, 0.05, 0.10, 0.20):
           f"equity {tranche_loss(loss, 0.00, 0.08):.0%}")
 ```
 
-With an 8% equity piece and a 12% mezzanine piece, the senior tranche attaches at a 20% cumulative pool loss. A 5% pool loss wipes out 62.5% of the equity and touches nothing else. A 20% pool loss is where the AAA starts to bleed. Those percentages are illustrative, and the structure in Figure's deal is not public in the reporting, so the first job for anyone buying the token is to get the actual attachment and detachment points from the offering documents.
+With an 8% equity piece and a 12% mezzanine piece, the senior tranche attaches at a 20% cumulative pool loss. A 5% pool loss wipes out 62.5% of the equity and touches nothing else. A 20% pool loss is where the AAA starts to bleed. Those percentages are illustrative, and the structure in Figure's deal is not public in the reporting, so the first job for anyone buying the token is to [get the actual attachment and detachment points](/posts/e5098697/) from the offering documents.
 
 ## Qualified custody changes keys, not credit
 

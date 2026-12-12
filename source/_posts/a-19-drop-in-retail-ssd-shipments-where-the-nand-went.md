@@ -73,7 +73,7 @@ Consolidation in the retail brand list is not a geopolitical footnote. It is a s
 
 Small brands buy NAND on the spot market and have no long-term agreement to fall back on. When spot prices spike, their bill of materials moves within weeks and they either raise prices or exit. Large brands with contracted supply can hold a shelf price through a quarter and take the smaller competitor's shelf space. That is exactly the pattern TrendForce describes: seven of the top ten are now Chinese, and smaller firms are being pushed out.
 
-For a buyer, the practical read is that brand diversity in the retail channel is shrinking, which means fewer independent sources of a given controller and firmware combination.
+For a buyer, the practical read is that brand diversity in the retail channel is shrinking, which means fewer independent sources of a given [controller and firmware combination](/posts/3f5b5b53/).
 
 | Buyer type | How they source NAND | Behaviour when spot prices spike |
 |---|---|---|

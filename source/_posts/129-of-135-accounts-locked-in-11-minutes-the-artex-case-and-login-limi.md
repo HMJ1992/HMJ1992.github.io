@@ -28,7 +28,7 @@ The part worth sitting with is the labour input. CrowdStrike assesses that a sin
 | Passwords attempted in one task | more than 3 million | same |
 | Estimated compute bill | $1,400 to $2,800 at public DeepSeek prices | same |
 
-The compute figure is an estimate from CrowdStrike, not an invoice, and it is worth treating as a floor. If the entire low end of that range went to a single three-million-attempt task, the marginal cost would be under one dollar per thousand password attempts. That is the number that makes the rest of this article necessary. A human running a credential-stuffing tool pays for proxies, CAPTCHA solving and time; an agent with a model API key pays for tokens and nothing else.
+The compute figure is an estimate from CrowdStrike, not an invoice, and it is worth treating as a floor. If the entire low end of that range went to a single three-million-attempt task, the marginal cost would be under one dollar per thousand password attempts. That is the number that makes the rest of this article necessary. A human running a credential-stuffing tool pays for proxies, CAPTCHA solving and time; an agent with a model API key [pays for tokens](/posts/5a2dad84/) and nothing else.
 
 The 11-minute burst is the detail defenders should memorise. In one case CrowdStrike reviewed, the tool locked 129 of 135 accounts at a single organisation in 11 minutes. That is about 11.7 accounts per minute, or one account every five seconds, sustained for eleven minutes.
 

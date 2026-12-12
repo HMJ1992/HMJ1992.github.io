@@ -35,7 +35,7 @@ That is why the researchers went further than the disclosure. They demonstrated 
 
 ## The audit question you can actually answer
 
-You cannot audit Binance's notification bus. You can audit what your own account exposes, and the answer lives in two places: the permissions on your API keys, and whether your read endpoints require authentication at all.
+You cannot audit Binance's notification bus. You can audit what your own account exposes, and the answer lives in two places: the [permissions on your API keys](/posts/56d73ad5/), and whether your read endpoints require authentication at all.
 
 Most traders create a key with withdrawal disabled and consider the job done. That protects funds. It does nothing about information, because a read-only key can still read positions, orders, and balances, and a key with futures permission can place orders. The distinction that matters is between "can move money" and "can see money move".
 

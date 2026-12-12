@@ -31,7 +31,7 @@ The useful part is that the 1-point gap is not a capability gap you can feel on 
 
 ## Where the money actually goes
 
-Of the $6.13, cache reads and writes account for $4.28 and reasoning plus answer tokens account for $1.79. Roughly seventy percent of the bill is context, not thinking. That single split changes what optimization means: prompt surgery and prefix reuse beat "use a smaller model" for anything with long context carried across turns.
+Of the $6.13, [cache reads and writes](/posts/5a2dad84/) account for $4.28 and reasoning plus answer tokens account for $1.79. Roughly seventy percent of the bill is context, not thinking. That single split changes what optimization means: prompt surgery and prefix reuse beat "use a smaller model" for anything with long context carried across turns.
 
 It also explains the token economics of agentic work. An agent that re-sends a 60,000-token history on every turn pays for that history twelve times in a twelve-turn run. Caching cuts the rate, not the volume, and the volume is what shows up in the bill.
 
@@ -62,7 +62,7 @@ One more constraint that the announcement buries: the mode takes a deadline inst
 
 Astra's hallucination rate on AA-Omniscience rises five points to 64%, above both its predecessor and the older flagship at 59%. The benchmark rewards abstention and penalizes confident wrong answers. The model knows slightly less than its predecessor and abstains less often, so more of its answers are confident guesses.
 
-For a summarization or coding route that is an acceptable trade. For anything that ends up as a citation, a figure in a table, or a claim in a document someone will act on, a five-point swing in hallucination rate is worth more than one index point. Route those tasks to the model that abstains, or keep the cheap model and put a retrieval-and-verify step behind it.
+For a summarization or coding route that is an acceptable trade. For anything that ends up as a citation, a figure in a table, or a claim in a document someone will act on, a five-point swing in hallucination rate is worth more than one index point. Route those tasks to the model that abstains, or keep the cheap model and put [a retrieval-and-verify step](/posts/dc7052ae/) behind it.
 
 ## Where the one point concentrates
 

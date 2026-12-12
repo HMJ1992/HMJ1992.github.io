@@ -50,7 +50,7 @@ For a buyer, the practical difference is what happens when the workload ends. Ow
 
 ## Export control math lands on the invoice
 
-Tom's Hardware's report on the Taiwan shipment is the part that eventually shows up in prices. A company that describes fines as "reasonably possible and could be material" is telling investors that the expected cost of compliance failures is not negligible. Compliance costs get allocated somewhere: higher prices, longer lead times, more paperwork, or all three.
+Tom's Hardware's report on the Taiwan shipment is the part that eventually shows up in prices. A company that describes fines as "[reasonably possible and could be material](/posts/da51b839/)" is telling investors that the expected cost of compliance failures is not negligible. Compliance costs get allocated somewhere: higher prices, longer lead times, more paperwork, or all three.
 
 | Compliance step | Who performs it | Effect on delivery |
 |---|---|---|

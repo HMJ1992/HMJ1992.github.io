@@ -33,7 +33,7 @@ The CJK and emoji columns are derived from UTF-8 encoding lengths — three byte
 
 ## Where it breaks first
 
-Not in the editor and not in the shell. It breaks in the layer that has to represent the name in a different container: tar archives, zip files, rsync to an SMB share, a restic snapshot restored onto eCryptfs, a Docker volume on an overlay filesystem, a Git checkout on a machine with a different encoding assumption.
+Not in the editor and not in the shell. It breaks in the layer that has to represent the name in a different container: tar archives, zip files, rsync to an SMB share, a restic snapshot restored onto eCryptfs, [a Docker volume on an overlay filesystem](/posts/044ff407/), a Git checkout on a machine with a different encoding assumption.
 
 The failure modes are all quiet. `tar` truncates and warns. `rsync` copies the file and then fails to delete the old name. A restore completes and one directory silently contains fewer files than the backup did. Nobody notices until they need the file.
 

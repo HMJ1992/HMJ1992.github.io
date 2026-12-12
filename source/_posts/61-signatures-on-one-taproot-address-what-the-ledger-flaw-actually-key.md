@@ -62,9 +62,9 @@ The threshold is Galaxy's, not Ledger's. Ledger's own line is simpler and strict
 
 Ledger's guidance has an order and the order is the part people skip. Update Ledger OS first if needed, then the Bitcoin app to 2.6.0, and only then move funds. Moving funds on an old app version signs the transaction with the same code you are trying to get away from.
 
-For anything beyond the minimum, move to a new seed generated on the updated device. The minimum acceptable action, per Ledger, is a different account or a `bc1q` address — and explicitly not the next address in the same Taproot account. That last point is the one that will catch people who treat address rotation as a fix: a new address in the same Taproot account is still the same account in the advisory's language.
+For anything beyond the minimum, [move to a new seed](/posts/459e039f/) generated on the updated device. The minimum acceptable action, per Ledger, is a different account or a `bc1q` address — and explicitly not the next address in the same Taproot account. That last point is the one that will catch people who treat address rotation as a fix: a new address in the same Taproot account is still the same account in the advisory's language.
 
-Nano S owners get a narrower instruction, because the device cannot run the newer app: move Taproot funds immediately to a native SegWit account, pay a fee high enough to confirm quickly, verify the destination on the device screen, and do not use Taproot on that account again.
+Nano S owners get a narrower instruction, because the device cannot run the newer app: move Taproot funds immediately to a native SegWit account, pay a fee high enough to confirm quickly, [verify the destination on the device screen](/posts/49b01238/), and do not use Taproot on that account again.
 
 Verify the receiving address on the device display, not on the computer. The failure mode this protects against is clipboard replacement, which is the standard move for malware that watches for exactly this kind of hurried migration.
 

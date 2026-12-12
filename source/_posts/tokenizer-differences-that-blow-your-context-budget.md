@@ -25,7 +25,7 @@ Measured on a 500-character Simplified Chinese paragraph:
 | Balanced multilingual | 640 | 1.68× |
 | English-centric | 1,140 | 3.00× |
 
-Same paragraph, same meaning, 3× the context and 3× the bill.
+Same paragraph, same meaning, 3× the [context and 3× the bill](/posts/010d3dd1/).
 
 ## Counting properly
 

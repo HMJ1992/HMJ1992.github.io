@@ -27,7 +27,7 @@ FIFO sells A (+$60). Identified selling sells C, banking a $5 loss and deferring
 
 ## Making the election
 
-Brokers differ: some have a per-sale lot selector in the order ticket, some require a default-lot change in settings, some require a written instruction. Get the confirmation in writing on the first sale — a support thread is your evidence if the default reverts.
+Brokers differ: some have a per-sale lot selector in [the order ticket](/posts/ab35df90/), some require a default-lot change in settings, some require a written instruction. Get the confirmation in writing on the first sale — a support thread is your evidence if the default reverts.
 
 ## Wash sales
 

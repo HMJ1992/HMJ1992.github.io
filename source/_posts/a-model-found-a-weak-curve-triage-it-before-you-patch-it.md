@@ -76,7 +76,7 @@ The BN254 row is not hypothetical. The Ethereum Foundation published a warning o
 
 An AI model that reports a cryptographic weakness is producing a claim, not a CVE. The useful discipline is the one security teams already apply to scanner output, and it has [three gates](/posts/5c1599ee/).
 
-Reproduction. If you cannot re-derive the claim from the primitive's definition, it is a hypothesis. Both labs withheld methods, so any third-party claim you read this month that "explains" the finding should be treated as speculation until it survives review.
+Reproduction. If you cannot re-derive the claim from the primitive's definition, it is a hypothesis. Both labs withheld methods, so any third-party claim you read this month that "explains" the finding [should be treated as speculation](/posts/e082785a/) until it survives review.
 
 Scope. A break in a signature scheme does not imply a break in a key exchange that uses the same curve, and neither implies a break in a hash-based construction. Ask which operation fails, not which algorithm is named.
 

@@ -99,7 +99,7 @@ That table is the honest version of the privacy pitch. If your threat model incl
 
 ## The forwarder on your router is not a resolver
 
-Most routers offer a DNS setting that looks like a local resolver and is actually a forwarder: it takes your query and passes it to whatever upstream the firmware chose, often the ISP. The cache is small, the logs are absent, and the upstream can change with a firmware update.
+Most routers offer a DNS setting that looks like a local resolver and is actually a forwarder: it takes your query and passes it to whatever upstream the firmware chose, often the ISP. [The cache is small](/posts/f6e736ea/), the logs are absent, and the upstream can change with a firmware update.
 
 That design is fine for a household that wants nothing to do with DNS, and it is the wrong answer when the point is to stop depending on a vendor. A forwarder inherits every jurisdiction problem of its upstream and adds one more party that can see the full query list.
 

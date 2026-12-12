@@ -49,7 +49,7 @@ done
 dmesg | grep -i -E "usb .*new .*device|SuperSpeed"
 ```
 
-A drive that supports USB4 but negotiates 10 Gbps will look exactly like a slow drive. Cables are the usual culprit: a charge-only cable, a damaged high-speed pair, or a hub that splits one 10 Gbps uplink across four ports.
+A drive that supports USB4 but negotiates 10 Gbps will look exactly like a slow drive. Cables are the usual culprit: a [charge-only cable](/posts/af2bdd88/), a damaged high-speed pair, or a hub that splits one 10 Gbps uplink across four ports.
 
 ## The cache cliff, in workload terms
 
@@ -95,7 +95,7 @@ Heat is the third. Portable SSDs have no fan and a metal shell, and a sustained 
 
 ## What to buy instead
 
-If the workload is moving files between machines and running a game library, the P7 at its price is a reasonable buy and the burst number is the one you will experience. If the workload is continuous ingest, a camera offload, or a backup target, buy the drive the reviewer says is better at sustained writes even if it costs more, because the tail is what you will sit through.
+If the workload is moving files between machines and running a game library, the P7 at its price is a reasonable buy and the burst number is the one you will experience. If the workload is continuous ingest, a camera offload, or a backup target, buy the drive the reviewer says is better at [sustained writes](/posts/35b268a0/) even if it costs more, because the tail is what you will sit through.
 
 Run the write test on the drive you already own before you buy another one, and run it through the cable and port you will actually use. If the tail is below 400 MB/s and your workload is continuous, the capacity and the burst number are both irrelevant, and the drive you need is the one the reviewer says is better at sustained writes. Keep the fio log next to the invoice so the next purchase is a comparison rather than a guess, and re-run it whenever the cable or the hub changes.
 

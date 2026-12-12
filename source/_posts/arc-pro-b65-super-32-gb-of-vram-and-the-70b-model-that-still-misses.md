@@ -13,7 +13,7 @@ abbrlink: b8f48ac6
 ---
 **Bottom line:** Intel's Arc Pro B65 Super puts 32 GB of VRAM in a workstation card with higher clocks than the B65 it replaces, per ServeTheHome. Thirty-two gigabytes changes which models fit and does almost nothing about which models run fast: at 32 GB the ceiling is memory bandwidth and context length, not capacity.
 
-The launch is a quiet one. Intel added the B65 Super to the Arc Pro line, kept the same 32 GB capacity, and raised the clocks. For anyone running local inference on a desktop, the capacity number is the one that matters, because it decides whether a model loads at all before any benchmark decides whether it is usable.
+The launch is a quiet one. Intel added the B65 Super to the Arc Pro line, kept the same 32 GB capacity, and raised the clocks. For anyone running local inference on a desktop, [the capacity number is the one that matters](/posts/a1e4f04c/), because it decides whether a model loads at all before any benchmark decides whether it is usable.
 
 Model weights are the easy arithmetic. Everything else in the budget is where people get surprised.
 
@@ -60,7 +60,7 @@ Numbers are derived from the formula above with 2-byte cache elements; framework
 
 Decode is bandwidth-bound. Each generated token requires reading the whole set of active weights once, so tokens per second is roughly bandwidth divided by bytes read per token. Raising the clock helps prefill, where the work is compute-heavy and batches are large, and helps very little at batch size one, where the kernel is waiting on memory.
 
-There is a second reason the clock bump is easy to overrate: power. A card that is faster per clock and clocked higher draws more at the wall, and a workstation chassis with two of them at full tilt is a different thermal problem from one. If the plan is two cards for a 70B model, budget the [slot power and the airflow](/posts/3a81017a/) before the second card, because the failure mode is not a crash, it is a card that quietly clocks down after twenty minutes of sustained prefill and delivers half the throughput the first benchmark showed.
+There is a second reason the clock bump is easy to overrate: power. A card that is faster per clock and clocked higher draws more at the wall, and a workstation chassis with two of them at full tilt is a different thermal problem from one. If the plan is [two cards for a 70B model](/posts/b36e6437/), budget the [slot power and the airflow](/posts/3a81017a/) before the second card, because the failure mode is not a crash, it is a card that quietly clocks down after twenty minutes of sustained prefill and delivers half the throughput the first benchmark showed.
 
 That is not a reason to ignore the clock bump. Prefill is what you feel when you paste a long document, and prompt processing on a 30k-token input is a compute problem. If your workload is long inputs and short outputs, the Super's extra clocks are worth something. If it is a chat session streaming tokens, they are worth almost nothing and the capacity is the entire product.
 

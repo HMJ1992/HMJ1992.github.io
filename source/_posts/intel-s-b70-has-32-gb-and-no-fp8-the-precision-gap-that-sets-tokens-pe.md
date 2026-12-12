@@ -31,7 +31,7 @@ A 70B at four bits is 35 GB of weights, which is just over the card's capacity b
 
 ## Bandwidth sets the decode ceiling
 
-Generation is memory-bound. Each token requires reading every weight once, so the ceiling is bandwidth divided by bytes read per token. That arithmetic does not care what the TOPS number says.
+Generation is memory-bound. Each token requires reading every weight once, so the ceiling is [bandwidth divided by bytes read per token](/posts/2f81b025/). That arithmetic does not care what the TOPS number says.
 
 ```python
 bandwidth_gbs = 608
