@@ -443,9 +443,13 @@ def main():
     # calls this once per new post: it runs under /usr/bin/python3 (the only
     # interpreter here with cairosvg), so it cannot import this module directly.
     if "--only" in sys.argv:
-        want = sys.argv[sys.argv.index("--only") + 1].split(",")
-        todo = [p for p in posts if p["key"] in want]
-        missing = set(want) - {p["key"] for p in todo}
+        # 两种写法都要认：abbrlink 在 frontmatter 里是带引号的（"6de3613a"），
+        # 而调用方（bytecraft_daily.py 的 render_cover）传的是不带引号的裸值。
+        # 2026-12-06 起 8 天里每天 2 篇全被 "no such post" 丢掉，就是因为这里
+        # 只认带引号的形式。两边都归一化掉引号再比。
+        want = [w.strip().strip('"\'') for w in sys.argv[sys.argv.index("--only") + 1].split(",")]
+        todo = [p for p in posts if p["key"].strip('"\'') in want]
+        missing = set(want) - {p["key"].strip('"\'') for p in todo}
         if missing:
             print(f"no such post: {sorted(missing)}")
             return 2
