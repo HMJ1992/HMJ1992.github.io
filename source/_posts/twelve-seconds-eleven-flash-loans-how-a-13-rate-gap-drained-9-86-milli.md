@@ -4,8 +4,6 @@ date: 2026-12-13 09:44:08
 updated: 2026-12-13 09:44:08
 tags:
   - defi
-  - solana
-  - exploit
 categories:
   - Crypto & Web3
 keywords: "defi, solana, exploit, twelve seconds eleven flash loans how a 13 rate gap drained 9 86 milli"

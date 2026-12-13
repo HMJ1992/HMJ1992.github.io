@@ -3,9 +3,7 @@ title: "Sold Out Through 2027: What a 14-Quarter HDD Shortage Does to Cost per T
 date: 2026-12-13 09:58:08
 updated: 2026-12-13 09:58:08
 tags:
-  - hdd
-  - nas
-  - pricing
+  - hardware
 categories:
   - Hardware
 keywords: "hdd, nas, pricing, sold out through 2027 what a 14 quarter hdd shortage does to cost per "

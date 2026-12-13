@@ -3,9 +3,7 @@ title: "Seventeen of 200 Top-Cited Groups Reused Figures: Setting a Hash Thresho
 date: 2026-12-13 09:37:08
 updated: 2026-12-13 09:37:08
 tags:
-  - image-hashing
-  - research
-  - forensics
+  - ai
 categories:
   - AI
 keywords: "image-hashing, research, forensics, seventeen of 200 top cited groups reused figures setting a hash thresh"

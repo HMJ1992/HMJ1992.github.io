@@ -4,8 +4,6 @@ date: 2026-12-13 10:33:08
 updated: 2026-12-13 10:33:08
 tags:
   - portfolio
-  - energy
-  - inflation
 categories:
   - Investing
 keywords: "portfolio, energy, inflation, 2 340 per household finding the energy pass through inside your own ho"

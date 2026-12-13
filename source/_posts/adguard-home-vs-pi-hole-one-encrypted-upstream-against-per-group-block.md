@@ -3,9 +3,7 @@ title: "AdGuard Home vs Pi-hole: One Encrypted Upstream Against Per-Group Blockl
 date: 2026-12-13 10:12:08
 updated: 2026-12-13 10:12:08
 tags:
-  - dns
-  - adguard
-  - pihole
+  - cost
 categories:
   - Self-Hosted
 keywords: "dns, adguard, pihole, adguard home vs pi hole one encrypted upstream against per group block"

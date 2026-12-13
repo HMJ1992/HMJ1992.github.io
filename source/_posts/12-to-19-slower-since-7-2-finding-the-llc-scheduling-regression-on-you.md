@@ -3,9 +3,7 @@ title: "12 to 19% Slower Since 7.2: Finding the LLC Scheduling Regression on You
 date: 2026-12-13 10:05:08
 updated: 2026-12-13 10:05:08
 tags:
-  - kernel
-  - scheduler
-  - performance
+  - hardware
 categories:
   - Hardware
 keywords: "kernel, scheduler, performance, 12 to 19 slower since 7 2 finding the llc scheduling regression on you"

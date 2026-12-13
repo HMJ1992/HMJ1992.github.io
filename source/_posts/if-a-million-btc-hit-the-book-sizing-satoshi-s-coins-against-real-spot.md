@@ -4,8 +4,6 @@ date: 2026-12-13 09:51:08
 updated: 2026-12-13 09:51:08
 tags:
   - bitcoin
-  - liquidity
-  - quantum
 categories:
   - Crypto & Web3
 keywords: "bitcoin, liquidity, quantum, if a million btc hit the book sizing satoshi s coins against real spot"

@@ -3,9 +3,7 @@ title: "Lean Says Yes to the Wrong Statement: Auditing Axioms on a 199,784-Line 
 date: 2026-12-13 09:30:08
 updated: 2026-12-13 09:30:08
 tags:
-  - lean
-  - formal-verification
-  - proofs
+  - ai
 categories:
   - AI
 keywords: "lean, formal-verification, proofs, lean says yes to the wrong statement auditing axioms on a 199 784 line"

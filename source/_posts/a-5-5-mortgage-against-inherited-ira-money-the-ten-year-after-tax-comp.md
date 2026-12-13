@@ -3,9 +3,7 @@ title: "A 5.5% Mortgage Against Inherited IRA Money: The Ten-Year After-Tax Comp
 date: 2026-12-13 10:26:08
 updated: 2026-12-13 10:26:08
 tags:
-  - tax
-  - mortgage
-  - retirement
+  - investing
 categories:
   - Investing
 keywords: "tax, mortgage, retirement, a 5 5 mortgage against inherited ira money the ten year after tax comp"
