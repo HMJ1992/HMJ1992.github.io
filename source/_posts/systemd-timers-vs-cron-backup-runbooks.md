@@ -16,7 +16,7 @@ abbrlink: "1d2a3425"
 
 **Bottom line:** systemd timers with `Persistent=true`, `RandomizedDelaySec`, and `OnFailure=` give backup jobs catch-up execution after downtime and failure tracking you can query, which a crontab entry cannot do without a wrapper script.
 
-Cron schedules a command for a wall-clock time and forgets it. If the host is down at 02:00, the rsync never runs, and nothing records that it didn't. On systemd, the timer tracks the last trigger in `/var/lib/systemd/timers/` and fires a missed job on the next boot. That difference matters on call: you want a job that either ran or left a failure unit in the journal, not one that silently skipped a night.
+Cron schedules a command for a wall-clock time and forgets it. If the host is down at 02:00, the rsync never runs, and nothing records that it didn't. On systemd, the timer tracks the last trigger in `/var/lib/systemd/timers/` and fires a missed job on the next boot. That difference matters on call: you want a job that either ran or left a [failure unit in the journal](/posts/44f68aec/), not one that silently skipped a night.
 
 ## What cron actually guarantees
 

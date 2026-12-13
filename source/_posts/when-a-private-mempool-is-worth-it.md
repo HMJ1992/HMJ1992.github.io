@@ -66,7 +66,7 @@ Keep `maxFeePerGas` within 3× base. Builders drop wild ceilings, and the privat
 
 ## Size thresholds that move
 
-Recompute the threshold quarterly. Sandwich profitability tracks gas price and pool depth — a rule calibrated when gas was 40 gwei is wrong at 8. Serialise your own measurements rather than hardcoding a dollar figure someone read in a tweet.
+Recompute the threshold quarterly. [Sandwich profitability](/posts/49c8c939/) tracks gas price and pool depth — a rule calibrated when gas was 40 gwei is wrong at 8. Serialise your own measurements rather than hardcoding a dollar figure someone read in a tweet.
 
 ## FAQ
 

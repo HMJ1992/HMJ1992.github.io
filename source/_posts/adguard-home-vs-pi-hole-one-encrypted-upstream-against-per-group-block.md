@@ -33,7 +33,7 @@ The query log difference is worth more than it looks. AdGuard Home telling you t
 
 ## The upstream encryption difference in practice
 
-AdGuard Home accepts a DNS over HTTPS or DNS over TLS upstream directly. Pi-hole needs a helper daemon for the same result. The author's judgement is that one less service to maintain is worth more than the extra flexibility, and that is a defensible default for a home network.
+AdGuard Home accepts a DNS over HTTPS or DNS over TLS upstream directly. Pi-hole needs a helper daemon for the same result. The author's judgement is that [one less service to maintain](/posts/ec1b1897/) is worth more than the extra flexibility, and that is a defensible default for a home network.
 
 ```yaml
 # AdGuard Home: encrypted upstream, one container, no helper
@@ -68,7 +68,7 @@ services:
       - ./dnscrypt:/config
 ```
 
-Note what the encryption does and does not cover. It is the hop between your filter and its upstream resolver. It is not encryption between the devices on your network and the filter, and it does nothing about the fact that your filter still sees every query in plaintext on port 53. If your threat model is the ISP, this hop is the one that matters. If your threat model is the local network, neither product helps and you want DNS over HTTPS on the client.
+Note what the encryption does and does not cover. It is the hop between your filter and its upstream resolver. It is not encryption between the devices on your network and the filter, and it does nothing about the fact that your filter still sees every query in plaintext on port 53. If your threat model is the ISP, this hop is the one that matters. If your threat model is the local network, neither product helps and you want [DNS over HTTPS on the client](/posts/8f8b8e94/).
 
 ## The failover test that decides more than the comparison
 

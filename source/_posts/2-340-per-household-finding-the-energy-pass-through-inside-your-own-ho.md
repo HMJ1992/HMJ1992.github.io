@@ -75,7 +75,7 @@ The second mechanism in that story is the Fed, and it operates through the bond 
 | Long Treasury fund | Large | Price down roughly 17% |
 | Floating-rate loan fund | Minimal | Coupon resets |
 
-Those duration figures are the standard rule of thumb, not predictions: price change is approximately minus duration times the rate change. A fund with a duration of 6 loses about 6% for a 1% parallel shift up. That is arithmetic on a published statistic, and it is the number to check against your own bond fund's stated duration rather than the category average.
+Those duration figures are the standard rule of thumb, not predictions: price change is approximately minus [duration times the rate change](/posts/f11b1962/). A fund with a duration of 6 loses about 6% for a 1% parallel shift up. That is arithmetic on a published statistic, and it is the number to check against your own bond fund's stated duration rather than the category average.
 
 The combination is what makes this particular story awkward. Energy costs push inflation up, rate hikes push bond prices down, and the equity that benefits from the first is a small slice of the index. A 60/40 portfolio is exposed on both sides of the same event.
 

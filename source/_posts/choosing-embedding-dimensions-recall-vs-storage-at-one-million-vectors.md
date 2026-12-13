@@ -64,7 +64,7 @@ The honest ordering of impact is: chunking strategy > reranker > model choice > 
 
 ## Query latency
 
-HNSW search time scales with dimension because distance computation does. At one million vectors, p50 went from 3 ms at 256 dims to 11 ms at 1,536 on the same hardware. At 10 million that difference becomes the difference between a snappy UI and a spinner.
+HNSW search time scales with dimension because [distance computation](/posts/347ebab6/) does. At one million vectors, p50 went from 3 ms at 256 dims to 11 ms at 1,536 on the same hardware. At 10 million that difference becomes the difference between a snappy UI and a spinner.
 
 ## Practise
 

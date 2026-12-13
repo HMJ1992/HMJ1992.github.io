@@ -70,7 +70,7 @@ If you want to know whether two agents in your stack are passing hidden informat
 | Probe | Train a small classifier on channel outputs to predict the final action | Probe beats chance → the channel is decodable, so not opaque |
 | Paraphrase | Rewrite the channel message in plain English, rerun downstream | Same accuracy → nothing was lost in translation, so nothing was hidden |
 
-Ablation is the one people skip and it is the most informative. If you blank the channel and the task still succeeds at the same rate, the channel was decoration. If accuracy collapses, the channel is load-bearing and you now know exactly how much information it carries, in bits, because you can sweep the ablation from full message to empty and plot the curve.
+Ablation is the one people skip and it is the most informative. If you blank the channel and the task still succeeds at the same rate, the channel was decoration. If accuracy collapses, the channel is load-bearing and you now know exactly [how much information it carries](/posts/010d3dd1/), in bits, because you can sweep the ablation from full message to empty and plot the curve.
 
 The paraphrase test is the one that settles arguments. Take the actual message that crossed the bus, hand it to a different model with instructions to restate it in plain English, feed the restatement downstream, and compare results. If the downstream agent performs identically, the channel was readable all along and the "unreadable language" was just unfamiliar formatting. If performance drops sharply, you have found a real compression channel and you should be asking why your schema allowed it.
 

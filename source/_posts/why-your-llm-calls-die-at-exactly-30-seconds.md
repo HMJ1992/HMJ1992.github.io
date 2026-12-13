@@ -111,7 +111,7 @@ Also bound `max_tokens`. A runaway generation hits neither the timeout nor the t
 Triage in this order, each ruling out one layer:
 
 1. `time_to_first_byte` alone is long → connection or queueing, not generation
-2. TTFB normal, throughput low → provider-side throttling; check 429 rate
+2. TTFB normal, throughput low → [provider-side throttling](/posts/5a7b3c21/); check 429 rate
 3. Both normal, occasional total failure → DNS or proxy; check resolution time per request
 4. Fails only on the first request of a process → TLS handshake cost, not timeout
 

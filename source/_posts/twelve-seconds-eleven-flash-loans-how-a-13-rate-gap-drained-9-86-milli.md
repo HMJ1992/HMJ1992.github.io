@@ -60,7 +60,7 @@ print(f"live={live_rate:.6f} epoch={epoch_rate:.6f} gap={gap_bps:.0f} bps")
 # anything above ~50 bps on a stable pair is worth a human reading it
 ```
 
-At 13% the gap is not subtle. A 13% difference between two prices the protocol treats as equivalent is a free trade in whichever direction the protocol's accounting lags, and the loop is: borrow, distort the cheap side, trade against the expensive side, repay the loan in the same transaction. Flash loans remove the capital requirement, which is why the attacker's own funding was only $875,000 against $18 million of borrowed SOL.
+At 13% the gap is not subtle. A 13% difference between two prices the protocol treats as equivalent is a free trade in whichever direction the protocol's accounting lags, and the loop is: borrow, distort the cheap side, trade against the expensive side, repay the loan in the same transaction. [Flash loans remove the capital requirement](/posts/7a389009/), which is why the attacker's own funding was only $875,000 against $18 million of borrowed SOL.
 
 ## What "acknowledged without fixing" actually costs
 

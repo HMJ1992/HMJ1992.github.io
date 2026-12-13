@@ -71,7 +71,7 @@ None of those are visible in a revenue line for several quarters. They show up a
 
 ## Why now, and what the model is really for
 
-Selling a system transfers control, and control is what makes diversion possible: once a chip is on someone else's books it can be moved, resold, or installed somewhere the seller did not intend. Retaining ownership keeps the asset traceable for its whole life, which is a compliance answer to an export-control problem rather than a financing innovation.
+Selling a system transfers control, and control is what makes diversion possible: once a chip is on someone else's books it can be moved, resold, or installed somewhere the seller did not intend. Retaining ownership keeps the asset traceable for its whole life, which is a compliance answer to an [export-control problem](/posts/da51b839/) rather than a financing innovation.
 
 That framing explains the choice of starting point. Vera Rubin is the generation where the compliance argument is strongest, because it is the hardware everyone wants and the hardware whose whereabouts matter most. It also explains why regional cloud providers are the counterparties: they are numerous enough to absorb capacity, small enough to accept terms that a hyperscaler would negotiate away, and close enough to the end customers that latency still works.
 

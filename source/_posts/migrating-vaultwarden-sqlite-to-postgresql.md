@@ -21,7 +21,7 @@ I did this on a small instance: a few dozen users, roughly 40 GB of data directo
 
 ## Inventory the data directory before you touch anything
 
-Vaultwarden keeps the SQLite database and the filesystem blobs side by side under `DATA_FOLDER` (default `./data` next to the binary; `/data` in the container). The database holds the metadata for attachments and sends; the bytes live on disk. Both have to travel together or the vault is broken in a subtle way: entries appear, attachment downloads 404.
+[Vaultwarden keeps the SQLite database](/posts/7c1f4a92/) and the filesystem blobs side by side under `DATA_FOLDER` (default `./data` next to the binary; `/data` in the container). The database holds the metadata for attachments and sends; the bytes live on disk. Both have to travel together or the vault is broken in a subtle way: entries appear, attachment downloads 404.
 
 The layout you are moving:
 
@@ -41,7 +41,7 @@ data
 
 Three things matter here. The `rsa_key.*` files sign authentication tokens; if you regenerate them, every session and every client has to re-authenticate. Keep them. `icon_cache` is regenerable and can be skipped to save time, though on a large instance it can be a few hundred MB. And if `attachments/` or `sends/` do not exist, that simply means nothing was ever uploaded — an empty attachment table after migration is then correct, not a bug.
 
-Take a real backup first, not a `cp` of a live database:
+[Take a real backup first](/posts/044ff407/), not a `cp` of a live database:
 
 ```bash
 sqlite3 data/db.sqlite3 ".backup '/srv/backups/db-$(date '+%Y%m%d-%H%M').sqlite3'"

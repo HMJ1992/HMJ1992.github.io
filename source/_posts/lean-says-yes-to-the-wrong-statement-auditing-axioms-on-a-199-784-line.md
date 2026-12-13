@@ -15,9 +15,9 @@ abbrlink: "32017f8d"
 
 On 12 December a verification page went up for the extended Riemann hypothesis formalisation in the openai/math repository. It reports that everything passes. Sandboxed build, 210 seconds, zero errors. Challenge files compiled against a pristine Mathlib with five sorry warnings. Kernel replay of 2,008 modules, all accepted. Two independent kernels, lean4lean and nanoda, agree with the default one. The proof is 1,081 modules and 199,784 lines of Lean on top of Mathlib, checked on a 192-core EPYC 9R45 with Lean v4.34.1 against Mathlib at d13f23b7.
 
-All of that is real, and none of it is the interesting part. The page says so itself, in a sentence near the top: whether the statements say what the papers claim is a separate question, not settled by these checks.
+All of that is real, and none of it is the interesting part. The page says so itself, in a sentence near the top: [whether the statements say what the papers claim](/posts/e082785a/) is a separate question, not settled by these checks.
 
-That sentence is the whole lesson. A formal proof is a chain from premises to a conclusion, and the kernel checks the chain. The premises are whatever the author typed. If the statement in the challenge file is weaker than the theorem in the paper, the proof is correct and the claim is unproven. This happens by accident far more often than by design, and the failure is invisible in a green build log.
+That sentence is the whole lesson. A formal proof is a chain from premises to a conclusion, and the kernel checks the chain. The premises are whatever the author typed. If the statement in the challenge file is weaker than the theorem in the paper, the proof is correct and [the claim is unproven](/posts/dc7052ae/). This happens by accident far more often than by design, and the failure is invisible in a green build log.
 
 ## What each check actually rules out
 

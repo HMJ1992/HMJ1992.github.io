@@ -14,7 +14,7 @@ abbrlink: "459105a4"
 ---
 **Bottom line:** GPT-6.3 Astra lands 64 on the Artificial Analysis Intelligence Index, one point behind the older flagship at 65, for $6.13 per task against $26.54. A one-point gap sold at four times the price is a routing decision, not a reason to switch wholesale. Two numbers in that report are cliffs rather than gradients: 272K input tokens and the persistent-reasoning mode.
 
-Artificial Analysis published the comparison on 11 December, a day after the model shipped. Its headline is the ratio — one point of index behind, roughly a quarter of the cost per task, about six times fewer output tokens. The numbers underneath the headline are what a router actually needs, because they are not uniform across task types. The same model is the cheapest sane choice for one class of work and the wrong choice for another, and the split does not follow the leaderboard.
+Artificial Analysis published the comparison on 11 December, a day after the model shipped. Its headline is the ratio — one point of index behind, roughly a quarter of the [cost per task](/posts/f960b89a/), about six times fewer output tokens. The numbers underneath the headline are what a router actually needs, because they are not uniform across task types. The same model is the cheapest sane choice for one class of work and the wrong choice for another, and the split does not follow the leaderboard.
 
 ## The gap, in one table
 
@@ -59,7 +59,7 @@ One more constraint that the announcement buries: the mode takes a deadline inst
 
 ## The number that should decide your fact-checking routes
 
-Astra's hallucination rate on AA-Omniscience rises five points to 64%, above both its predecessor and the older flagship at 59%. The benchmark rewards abstention and penalizes confident wrong answers. The model knows slightly less than its predecessor and abstains less often, so more of its answers are confident guesses.
+Astra's [hallucination rate](/posts/e082785a/) on AA-Omniscience rises five points to 64%, above both its predecessor and the older flagship at 59%. The benchmark rewards abstention and penalizes confident wrong answers. The model knows slightly less than its predecessor and abstains less often, so more of its answers are confident guesses.
 
 For a summarization or coding route that is an acceptable trade. For anything that ends up as a citation, a figure in a table, or a claim in a document someone will act on, a five-point swing in hallucination rate is worth more than one index point. Route those tasks to the model that abstains, or keep the cheap model and put [a retrieval-and-verify step](/posts/dc7052ae/) behind it.
 

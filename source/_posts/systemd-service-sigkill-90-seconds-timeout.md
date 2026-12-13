@@ -21,7 +21,7 @@ The 90-second figure is not a hardcoded constant in systemd's source. It is the 
 
 ## Where the 90 seconds actually comes from
 
-systemd's manager configuration lives in `system.conf` and its drop-ins. The relevant knob is `DefaultTimeoutStopSec`, and the shipped file on most distributions has it commented out with the default shown:
+[systemd's manager configuration](/posts/1d2a3425/) lives in `system.conf` and its drop-ins. The relevant knob is `DefaultTimeoutStopSec`, and the shipped file on most distributions has it commented out with the default shown:
 
 ```
 $ grep -n 'DefaultTimeoutStopSec\|DefaultTimeoutStartSec' /etc/systemd/system.conf

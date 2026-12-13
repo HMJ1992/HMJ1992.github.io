@@ -28,7 +28,7 @@ Signal integrity in a passive cable degrades with length, with lane rate, and wi
 | 100 Gb/s per lane | Marginal in-rack, signal loss dominates | AEC, or DR optics for anything longer |
 | 200 Gb/s per lane | Not viable passive | AEC with retimed DSP, or optics |
 
-The 56 Gb/s row is why passive direct-attach cables survived as long as they did. A 400G QSFP56-DD port is eight lanes at 56, and three-metre passive cables at that rate are commodity parts with commodity pricing. The moment you go to 100 Gb/s per lane — 800G ports, 400G in fewer lanes — the channel loss per unit length roughly doubles and passive copper stops being a design option for anything but the shortest hops.
+The 56 Gb/s row is why passive direct-attach cables survived as long as they did. A 400G QSFP56-DD port is eight lanes at 56, and three-metre passive cables at that rate are commodity parts with [commodity pricing](/posts/be4663ac/). The moment you go to 100 Gb/s per lane — 800G ports, 400G in fewer lanes — the channel loss per unit length roughly doubles and passive copper stops being a design option for anything but the shortest hops.
 
 That is the gap active electrical cables fill. A DSP at each end equalizes the received signal, so the same copper pair carries usable data over a longer run. You are not changing the medium. You are changing what is allowed to arrive at the receiver.
 

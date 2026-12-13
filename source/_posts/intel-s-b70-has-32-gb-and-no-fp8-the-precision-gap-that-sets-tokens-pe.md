@@ -13,7 +13,7 @@ abbrlink: "4625b861"
 ---
 **Bottom line:** Intel's Arc Pro B70 has enough memory for a 30B model at four bits and not enough for a 70B at eight, and because the card's lowest floating-point precision is FP16, every token it decodes reads twice the bytes an FP8 card would, which makes the 608 GB/s bandwidth the number that decides throughput.
 
-ServeTheHome published its review of Intel's reference Arc Pro B70 on December 11. The specification table is unusually clear: 32 Xe cores, 256 XMX engines, 32 GB of GDDR6 on a 256-bit bus at 19 Gbps, 608 GB/s of memory bandwidth, 367 TOPS of INT8 matrix throughput, 183.5 TFLOPS of FP16 vector throughput, 24 MB of L2, PCIe Gen5 x16, and a 230 W total board power on the reference card, with partners allowed up to 310 W.
+ServeTheHome published its review of Intel's reference Arc Pro B70 on December 11. The specification table is unusually clear: 32 Xe cores, 256 XMX engines, 32 GB of GDDR6 on a 256-bit bus at 19 Gbps, 608 GB/s of memory bandwidth, 367 TOPS of INT8 matrix throughput, 183.5 TFLOPS of FP16 vector throughput, 24 MB of L2, PCIe Gen5 x16, and a 230 W total [board power](/posts/7be1c566/) on the reference card, with partners allowed up to 310 W.
 
 The detail that separates it from the AMD and Nvidia workstation cards is not the memory capacity. It is the precision ladder. Battlemage can go down to INT2 on the integer side, but on the floating-point side the lowest format is FP16/TF16. AMD's competing workstation parts support FP8, and Nvidia's go down to FP4.
 

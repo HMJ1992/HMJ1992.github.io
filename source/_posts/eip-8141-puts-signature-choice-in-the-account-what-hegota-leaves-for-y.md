@@ -31,7 +31,7 @@ Read the right-hand column carefully. Only one row is a commitment with a date a
 
 ## What Frame Transactions change, and what they leave alone
 
-Hegotá introduces a feature the Foundation calls Frame Transactions, specified as EIP-8141. The mechanism is that an Ethereum account can define its own transaction verification rules instead of inheriting a fixed signature scheme from the protocol. That is the whole unlock. Once verification is account-defined, a wallet can accept a signature from leanSPHINCS or leanXMSS, both of which are hash-based schemes with no elliptic-curve assumption to break.
+Hegotá introduces a feature the Foundation calls Frame Transactions, specified as EIP-8141. The mechanism is that an Ethereum account can define its own transaction verification rules instead of inheriting a fixed signature scheme from the protocol. That is the whole unlock. Once verification is account-defined, a wallet can accept a signature from leanSPHINCS or leanXMSS, both of which are hash-based schemes with no [elliptic-curve assumption to break](/posts/95fb6771/).
 
 What it does not do is migrate anyone. Installing the network upgrade does not change what your existing address accepts, because your existing address was created under the old rules and its owner key is an elliptic-curve key. To get post-quantum protection you have to move your assets into an account that has adopted a new verification rule. That is a user action, performed by a wallet, on a timetable the user controls — which means the migration is a distribution problem, not a protocol problem.
 

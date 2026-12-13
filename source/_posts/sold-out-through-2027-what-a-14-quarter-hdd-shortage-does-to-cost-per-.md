@@ -51,7 +51,7 @@ cost_per_usable([(12, 289), (16, 399), (20, 519)], 8)
 
 Run that with today's prices and the ranking is rarely the one people expect. Larger drives usually win on cost per usable terabyte even at a premium, because the chassis, the PSU, the bays and the power bill are fixed costs that do not scale with capacity. A 20 TB drive at $519 in an eight-bay RAIDZ2 gives 120 TB usable; a 12 TB drive at $289 gives 72 TB, and the difference in drives is $1,400 against $1,950 for the extra 48 TB, which is $11.50 per terabyte for capacity you will use for years.
 
-The counter-argument is rebuild time, and it is real. A RAIDZ2 of eight 20 TB drives takes days to rebuild, and during those days you are one failure from losing the pool. If your array already sits at 80% full, the larger drive buys you capacity and buys you a longer exposure window at the same time.
+The counter-argument is [rebuild time](/posts/da6166dd/), and it is real. A RAIDZ2 of eight 20 TB drives takes days to rebuild, and during those days you are one failure from losing the pool. If your array already sits at 80% full, the larger drive buys you capacity and buys you a longer exposure window at the same time.
 
 ## Where the shortage bites first in a homelab
 
@@ -59,7 +59,7 @@ Three places, in this order.
 
 The first is the number of drives you can afford to keep as cold spares. A spare is the cheapest insurance in storage and the first thing cut when prices rise. If you are running a pool with any parity at all, keep one spare on the shelf for the capacity you actually deployed, and buy it with the array rather than after the failure.
 
-The second is the temptation to shuck. External drives have historically been cheaper per terabyte than bare drives because the retail channel is subsidised. During a shortage that arbitrage gets thin and then inverts, and shucked drives from the same batch share a failure mode that makes them poor array members. Check the model number against the SMR list before buying a stack of them, because a shucked SMR drive in a RAIDZ pool is a performance cliff you discover during a rebuild.
+The second is the temptation to shuck. External drives have historically been cheaper per terabyte than bare drives because the retail channel is subsidised. During a shortage that arbitrage gets thin and then inverts, and shucked drives from the same batch share a failure mode that makes them poor array members. Check the model number against the SMR list before buying a stack of them, because a [shucked SMR drive](/posts/35b268a0/) in a RAIDZ pool is a performance cliff you discover during a rebuild.
 
 The third is the upgrade you have been deferring. If your pool is above 75% full, ZFS write performance degrades as free space fragments, and the fix is capacity. Waiting for a price drop means waiting through a shortage with a pool that gets slower every month.
 

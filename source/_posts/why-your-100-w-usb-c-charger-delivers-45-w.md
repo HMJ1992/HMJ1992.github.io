@@ -39,7 +39,7 @@ cat /sys/class/power_supply/ucsi-source-psy-*/current_max
 
 ## Common false ceilings
 
-- Docking station in the chain: many pass through only 60–85 W
+- [Docking station in the chain](/posts/7be1c566/): many pass through only 60–85 W
 - Extension cable: unmarked extensions cap at 3 A
 - Hub: same, often 15 W to the host while feeding peripherals
 

@@ -13,7 +13,7 @@ abbrlink: "b36e6437"
 ---
 **Bottom line:** Two Arc Pro B70s give you 64 GB of VRAM and no way to use it as one pool. What fits is decided per card, not in total, so the machine runs the models that shard evenly and refuses the ones that do not. The build ServeTheHome put together is a reasonable $1,000 cheaper path to 64 GB, as long as you plan around the split instead of the sum.
 
-ServeTheHome built the machine at a Micro Center opening in Austin with Jeff Geerling: two 32 GB Arc Pro B70 cards, a Ryzen 9 9950X on an ASUS ProArt X870E-Creator, a 1200 W Platinum supply, and a 4U rackmount case. The reference point was Geerling's dual Radeon Pro AI R9700 build, and the Intel version came out around $1,000 cheaper.
+ServeTheHome built the machine at a Micro Center opening in Austin with Jeff Geerling: two [32 GB Arc Pro B70 cards](/posts/a1e4f04c/), a Ryzen 9 9950X on an ASUS ProArt X870E-Creator, a 1200 W Platinum supply, and a 4U rackmount case. The reference point was Geerling's dual Radeon Pro AI R9700 build, and the Intel version came out around $1,000 cheaper.
 
 ## The cards and what they ask of the platform
 
@@ -39,7 +39,7 @@ That number sounds like a bottleneck and mostly is not, at least at batch size o
 
 The per-card column is the one to read. Weight quantisation figures are approximations — about half a byte per parameter at 4-bit plus overhead — and KV cache grows with context length, so the 120B row is where a build like this starts swapping layers to system RAM and the tokens per second fall off a cliff.
 
-A 70B at 4-bit is the sweet spot, and it is a genuinely useful sweet spot: it leaves about 14 GB per card for KV cache and activations, which is several tens of thousands of tokens of context depending on the model's head configuration.
+A [70B at 4-bit](/posts/b8f48ac6/) is the sweet spot, and it is a genuinely useful sweet spot: it leaves about 14 GB per card for KV cache and activations, which is several tens of thousands of tokens of context depending on the model's head configuration.
 
 ## Launching it without fooling yourself
 

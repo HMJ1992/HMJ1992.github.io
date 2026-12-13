@@ -61,7 +61,7 @@ The output confirms what the table shows: `rhcsa` and `aws saa` cluster tightly 
 
 RHCSA is a hands-on, performance-based exam. There's no multiple-choice section. You sit at a terminal and perform tasks on a live RHEL system within a time limit. Hiring managers know this, and the cert functions as a credible signal that you can actually do the work — which is why it converts to "required" at a much higher rate than any CompTIA cert in my sample.
 
-The Red Hat page describes the holder as someone "able to perform the core system administration skills required in Red Hat Enterprise Linux environment." That's deliberately narrow, and that narrowness is the point. It maps to a specific job function, and ATS keyword lists for Linux sysadmin roles tend to include it verbatim.
+The Red Hat page describes the holder as someone "able to perform the core system administration skills required in Red Hat Enterprise Linux environment." That's deliberately narrow, and that narrowness is the point. It maps to a specific job function, and [ATS keyword lists](/posts/6ef2549d/) for Linux sysadmin roles tend to include it verbatim.
 
 If you're going to sit it, the practical prep path is: build a RHEL (or Rocky/Alma) VM, break it repeatedly, and fix it. The exam objectives are public. The failure mode I see most often is people who can follow a tutorial but can't recover a system with a broken fstab or a misconfigured SELinux context under time pressure.
 

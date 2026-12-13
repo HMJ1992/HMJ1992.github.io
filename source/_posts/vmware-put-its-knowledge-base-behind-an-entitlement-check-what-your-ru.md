@@ -68,7 +68,7 @@ VMware shipped an AI Assistant for Cloud Foundation 9.1.2 in late November, whic
 
 There is a technical objection that does not depend on motives. A retrieval system is only as good as the corpus it can reach, and the corpus just got narrower for everyone outside the entitlement boundary. If the assistant retrieves from the same gated KB, it answers well for entitled customers and not at all for everyone else. If it was trained on the public KB before the gate, its answers are frozen at the moment of the change, which is worse than a live document for anything that moves.
 
-The second objection is the one that matters for incident response. During an outage you want the exact article for the exact build, and you want to be able to cite it. A generated paragraph that sounds right is not the same artifact as a KB number with a version table, and the difference shows up when you are explaining the fix to someone who will ask how you know.
+The second objection is the one that matters for incident response. During an outage you want the exact article for the exact build, and you want to be able to cite it. A generated paragraph that sounds right is not the same artifact as a KB number with [a version table](/posts/b0f70441/), and the difference shows up when you are explaining the fix to someone who will ask how you know.
 
 There is also a simpler asymmetry. An assistant answers the question you asked. A knowledge base lets you read the neighbouring article, the one you did not know existed, and that is where most real troubleshooting value has always lived. Restricting the corpus removes the browsing path along with the lookup path, and browsing is the part no assistant has replaced.
 

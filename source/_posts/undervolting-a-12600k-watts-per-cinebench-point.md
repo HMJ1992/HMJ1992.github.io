@@ -57,7 +57,7 @@ Mid-level LLC (about 4 of 8). Maximum LLC plus a large offset overshoots at idle
 
 ## The temperature win is the point
 
-At −120 mV the multi-core loss is real but the 18 °C drop delays the thermal throttle. On a thermally limited laptop-class cooler that is net-positive; on a good tower cooler it is a straight 4% loss for lower bills.
+At −120 mV the multi-core loss is real but the 18 °C drop delays the thermal throttle. On a thermally limited laptop-class cooler that is net-positive; on a good tower cooler it is a straight 4% loss for [lower bills](/posts/1af5b19e/).
 
 ## Acceptance bar
 

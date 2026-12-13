@@ -53,7 +53,7 @@ A premium of 2% to 5% is friction. A premium above 15% that persists for a week 
 
 ## Signal two: the hot wallet
 
-Exchanges publish addresses, sometimes deliberately and sometimes not. Watching the balance of a known hot wallet over seven days gives you the netflow, and netflow out with no inflow is a drain.
+Exchanges publish addresses, sometimes deliberately and sometimes not. Watching the balance of a known [hot wallet](/posts/e5098697/) over seven days gives you the netflow, and netflow out with no inflow is a drain.
 
 ```bash
 # daily balance of a known exchange address, one line per day
