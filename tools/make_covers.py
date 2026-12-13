@@ -428,7 +428,10 @@ def read_posts():
             "title": title.group(1).strip().strip('"'),
             "cat": cat.group(1).strip() if cat else "Software",
             "cover": cover.group(1).strip(),
-            "key": abbr.group(1).strip(),
+            # abbrlink 在 frontmatter 里带引号，这里必须去掉：它同时用作
+            # 封面文件名和 --only 的匹配键，带引号会生成 "6de3613a".webp
+            # 这种文件，而调用方按裸值 6de3613a.webp 去找，永远找不到。
+            "key": abbr.group(1).strip().strip('"\''),
             "tags": tags,
             "slug": os.path.basename(path)[:-3].replace("-", " "),
         })
