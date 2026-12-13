@@ -41,6 +41,7 @@ menu:
   IT||fa-solid fa-briefcase||hide:
     Certification: /categories/it/certification/
     Remote Work: /categories/it/remote-work/
+    Sysadmin: /categories/it/sysadmin/
   Self-Hosted: /categories/self-hosted/||fa-solid fa-folder
   Deals: /deals/||fa-solid fa-tags
   About: /about/||fa-solid fa-user
