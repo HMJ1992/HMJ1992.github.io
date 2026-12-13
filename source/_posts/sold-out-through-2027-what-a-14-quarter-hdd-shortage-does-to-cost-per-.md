@@ -85,3 +85,25 @@ Do three things this week and the decision makes itself.
 Price one drive in each of three capacities from two vendors, write the numbers into a small CSV, and run the cost-per-usable calculation above on your actual bay count and parity choice. Then write down the date. If the cheapest option per usable terabyte is within 10% of what you paid last time, buy now, because the forward commitment says the next four quarters are already spoken for. If it is 40% higher, check whether the capacity you need can come from deleting data you are hoarding rather than from a new drive.
 
 And record the price you paid, the date, and the vendor in the same file as your pool layout. In eighteen months, when the shortage reaches the used market, that line is the only reliable benchmark you will have for whether a recertified drive is a bargain or a trap.
+
+## FAQ
+
+**Is Seagate sold out of hard drives for the next year?**
+
+Seagate has committed all the hard drive capacity it expects to produce across the next four quarters. It is still offering additional production at higher prices to test where demand breaks. For a buyer, that means the drive you planned to buy is not waiting for a discount.
+
+**Why are used and recertified drives getting more expensive during the shortage?**
+
+Used and recertified drives do not get cheap during a shortage; they get expensive with a lag. The supply of off-lease drives is fixed by what was bought three to five years ago. A shortage starting now shows up in the used market as rising prices eighteen months from now, not as a glut.
+
+**Does a larger drive actually cost less per usable terabyte?**
+
+Usually yes. Larger drives tend to win on cost per usable terabyte even at a premium, because the chassis, PSU, bays and power bill are fixed costs that do not scale with capacity. In an eight-bay RAIDZ2, a 20 TB drive at $519 gives 120 TB usable, while a 12 TB drive at $289 gives 72 TB.
+
+**What is the downside of buying the largest drives for a RAIDZ2 array?**
+
+Rebuild time. A RAIDZ2 of eight 20 TB drives takes days to rebuild, and during those days you are one failure from losing the pool. If your array already sits at 80% full, the larger drive buys capacity and a longer exposure window at the same time.
+
+**When should I buy instead of waiting for prices to fall?**
+
+Buy now if the cheapest option per usable terabyte is within 10% of what you paid last time, because the forward commitment says the next four quarters are already spoken for. If it is 40% higher, check whether the capacity you need can come from deleting data rather than from a new drive.

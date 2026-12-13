@@ -53,7 +53,7 @@ Hold out the last 30% of the period untouched until the parameter choice is fina
 
 ## What the curve looks like
 
-A factor with a flat parameter plateau across a 20% range survives out-of-sample. A factor that only works at 12.0 and dies at 11.5 and 12.5 is fitted. Always check the neighbourhood before the summary statistic.
+A factor with a flat parameter plateau across a 20% range survives [out-of-sample](/posts/32017f8d/). A factor that only works at 12.0 and dies at 11.5 and 12.5 is fitted. Always check the neighbourhood before the summary statistic.
 
 ## Operating notes
 

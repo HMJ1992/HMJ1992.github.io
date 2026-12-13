@@ -92,3 +92,25 @@ Step 3 returning nothing is the finding. If a protocol holds two prices for one 
 Then write the number down. For each stored price, record the maximum deviation you have observed over the last 30 days, and set the halt threshold at three times that. A number you measured beats a differential you described as low.
 
 Hylo's pause is still on, the bounty is 10% for 90% returned inside 48 hours, and the auditors' July note is now the most expensive paragraph in the repository. If your own audit backlog contains a sentence about a stale window with a size estimate attached, that sentence is the one to act on this week.
+
+## FAQ
+
+**How did the Hylo attack work?**
+
+The attacker used 11 flash loans to exploit a gap between two exchange rates Hylo used for hyloSOL: a live rate tracking the stake pool balance and an epoch-snapshot rate updated roughly every two days. By donating 25,000 SOL into the pool without minting tokens, the attacker raised the live rate while the snapshot rate stayed fixed, opening a gap of about 13%. The attacker then traded against the mispriced side and repaid the loans, all within twelve seconds.
+
+**Why did the two exchange rates diverge by 13%?**
+
+hyloSOL's live rate reflects the pool's current balance divided by share supply, while the epoch rate is a snapshot written once per Solana epoch, roughly every two days. Sending SOL into the stake pool without minting tokens raises the pool balance and therefore the live rate for every existing share, but the epoch-snapshot rate does not move until the next update. The attacker widened that gap deliberately by donating 25,000 SOL, then called the public balance-update function.
+
+**What did the July audit find, and why wasn't it fixed?**
+
+Accretion's July audit flagged that stored token prices could go stale within an epoch and that an attacker could use that window to drain value. The auditors also noted that the swap path priced hyloSOL directly off the stake pool's live balance. Hylo acknowledged both findings without changing them, citing low intra-epoch value differentials, and the protocol was exploited five months later.
+
+**How much did the attacker actually profit?**
+
+The protocol lost about 9.86 million hyUSD, but net proceeds were roughly $5.2 million. The attacker's own funding was only about $875,000 bridged from Ethereum, against roughly $18 million of SOL borrowed through flash loans from Kamino and Solend. The gap between gross loss and net proceeds reflects the cost of servicing and repaying those loans.
+
+**What control would have prevented the loss?**
+
+A cap on how far the live rate may deviate from the epoch rate before the swap path halts would have turned the $9.86 million loss into a paused market for one epoch. The article frames this as a compensating control rather than a judgement call, and recommends setting the halt threshold at three times the maximum deviation observed over the last 30 days.

@@ -60,7 +60,7 @@ Run it with a realistic `other_tx_share` and the number for a million inputs lan
 
 ## Depth is what sets the price
 
-The block ceiling bounds how fast coins arrive. The order book bounds what they cost. Those are different numbers and the second one is the one that moves the price.
+The block ceiling bounds how fast coins arrive. The [order book](/posts/6de3613a/) bounds what they cost. Those are different numbers and the second one is the one that moves the price.
 
 Spot depth within a few percent of the mid is the quantity to measure, and it is measurable on any exchange that publishes an order book. Pull the book, walk it, and compute the average fill price for a given notional.
 
@@ -92,3 +92,25 @@ Treat the million-coin story as a supply-overhang scenario with a known schedule
 The third one is underrated. A spend of a million legacy inputs at a high fee rate pays a fee proportional to 113 vbytes per coin, and that fee is denominated in the same asset being sold. In a fee spike, the sale gets slower and more expensive at the same time, which makes the campaign even more visible.
 
 Do the arithmetic before the headline, with your own numbers, and keep the script. When the story actually lands, the question will be "how much depth is there right now", and the answer will need a fresh pull, not an opinion.
+
+## FAQ
+
+**Would bitcoin survive if Satoshi's million BTC were liquidated?**
+
+The article cites BitGo CEO Mike Belshe, who said the market would recover "pretty fast." That claim is about market depth over weeks rather than a single event. The article treats the scenario as a supply overhang with a known schedule, not a single-day crash risk.
+
+**Why couldn't an attacker dump all the coins in one block?**
+
+Bitcoin's block weight limit is 4 million weight units, and legacy input data is capped at about 1 million virtual bytes per block. At roughly 113 vB per pay-to-pubkey input, a block holds about 8,800 inputs. Moving a million separate coins would take roughly a full day of blocks at the theoretical ceiling, with nothing else in them.
+
+**How long would it take to move a million coins onchain?**
+
+At the theoretical maximum of about 1.27 million inputs per day across 144 blocks, a million coins would occupy roughly a full day of blocks. Real blocks run well below that ceiling, and a large spend competes for space with other transactions. Run with a realistic share of other transactions, the article's script puts a million inputs at days, not hours.
+
+**Why is daily trading volume the wrong way to judge liquidity?**
+
+Reported volume counts every trade, including ones that never touched the order book, and it is inflated by wash trading on venues that do not police it. Spot depth within a few percent of the mid is what a seller can actually sell into. Depth is also live: it thickens when price rises and evaporates when price falls.
+
+**What numbers should I check before reacting to the story?**
+
+The article names three: the block-space ceiling for the relevant output type, spot depth within 2% on the venues you would actually use, and the fee rate at which a large spend stops being economic. The fee point matters because a spend of a million legacy inputs pays a fee proportional to 113 vbytes per coin, denominated in the asset being sold.

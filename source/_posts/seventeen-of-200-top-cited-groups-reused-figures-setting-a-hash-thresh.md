@@ -90,3 +90,25 @@ Seventeen of 200 top-cited groups, under $100 of tokens, a few days on one GPU. 
 The cost comparison he draws is the one to keep. The NIH spends on the order of $124 per second on Alzheimer's research by his arithmetic, so the entire audit cost less than one second of that budget. Whatever you think of the specific findings, the marginal cost of running a hash scan over any literature you already have PDFs for is close to zero.
 
 Start with the control set. Fifty figures from ten papers you know are unrelated, hashed and scored pairwise, gives you the floor. Then run dHash over everything, and only then decide whether the survivors are worth the pixel comparison. Do not start with the accusation; start with the threshold, because the threshold is the part that survives review.
+
+## FAQ
+
+**Why did the audit use perceptual hashing instead of plain file comparison?**
+
+Perceptual hashing finds rescaled and recompressed duplicates that a plain file comparison would miss. The hash keeps only coarse image information, so a figure that has been rescaled or saved at a different JPEG quality still lands at a small distance from its source. A byte-level comparison fails on any of those transforms.
+
+**Which perceptual hash should I use for figure-reuse screening?**
+
+Use pHash as the default and dHash as a cheap first pass. A dHash at distance 0 to 2 surfaces the obvious cases in a few hundred milliseconds per thousand images, and the obvious cases are most of what a first scan finds. Run pHash on the survivors.
+
+**How do I set the pHash threshold for my own corpus?**
+
+Build a control set of images you know are unrelated and score them pairwise. The control minimum is your false-positive floor; take it, subtract two, and report the number you used. Never pick a round number like 10, because that number is wrong in both directions depending on your corpus.
+
+**Can perceptual hashing detect a cropped figure that was relabelled?**
+
+No. None of the hash variants survive a crop, so a panel cropped to its central region, brightness-matched and pasted into a new composite has no hash relationship to its source. Catching that needs local feature matching, which is a different tool with a different false-positive profile.
+
+**Why do western blots produce false positives in a hash scan?**
+
+Western blots and gel images are bands on a gradient, and two independent blots of the same protein at the same exposure look alike to a perceptual hash. That is where a naive scan generates accusations that end up retracted. A control set drawn from the same journal and year is not optional for blot work.

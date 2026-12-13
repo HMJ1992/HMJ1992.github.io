@@ -85,3 +85,25 @@ Write down the marginal rate you would pay on an extra $100,000 of distribution 
 If the after-deduction mortgage rate is above what you expect a balanced portfolio to return after tax, pay it down, and spread the withdrawals enough to avoid a bracket spike. If it is below, keep the loan and let the ten-year clock do the work, but check the balance in year eight: the forced distribution at the end is where the plan usually breaks, and it breaks quietly.
 
 One more thing worth doing before any of this: confirm the inherited IRA's actual distribution requirement with the plan custodian in writing. The ten-year rule has variations depending on whether the original owner had started taking required distributions, and getting that wrong is a penalty, not an inconvenience.
+
+## FAQ
+
+**Is paying off a 5.5% mortgage with inherited IRA money a 5.5% return?**
+
+No. Every dollar withdrawn from an inherited IRA is ordinary income, so you must withdraw more than the amount that reaches the mortgage. At a 32% marginal rate, retiring $300,000 of debt requires liquidating $441,176. The effective return on the money that actually reaches the mortgage is still 5.5%, but the cheque you write is larger.
+
+**How much do I need to withdraw to pay off $300,000 at a 5.5% mortgage rate?**
+
+It depends on your marginal rate on the distribution. At 22% you need $384,615, at 24% $394,737, at 32% $441,176, and at 35% $461,538. The tax paid ranges from $84,615 to $161,538. The article frames the tax as a cost of timing, since you owe it eventually anyway.
+
+**Does the ten-year rule apply to an inherited IRA from a non-spouse?**
+
+Generally yes. An inherited IRA from a non-spouse decedent has to be emptied within ten years. That means you are not choosing between withdrawing and not withdrawing, but between withdrawing now and withdrawing later inside a window that is already running. Confirm the actual requirement with the plan custodian in writing, because the rule has variations.
+
+**Is mortgage interest on a $300,000 loan deductible?**
+
+Only if you itemise, and itemising only beats the standard deduction when your itemised total exceeds it. A $300,000 loan at 5.5% generates $16,500 of interest in year one; add state and local taxes up to the cap and compare to the standard deduction for your filing status. For most people the deductibility is close to zero, so use the full 5.5%.
+
+**What happens if I pay down the mortgage gradually instead of all at once?**
+
+Paying down $100,000 in year one cuts annual interest from $16,500 to $11,000 the following year, which is $5,500 of guaranteed cash flow before any tax effect. Spreading distributions over ten years reduces the interest bill without spiking a single year's income. The article calls this the cheapest version of the decision and notes it rarely gets modelled.

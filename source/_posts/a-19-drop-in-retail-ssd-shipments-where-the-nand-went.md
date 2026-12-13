@@ -13,7 +13,7 @@ abbrlink: 0ba5afbd
 ---
 **Bottom line:** TrendForce says retail SSD shipments fell 19% in 2025 while NAND stays expensive, and those two facts only fit together if the bits moved to enterprise — which means the retail price you pay is now set by hyperscaler contracts, not by how many gamers are building PCs.
 
-Tom's Hardware reported the TrendForce retrospective on December 9. The 19% figure is year on year, worldwide, retail channel only. The same report notes that seven of the top ten retail SSD brands are now Chinese, as smaller firms get pushed out of a market where the input cost has stopped cooperating. TrendForce's stated reasons are not subtle: NAND pricing stayed high, memory became such a large share of a PC's bill that demand fell, and fewer PCs sold means fewer drives sold. The context is a consumer PC market that already took a 20% year-on-year shipment drop in the third quarter of 2026.
+Tom's [Hardware reported](/posts/f443d01e/) the TrendForce retrospective on December 9. The 19% figure is year on year, worldwide, retail channel only. The same report notes that seven of the top ten retail SSD brands are now Chinese, as smaller firms get pushed out of a market where the input cost has stopped cooperating. TrendForce's stated reasons are not subtle: NAND pricing stayed high, memory became such a large share of a PC's bill that demand fell, and fewer PCs sold means fewer drives sold. The context is a consumer PC market that already took a 20% year-on-year shipment drop in the third quarter of 2026.
 
 Two numbers moving in opposite directions is the whole story. Unit shipments down 19%. NAND pricing up enough to hold revenue. That combination is what a supply-constrained market looks like from the retail end.
 

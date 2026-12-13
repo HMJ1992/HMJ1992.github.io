@@ -107,3 +107,25 @@ du -sh ./work/data/querylog.json ./etc-pihole/logs 2>/dev/null
 Set the retention to something you would be comfortable publishing, back up the configuration but not the log, and put the log on a separate volume so a runaway query log cannot take DNS down with it. That failure is common enough to have its own pattern: the filter fills its disk, the database write fails, and the whole network loses name resolution because a logging table ran out of room.
 
 If neither description fits because you have never written down what you are blocking and why, the choice is premature. Export the current blocklist, count how many entries you have manually overridden in the last year, and write those overrides into a file you keep. That file is the actual policy, and it is the thing you will need to reapply no matter which filter you end up running.
+
+## FAQ
+
+**Does AdGuard Home support DNS over HTTPS and DNS over TLS natively?**
+
+Yes. AdGuard Home accepts a DNS over HTTPS or DNS over TLS upstream directly in its DNS settings, with no helper daemon required. Pi-hole needs dnscrypt-proxy alongside it to get the same encrypted upstream result. That leaves AdGuard Home with one service to maintain instead of two.
+
+**What does encrypted upstream actually protect against?**
+
+It encrypts only the hop between your filter and its upstream resolver. It does not encrypt traffic between devices on your network and the filter, and the filter still sees every query in plaintext on port 53. If your threat model is the ISP, this hop is the one that matters; if it is the local network, neither product helps.
+
+**Why does my blocklist stop working when the router's secondary DNS is set?**
+
+If the secondary DNS points at a synthetic unfiltered resolver, clients fall through to it and blocked names resolve anyway. In the five-attempt test, a blocked name resolved on all five attempts whenever an unfiltered backup was configured. A real ISP address on any attempt means the filter was bypassed.
+
+**How do I test whether my DNS filter is actually blocking?**
+
+Run five lookups of a blocked name and an allowed name against the filter and read the first line of each result. A single `0.0.0.0` or `NXDOMAIN` on every attempt means the filter is answering and blocking. A real address on any attempt means the client fell through to the secondary.
+
+**Which tool should I pick if I filter different devices differently?**
+
+Take Pi-hole. Its group management assigns blocklists to groups of devices, so you can be strict on the televisions and permissive on the work laptop without rewriting policy. AdGuard Home offers per-client settings and different upstreams per client, but group management is the feature that survives contact with a household.

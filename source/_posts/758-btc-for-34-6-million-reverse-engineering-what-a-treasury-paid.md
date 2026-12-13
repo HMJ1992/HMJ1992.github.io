@@ -86,7 +86,7 @@ Replace the share counts with the real ones from the cover page of each filing a
 
 Market capitalisation divided by the value of the coins gives a multiple, and the multiple is a sentiment reading. When it is above one, holders are paying for management's ability to keep buying and for the story; when it is below one, the market is saying the coins would be worth more outside the company.
 
-That multiple moves on news, liquidity and index inclusion, none of which the company controls. The purchase price does not move at all once the filing is signed, which is why it is the better anchor. If you want to know whether a treasury is creating value, compare the price it pays for coins to the price the coins are worth, and compare coins per share to the prior quarter. Everything else is narrative.
+That multiple moves on news, liquidity and index inclusion, none of which the company controls. The purchase price does not move at all once the filing is signed, which is why it is the better anchor. If you want to know whether a treasury is creating value, compare the price it pays for coins to [the price the coins are worth](/posts/3bfc77d3/), and compare coins per share to the prior quarter. Everything else is narrative.
 
 There is one more use for the average price: it tells you what management thought the floor was. A company that buys through a drawdown at $45,650 and discloses it the same week is signalling that it expects to be judged on coins accumulated rather than on the mark. That is a bet, and the 8-K is where you can see the entry.
 

@@ -97,3 +97,25 @@ If you are on 7.1 or earlier and everything works, do not move to 7.3 for an unr
 One thing to check before you conclude your distribution is safe: the fix has to reach you. A vendor kernel that back-ports scheduler changes on its own schedule can carry the regression without the fix, and a distribution that ships 7.3 will need the back-port pulled in separately. Check the kernel version string, not the distribution version, and check whether the scheduler fixes pull request is in the changelog. If it is not, the version number tells you nothing about which side of this you are on.
 
 Write the number down now, on whatever kernel you are running today: the median of three runs of a fixed workload, with the core count and the LLC sibling list next to it. That is the baseline. When 7.4 lands, one command tells you whether the patch bought you anything, and if it did not, you have saved yourself from chasing a phantom on a machine that was never in the window.
+
+## FAQ
+
+**How do I know if my machine is affected by the LLC scheduling regression?**
+
+Check how many CPUs share your last-level cache by reading `/sys/devices/system/cpu/cpu0/cache/index3/shared_cpu_list`. Systems with fewer than 32 CPUs per LLC are in the affected window. That covers consumer desktops with 8 to 16 cores, Ryzen chips with two CCDs at 6 to 8 cores each, and small Arm SBCs with 4 to 12 cores. On some Arm systems `index3` is missing and you check `index2` instead.
+
+**Which kernel versions have the regression and which one fixes it?**
+
+The regression has been in the kernel since 7.2, introduced by commit 61ea17a63719, "sched/fair: Add SIS_UTIL support to select_idle_capacity()". The fix lands in 7.4-rc7 and is being back-ported to 7.3. If you are on 7.1 or earlier you are not affected.
+
+**Why does llama.cpp show the slowdown when other benchmarks don't?**
+
+The regression is in idle-CPU selection, so it only appears when the machine has idle CPUs to choose between and threads that keep waking. llama.cpp has worker threads that spin, sleep, and get rescheduled constantly, and each wakeup goes through that path. A benchmark like `sysbench cpu` with one thread per core may measure a clean zero because the scheduler makes its placement decision once and stops being involved.
+
+**How should I measure the regression on my own machine?**
+
+Run a fixed CPU-bound workload with one process per core three times on the same kernel and take the median. Set the governor to `performance` and keep thermal state and other load identical. Then boot 7.4-rc7 or apply the back-ported patch to 7.3 and repeat. A 12% difference is well above run-to-run noise on a quiet box.
+
+**Should I wait for 7.4 stable or patch now?**
+
+If you run CPU-bound multi-threaded work on a machine in the affected window and are on 7.2 or 7.3, take the back-port rather than waiting. Phoronix expects 7.4 stable around 20 December, but two weeks of a 15% throughput loss is a real number. The patch is a scan-depth change, not a scheduler rewrite.

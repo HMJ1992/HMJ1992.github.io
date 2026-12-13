@@ -81,3 +81,25 @@ Pull your last twelve months of incident tickets, extract every KB number and ev
 Two hours of work converts a vendor dependency into a document you own. The next time a support contract lapses, or a gate tightens further, your runbooks still open, and the only thing you have lost is the ability to check whether the vendor has updated the advice.
 
 Then put the link checker on a weekly timer and let it tell you when a citation goes dark. A runbook that fails loudly is a working runbook; one that fails silently is a document that teaches you the wrong thing at the worst moment.
+
+## FAQ
+
+**Why can't I open VMware Knowledge Base articles anymore?**
+
+Broadcom now requires authenticated, entitlement-verified logins to read VMware Knowledge Base articles, so you can only see articles matching your product entitlements and cannot search the wider KB. Ars Technica reported the change, and Broadcom frames it as security against unrestricted access to sensitive technical documentation. If a runbook cites an article you cannot open, the runbook is broken.
+
+**What should I copy out of a KB article before I lose access?**
+
+Write a three-part note into your own repository: what triggers the issue, the fix with the exact command or setting, and the version range it applies to. Put the KB URL and the date at the top. Paraphrase the facts you understand rather than pasting wholesale text, and copy the affected/fixed version table verbatim with build numbers.
+
+**How many KB articles does one environment actually depend on?**
+
+Roughly twenty. The article recommends pulling your last twelve months of incident tickets, extracting every KB number and error string, and deduplicating, then noting the articles linked from your build scripts, monitoring alerts and recent incident notes. The article estimates about two hours of work to convert that vendor dependency into documents you own.
+
+**How do I find out when a cited KB article goes dark?**
+
+Keep an index of your citations and run a weekly link checker that requests each URL and reports the HTTP status code. Anything returning 401 or 403 is a document you now hold only in your own copy; anything returning 404 has been retired, and you need to know why before you find out during an incident.
+
+**Can VMware's AI Assistant replace the gated knowledge base?**
+
+Not for incident response. A retrieval system is only as good as the corpus it can reach, and the corpus got narrower for everyone outside the entitlement boundary; if it was trained on the public KB before the gate, its answers are frozen at that moment. During an outage you want the exact article for the exact build and to be able to cite a KB number with a version table.

@@ -34,7 +34,7 @@ the market return minus costs. Costs include [the expense ratio](/posts/9ad66aa5
 taxes on turnover. An index fund minimising all three captures close to the market
 return; an active fund must beat the market by more than its extra costs to do as well.
 
-The empirical version: SPIVA reports have shown for years that the majority of actively
+The [empirical version](/posts/0bbdb278/): SPIVA reports have shown for years that the majority of actively
 managed large-cap funds underperform their benchmark over 15-year windows, and the
 survivors are not identifiable in advance.
 
@@ -97,7 +97,7 @@ Two approaches:
 [Bands are better in taxable accounts](/posts/d62a45fa/) because they generate fewer taxable events. In a
 tax-sheltered account, either is fine and [calendar is easier to automate](/posts/6c590ab1/).
 
-The mechanics in a taxable account matter:
+The mechanics in a [taxable account](/posts/fc0e0a54/) matter:
 
 1. **Rebalance with new contributions first.** If equities are underweight, direct the
    next contributions there. No sale, no tax.

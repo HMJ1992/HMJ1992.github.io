@@ -95,3 +95,25 @@ Run that on a repository you did not write. The sorry count is usually zero. The
 Before reading past the abstract of any formal verification announcement, look for three numbers: lines of proof, axioms, and sorryAx count. The page above gives all three, and that is why it is worth citing. 199,784 lines, three axioms, zero sorryAx, 2,008 modules replayed in 192 seconds on the default kernel and 410 on lean4lean. A page that reports a green build and omits its axioms has told you about its build system, not its mathematics.
 
 Run the three commands above on your own lakefile today, write the axiom list and the escape count into the README beside the claim, and date it. Then the next time a verified proof lands in your feed you will have the template in hand, and you will know which column of the table the headline is talking about.
+
+## FAQ
+
+**Does a passing Lean build prove the paper's theorem is true?**
+
+No. A passing build proves the kernel accepted the terms you handed it. Whether those statements say what the paper claims is a separate question, not settled by these checks. If the formalised statement is weaker than the paper's, the proof is correct and the claim is unproven.
+
+**Which axioms should a clean Lean proof depend on?**
+
+A clean proof should depend on exactly three: `propext`, `Classical.choice`, and `Quot.sound`. These are the standard classical foundations Mathlib uses everywhere. The verification page reports precisely these three for all five theorems, with no `sorryAx`, no `Lean.ofReduceBool`, and no bespoke axiom.
+
+**What does `#print axioms` tell you that a green build does not?**
+
+It lists every axiom a theorem depends on, so it reveals assumptions a build log hides. If `sorryAx` appears, the theorem is not proved at all — it is assumed, and Lean will still build and print it. A green build alone cannot distinguish a proved theorem from an assumed one.
+
+**How can a formalised theorem differ from the paper's claim while still compiling?**
+
+A formalised statement can drop hypotheses, making it weaker and easier to prove. For example, "for all n at least 2" versus "for all n at least 1000" both compile and are both axiom-clean, but the second is a different theorem. No kernel will flag the thousand missing cases, because easier is always accepted.
+
+**What is `native_decide` and why does it matter?**
+
+`native_decide` is a compiler-trust escape: it evaluates the proposition in compiled code and trusts the result. That is a defensible engineering choice and a real assumption, so it belongs in the same sentence as the theorem, not in a footnote. Counting escapes alongside the axiom list is where nearly all real problems live.

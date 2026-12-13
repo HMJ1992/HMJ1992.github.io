@@ -92,3 +92,25 @@ Pull the current holdings file for your two largest equity funds and compute the
 For most people the answer is that the offset is small and the cost is real, which is not a reason to buy energy stocks. It is a reason to know that your portfolio is not hedged against the thing you are paying for, and to stop describing a broad index as diversified against an input-cost shock when its exposure to that shock is a low single digit percentage.
 
 Write the three numbers into the same file where you keep your allocation, with the date. Next time an energy headline lands, you will not need to guess whether it matters to you, and you will be able to see whether the weight has drifted since.
+
+## FAQ
+
+**What is the $2,340 per household figure measuring?**
+
+It is an estimate of the aggregate cost of the Iran war to American families, reported by MarketWatch on 13 December, showing up at the pump, in groceries and elsewhere. It is a scale for the burden, not a measured invoice per household. Federal Reserve rate hikes could make it worse.
+
+**How do I find the energy weight in my index funds?**
+
+Pull the fund issuer's daily holdings file and total the weights of rows tagged with energy sector labels, then divide by 100. Weight the result by position size across your funds to get the fraction of equity exposure benefiting from the energy pass-through. For a broad US index that number has historically sat in the low single digits, and it moves, so pull the current file.
+
+**Why does my bond fund lose value when the Fed hikes rates?**
+
+Price change is approximately minus duration times the rate change. A fund with a duration of 6 loses about 6% for a 1% parallel shift up, while a long Treasury fund with duration near 17 loses roughly 17%. Check your own bond fund's stated duration rather than the category average.
+
+**Why is my energy weight higher than it used to be?**
+
+Index weights drift with price, so the weight you measure today reflects whatever move has already happened. If energy has just run, you are measuring an unusually high weight, and treating it as structural exposure will overstate the hedge. Pull the holdings file twice, a quarter apart, and compare to separate drift from structure.
+
+**Does an energy shock hurt a technology-heavy portfolio more than an energy-heavy one?**
+
+It can. Sustained energy prices raise expected inflation, which raises the discount rate applied to long-duration assets, compressing the multiple on growth equities without touching their earnings. That is why the household number and the portfolio number can move in opposite directions for months before the economy catches up.
