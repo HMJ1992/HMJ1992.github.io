@@ -2,10 +2,16 @@ User-agent: *
 Allow: /
 
 # Pagination duplicates the home page listing; no indexing value.
+# Kept as Disallow rather than noindex: these pages carry no noindex tag, so
+# blocking the crawl is the only thing stopping 20 duplicate listings from
+# entering the index. If they ever need to be removed after being indexed,
+# switch to noindex + crawlable instead — a Disallow'd URL can never be read
+# and so never dropped.
 Disallow: /page/
 
-# Third-party vendor bundles only. CSS and JS that Google needs for rendering
-# must stay crawlable, so nothing else is blocked.
-Disallow: /vendors/
+# /vendors/ used to be blocked here. The directory does not exist in this repo
+# or the theme, and the live URL returns 404 (checked 2026-12-14). Leaving the
+# rule only pins URLs in Search Console's "blocked by robots.txt" bucket forever,
+# because the crawler is refused before it can see the 404. Removed.
 
 Sitemap: https://getbytecraft.com/sitemap.xml
