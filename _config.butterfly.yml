@@ -22,17 +22,17 @@ menu:
     On-Chain Data: /categories/crypto/onchain/
     Nodes: /categories/crypto/nodes/
   Investing||fa-solid fa-chart-line||hide:
-    Brokers: /categories/investing/brokers/
     Index Funds: /categories/investing/index-funds/
+    Brokers: /categories/investing/brokers/
   Hardware||fa-solid fa-microchip||hide:
     Homelab: /categories/hardware/homelab/
     Storage: /categories/hardware/storage/
     PC Builds: /categories/hardware/pc-builds/
   Servers & Network||fa-solid fa-server||hide:
     VPS: /categories/servers/vps/
+    Networking: /categories/servers/networking/
     Linux: /categories/servers/linux/
     Web Servers: /categories/servers/web-servers/
-    Networking: /categories/servers/networking/
     Docker: /categories/servers/docker/
   Software||fa-solid fa-code||hide:
     Self-Hosted: /categories/software/self-hosted/
