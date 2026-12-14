@@ -11,7 +11,9 @@ description: "One estimate puts AI exposure at 40 percent of the S&P 500; the lo
 cover: /img/covers/fed94786.webp
 abbrlink: fed94786
 ---
-**Bottom line:** If roughly four dollars of every ten in the S&P 500 now depend on the AI buildout, then your index fund is not diversified, it is a leveraged bet with a bond sleeve attached. Compute your own look-through number before you decide the position is acceptable.
+*
+
+If roughly four dollars of every ten in the S&P 500 now depend on the AI buildout, then your index fund is not diversified, it is a leveraged bet with a bond sleeve attached. Compute your own look-through number before you decide the position is acceptable.
 
 MarketWatch reported on December 4 that Jensen Huang is under pressure over his stewardship of the AI ecosystem, and that by one estimate about $4 out of every $10 in the S&P 500 is riding directly on [the AI buildout](/posts/2f81b025/). That single sentence is the most useful thing in the piece, and it is also the one a reader is least equipped to check.
 

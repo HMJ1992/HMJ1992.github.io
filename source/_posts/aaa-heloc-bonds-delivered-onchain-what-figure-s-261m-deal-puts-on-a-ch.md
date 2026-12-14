@@ -11,7 +11,9 @@ description: "Figure's $261 million HELOC securitization moved issuance, custody
 cover: /img/covers/f8bd5b55.webp
 abbrlink: "f8bd5b55"
 ---
-**Bottom line:** Figure's $261 million HELOC securitization is a genuine step for onchain credit, but what moved onchain is the bond's issuance, delivery, custody and financing; the credit risk still sits in a pool of home equity lines, and the number that decides whether the AAA tranche is safe is its attachment point, not the chain it lives on.
+*
+
+Figure's $261 million HELOC securitization is a genuine step for onchain credit, but what moved onchain is the bond's issuance, delivery, custody and financing; the credit risk still sits in a pool of home equity lines, and the number that decides whether the AAA tranche is safe is its attachment point, not the chain it lives on.
 
 The Block reported on December 10 that an asset manager and a family office used Navra to buy, take custody of and finance AAA-rated bonds issued natively onchain as part of Figure Technology's $261 million HELOC securitization. The senior bonds sit in Navra MPC wallets, the asset manager uses embedded qualified custody through tZERO, and both investors financed their positions through Figure's Prime lending marketplace. Navra calls it the first transaction to combine purchase, onchain delivery, qualified custody and financing of a AAA-rated security through a single platform.
 

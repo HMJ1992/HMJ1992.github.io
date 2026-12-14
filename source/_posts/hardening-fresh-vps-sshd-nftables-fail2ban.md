@@ -15,7 +15,9 @@ cover: /img/covers/e2b15681.webp
 abbrlink: e2b15681
 ---
 
-**Bottom line:** A stock Ubuntu VPS exposed on port 22 will absorb thousands of SSH authentication attempts per day, and three layers — a tightened `sshd_config`, an nftables default-drop policy with rate limiting, and fail2ban — cut that to a handful of packets that never reach the SSH daemon.
+
+
+A stock Ubuntu VPS exposed on port 22 will absorb thousands of SSH authentication attempts per day, and three layers — a tightened `sshd_config`, an nftables default-drop policy with rate limiting, and fail2ban — cut that to a handful of packets that never reach the SSH daemon.
 
 I rebuilt a fresh VPS from scratch and instrumented each layer so I could see what it actually blocked rather than guessing. The box ran for 14 days with nothing but the default install for the first 48 hours, then progressively hardened. Everything below is from `journalctl`, `nft list ruleset` counters, and `fail2ban-client` output on that machine.
 

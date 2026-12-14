@@ -11,7 +11,9 @@ description: "Lump sum wins on average because markets rise more often than they
 cover: /img/covers/6c639f25.webp
 abbrlink: 6c639f25
 ---
-**Bottom line:** Lump sum wins on average because markets rise more often than they fall, but the median advantage is modest (1–2% over 12 months) and the worst case is much worse. DCA is buying insurance against a bad entry, not a return enhancer.
+*
+
+Lump sum wins on average because markets rise more often than they fall, but the median advantage is modest (1–2% over 12 months) and the worst case is much worse. DCA is buying insurance against a bad entry, not a return enhancer.
 
 ## What the studies measure
 

@@ -11,7 +11,9 @@ description: "A Gen5 drive that reads at full link speed and writes at half of i
 cover: /img/covers/a5e25fde.webp
 abbrlink: a5e25fde
 ---
-**Bottom line:** A Gen5 data-center SSD that writes at 7.2 GB/s on a 15.75 GB/s link is not underperforming, it is priced for reads. Buy it for a workload that reads, and check the endurance rating before you put a write-heavy job on it.
+*
+
+A Gen5 data-center SSD that writes at 7.2 GB/s on a 15.75 GB/s link is not underperforming, it is priced for reads. Buy it for a workload that reads, and check the endurance rating before you put a write-heavy job on it.
 
 Tom's Hardware reviewed Kioxia's CD9P-R this week, a 7.68 TB E3.S Gen5 drive aimed at read-heavy servers. It beat its rated read speeds and held a steady write rate, with sequential writes capping near 7.2 GB/s. That cap is the interesting number, because it is roughly 46 percent of what a PCIe 5.0 x4 link can carry, and the gap is a design decision rather than a defect.
 

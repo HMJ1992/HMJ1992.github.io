@@ -11,7 +11,9 @@ description: "Fees compound against you exactly as returns compound for you. 0.6
 cover: /img/covers/9ad66aa5.webp
 abbrlink: 9ad66aa5
 ---
-**Bottom line:** Fees compound against you exactly as returns compound for you. 0.6% annually on $100,000 turns $320,714 of gross growth into $283,943 over 20 years at 7% — a $36,771 gap that no amount of rebalancing recovers.
+*
+
+Fees compound against you exactly as returns compound for you. 0.6% annually on $100,000 turns $320,714 of gross growth into $283,943 over 20 years at 7% — a $36,771 gap that no amount of rebalancing recovers.
 
 ## The arithmetic
 

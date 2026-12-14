@@ -11,7 +11,9 @@ description: "A unanimous 25 basis point hike matters less than the split betwee
 cover: /img/covers/f65fdc25.webp
 abbrlink: f65fdc25
 ---
-**Bottom line:** The unanimous 25 basis point hike to 4.00-4.25% is the least informative part of the December decision; the dispersion in the projections — nine members at 4.50-4.75% next year, eight at 4.75-5%, one penciling cuts — is what decides whether you extend duration or stay short.
+*
+
+The unanimous 25 basis point hike to 4.00-4.25% is the least informative part of the December decision; the dispersion in the projections — nine members at 4.50-4.75% next year, eight at 4.75-5%, one penciling cuts — is what decides whether you extend duration or stay short.
 
 The BBC reported the decision on December 9. Inflation ran at 3.8% in the year to October, roughly double the 2% target, and chair Kevin Warsh said the committee voted unanimously to raise because "we needed more action". Most members expect two or three more increases. The projections split almost evenly between a peak of 4.50-4.75% and a peak of 4.75-5%, with a single member forecasting cuts. Oxford Economics called the hike expected and the projections for next year a surprise.
 

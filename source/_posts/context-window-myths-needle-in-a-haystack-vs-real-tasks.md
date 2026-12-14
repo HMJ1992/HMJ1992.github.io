@@ -11,7 +11,9 @@ description: "A 200k-token window does not mean 200k tokens of usable attention.
 cover: /img/covers/010d3dd1.webp
 abbrlink: 010d3dd1
 ---
-**Bottom line:** A 200k-token window does not mean 200k tokens of usable attention. Recall at 200k is 90%+ for a single distinctive needle and 45–70% for multi-hop questions across the same span. Budget for the task, not the limit.
+*
+
+A 200k-token window does not mean 200k tokens of usable attention. Recall at 200k is 90%+ for a single distinctive needle and 45–70% for multi-hop questions across the same span. Budget for the task, not the limit.
 
 ## Why the benchmark flatters
 

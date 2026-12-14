@@ -11,7 +11,9 @@ description: "Realtime factor (RTF — processing seconds per audio second) is t
 cover: /img/covers/9f1ef007.webp
 abbrlink: 9f1ef007
 ---
-**Bottom line:** Realtime factor (RTF — processing seconds per audio second) is the only number that matters for transcription, and CPU only clears RTF < 1 at `tiny` and `base`. Anything above `small` needs a GPU. Measure RTF on your own audio; published figures ignore your CPU, your thermals and your audio.
+*
+
+Realtime factor (RTF — processing seconds per audio second) is the only number that matters for transcription, and CPU only clears RTF < 1 at `tiny` and `base`. Anything above `small` needs a GPU. Measure RTF on your own audio; published figures ignore your CPU, your thermals and your audio.
 
 ## The measurement
 

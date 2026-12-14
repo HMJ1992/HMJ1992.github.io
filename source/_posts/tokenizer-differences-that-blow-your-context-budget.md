@@ -11,7 +11,9 @@ description: "Token counts for identical text differ by up to 40% between tokeni
 cover: /img/covers/f5deee13.webp
 abbrlink: f5deee13
 ---
-**Bottom line:** Token counts for identical text differ by up to 40% between tokenizers, and CJK text can differ by 3×. Any system that estimates cost or fits context by character count is wrong by an amount that varies per language. Count with the actual tokenizer, per model.
+*
+
+Token counts for identical text differ by up to 40% between tokenizers, and CJK text can differ by 3×. Any system that estimates cost or fits context by character count is wrong by an amount that varies per language. Count with the actual tokenizer, per model.
 
 ## Where the variance comes from
 

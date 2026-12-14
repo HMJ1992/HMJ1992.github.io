@@ -14,7 +14,9 @@ cover: /img/covers/49b01238.webp
 abbrlink: 49b01238
 ---
 
-**Bottom line:** A seed backup you have never restored is a hypothesis, not a backup — and timed restore drills on cheap hardware expose exactly where the recovery path breaks before you need it.
+
+
+A seed backup you have never restored is a hypothesis, not a backup — and timed restore drills on cheap hardware expose exactly where the recovery path breaks before you need it.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 

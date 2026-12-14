@@ -12,7 +12,9 @@ description: "Linux 7.5 resizes the lock-protected stripe hash table rather than
 cover: /img/covers/1465a1ad.webp
 abbrlink: 1465a1ad
 ---
-**Bottom line:** The Linux 7.5 patch does not change how RAID5 and RAID6 compute parity; it changes the size of the lock-protected hash table that every stripe lookup walks, which is why the gains land on random writes and degraded reads rather than on sequential streaming.
+*
+
+The Linux 7.5 patch does not change how RAID5 and RAID6 compute parity; it changes the size of the lock-protected hash table that every stripe lookup walks, which is why the gains land on random writes and degraded reads rather than on sequential streaming.
 
 Phoronix reported on December 9 that a patch queued for the Linux MD code lets the stripe hash table grow with the [stripe cache](/posts/4c127b02/). It lands in [Linux 7.5](/posts/427794a0/) alongside a separate RAID6 improvement for x86-64. The author is Miroslav Cimerman, and the commit message is unusually clear about the mechanism, which makes this one of the few kernel performance changes you can reason about without a profiler.
 

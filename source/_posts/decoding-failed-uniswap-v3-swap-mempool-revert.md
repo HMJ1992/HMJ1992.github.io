@@ -15,7 +15,9 @@ cover: /img/covers/7a389009.webp
 abbrlink: 7a389009
 ---
 
-**Bottom line:** A failed Uniswap V3 swap is almost always reconstructible from three things: the exact block state, the transaction's gas parameters, and the pool's tick state at the moment of execution. Replaying with `debug_traceTransaction` and a pinned `eth_call` tells you which of slippage, gas, or a sandwich actually killed it.
+
+
+A failed Uniswap V3 swap is almost always reconstructible from three things: the exact block state, the transaction's gas parameters, and the pool's tick state at the moment of execution. Replaying with `debug_traceTransaction` and a pinned `eth_call` tells you which of slippage, gas, or a sandwich actually killed it.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 

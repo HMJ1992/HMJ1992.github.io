@@ -11,7 +11,9 @@ description: "Iran froze crypto exchange withdrawals for three days while the ri
 cover: /img/covers/afea3f03.webp
 abbrlink: afea3f03
 ---
-**Bottom line:** Iran's central bank suspended online bank withdrawals at eight crypto exchanges for three days while the rial traded at 3.032 million per dollar and inflation ran at 74.5 percent. For anyone holding emerging-market currency exposure, the lesson is that convertibility, not the exchange rate, is the risk you cannot hedge.
+*
+
+Iran's central bank suspended online bank withdrawals at eight crypto exchanges for three days while the rial traded at 3.032 million per dollar and inflation ran at 74.5 percent. For anyone holding emerging-market currency exposure, the lesson is that convertibility, not the exchange rate, is the risk you cannot hedge.
 
 The order took effect Saturday and runs until noon on Tuesday, December 8, according to CoinDesk. The central bank cited regulatory violations without naming the offenses. The affected platforms, as reported by Iran International, include AbanTether, Exonix, BitBarg, ArzPlus, Ramzinex, Nipoto, Affex and Iran Exchange. It follows a November 28 decision that limited six exchanges' access to their bank accounts, and a November 23 US Treasury action against more than two dozen Iranian exchanges, front companies and individuals.
 

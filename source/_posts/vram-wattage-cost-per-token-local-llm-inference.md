@@ -15,7 +15,9 @@ cover: /img/covers/347ebab6.webp
 abbrlink: 347ebab6
 ---
 
-**Bottom line:** You can compute a defensible cost-per-token figure for local inference from four inputs — parameter count, quantisation bits, context length, and measured wall-clock throughput divided by measured GPU power draw — and the result usually shows that VRAM capacity, not compute, is the binding constraint.
+
+
+You can compute a defensible cost-per-token figure for local inference from four inputs — parameter count, quantisation bits, context length, and measured wall-clock throughput divided by measured GPU power draw — and the result usually shows that VRAM capacity, not compute, is the binding constraint.
 
 The arithmetic is not hard. What makes it hard is that most people measure the wrong things: they quote peak FLOPS instead of tokens/sec, they use the card's TDP instead of its [actual draw under inference load](/posts/a75160f1/), and they forget that the [KV cache grows linearly with context](/posts/f5deee13/) and can rival the weights themselves. Below is the model I use, the commands I run to populate it, and the numbers I get on the hardware I have access to.
 

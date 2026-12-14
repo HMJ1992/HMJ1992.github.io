@@ -11,7 +11,9 @@ description: "`decimals()` is attacker-controlled and not guaranteed to be 18. C
 cover: /img/covers/ccceb6fe.webp
 abbrlink: ccceb6fe
 ---
-**Bottom line:** `decimals()` is attacker-controlled and not guaranteed to be 18. Code that hardcodes `1e18` over-sends by up to 10^12 on USDC and 10^6 on WBTC. Always read decimals per token and compute amounts from it.
+*
+
+`decimals()` is attacker-controlled and not guaranteed to be 18. Code that hardcodes `1e18` over-sends by up to 10^12 on USDC and 10^6 on WBTC. Always read decimals per token and compute amounts from it.
 
 ## The failure
 

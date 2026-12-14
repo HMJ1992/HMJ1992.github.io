@@ -11,7 +11,9 @@ description: "Node_exporter plus Prometheus plus Grafana gives real alerting on 
 cover: /img/covers/593b9375.webp
 abbrlink: 593b9375
 ---
-**Bottom line:** Node_exporter plus Prometheus plus Grafana gives real alerting on temperatures, SMART, disk fill and service state for about 200 MB of RAM. The value is not the graphs — it is the alert rules, so write those first and treat the dashboards as debugging aids.
+*
+
+Node_exporter plus Prometheus plus Grafana gives real alerting on temperatures, SMART, disk fill and service state for about 200 MB of RAM. The value is not the graphs — it is the alert rules, so write those first and treat the dashboards as debugging aids.
 
 ## Components
 

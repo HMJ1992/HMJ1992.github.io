@@ -11,7 +11,9 @@ description: "Prompt caching is billed at a different rate for cached input toke
 cover: /img/covers/129dd8e7.webp
 abbrlink: 129dd8e7
 ---
-**Bottom line:** Prompt caching is billed at a different rate for cached input tokens, so an unmeasured cache is a silent 10–90% cost swing. The usage object reports it directly — read `prompt_tokens_details.cached_tokens` (OpenAI) or `cache_read_input_tokens` (Anthropic) on every call and log the ratio. Anything below 60% on a long system prompt means your prompt is not byte-stable.
+*
+
+Prompt caching is billed at a different rate for cached input tokens, so an unmeasured cache is a silent 10–90% cost swing. The usage object reports it directly — read `prompt_tokens_details.cached_tokens` (OpenAI) or `cache_read_input_tokens` (Anthropic) on every call and log the ratio. Anything below 60% on a long system prompt means your prompt is not byte-stable.
 
 ## Why caches miss
 

@@ -11,7 +11,9 @@ description: "80 PLUS ratings are taken at 20/50/100% load, and the 20% figure i
 cover: /img/covers/7be1c566.webp
 abbrlink: 7be1c566
 ---
-**Bottom line:** 80 PLUS ratings are taken at 20/50/100% load, and the 20% figure is the only one a low-power server ever sees. A 750 W unit idling a 90 W box runs at 12% load, below the certification floor, where efficiency drops several points and the fan curve is at its worst.
+*
+
+80 PLUS ratings are taken at 20/50/100% load, and the 20% figure is the only one a low-power server ever sees. A 750 W unit idling a 90 W box runs at 12% load, below the certification floor, where efficiency drops several points and the fan curve is at its worst.
 
 ## The efficiency curve
 

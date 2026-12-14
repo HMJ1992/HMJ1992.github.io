@@ -11,7 +11,9 @@ description: "The leaked Core 2000 desktop parts are Raptor Lake with 100 to 300
 cover: /img/covers/26d784d7.webp
 abbrlink: 26d784d7
 ---
-**Bottom line:** The four leaked Core 2000 desktop parts are 13th and 14th generation silicon with 100 to 300 MHz more clock, and their real feature is that they keep LGA1700 and DDR4 alive for one more cycle.
+*
+
+The four leaked Core 2000 desktop parts are 13th and 14th generation silicon with 100 to 300 MHz more clock, and their real feature is that they keep LGA1700 and DDR4 alive for one more cycle.
 
 Tom's Hardware reported on 7 December on a leak from Jaykihn covering the "Raptor Lake Next" desktop lineup: four SKUs, no Core 9, DDR4 support, and a launch expected in the second quarter of 2027 alongside Nova Lake. The specs are close enough to the parts they replace that the comparison table is mostly a column of small clock bumps.
 

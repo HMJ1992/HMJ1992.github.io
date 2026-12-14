@@ -11,7 +11,9 @@ description: "Tom's Hardware measured the Samsung P7 near 4,000 MB/s in bursts, 
 cover: /img/covers/711540c3.webp
 abbrlink: "711540c3"
 ---
-**Bottom line:** A portable SSD that bursts at 4,000 MB/s is making a statement about the drive, not about your port; on a 20 Gbps link the same drive tops out near 2,000 MB/s, and after the cache drains the sustained write can fall below what a spinning disk did a decade ago.
+*
+
+A portable SSD that bursts at 4,000 MB/s is making a statement about the drive, not about your port; on a 20 Gbps link the same drive tops out near 2,000 MB/s, and after the cache drains the sustained write can fall below what a spinning disk did a decade ago.
 
 Tom's Hardware published its review of the Samsung Portable SSD P7 1TB on December 11. The measured burst speeds are near 4,000 MB/s, the drive costs less than its P9 sibling, and the verdict is blunt: good for games and basic storage tasks, with the P9 much better at [sustained writes](/posts/a5e25fde/).
 

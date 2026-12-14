@@ -11,7 +11,9 @@ description: "The best of N tested strategies has an inflated Sharpe by construc
 cover: /img/covers/f1db2aa9.webp
 abbrlink: f1db2aa9
 ---
-**Bottom line:** The best of N tested strategies has an inflated Sharpe by construction, roughly `sqrt(2·ln N)` standard errors worth. Testing 100 variants and reporting the winner's 1.8 Sharpe is reporting noise. Deflate by the number of trials before believing it.
+*
+
+The best of N tested strategies has an inflated Sharpe by construction, roughly `sqrt(2·ln N)` standard errors worth. Testing 100 variants and reporting the winner's 1.8 Sharpe is reporting noise. Deflate by the number of trials before believing it.
 
 ## The inflation
 

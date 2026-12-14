@@ -11,7 +11,9 @@ description: "DTCC and Broadridge will bring proxy voting to tokenized equities 
 cover: /img/covers/466162c5.webp
 abbrlink: 466162c5
 ---
-**Bottom line:** Proxy voting is the first shareholder right to move onchain, and until it does, a tokenized share is a claim on price rather than a claim on the company.
+*
+
+Proxy voting is the first shareholder right to move onchain, and until it does, a tokenized share is a claim on price rather than a claim on the company.
 
 The Block reported on 7 December that the Depository Trust and Clearing Corporation and Broadridge will bring onchain asset servicing and governance to tokenized securities, starting with proxy voting for equities issued through DTCC's Tokenization Service. The service is planned for the first half of 2027, subject to regulatory review, and uses Broadridge's proxy-voting smart contracts to verify shareholder eligibility, reconcile positions and record votes across both traditional and tokenized holdings.
 

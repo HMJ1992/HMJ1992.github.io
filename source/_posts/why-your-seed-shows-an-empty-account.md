@@ -11,7 +11,9 @@ description: "The same seed derives different addresses under different derivati
 cover: /img/covers/c2cc401f.webp
 abbrlink: c2cc401f
 ---
-**Bottom line:** The same seed derives different addresses under different derivation paths, and wallet defaults changed between versions. A restored seed "losing" funds is almost always a path mismatch, not a wrong seed — import with the original path instead of generating a new account.
+*
+
+The same seed derives different addresses under different derivation paths, and wallet defaults changed between versions. A restored seed "losing" funds is almost always a path mismatch, not a wrong seed — import with the original path instead of generating a new account.
 
 ## What a path is
 

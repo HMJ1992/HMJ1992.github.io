@@ -11,7 +11,9 @@ description: "A late 10-Q with disclosed material weaknesses is an accounting-qu
 cover: /img/covers/da51b839.webp
 abbrlink: da51b839
 ---
-**Bottom line:** A 10-Q filed against an extended deadline with disclosed material weaknesses in internal control is an accounting-quality signal, not a demand signal — separate the two before you resize a position, because they resolve on different clocks.
+*
+
+A 10-Q filed against an extended deadline with disclosed material weaknesses in internal control is an accounting-quality signal, not a demand signal — separate the two before you resize a position, because they resolve on different clocks.
 
 MarketWatch reported on December 9 that Nvidia finally filed its quarterly report, adding risk factors about chief executive Jensen Huang's relationships, the risks of insufficient succession planning, and a warning that the stock "has been volatile and may experience further declines and substantial volatility". The filing reiterates the material weaknesses the company identified the previous week. Tom's Hardware reported that the delay itself was caused by those weaknesses in internal control over financial reporting, and that a disclosed relationship between Nvidia and Supermicro executives was under scrutiny. The BBC reported separately that Huang's salary was cut to one dollar and that the company warned of potential fines following investigations into its China business.
 

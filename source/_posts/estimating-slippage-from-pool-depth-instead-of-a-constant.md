@@ -11,7 +11,9 @@ description: "A 0.5% slippage constant is wrong in both directions — too loose
 cover: /img/covers/55c730ea.webp
 abbrlink: 55c730ea
 ---
-**Bottom line:** A 0.5% slippage constant is wrong in both directions — too loose on deep pools, guaranteed to revert on shallow ones. Compute the price impact from reserves and set the tolerance from that plus a small buffer.
+*
+
+A 0.5% slippage constant is wrong in both directions — too loose on deep pools, guaranteed to revert on shallow ones. Compute the price impact from reserves and set the tolerance from that plus a small buffer.
 
 ## Constant-product impact
 

@@ -11,7 +11,9 @@ description: "Negative pressure cools marginally better and fills the case with 
 cover: /img/covers/c20556ba.webp
 abbrlink: c20556ba
 ---
-**Bottom line:** Negative pressure cools marginally better and fills the case with dust within weeks; positive pressure with filtered intakes keeps it cleaner at a 1–2 °C cost. In a dusty room, positive pressure plus intake filters wins on maintenance by a wide margin.
+*
+
+Negative pressure cools marginally better and fills the case with dust within weeks; positive pressure with filtered intakes keeps it cleaner at a 1–2 °C cost. In a dusty room, positive pressure plus intake filters wins on maintenance by a wide margin.
 
 ## What pressure means
 

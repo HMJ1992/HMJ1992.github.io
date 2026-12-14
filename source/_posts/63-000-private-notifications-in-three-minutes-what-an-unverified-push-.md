@@ -11,7 +11,9 @@ description: "Binance's notification flaw leaked 63,000 private messages in thre
 cover: /img/covers/c1d1b19c.webp
 abbrlink: c1d1b19c
 ---
-**Bottom line:** The Binance flaw was missing authorization on a notification feed, not a key compromise, so funds were never at risk — but order flow was, and order flow is the thing no retail trader audits.
+*
+
+The Binance flaw was missing authorization on a notification feed, not a key compromise, so funds were never at risk — but order flow was, and order flow is the thing no retail trader audits.
 
 The Global Cybersecurity Alliance reported the vulnerability on December 8, and Binance patched it the same day. The Block covered the disclosure. The mechanics are simple enough to state in one line: Binance's push notification system was not properly verifying who was asking, so anyone who knew where to look could subscribe to other users' notifications without holding an account, let alone a session. In tests, GCSA researchers pulled more than 63,000 private notifications in roughly three minutes. Those notifications included order details, fills, positions, deposits, withdrawals, and account security alerts.
 

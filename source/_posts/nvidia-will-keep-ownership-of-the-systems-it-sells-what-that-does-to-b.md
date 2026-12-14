@@ -11,7 +11,9 @@ description: "Huang told Congress Nvidia will retain ownership of the systems it
 cover: /img/covers/337af8a2.webp
 abbrlink: "337af8a2"
 ---
-**Bottom line:** Nvidia told Congress it will keep ownership of the systems it supplies and monitor where they run for their entire useful life, and if that structure survives procurement and accounting review, buyers end up renting audited capacity instead of owning an asset.
+*
+
+Nvidia told Congress it will keep ownership of the systems it supplies and monitor where they run for their entire useful life, and if that structure survives procurement and accounting review, buyers end up renting audited capacity instead of owning an asset.
 
 BBC News reported on December 10 that Jensen Huang told the House Select Committee on Intelligence that Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used. His prepared remarks described the model directly: "Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it." The company also said it will share intelligence with the US government to detect unauthorised end use.
 

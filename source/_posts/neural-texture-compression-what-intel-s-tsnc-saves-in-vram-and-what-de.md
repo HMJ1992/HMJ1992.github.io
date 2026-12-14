@@ -11,7 +11,9 @@ description: "Intel's TSNC claims 18x smaller texture memory, about 1.8 bits per
 cover: /img/covers/64bf2b64.webp
 abbrlink: "64bf2b64"
 ---
-**Bottom line:** Intel's TSNC claims up to 18× smaller memory footprint than uncompressed textures, which works out to roughly 1.8 bits per texel against BC7's 8. That is a real bandwidth win and a real filtering problem: a texture decoded in a shader cannot use the hardware's free bilinear filtering and mip selection.
+*
+
+Intel's TSNC claims up to 18× smaller memory footprint than uncompressed textures, which works out to roughly 1.8 bits per texel against BC7's 8. That is a real bandwidth win and a real filtering problem: a texture decoded in a shader cannot use the hardware's free bilinear filtering and mip selection.
 
 Phoronix reported this week that Intel published Texture Set Neural Compression as open source, under an MIT licence, aimed at the storage, streaming, [VRAM and bandwidth cost](/posts/b36e6437/) of physically based rendering materials. The SDK ships compression and decompression APIs, an HLSL API, command-line tools for encode, decode and dump, and a GUI editor. Build scripts currently target Windows 11 and Direct3D 12, with Arc B series as the focus and most functionality working on A series and on AMD and NVIDIA hardware.
 

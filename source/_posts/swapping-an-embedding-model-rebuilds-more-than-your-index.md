@@ -11,7 +11,9 @@ description: "A new embedding model invalidates every stored vector, similarity 
 cover: /img/covers/6c90509c.webp
 abbrlink: 6c90509c
 ---
-**Bottom line:** A new embedding model is not a drop-in. Every stored vector, every similarity threshold, every reranker cut and every score in your evaluation set was calibrated against the old model, so the rebuild is the project and the benchmark is the easy part.
+*
+
+A new embedding model is not a drop-in. Every stored vector, every similarity threshold, every reranker cut and every score in your evaluation set was calibrated against the old model, so the rebuild is the project and the benchmark is the easy part.
 
 Allen AI published SPECTER3 this week on the Hugging Face blog, positioning it for scientific search and patent retrieval. If you run a paper index or a patent corpus, the obvious move is to change one line of config, re-embed a sample, watch recall@10 go up, and ship. That is how you end up with an index where half the documents sit in one vector space and half in another. The symptom is not an error. It is search that gets quietly worse for the queries you never tested.
 

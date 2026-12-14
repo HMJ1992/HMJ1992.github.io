@@ -11,7 +11,9 @@ description: "Every live infinite approval is an unauthenticated key to your bal
 cover: /img/covers/56d73ad5.webp
 abbrlink: 56d73ad5
 ---
-**Bottom line:** Every live infinite approval is an unauthenticated key to your balance. Enumerate approvals, rank them by contract age, owner type and TVL at risk, and revoke everything you are not actively using. This is a 20-minute job that removes most of the tail risk from ordinary DeFi use.
+*
+
+Every live infinite approval is an unauthenticated key to your balance. Enumerate approvals, rank them by contract age, owner type and TVL at risk, and revoke everything you are not actively using. This is a 20-minute job that removes most of the tail risk from ordinary DeFi use.
 
 ## Enumerate
 

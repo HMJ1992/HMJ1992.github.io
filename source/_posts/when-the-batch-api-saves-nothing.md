@@ -11,7 +11,9 @@ description: "Batch APIs advertise roughly half price and deliver it only for wo
 cover: /img/covers/5589d21c.webp
 abbrlink: 5589d21c
 ---
-**Bottom line:** Batch APIs advertise roughly half price and deliver it only for work that can wait hours. If your job finishes in under 20 minutes, the batch round-trip on turnaround, retries and partial-failure handling usually costs more engineering time than it saves in dollars.
+*
+
+Batch APIs advertise roughly half price and deliver it only for work that can wait hours. If your job finishes in under 20 minutes, the batch round-trip on turnaround, retries and partial-failure handling usually costs more engineering time than it saves in dollars.
 
 ## The claimed 50%
 

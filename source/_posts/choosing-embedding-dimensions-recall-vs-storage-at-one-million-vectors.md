@@ -11,7 +11,9 @@ description: "Dimension count is a cost multiplier on both storage and query lat
 cover: /img/covers/ddeafdab.webp
 abbrlink: ddeafdab
 ---
-**Bottom line:** Dimension count is a cost multiplier on both storage and query latency, and the recall difference between 256 and 1,536 dimensions on ordinary text is smaller than most people assume. Measure recall@10 on your own data at 256, 512 and 1,536 before defaulting to the largest model available.
+*
+
+Dimension count is a cost multiplier on both storage and query latency, and the recall difference between 256 and 1,536 dimensions on ordinary text is smaller than most people assume. Measure recall@10 on your own data at 256, 512 and 1,536 before defaulting to the largest model available.
 
 ## The storage maths first
 

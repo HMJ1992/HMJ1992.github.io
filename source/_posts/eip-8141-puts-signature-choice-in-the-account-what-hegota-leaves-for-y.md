@@ -11,7 +11,9 @@ description: "Hegota makes quantum-resistant signatures possible on Ethereum but
 cover: /img/covers/329333e9.webp
 abbrlink: "329333e9"
 ---
-**Bottom line:** Hegotá's Frame Transactions make quantum-resistant signatures possible on Ethereum, not automatic — the upgrade changes what an account can accept, and every existing externally owned wallet stays on elliptic-curve signatures until its owner moves it.
+*
+
+Hegotá's Frame Transactions make quantum-resistant signatures possible on Ethereum, not automatic — the upgrade changes what an account can accept, and every existing externally owned wallet stays on elliptic-curve signatures until its owner moves it.
 
 The Ethereum Foundation published its position on December 8, and Decrypt reported it the same day. The post declares that "until Ethereum is post-quantum on Mainnet, the EF is in war mode", and moves the target for Hegotá from the second quarter of 2027 to the first. The timetable has now moved twice in three months: in September the protocol team was targeting December 2029 for a quantum-resistant base network, by December 2 the Foundation was arguing for full post-quantum security before the end of 2027, and now the wallet-side upgrade is penciled in for March.
 

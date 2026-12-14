@@ -11,7 +11,9 @@ description: "If Nvidia leases Vera Rubin instead of selling it, revenue arrives
 cover: /img/covers/074cc73b.webp
 abbrlink: "074cc73b"
 ---
-**Bottom line:** If Nvidia leases chips instead of selling them, the revenue does not disappear, it moves later and becomes smaller per year while the capital spending stays on Nvidia's books. Read the FY2028 "modest hit" as a timing effect with a residual-value risk attached, not as lost demand.
+*
+
+If Nvidia leases chips instead of selling them, the revenue does not disappear, it moves later and becomes smaller per year while the capital spending stays on Nvidia's books. Read the FY2028 "modest hit" as a timing effect with a residual-value risk attached, not as lost demand.
 
 Tom's Hardware reported this week that Nvidia will lease advanced AI chips to regional cloud providers rather than sell them, retaining ownership of the systems for their entire useful life, starting with Vera Rubin. The stated purpose is to stop chips being diverted and resold, with Jensen Huang describing an end-to-end compliance model. MarketWatch reported that one analyst expects a modest hit to revenue in fiscal 2028 as a result.
 

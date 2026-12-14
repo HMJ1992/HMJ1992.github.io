@@ -11,7 +11,9 @@ description: "An SSD without DRAM uses host memory buffering (HMB) sized at 64 M
 cover: /img/covers/3f5b5b53.webp
 abbrlink: 3f5b5b53
 ---
-**Bottom line:** An SSD without DRAM uses host memory buffering (HMB) sized at 64 MB by default, which cannot hold the mapping table. Sustained writes collapse to 80–180 MB/s once SLC cache is exhausted — a 4× to 12× drop that a short benchmark never shows.
+*
+
+An SSD without DRAM uses host memory buffering (HMB) sized at 64 MB by default, which cannot hold the mapping table. Sustained writes collapse to 80–180 MB/s once SLC cache is exhausted — a 4× to 12× drop that a short benchmark never shows.
 
 ## What the benchmark hides
 

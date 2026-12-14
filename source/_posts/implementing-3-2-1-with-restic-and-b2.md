@@ -11,7 +11,9 @@ description: "3-2-1 means three copies, two media, one offsite. Restic to B2 cov
 cover: /img/covers/f5fee6c6.webp
 abbrlink: f5fee6c6
 ---
-**Bottom line:** 3-2-1 means three copies, two media, one offsite. Restic to B2 covers the offsite leg with client-side encryption and cheap storage; two local copies on different media cover the rest. The plan fails at the restore drill, not at the upload — so the drill is the deliverable.
+*
+
+3-2-1 means three copies, two media, one offsite. Restic to B2 covers the offsite leg with client-side encryption and cheap storage; two local copies on different media cover the rest. The plan fails at the restore drill, not at the upload — so the drill is the deliverable.
 
 ## The shape
 

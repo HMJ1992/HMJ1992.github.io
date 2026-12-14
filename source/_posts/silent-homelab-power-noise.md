@@ -16,7 +16,9 @@ cover: /img/covers/1e4f7a63.webp
 abbrlink: 1e4f7a63
 ---
 
-**Bottom line:** Most homelab noise and power draw comes from three things: enterprise
+
+
+Most homelab noise and power draw comes from three things: enterprise
 server [fan curves](/posts/4f7c2dfb/) that assume a 40 °C datacenter, spinning disks that never spin down,
 and a UPS plus switch plus PoE injector stack that adds 30–60 W of [always-on load](/posts/7be1c566/). On my
 rack, four changes took it from 412 W and 58 dBA to 196 W and 41 dBA. None of them

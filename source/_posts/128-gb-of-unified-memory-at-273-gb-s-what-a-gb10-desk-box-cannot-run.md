@@ -11,7 +11,9 @@ description: "A 128 GB GB10 box fits models a 24 GB card cannot, and 273 GB/s of
 cover: /img/covers/7f7f1e45.webp
 abbrlink: 7f7f1e45
 ---
-**Bottom line:** 128 GB of unified memory lets a GB10 box load models that will never fit on a 24 GB card, and 273 GB/s of bandwidth decides that most of them decode at single-digit tokens per second.
+*
+
+128 GB of unified memory lets a GB10 box load models that will never fit on a 24 GB card, and 273 GB/s of bandwidth decides that most of them decode at single-digit tokens per second.
 
 ServeTheHome reviewed the MSI EdgeXpert MS-C931 on 7 December: a 1.2 litre desktop with NVIDIA's GB10 superchip, 128 GB of soldered LPDDR5X, a 48-SM Blackwell GPU, two 200 GbE QSFP112 ports on a ConnectX-7 NIC, and a 240 W USB-C power brick. The chassis is 151 by 110 by 52 millimetres and the only thing distinguishing it from the other GB10 boxes on the market is cooling, storage and a Kensington slot.
 

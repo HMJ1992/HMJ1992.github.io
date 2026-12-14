@@ -11,7 +11,9 @@ description: "A Portable Markdown file carries its text, layout and assets in on
 cover: /img/covers/80b84253.webp
 abbrlink: "80b84253"
 ---
-**Bottom line:** A PDF is a print format with a text layer bolted on; a Portable Markdown file is text with its layout attached. For anything feeding a model, the second one removes an extraction step that costs tokens, reordering, and silent failure on scanned pages. The format is young — its viewer needs WebAssembly — so use it where you control the source, not where you receive documents from strangers.
+*
+
+A PDF is a print format with a text layer bolted on; a Portable Markdown file is text with its layout attached. For anything feeding a model, the second one removes an extraction step that costs tokens, reordering, and silent failure on scanned pages. The format is young — its viewer needs WebAssembly — so use it where you control the source, not where you receive documents from strangers.
 
 Portable Markdown surfaced on Hacker News this week with a single claim worth testing: one file that reads as text and prints as pages. A `.pmd` file is Markdown plus a small CSS subset, with fonts and images embedded as base64 or as text sections, and a layout model specified in whole numbers so that the same file breaks into the same lines and pages on every machine. It can also emit a tagged PDF with outline, links, form fields and notes.
 

@@ -11,7 +11,9 @@ description: "A charger only supplies what the sink and the cable jointly negoti
 cover: /img/covers/af2bdd88.webp
 abbrlink: af2bdd88
 ---
-**Bottom line:** A charger only supplies what the sink and the cable jointly negotiate, and the negotiation is capped by the lowest-rated element. A 100 W charger with a 60 W cable and a 45 W laptop charges at 45 W. Nothing is broken; the chain is.
+*
+
+A charger only supplies what the sink and the cable jointly negotiate, and the negotiation is capped by the lowest-rated element. A 100 W charger with a 60 W cable and a 45 W laptop charges at 45 W. Nothing is broken; the chain is.
 
 ## The handshake
 

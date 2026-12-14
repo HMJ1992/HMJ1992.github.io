@@ -11,7 +11,9 @@ description: "Most OpenAI-compatible SDKs ship with a 30-second default read tim
 cover: /img/covers/72bc89ce.webp
 abbrlink: 72bc89ce
 ---
-**Bottom line:** Most OpenAI-compatible SDKs ship with a 30-second default read timeout and no retry on `ReadTimeout`. If your generations die at a suspiciously round number, the model is not slow — your client gave up. Raise `timeout` and add `max_retries`, and 90% of "the model is flaky" complaints disappear.
+*
+
+Most OpenAI-compatible SDKs ship with a 30-second default read timeout and no retry on `ReadTimeout`. If your generations die at a suspiciously round number, the model is not slow — your client gave up. Raise `timeout` and add `max_retries`, and 90% of "the model is flaky" complaints disappear.
 
 ## The symptom
 

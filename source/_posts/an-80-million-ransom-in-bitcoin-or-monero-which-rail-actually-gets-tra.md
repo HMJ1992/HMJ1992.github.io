@@ -11,7 +11,9 @@ description: "An $80 million demand in Bitcoin or Monero is a choice about the c
 cover: /img/covers/78ce13fc.webp
 abbrlink: 78ce13fc
 ---
-**Bottom line:** The Monero option in an eighty million dollar ransom demand is not about hiding the coins, it is about hiding the cash-out, and the cash-out is where nearly every large crypto extortion has failed.
+*
+
+The Monero option in an eighty million dollar ransom demand is not about hiding the coins, it is about hiding the cash-out, and the cash-out is where nearly every large crypto extortion has failed.
 
 Decrypt reported on 7 December that Nestlé is investigating a possible incident after hackers demanded $80 million in Bitcoin or Monero to keep stolen internal data private. The attack is attributed to a group called Emperador, also blamed for last month's Holcim hack, and it follows a Roche incident earlier in the month. Swiss-listed industrial firms are being worked through in sequence.
 

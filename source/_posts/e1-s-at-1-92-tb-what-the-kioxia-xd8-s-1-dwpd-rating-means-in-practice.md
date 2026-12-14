@@ -11,7 +11,9 @@ description: "A 1 DWPD rating at 1.92 TB is a 22 MB/s sustained write budget ove
 cover: /img/covers/2f81b025.webp
 abbrlink: 2f81b025
 ---
-**Bottom line:** The Kioxia XD8's 1.92 TB model is rated at 1 DWPD, which works out to a sustained write budget of about 22 MB/s averaged over five years. Buy it for read-heavy nodes, and do not let the 3.1 GB/s burst number talk you into putting it in a write-heavy one.
+*
+
+The Kioxia XD8's 1.92 TB model is rated at 1 DWPD, which works out to a sustained write budget of about 22 MB/s averaged over five years. Buy it for read-heavy nodes, and do not let the 3.1 GB/s burst number talk you into putting it in a write-heavy one.
 
 ServeTheHome published a review of the Kioxia XD8 in E1.S on December 3. It is a PCIe Gen5 x4, NVMe 2.0 data-center drive on BiCS5 112-layer TLC, offered at 1.92, 3.84 and 7.68 TB in both 9.5 mm and 15 mm E1.S heights. The 1.92 TB sample is rated for 12.5 GB/s sequential read, 3.1 GB/s sequential write, 1.7 million random 4K read IOPS, 100,000 random write IOPS, 17 W active and 5 W idle, at 1 drive write per day.
 

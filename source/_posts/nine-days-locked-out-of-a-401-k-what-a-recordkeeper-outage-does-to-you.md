@@ -11,7 +11,9 @@ description: "During a recordkeeper outage contributions keep flowing while loan
 cover: /img/covers/e64f5478.webp
 abbrlink: "e64f5478"
 ---
-**Bottom line:** When a recordkeeper goes down, your contributions keep flowing and your balance keeps moving with the market. What stops is every action that needs a human on the other side — loans, distributions, rollovers, beneficiary changes. Plan for the second list, and do not confuse a login failure with a data loss.
+*
+
+When a recordkeeper goes down, your contributions keep flowing and your balance keeps moving with the market. What stops is every action that needs a human on the other side — loans, distributions, rollovers, beneficiary changes. Plan for the second list, and do not confuse a login failure with a data loss.
 
 MarketWatch reported that a cyber incident at Principal Financial, one of the largest retirement-plan providers in the United States, left customers locked out of their 401(k) accounts for a ninth day as of Friday, and that the stock fell as the market absorbed how long the outage had run. Thousands of employees were affected across the plans the firm administers.
 

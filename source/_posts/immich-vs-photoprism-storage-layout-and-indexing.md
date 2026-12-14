@@ -11,7 +11,9 @@ description: "Immich keeps originals on disk in a predictable per-user tree and 
 cover: /img/covers/e1594942.webp
 abbrlink: e1594942
 ---
-**Bottom line:** Immich keeps originals on disk in a predictable per-user tree and builds a Postgres index with a vector column; PhotoPrism keeps originals read-only and stores everything in a sidecar index. Immich is faster to search and heavier on the database; PhotoPrism is gentler on the files but slower at scale.
+*
+
+Immich keeps originals on disk in a predictable per-user tree and builds a Postgres index with a vector column; PhotoPrism keeps originals read-only and stores everything in a sidecar index. Immich is faster to search and heavier on the database; PhotoPrism is gentler on the files but slower at scale.
 
 ## Storage layout
 

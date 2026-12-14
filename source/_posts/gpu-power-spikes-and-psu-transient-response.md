@@ -11,7 +11,9 @@ description: "A modern high-end GPU can spike to 2–2.5× its rated board power
 cover: /img/covers/3a81017a.webp
 abbrlink: 3a81017a
 ---
-**Bottom line:** A modern high-end GPU can spike to 2–2.5× its rated board power for microseconds, and a PSU that meets the average but not the transient browns out — usually as a driver reset or a reboot under load. Size to the spike, and check the unit's 12 V transient rating, not just wattage.
+*
+
+A modern high-end GPU can spike to 2–2.5× its rated board power for microseconds, and a PSU that meets the average but not the transient browns out — usually as a driver reset or a reboot under load. Size to the spike, and check the unit's 12 V transient rating, not just wattage.
 
 ## What the spike looks like
 

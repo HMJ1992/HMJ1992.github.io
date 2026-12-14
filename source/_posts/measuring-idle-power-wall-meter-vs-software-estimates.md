@@ -11,7 +11,9 @@ description: "Software power reporting on desktop CPUs and boards is uncorrected
 cover: /img/covers/9924248d.webp
 abbrlink: 9924248d
 ---
-**Bottom line:** Software power reporting on desktop CPUs and boards is uncorrected, misses the VRM losses, the PSU losses, the disks and the chipsets, and understates wall draw by 40–80%. Only a wall meter measures what you pay for.
+*
+
+Software power reporting on desktop CPUs and boards is uncorrected, misses the VRM losses, the PSU losses, the disks and the chipsets, and understates wall draw by 40–80%. Only a wall meter measures what you pay for.
 
 ## What software reports
 

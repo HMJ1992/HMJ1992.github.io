@@ -14,7 +14,9 @@ cover: /img/covers/d5d67b9d.webp
 abbrlink: d5d67b9d
 ---
 
-**Bottom line:** dbcache buys you real time on initial block download up to roughly the point where your node's total memory footprint approaches physical RAM, after which each extra gigabyte is paid for in swap I/O and can make the sync slower than a more modest setting.
+
+
+dbcache buys you real time on initial block download up to roughly the point where your node's total memory footprint approaches physical RAM, after which each extra gigabyte is paid for in swap I/O and can make the sync slower than a more modest setting.
 
 The UTXO cache is the single biggest lever on initial block download (IBD) time in Bitcoin Core, and it is also the easiest one to overshoot. Bitcoin Core will happily accept `-dbcache=8000` on a 16 GB box and then spend the back half of the sync thrashing. The number that matters is not the dbcache value in isolation — it is the headroom left after the process baseline, the mempool, thread stacks, and the memory-mapped block files. This post walks through what I measured across `-dbcache` settings from 450 MB to 8 GB on one machine, where the curve flattens, and how to tell the difference between a node that is validating and a node that is swapping.
 

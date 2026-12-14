@@ -11,7 +11,9 @@ description: "CrowdStrike says one operator ran Artex against 290 organisations 
 cover: /img/covers/6d0ad688.webp
 abbrlink: "6d0ad688"
 ---
-**Bottom line:** The Artex campaign CrowdStrike described on December 10 did not beat anyone with a clever exploit; it beat them with volume from a single operator, so the control that changes the outcome is a per-account login ceiling with exponential delay, not another signature feed.
+*
+
+The Artex campaign CrowdStrike described on December 10 did not beat anyone with a clever exploit; it beat them with volume from a single operator, so the control that changes the outcome is a per-account login ceiling with exponential delay, not another signature feed.
 
 CrowdStrike attributes the activity to Vapor Panda, a group it ties to the Chinese government. Decrypt reported the numbers on December 10: about 290 organisations in nearly 60 countries since October, government agencies in at least 41 countries, plus aerospace, defence, energy, academic targets and roughly 100 think tanks. The tool is Artex, a free agentic hacking framework released online this summer and now sold commercially as Artex Pro.
 

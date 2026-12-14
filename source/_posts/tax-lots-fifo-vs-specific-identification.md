@@ -11,7 +11,9 @@ description: "FIFO is the default at most brokers and sells your oldest shares f
 cover: /img/covers/c6e21e48.webp
 abbrlink: c6e21e48
 ---
-**Bottom line:** FIFO is the default at most brokers and sells your oldest shares first, which is usually the worst tax outcome. Specific identification lets you choose the lot; it requires an election at or before the sale and, in practice, an actual record of which lot you meant.
+*
+
+FIFO is the default at most brokers and sells your oldest shares first, which is usually the worst tax outcome. Specific identification lets you choose the lot; it requires an election at or before the sale and, in practice, an actual record of which lot you meant.
 
 ## Why FIFO costs
 

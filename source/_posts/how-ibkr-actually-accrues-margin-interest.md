@@ -11,7 +11,9 @@ description: "Margin interest accrues daily on the settlement-date balance, at a
 cover: /img/covers/4ba2e20f.webp
 abbrlink: 4ba2e20f
 ---
-**Bottom line:** Margin interest accrues daily on the settlement-date balance, at a tiered rate set off a benchmark, and compounds into the next day's balance. The published rate applies to the whole borrowed amount in that tier, not marginally — crossing a tier reprices every borrowed dollar.
+*
+
+Margin interest accrues daily on the settlement-date balance, at a tiered rate set off a benchmark, and compounds into the next day's balance. The published rate applies to the whole borrowed amount in that tier, not marginally — crossing a tier reprices every borrowed dollar.
 
 ## The mechanics
 

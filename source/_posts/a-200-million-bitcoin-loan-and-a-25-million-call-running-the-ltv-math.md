@@ -11,7 +11,9 @@ description: "A $25 million call on a $200 million bitcoin-backed loan implies a
 cover: /img/covers/e51ce614.webp
 abbrlink: e51ce614
 ---
-**Bottom line:** A $25 million call against a $200 million loan is a 12.5 percent buffer, which tells you more about the loan's structure than any headline will. The disclosure does not state the liquidation price, but the call size and the price at origination are enough to bound it.
+*
+
+A $25 million call against a $200 million loan is a 12.5 percent buffer, which tells you more about the loan's structure than any headline will. The disclosure does not state the liquidation price, but the call size and the price at origination are enough to bound it.
 
 CoinDesk reported Friday that Trump Media, which borrowed $200 million from Blockchain.com earlier in the week, was hit with a $25 million margin call as bitcoin slid under $46,000. Reuters had the number first. What follows is not a prediction about that company. It is the arithmetic any bitcoin-collateralized borrower should be able to run on their own position in five minutes.
 

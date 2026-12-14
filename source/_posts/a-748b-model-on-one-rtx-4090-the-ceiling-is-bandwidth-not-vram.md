@@ -11,7 +11,9 @@ description: "One 24 GB card now serves a 748B model at 78 tokens per second; th
 cover: /img/covers/99201bc0.webp
 abbrlink: 99201bc0
 ---
-**Bottom line:** A 748B model now runs on one 24 GB card, and the thing that decides your tokens per second is bytes moved per active parameter, not total VRAM. Work out that number before you buy anything.
+*
+
+A 748B model now runs on one 24 GB card, and the thing that decides your tokens per second is bytes moved per active parameter, not total VRAM. Work out that number before you buy anything.
 
 On December 3, Axel Labs published a run of DeepSeek-V4.1-Flash on a single RTX 4090. The model is 748 billion parameters, the official release is 510.3 GB of FP8 plus MXFP4 weights, and the machine held 468.1 GiB resident host memory with zero swap while the GPU sat at 22.7 of 24.0 GiB. One EPYC 9534 socket did the host work. The recorded request produced 6,862 tokens in 91.61 seconds: 78.76 [tokens per second](/posts/9f1ef007/) during decode, 74.91 end to end, 4.50 seconds to the first token.
 

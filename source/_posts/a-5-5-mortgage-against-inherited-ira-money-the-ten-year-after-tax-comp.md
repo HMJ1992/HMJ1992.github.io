@@ -11,7 +11,9 @@ description: "Paying off a 5.5% loan from an inherited IRA is not a 5.5% return.
 cover: /img/covers/fc0e0a54.webp
 abbrlink: "fc0e0a54"
 ---
-**Bottom line:** Paying a 5.5% mortgage with inherited IRA money is not a 5.5% return. It is 5.5% minus the tax you pay to get the money out, and the ten-year distribution clock decides how much of that tax you can spread.
+*
+
+Paying a 5.5% mortgage with inherited IRA money is not a 5.5% return. It is 5.5% minus the tax you pay to get the money out, and the ten-year distribution clock decides how much of that tax you can spread.
 
 MarketWatch published a reader question on 13 December from a 55-year-old who inherited an $850,000 IRA and owes $300,000 on a house at 5.5%. The reader's own framing was that it is a luxury problem and that they do not want to waste the opportunity. Fair. The question has a clean structure, which makes it worth running properly rather than arguing about.
 

@@ -11,7 +11,9 @@ description: "An NVMe drive under a heatsink-less M.2 slot hits its controller t
 cover: /img/covers/cb7f4a4c.webp
 abbrlink: cb7f4a4c
 ---
-**Bottom line:** An NVMe drive under a heatsink-less M.2 slot hits its controller throttle around 80–85 °C and falls to 400–900 MB/s within two to four minutes of sustained write. A 1 mm thermal pad and a low-profile heatsink recover most of it; nothing else does.
+*
+
+An NVMe drive under a heatsink-less M.2 slot hits its controller throttle around 80–85 °C and falls to 400–900 MB/s within two to four minutes of sustained write. A 1 mm thermal pad and a low-profile heatsink recover most of it; nothing else does.
 
 ## The thermal path
 

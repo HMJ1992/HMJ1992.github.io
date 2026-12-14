@@ -11,7 +11,9 @@ description: "A mistyped address is a transfer to a stranger, and checksum valid
 cover: /img/covers/7eec822b.webp
 abbrlink: 7eec822b
 ---
-**Bottom line:** A mistyped Ethereum address is not a support ticket, it is a transfer to a stranger, and no issuer can reverse it. The only defence is rejecting the address before you sign — checksum validation plus a one-dollar test send — because after the transaction confirms, every recovery path is a negotiation with whoever holds the key.
+*
+
+A mistyped Ethereum address is not a support ticket, it is a transfer to a stranger, and no issuer can reverse it. The only defence is rejecting the address before you sign — checksum validation plus a one-dollar test send — because after the transaction confirms, every recovery path is a negotiation with whoever holds the key.
 
 The Block reported this week that Circle defeated a medical technology company's attempt to recover roughly $1 million in USDC that it sent to an address produced by a typo. The funds sit at an Ethereum address the sender says nobody controls. The court outcome is less interesting than the mechanics: the tokens were never Circle's to return, and the chain has no concept of a mistaken payment.
 

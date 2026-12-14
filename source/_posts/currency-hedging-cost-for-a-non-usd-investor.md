@@ -11,7 +11,9 @@ description: "Hedging a USD position back to your home currency typically costs 
 cover: /img/covers/8e57885b.webp
 abbrlink: 8e57885b
 ---
-**Bottom line:** Hedging a USD position back to your home currency typically costs 2–4% a year in an environment where your home rate is below the dollar rate, because the forward points embed the rate differential. Hedged share classes disclose this as a small-looking ongoing charge that compounds like any other fee.
+*
+
+Hedging a USD position back to your home currency typically costs 2–4% a year in an environment where your home rate is below the dollar rate, because the forward points embed the rate differential. Hedged share classes disclose this as a small-looking ongoing charge that compounds like any other fee.
 
 ## What the cost is
 

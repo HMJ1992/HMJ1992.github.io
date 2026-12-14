@@ -11,7 +11,9 @@ description: "A Sonic Solutions disc-burning filter driver still loads on every 
 cover: /img/covers/449ef860.webp
 abbrlink: 449ef860
 ---
-**Bottom line:** Windows 11 machines are locking users out because a CD/DVD burning filter driver from the mid-2000s is still registered against the optical drive class. The fix takes ten minutes once you know to look at driver dates rather than at the update that triggered it.
+*
+
+Windows 11 machines are locking users out because a CD/DVD burning filter driver from the mid-2000s is still registered against the optical drive class. The fix takes ten minutes once you know to look at driver dates rather than at the update that triggered it.
 
 Tom's Hardware reported on December 3 that Microsoft's Release Health pages now flag a clash between Windows 11 updates shipped since October and older software built on a Sonic Solutions CD/DVD burning driver. The affected programs are the ones you would expect from that vendor lineage: old Adobe disc-authoring tools, Roxio, Corel, and Sonic's own bundles. The symptom is not a crash dialog. It is a machine that will not let you log in.
 

@@ -11,7 +11,9 @@ description: "A UPS buys time to shut down cleanly, and without NUT the machine 
 cover: /img/covers/6793bd06.webp
 abbrlink: 6793bd06
 ---
-**Bottom line:** A UPS buys time to shut down cleanly, and without NUT the machine runs until the battery collapses and the filesystem takes the hit. NUT watches the UPS, triggers a shutdown at a set charge, and turns the machine back on when mains returns if the BIOS allows it.
+*
+
+A UPS buys time to shut down cleanly, and without NUT the machine runs until the battery collapses and the filesystem takes the hit. NUT watches the UPS, triggers a shutdown at a set charge, and turns the machine back on when mains returns if the BIOS allows it.
 
 ## Components
 

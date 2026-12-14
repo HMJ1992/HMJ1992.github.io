@@ -11,7 +11,9 @@ description: "L2→L1 costs 3–8× L1→L2 for the same asset, because withdraw
 cover: /img/covers/8dcad3f5.webp
 abbrlink: 8dcad3f5
 ---
-**Bottom line:** L2→L1 costs 3–8× L1→L2 for the same asset, because withdrawal requires proving on L1 while deposit is a cheap L2 transaction. Budget for the exit before you enter, and never bridge in for a yield that pays back slower than the exit costs.
+*
+
+L2→L1 costs 3–8× L1→L2 for the same asset, because withdrawal requires proving on L1 while deposit is a cheap L2 transaction. Budget for the exit before you enter, and never bridge in for a yield that pays back slower than the exit costs.
 
 ## Why the asymmetry exists
 

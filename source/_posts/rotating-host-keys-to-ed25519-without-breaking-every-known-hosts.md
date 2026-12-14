@@ -11,7 +11,9 @@ description: "An RSA-4096 host key is the slow part of your SSH handshake, and t
 cover: /img/covers/f644f327.webp
 abbrlink: f644f327
 ---
-**Bottom line:** Your SSH handshake is slower than it needs to be because the host key is still RSA-4096, and swapping it for Ed25519 is a fifteen minute job if you plan the known_hosts migration. Do the migration wrong and every client on the network learns to ignore host key warnings, which is worse than the slow handshake.
+*
+
+Your SSH handshake is slower than it needs to be because the host key is still RSA-4096, and swapping it for Ed25519 is a fifteen minute job if you plan the known_hosts migration. Do the migration wrong and every client on the network learns to ignore host key warnings, which is worse than the slow handshake.
 
 A guide to finding and upgrading 256-bit curve keys made the rounds on Hacker News this week, covering P-256, Ed25519 and Curve25519 across SSH and PGP. The premise is simple: keys generated five or ten years ago are bigger and slower than what the current defaults offer, and most fleets never rotate because rotation breaks things.
 

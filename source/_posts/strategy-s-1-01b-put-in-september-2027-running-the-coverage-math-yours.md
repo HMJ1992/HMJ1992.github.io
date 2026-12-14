@@ -11,7 +11,9 @@ description: "Strategy holds $4.5B of dollar liquidity against a $1.01B put and 
 cover: /img/covers/4fae3537.webp
 abbrlink: 4fae3537
 ---
-**Bottom line:** Strategy's September 2027 test is a liquidity event, not a solvency one: $1.01 billion of converts become puttable while the company holds $4.5 billion of dollar liquidity. The number that decides the outcome is the share price, not the bitcoin price.
+*
+
+Strategy's September 2027 test is a liquidity event, not a solvency one: $1.01 billion of converts become puttable while the company holds $4.5 billion of dollar liquidity. The number that decides the outcome is the share price, not the bitcoin price.
 
 CoinDesk reported on December 3 that Strategy holds about $4.5 billion in dollar liquidity after the latest selloff, enough to keep paying [preferred dividends](/posts/a4d2d0f6/) and to cover a bond repayment next September. The company's 852,500 bitcoin were worth about $44.3 billion at the time, and its shares fell 16% to $70 in premarket trading as bitcoin dropped 13% to $52,000 on [quantum-security headlines](/posts/b85576da/).
 

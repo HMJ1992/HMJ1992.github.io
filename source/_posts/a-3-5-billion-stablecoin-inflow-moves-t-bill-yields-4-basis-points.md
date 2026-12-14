@@ -11,7 +11,9 @@ description: "A BIS paper finds a $3.5 billion five-day stablecoin inflow cut th
 cover: /img/covers/80df45d8.webp
 abbrlink: 80df45d8
 ---
-**Bottom line:** A BIS working paper finds that a $3.5 billion five-day stablecoin inflow cut three-month Treasury bill yields by about 4 basis points within ten days and lifted the dollar 0.3 percent. That is small per event and large in aggregate, and it makes stablecoin supply a real input for anyone holding bills, money market funds, or a dollar-pegged balance.
+*
+
+A BIS working paper finds that a $3.5 billion five-day stablecoin inflow cut three-month Treasury bill yields by about 4 basis points within ten days and lifted the dollar 0.3 percent. That is small per event and large in aggregate, and it makes stablecoin supply a real input for anyone holding bills, money market funds, or a dollar-pegged balance.
 
 The paper is by Rashad Ahmed and Iñaki Aldasoro, covers daily data from January 2021 to March 2026, and was reported by CoinDesk this week. The mechanism is mechanical rather than mysterious: issuers hold short-term government debt against their tokens, so new tokens mean new bill purchases, which mean higher prices and lower yields.
 

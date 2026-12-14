@@ -11,7 +11,9 @@ description: "Red Hat and IBM report more than 1,000 novel vulnerabilities from 
 cover: /img/covers/2f50482d.webp
 abbrlink: "2f50482d"
 ---
-**Bottom line:** A thousand new vulnerabilities from one AI-assisted audit is not a thousand emergencies; it is a signal that your triage has to become a filter that scores reachability and exposure before any human opens a ticket.
+*
+
+A thousand new vulnerabilities from one AI-assisted audit is not a thousand emergencies; it is a signal that your triage has to become a filter that scores reachability and exposure before any human opens a ticket.
 
 Phoronix reported on December 10 that Red Hat and IBM, working through their AI-driven Lightwell open-source software supply chain initiative, have found more than 1,000 novel vulnerabilities. In October the same programme reported more than 400 new vulnerabilities with a focus on real-world Java code. The direction of travel is obvious: scanning capacity is now cheap enough that the number of findings will keep outrunning the number of people who can act on them.
 

@@ -11,7 +11,9 @@ description: "A citation is verifiable or it is noise. Check the identifier reso
 cover: /img/covers/dc7052ae.webp
 abbrlink: dc7052ae
 ---
-**Bottom line:** A citation is verifiable or it is noise. Check the identifier resolves, then check the retrieved span actually contains the claim. Both checks are cheap and catch ~90% of fabricated references before a human reads them.
+*
+
+A citation is verifiable or it is noise. Check the identifier resolves, then check the retrieved span actually contains the claim. Both checks are cheap and catch ~90% of fabricated references before a human reads them.
 
 ## Two checks, different jobs
 

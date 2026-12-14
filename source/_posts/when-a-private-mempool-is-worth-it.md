@@ -11,7 +11,9 @@ description: "Private submission (Flashbots Protect, bloXroute, an L2 sequencer'
 cover: /img/covers/5b0f7f6a.webp
 abbrlink: 5b0f7f6a
 ---
-**Bottom line:** Private submission (Flashbots Protect, bloXroute, an L2 sequencer's private endpoint) costs you MEV protection and pays for it in inclusion latency and a higher failure rate. For swaps under roughly $5k the latency usually costs more than the sandwich it prevents.
+*
+
+Private submission (Flashbots Protect, bloXroute, an L2 sequencer's private endpoint) costs you MEV protection and pays for it in inclusion latency and a higher failure rate. For swaps under roughly $5k the latency usually costs more than the sandwich it prevents.
 
 ## What public mempool exposure costs
 

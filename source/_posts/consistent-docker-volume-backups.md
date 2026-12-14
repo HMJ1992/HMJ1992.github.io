@@ -11,7 +11,9 @@ description: "Copying a volume directory while a container writes produces a tor
 cover: /img/covers/044ff407.webp
 abbrlink: 044ff407
 ---
-**Bottom line:** Copying a volume directory while a container writes produces a torn snapshot — half-updated SQLite files, mismatched blobs. Stop-then-copy is correct but causes downtime; a bind mount plus a filesystem snapshot is better. Backing up a live volume with `cp` is the common mistake.
+*
+
+Copying a volume directory while a container writes produces a torn snapshot — half-updated SQLite files, mismatched blobs. Stop-then-copy is correct but causes downtime; a bind mount plus a filesystem snapshot is better. Backing up a live volume with `cp` is the common mistake.
 
 ## Why `cp` is wrong
 

@@ -12,7 +12,9 @@ description: "GPT-6.3 Astra trails the older flagship by one index point at a qu
 cover: /img/covers/459105a4.webp
 abbrlink: "459105a4"
 ---
-**Bottom line:** GPT-6.3 Astra lands 64 on the Artificial Analysis Intelligence Index, one point behind the older flagship at 65, for $6.13 per task against $26.54. A one-point gap sold at four times the price is a routing decision, not a reason to switch wholesale. Two numbers in that report are cliffs rather than gradients: 272K input tokens and the persistent-reasoning mode.
+*
+
+GPT-6.3 Astra lands 64 on the Artificial Analysis Intelligence Index, one point behind the older flagship at 65, for $6.13 per task against $26.54. A one-point gap sold at four times the price is a routing decision, not a reason to switch wholesale. Two numbers in that report are cliffs rather than gradients: 272K input tokens and the persistent-reasoning mode.
 
 Artificial Analysis published the comparison on 11 December, a day after the model shipped. Its headline is the ratio — one point of index behind, roughly a quarter of the [cost per task](/posts/f960b89a/), about six times fewer output tokens. The numbers underneath the headline are what a router actually needs, because they are not uniform across task types. The same model is the cheapest sane choice for one class of work and the wrong choice for another, and the split does not follow the leaderboard.
 

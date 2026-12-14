@@ -15,7 +15,9 @@ cover: /img/covers/ad183e80.webp
 abbrlink: ad183e80
 ---
 
-**Bottom line:** Routing a workload's outbound traffic through a flat-rate WireGuard VPS instead of a metered cloud NAT gateway cuts per-GB egress from roughly $0.09 to under $0.01, at the cost of one extra hop and a single point of failure.
+
+
+Routing a workload's outbound traffic through a flat-rate WireGuard VPS instead of a metered cloud NAT gateway cuts per-GB egress from roughly $0.09 to under $0.01, at the cost of one extra hop and a single point of failure.
 
 The mechanism is boring and old: a Linux box with IP forwarding on, a `nat` table MASQUERADE rule, and a WireGuard tunnel carrying the workload's default route. What makes it worth writing down is the arithmetic. Managed NAT gateways bill per gigabyte processed plus an hourly charge, and that per-GB number is where the money goes once a workload starts pulling container images, shipping logs, or talking to third-party APIs. A small VPS with a flat monthly bandwidth allowance turns that variable cost into a fixed one. The trade is real: you now own a router, and when it dies, everything behind it loses the internet.
 

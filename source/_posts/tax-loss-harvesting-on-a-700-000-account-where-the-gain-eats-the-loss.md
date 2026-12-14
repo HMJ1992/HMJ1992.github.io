@@ -11,7 +11,9 @@ description: "Selling mutual funds with large embedded gains to harvest small lo
 cover: /img/covers/82ccb9f7.webp
 abbrlink: 82ccb9f7
 ---
-**Bottom line:** In a $700,000 taxable account, tax-loss harvesting is worth doing only on lots that are already at or below cost, or on money you add from now on. Harvesting by first selling mutual funds with large embedded gains hands back in capital gains tax roughly what the loss saves, and lowers your basis for every future year.
+*
+
+In a $700,000 taxable account, tax-loss harvesting is worth doing only on lots that are already at or below cost, or on money you add from now on. Harvesting by first selling mutual funds with large embedded gains hands back in capital gains tax roughly what the loss saves, and lowers your basis for every future year.
 
 A MarketWatch reader with a $700,000 account asked this week whether the adviser's plan to sell his mutual funds and start harvesting losses is wise, and said the strategy "is not always as successful as it sounds." That instinct is correct, and the reason is arithmetic rather than cynicism.
 

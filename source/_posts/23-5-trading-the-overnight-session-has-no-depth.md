@@ -11,7 +11,9 @@ description: "Extending the trading day to 23 hours does not extend the liquidit
 cover: /img/covers/42ccadc8.webp
 abbrlink: 42ccadc8
 ---
-**Bottom line:** Extending the trading day to 23 hours does not extend the liquidity. The overnight session runs on a thin book with limit-only orders, and the spread you pay at 3 a.m. is the price of the convenience, not a rounding error.
+*
+
+Extending the trading day to 23 hours does not extend the liquidity. The overnight session runs on a thin book with limit-only orders, and the spread you pay at 3 a.m. is the price of the convenience, not a rounding error.
 
 MarketWatch reported this week that Nasdaq and NYSE Arca will add an overnight session, pushing US equity trading to 23 hours a day, five days a week. The framing is access. The engineering problem is that market hours and market depth are two different variables, and only one of them is being extended.
 

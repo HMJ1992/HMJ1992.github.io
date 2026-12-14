@@ -11,7 +11,9 @@ description: "BIG TCP for IP tunnels lands in Linux 7.5 with 20 to 39 percent mo
 cover: /img/covers/427794a0.webp
 abbrlink: 427794a0
 ---
-**Bottom line:** BIG TCP is a software segmentation trick rather than a bigger MTU, and on IP tunnels it buys 20 to 39 percent more throughput for the cost of two values and a careful test.
+*
+
+BIG TCP is a software segmentation trick rather than a bigger MTU, and on IP tunnels it buys 20 to 39 percent more throughput for the cost of two values and a careful test.
 
 Phoronix reported on 7 December that BIG TCP support for IP tunnels is queued in net-next ahead of the Linux 7.5 merge window. The series, from Haishuang Yan at China Mobile, extends the existing BIG TCP work to ipip, gre, gretap, sit, ip6tnl, ip6gre and ip6gretap, including their FOU and GUE encapsulation. vxlan and geneve already had it.
 

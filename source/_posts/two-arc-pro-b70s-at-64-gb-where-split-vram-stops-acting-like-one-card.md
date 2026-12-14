@@ -11,7 +11,9 @@ description: "Two Arc Pro B70s give 64 GB of VRAM that shards per card rather th
 cover: /img/covers/b36e6437.webp
 abbrlink: "b36e6437"
 ---
-**Bottom line:** Two Arc Pro B70s give you 64 GB of VRAM and no way to use it as one pool. What fits is decided per card, not in total, so the machine runs the models that shard evenly and refuses the ones that do not. The build ServeTheHome put together is a reasonable $1,000 cheaper path to 64 GB, as long as you plan around the split instead of the sum.
+*
+
+Two Arc Pro B70s give you 64 GB of VRAM and no way to use it as one pool. What fits is decided per card, not in total, so the machine runs the models that shard evenly and refuses the ones that do not. The build ServeTheHome put together is a reasonable $1,000 cheaper path to 64 GB, as long as you plan around the split instead of the sum.
 
 ServeTheHome built the machine at a Micro Center opening in Austin with Jeff Geerling: two [32 GB Arc Pro B70 cards](/posts/a1e4f04c/), a Ryzen 9 9950X on an ASUS ProArt X870E-Creator, a 1200 W Platinum supply, and a 4U rackmount case. The reference point was Geerling's dual Radeon Pro AI R9700 build, and the Intel version came out around $1,000 cheaper.
 

@@ -13,7 +13,9 @@ cover: /img/covers/f0718bb9.webp
 abbrlink: f0718bb9
 ---
 
-**Bottom line:** A WireGuard tunnel that works fine for SSH but hangs on large transfers is almost always a path MTU black hole, and you fix it by clamping TCP MSS to fit inside the tunnel, not by lowering the interface MTU and hoping.
+
+
+A WireGuard tunnel that works fine for SSH but hangs on large transfers is almost always a path MTU black hole, and you fix it by clamping TCP MSS to fit inside the tunnel, not by lowering the interface MTU and hoping.
 
 I hit this on a [site-to-site link](/posts/8368f554/) between two Proxmox hosts where the underlay crossed a PPPoE DSL circuit. Small packets flowed, `scp` of anything larger than a few hundred kilobytes stalled, and `ping -M do` from one side to the other failed at 1421 bytes. WireGuard itself was healthy — handshakes completed, `wg show` reported a recent handshake, and the tunnel interface was up with `mtu 1420`. The problem was that the underlay path could only carry 1492 bytes of IP payload, and something in the middle was dropping the ICMP Fragmentation Needed messages that should have told the sender to shrink its packets.
 

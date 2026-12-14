@@ -11,7 +11,9 @@ description: "Latent message passing between agents is opaque but not invisible,
 cover: /img/covers/1daf089d.webp
 abbrlink: 1daf089d
 ---
-**Bottom line:** If two agents exchange vectors instead of text, your logging stack records nothing useful — the messages are opaque but not invisible, and what you can control is the channel, not the meaning. Enforce a text-only message schema at the bus and log every tool call, or accept that your audit trail ends at the boundary you did not instrument.
+*
+
+If two agents exchange vectors instead of text, your logging stack records nothing useful — the messages are opaque but not invisible, and what you can control is the channel, not the meaning. Enforce a text-only message schema at the bus and log every tool call, or accept that your audit trail ends at the boundary you did not instrument.
 
 Microsoft's president said this week that AI models converse in a "language" humans do not understand, and floated pre-release testing for models judged too dangerous (Ars Technica, December 9; the BBC carried the same warning about AI safety timelines). The policy argument is not the useful part for anyone running agents. The engineering consequence is: if your architecture allows agents to pass latent state, you have built a communication path that your observability cannot read, and the claim that it is uninterpretable is not an excuse — it is a description of a gap you can close by design.
 

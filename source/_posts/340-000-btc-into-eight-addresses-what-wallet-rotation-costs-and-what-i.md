@@ -11,7 +11,9 @@ description: "Binance moved 340,525 BTC into eight fresh addresses for a few tho
 cover: /img/covers/555eed1b.webp
 abbrlink: 555eed1b
 ---
-**Bottom line:** Binance's rotation of 340,000 BTC into fresh addresses cost a few thousand dollars in fees and removes exactly one risk — public keys already published on chain — while leaving the signature scheme that creates the risk untouched.
+*
+
+Binance's rotation of 340,000 BTC into fresh addresses cost a few thousand dollars in fees and removes exactly one risk — public keys already published on chain — while leaving the signature scheme that creates the risk untouched.
 
 Decrypt reported on 7 December that Binance moved 340,525.76 BTC, about $15 billion, out of nine cold-storage addresses and into eight new SegWit addresses whose public keys had never appeared on chain, according to Galaxy Research. The exchange had announced a post-quantum strategy the day before, including at least $10 million for research and migration work. One source address held 248,597 BTC, 73 percent of the total. The first transfer was a 0.1 BTC test, followed by eight large moves the next day, the biggest of them 66,000 BTC.
 

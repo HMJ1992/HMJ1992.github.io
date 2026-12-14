@@ -12,7 +12,9 @@ description: "Ledger's Taproot flaw only reached accounts spent from on app vers
 cover: /img/covers/020391e4.webp
 abbrlink: "020391e4"
 ---
-**Bottom line:** Ledger's advisory is narrower than the headlines and worse than it sounds. Only Taproot accounts that were spent from with a Bitcoin app older than 2.6.0 are in scope, and the addresses that were actually drained all had dozens of signatures on one key. If you ever sent from a `bc1p` address on an old app version, the next address in the same account is not a safe destination.
+*
+
+Ledger's advisory is narrower than the headlines and worse than it sounds. Only Taproot accounts that were spent from with a Bitcoin app older than 2.6.0 are in scope, and the addresses that were actually drained all had dozens of signatures on one key. If you ever sent from a `bc1p` address on an old app version, the next address in the same account is not a safe destination.
 
 The Block reported on 11 December that Ledger told users who had sent bitcoin from Taproot addresses using app versions below 2.6.0 to treat the whole account as at risk and move funds that day. Developer Robert Clarke had flagged the issue days earlier after helping people whose Taproot addresses were emptied; in each case, he said, only the Taproot address was taken and balances on other addresses from the same seed phrase were untouched.
 

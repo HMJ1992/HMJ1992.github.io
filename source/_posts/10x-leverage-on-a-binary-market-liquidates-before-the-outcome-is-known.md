@@ -11,7 +11,9 @@ description: "At ten times leverage a binary contract is liquidated by a ten per
 cover: /img/covers/58ae996c.webp
 abbrlink: 58ae996c
 ---
-**Bottom line:** Ten-times leverage on a contract that settles at 0 or 1 does not multiply your edge, it converts a probability bet into a path bet. At 10× you are liquidated by a 10% adverse price move, and in a thin book on a scheduled data release that move happens in minutes, long before the event you were right about resolves.
+*
+
+Ten-times leverage on a contract that settles at 0 or 1 does not multiply your edge, it converts a probability bet into a path bet. At 10× you are liquidated by a 10% adverse price move, and in a thin book on a scheduled data release that move happens in minutes, long before the event you were right about resolves.
 
 The Block reported this week that Proto, a Solana-based prediction market platform, raised $5 million and offers up to 10× leverage, with initial markets on company metrics such as Nvidia's data centre revenue and SpaceX's Starlink revenue. Those are quarterly-number markets, which is the worst possible place to be levered: the resolution is scheduled, the information arrives all at once, and the order book around the event is thin.
 

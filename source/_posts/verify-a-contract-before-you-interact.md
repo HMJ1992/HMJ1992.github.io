@@ -11,7 +11,9 @@ description: "Verified source plus matching bytecode plus a recent audit is the 
 cover: /img/covers/e5098697.webp
 abbrlink: e5098697
 ---
-**Bottom line:** Verified source plus matching bytecode plus a recent audit is the floor. Anything less is a signature on unread code. The check takes four minutes; the drain it prevents takes seconds.
+*
+
+Verified source plus matching bytecode plus a recent audit is the floor. Anything less is a signature on unread code. The check takes four minutes; the drain it prevents takes seconds.
 
 ## The four checks
 

@@ -11,7 +11,9 @@ description: "Orbital AI campuses need 1.1 to 1.4 square meters of radiator per 
 cover: /img/covers/347e0652.webp
 abbrlink: 347e0652
 ---
-**Bottom line:** In vacuum the only way out for waste heat is radiation, and radiation is area-limited: one H100 needs roughly 1.1 to 1.4 square meters of radiator, so a 5 GW orbital campus needs 10 to 14 square kilometers of panel that computes nothing. The launch mass decides whether the idea closes, not the silicon.
+*
+
+In vacuum the only way out for waste heat is radiation, and radiation is area-limited: one H100 needs roughly 1.1 to 1.4 square meters of radiator, so a 5 GW orbital campus needs 10 to 14 square kilometers of panel that computes nothing. The launch mass decides whether the idea closes, not the silicon.
 
 Postquantum.com published a long teardown this week arguing that data centers in orbit do not work, and that the quantum variant is worse. The piece leans on a June IEEE Spectrum analysis by Andrew Cavalier of ABI Research, and on Starcloud's own white paper numbers. The company formerly called Lumen Orbit has raised about $450 million, launched one satellite carrying a single H100 in November 2025, and filed with the FCC for up to 88,000 satellites delivering 20 GW. SpaceX filed for up to a million. Those filings describe more than a million satellites and no demonstrated thermal design.
 

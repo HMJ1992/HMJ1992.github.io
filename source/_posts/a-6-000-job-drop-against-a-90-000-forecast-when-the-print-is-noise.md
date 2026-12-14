@@ -11,7 +11,9 @@ description: "A 96,000 miss is smaller than the payroll survey's own error bar, 
 cover: /img/covers/a9a9e0d1.webp
 abbrlink: a9a9e0d1
 ---
-**Bottom line:** A 6,000 job decline against a 90,000 forecast is a miss of 96,000, and the survey's own error bar is larger than that. Trade the revision and the trend, not the headline, because the headline is inside the noise.
+*
+
+A 6,000 job decline against a 90,000 forecast is a miss of 96,000, and the survey's own error bar is larger than that. Trade the revision and the trend, not the headline, because the headline is inside the noise.
 
 BBC reported this week that US payrolls fell by 6,000 in November, against a consensus forecast of a 90,000 gain, two weeks before a Fed meeting. The gap is large enough to move [rate expectations](/posts/f11b1962/) and small enough to be reversed in the next revision. Both of those things are true at once, and knowing which one you are trading is the whole skill.
 

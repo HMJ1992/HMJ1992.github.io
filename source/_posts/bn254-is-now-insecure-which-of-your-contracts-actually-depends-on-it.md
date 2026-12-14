@@ -11,7 +11,9 @@ description: "The Ethereum Foundation called BN254 insecure on December 6; here 
 cover: /img/covers/95fb6771.webp
 abbrlink: 95fb6771
 ---
-**Bottom line:** The Ethereum Foundation declared BN254 insecure on December 6, and the exposure is not in your wallet — it is in any contract whose funds can only be moved by a BN254 proof. L1 and ordinary ETH balances are unaffected, and the dependency is detectable from bytecode with one regex.
+*
+
+The Ethereum Foundation declared BN254 insecure on December 6, and the exposure is not in your wallet — it is in any contract whose funds can only be moved by a BN254 proof. L1 and ordinary ETH balances are unaffected, and the dependency is detectable from bytecode with one regex.
 
 The warning came from Justin Drake and Antonio Sanso on the foundation's blog. BN254, the pairing-friendly curve that Ethereum exposes through three precompiles, "should now be treated as insecure, including against classical, non-quantum attackers." [Tornado Cash users](/posts/80df45d8/) were told to [withdraw calmly over the coming weeks](/posts/e64f5478/), one transaction per deposit, to a fresh address each time. RAILGUN and Privacy Pools also depend on the curve and were pointed at their own teams for guidance. Rollups, bridges and applications using BN254 proofs, on any chain, were told to re-examine their [defence in depth](/posts/2f50482d/).
 

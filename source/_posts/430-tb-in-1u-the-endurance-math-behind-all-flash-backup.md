@@ -11,7 +11,9 @@ description: "An all flash backup node is sold on restore time, and its enduranc
 cover: /img/covers/bea48ae9.webp
 abbrlink: bea48ae9
 ---
-**Bottom line:** A 430 TB all-flash backup node is not sold on capacity, it is sold on restore time. The endurance budget only works if the array never takes a full rewrite — so the deciding question is whether your backup software does incremental-forever with synthetic fulls, not whether QLC is good enough.
+*
+
+A 430 TB all-flash backup node is not sold on capacity, it is sold on restore time. The endurance budget only works if the array never takes a full rewrite — so the deciding question is whether your backup software does incremental-forever with synthetic fulls, not whether QLC is good enough.
 
 Tom's Hardware reported this week that Cohesity's new CX10K puts about 430 TB of QLC flash into 1U, using fourteen QLC drives — primarily Micron's 6600 ION — plus two TLC drives, and claims VM restores five times faster than the previous generation. That is a data-centre appliance with a data-centre price, but the arithmetic behind it applies to anyone considering flash as a backup target.
 

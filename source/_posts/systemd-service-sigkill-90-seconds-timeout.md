@@ -15,7 +15,9 @@ cover: /img/covers/7d141026.webp
 abbrlink: 7d141026
 ---
 
-**Bottom line:** If your service ignores SIGTERM, systemd will SIGKILL it 90 seconds into a stop — because `DefaultTimeoutStopSec=90s` sets the deadline, `TimeoutStopSec` inherits it, and `KillMode=control-group` sends the final SIGKILL to every process left in the cgroup.
+
+
+If your service ignores SIGTERM, systemd will SIGKILL it 90 seconds into a stop — because `DefaultTimeoutStopSec=90s` sets the deadline, `TimeoutStopSec` inherits it, and `KillMode=control-group` sends the final SIGKILL to every process left in the cgroup.
 
 The 90-second figure is not a hardcoded constant in systemd's source. It is the compiled-in default for `DefaultTimeoutStopSec`, which the manager reads from `system.conf` and applies to any service that does not override `TimeoutStopSec`. The service gets SIGTERM first, then a grace period, then SIGKILL. If you have ever watched a unit sit in `deactivating` for exactly a minute and a half and then vanish, that is this mechanism, not a bug and not the OOM killer.
 

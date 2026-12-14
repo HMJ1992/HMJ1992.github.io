@@ -12,7 +12,9 @@ description: "Writing a storage slot from zero costs 22,100 gas (20,000 plus war
 cover: /img/covers/13e2c47a.webp
 abbrlink: 13e2c47a
 ---
-**Bottom line:** Writing a storage slot from zero costs 22,100 gas (20,000 plus warm access); overwriting a non-zero slot costs 2,900. A loop that initialises one slot per iteration and a loop that updates existing slots differ by an order of magnitude — and the refund only comes back if the slot is zeroed later.
+*
+
+Writing a storage slot from zero costs 22,100 gas (20,000 plus warm access); overwriting a non-zero slot costs 2,900. A loop that initialises one slot per iteration and a loop that updates existing slots differ by an order of magnitude — and the refund only comes back if the slot is zeroed later.
 
 ## The schedule, EIP-2200/3529
 

@@ -11,7 +11,9 @@ description: "Passive copper runs out of signal around 100G per lane, and an act
 cover: /img/covers/1af5b19e.webp
 abbrlink: 1af5b19e
 ---
-**Bottom line:** Passive copper still works well past three metres at 56 gigabits per lane and runs out of signal around 100 gigabits per lane in-rack; an active electrical cable buys reach back by putting a DSP at each end, and Marvell's new 2 W linear equalizer extends that further — but only where the port can drive it.
+*
+
+Passive copper still works well past three metres at 56 gigabits per lane and runs out of signal around 100 gigabits per lane in-rack; an active electrical cable buys reach back by putting a DSP at each end, and Marvell's new 2 W linear equalizer extends that further — but only where the port can drive it.
 
 ServeTheHome reported on December 9 that Marvell is now selling its own branded active electrical cables rather than only the DSPs that go inside other vendors' cables. The company already sold the PAM4 DSP silicon and reference designs, with partners building the assemblies. The new line is the same silicon plus Marvell's own hardware and firmware design, manufactured by those partners. It also ships a version with a linear equalizer rated at 2 W, which Marvell calls Active Link Extension, aimed at pushing copper further than the DSP alone manages.
 

@@ -14,11 +14,13 @@ cover: /img/covers/9d2c5e18.webp
 abbrlink: 9d2c5e18
 ---
 
+
+
 > **Not investment advice.** This describes how a well-documented strategy works and
 > what the operational pitfalls are. It does not tell you what to buy. See the
 > [editorial policy](/disclaimer/).
 
-**Bottom line:** A two-fund portfolio — one global equity index fund, one bond fund —
+A two-fund portfolio — one global equity index fund, one bond fund —
 beats most active management over long horizons, mainly because it costs almost nothing
 and requires [no decisions](/posts/f50c35eb/). The hard part is not picking the funds. It is not touching
 them. [Every study of retail underperformance](/posts/77900e9b/) lands on the same cause: investors buy after

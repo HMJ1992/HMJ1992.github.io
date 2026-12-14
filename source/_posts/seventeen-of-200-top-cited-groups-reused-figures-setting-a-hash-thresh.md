@@ -11,7 +11,9 @@ description: "Perceptual hashing finds rescaled duplicates at a threshold you ca
 cover: /img/covers/0bbdb278.webp
 abbrlink: "0bbdb278"
 ---
-**Bottom line:** Perceptual hashing finds rescaled and recompressed duplicates at a threshold you can defend with a control set. It does not find a cropped figure that was relabelled, and on western blots it will call two different experiments identical.
+*
+
+Perceptual hashing finds rescaled and recompressed duplicates at a threshold you can defend with a control set. It does not find a cropped figure that was relabelled, and on western blots it will call two different experiments identical.
 
 Casey Handmer published an audit on 10 December that points a [science error-discovery pipeline](/posts/dc7052ae/) at Alzheimer's research and reports obvious image recycling in 17 of the 200 most-cited groups in the field. By his account it cost under $100 of tokens and a few days on one desktop GPU. His framing is careful and worth copying: the claim is that specific panels in specific papers contain the same pixel data as panels in other papers described as different experiments, specimens or patients. Not that anyone intended to deceive.
 

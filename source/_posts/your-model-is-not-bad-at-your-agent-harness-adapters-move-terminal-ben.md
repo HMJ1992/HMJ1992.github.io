@@ -11,7 +11,9 @@ description: "Hugging Face harness adapters moved Terminal-Bench 2.1 from 56.2 t
 cover: /img/covers/77900e9b.webp
 abbrlink: 77900e9b
 ---
-**Bottom line:** Most of the gap between "this model is bad at agentic coding" and "this model is fine" is harness-specific, and a small LoRA trained inside the harness closes it for roughly ten dollars of compute on a small model.
+*
+
+Most of the gap between "this model is bad at agentic coding" and "this model is fine" is harness-specific, and a small LoRA trained inside the harness closes it for roughly ten dollars of compute on a small model.
 
 Hugging Face published the recipe on 7 December, with numbers attached. Their Inkling 2 Mini adapter for the Pi harness solved 70.8 percent of the 89 Terminal-Bench 2.1 tasks in at least one of three attempts, against 56.2 percent for the base model, both at high reasoning effort with a one-hour limit per attempt. That is a 14.6 point swing from a set of weights small enough to distribute as a file.
 

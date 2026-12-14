@@ -11,7 +11,9 @@ description: "A national trust charter changes the legal container around custom
 cover: /img/covers/de627402.webp
 abbrlink: de627402
 ---
-**Bottom line:** A trust bank charter changes the legal container around your coins, not the coins. It is a real upgrade in fiduciary duty and a real downgrade in the assumption that anyone is insuring you, and the custody agreement still decides what happens to your balance if the entity fails.
+*
+
+A trust bank charter changes the legal container around your coins, not the coins. It is a real upgrade in fiduciary duty and a real downgrade in the assumption that anyone is insuring you, and the custody agreement still decides what happens to your balance if the entity fails.
 
 CoinDesk reported this week that Payward, the parent of Kraken, cleared a key regulatory hurdle toward becoming a US crypto trust bank. The temptation is to read that as regulated now, therefore safer. The accurate reading is narrower and more useful: the entity holding your assets acquires a fiduciary standard and a supervisory exam cycle, and it explicitly does not become a bank in the deposit-insurance sense.
 

@@ -11,7 +11,9 @@ description: "Plain WireGuard costs zero dollars and about two hours of NAT, DNS
 cover: /img/covers/b1a2cd98.webp
 abbrlink: b1a2cd98
 ---
-**Bottom line:** Plain WireGuard costs zero dollars and about two hours of NAT, DNS and key management; Tailscale costs free-tier limits or $6 per user and removes all of it, plus NAT traversal that WireGuard cannot do alone. Choose on whether you want to maintain the plumbing.
+*
+
+Plain WireGuard costs zero dollars and about two hours of NAT, DNS and key management; Tailscale costs free-tier limits or $6 per user and removes all of it, plus NAT traversal that WireGuard cannot do alone. Choose on whether you want to maintain the plumbing.
 
 ## What each gives you
 

@@ -176,8 +176,10 @@ search:
 
 sitemap:
   path: sitemap.xml
-  tags: true
-  categories: true
+  # 分类页和标签页都是自动生成的空壳列表，正文只有标题链接，AdSense 审核
+  # 会把它们算作薄页。这些页已经 noindex，也不该出现在 sitemap 里。
+  tags: false
+  categories: false
 
 server:
   port: 5002

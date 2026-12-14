@@ -15,7 +15,9 @@ cover: /img/covers/2a6a6697.webp
 abbrlink: 2a6a6697
 ---
 
-**Bottom line:** Forgejo is a drop-in binary replacement for Gitea, and the correct way to migrate is to stop the service, swap the binary, let Forgejo run its schema migrations on the existing database, then verify with `forgejo doctor` and a manual checklist — not to export and re-import repositories.
+
+
+Forgejo is a drop-in binary replacement for Gitea, and the correct way to migrate is to stop the service, swap the binary, let Forgejo run its schema migrations on the existing database, then verify with `forgejo doctor` and a manual checklist — not to export and re-import repositories.
 
 Gitea and Forgejo share the same database schema lineage, the same `app.ini` format, and the same work-path layout. That means migration is mostly an upgrade operation: you keep the database, keep the repositories on disk, and replace the executable. Pull requests, issues, labels, milestones, review comments, and the merge state of every branch all live in the database and survive untouched. The dump/restore tooling exists for backup and for moving between hosts, and you should use it as a safety net before the swap, not as the migration mechanism itself. The one real constraint is version: Forgejo transparently supports upgrades from Gitea up to and including v1.22, and that path goes through Forgejo v10.0.x first.
 

@@ -11,7 +11,9 @@ description: "`eth_call` against the failing state returns the revert data hex. 
 cover: /img/covers/5367de6e.webp
 abbrlink: 5367de6e
 ---
-**Bottom line:** `eth_call` against the failing state returns the revert data hex. Decode it — standard `Error(string)` is selector `0x08c379a0`, `Panic(uint256)` is `0x4e487b71` — instead of guessing from a truncated UI toast.
+*
+
+`eth_call` against the failing state returns the revert data hex. Decode it — standard `Error(string)` is selector `0x08c379a0`, `Panic(uint256)` is `0x4e487b71` — instead of guessing from a truncated UI toast.
 
 ## What a revert contains
 

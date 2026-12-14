@@ -11,7 +11,9 @@ description: "Hybrid X25519MLKEM768 adds about 1.2 KB per handshake, which is no
 cover: /img/covers/8f8b8e94.webp
 abbrlink: 8f8b8e94
 ---
-**Bottom line:** Turning on post-quantum key exchange on a homelab reverse proxy costs you roughly 1.2 KB per handshake and about one extra packet. That is a rounding error on a LAN and a real latency number on a mobile link, so enable it, measure it, and keep the classical group as a fallback.
+*
+
+Turning on post-quantum key exchange on a homelab reverse proxy costs you roughly 1.2 KB per handshake and about one extra packet. That is a rounding error on a LAN and a real latency number on a mobile link, so enable it, measure it, and keep the classical group as a fallback.
 
 Ars Technica reported this week that the NSA is advising an immediate transition to quantum-safe cryptography, in language vague enough that the article's own conclusion was that something is afoot but the specifics are unclear. Vague advice from a signals agency is still a schedule. The concrete part you can act on today is the key exchange, and the cost is measurable in bytes.
 

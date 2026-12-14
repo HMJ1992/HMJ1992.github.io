@@ -11,7 +11,9 @@ description: "A proposal deadline is not a migration; PQ signatures are 30 to 60
 cover: /img/covers/b85576da.webp
 abbrlink: b85576da
 ---
-**Bottom line:** Bitcoin Core developers promising post-quantum signature proposals by the end of January 2027 does not mean your coins migrate automatically. The signatures are 30 to 60 times larger than Schnorr, so the hard part is block space and which output types are exposed today, not the cryptography.
+*
+
+Bitcoin Core developers promising post-quantum signature proposals by the end of January 2027 does not mean your coins migrate automatically. The signatures are 30 to 60 times larger than Schnorr, so the hard part is block space and which output types are exposed today, not the cryptography.
 
 CoinDesk reported on December 3 that a group of [Bitcoin Core developers](/posts/3b8e1d07/) committed to delivering post-quantum proposals by the end of January 2027, with the line that matters buried in a quote: making post-quantum signatures available in Bitcoin is their top priority. The same week, US agencies and large technology companies pushed for faster adoption of quantum-resistant standards, and bitcoin fell 13% to $52,000 on the news cycle before recovering part of it.
 

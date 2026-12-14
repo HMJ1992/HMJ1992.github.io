@@ -11,7 +11,9 @@ description: "Saylor says the curve is safe and Espresso says a laptop can shiel
 cover: /img/covers/395b410b.webp
 abbrlink: 395b410b
 ---
-**Bottom line:** Whether Bitcoin's quantum exposure matters to you depends on one property of your coins, not on the algorithm: is your public key already on chain. Saylor's claim that the cryptography is safe and Espresso's claim that a laptop can shield coins are both about that single fact, and P2PK and taproot outputs are the ones already exposed.
+*
+
+Whether Bitcoin's quantum exposure matters to you depends on one property of your coins, not on the algorithm: is your public key already on chain. Saylor's claim that the cryptography is safe and Espresso's claim that a laptop can shield coins are both about that single fact, and P2PK and taproot outputs are the ones already exposed.
 
 Michael Saylor told The Block this week that Bitcoin's cryptography remains secure against quantum threats, backed an optional "[Quantum Transition](/posts/b85576da/)" rather than a forced migration, and hinted at another Strategy purchase. Separately, a16z-backed Espresso Systems unveiled an experimental method it says lets holders lock coins against future quantum attacks without a network upgrade. Both statements are consistent with the protocol. Neither one tells you anything about your own UTXOs.
 

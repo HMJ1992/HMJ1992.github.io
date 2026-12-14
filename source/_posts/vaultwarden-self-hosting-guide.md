@@ -15,7 +15,9 @@ cover: /img/covers/7c1f4a92.webp
 abbrlink: 7c1f4a92
 ---
 
-**Bottom line:** Vaultwarden gives you a Bitwarden-compatible password manager for the
+
+
+Vaultwarden gives you a Bitwarden-compatible password manager for the
 price of a domain name. It runs in about 60 MB of RAM, the official Bitwarden apps
 talk to it without modification, and the whole stack is one [Docker Compose file](/posts/b4820271/) plus
 a reverse proxy. The parts that trip people up are not the container — they are TLS,

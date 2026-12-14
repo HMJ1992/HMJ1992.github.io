@@ -11,7 +11,9 @@ description: "Strive's 8-K puts its latest purchase near $45,650 per coin, below
 cover: /img/covers/d7da0a7b.webp
 abbrlink: d7da0a7b
 ---
-**Bottom line:** Strive's 8-K puts its latest purchase at about $45,650 per coin, below the mark at the time of filing, and that gap — not the headline size of the purchase — is the number shareholders are actually paying for.
+*
+
+Strive's 8-K puts its latest purchase at about $45,650 per coin, below the mark at the time of filing, and that gap — not the headline size of the purchase — is the number shareholders are actually paying for.
 
 The Block reported on 7 December that Strive bought 758 BTC for approximately $34.6 million between 28 November and 6 December, according to an 8-K filed with the SEC that morning. The purchase takes its [treasury](/posts/6ccaf592/) to 44,210 BTC once settled, which the article values at $2.1 billion. That places Strive second among public holders behind Strategy's 853,000 BTC, ahead of Twenty One at 44,035 and Metaplanet at 44,000.
 

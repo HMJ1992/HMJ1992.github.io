@@ -11,7 +11,9 @@ description: "`limit_req` on a WebSocket upgrade path counts one request per con
 cover: /img/covers/a0e39a49.webp
 abbrlink: a0e39a49
 ---
-**Bottom line:** `limit_req` on a WebSocket upgrade path counts one request per connection, so a normal `rate=10r/s` looks fine until a client reconnects in a loop and gets 503. Exclude the upgrade location from the limit, or key it on a header the client sets once.
+*
+
+`limit_req` on a WebSocket upgrade path counts one request per connection, so a normal `rate=10r/s` looks fine until a client reconnects in a loop and gets 503. Exclude the upgrade location from the limit, or key it on a header the client sets once.
 
 ## Why the limit misfires
 

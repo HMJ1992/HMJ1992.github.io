@@ -15,7 +15,9 @@ cover: /img/covers/6ef2549d.webp
 abbrlink: "6ef2549d"
 ---
 
-**Bottom line:** Vendor certifications earn their keep only when the exam blueprint maps to a task the hiring manager already has open — AWS and RHCSA usually do, CKA does at platform-heavy shops, and Security+ mostly clears a compliance checkbox.
+
+
+Vendor certifications earn their keep only when the exam blueprint maps to a task the hiring manager already has open — AWS and RHCSA usually do, CKA does at platform-heavy shops, and Security+ mostly clears a compliance checkbox.
 
 The filter is not "does this person hold a cert." It is "does this cert close a gap in the job description I am trying to fill." A hiring manager with an open Linux admin req will read RHCSA as evidence of hands-on system administration because the exam is performance-based: you fix a broken system in a live environment or you fail. A hiring manager with a generic sysadmin req will read an AWS Cloud Practitioner badge as "this person looked at the console once." Same category of credential on paper, wildly different signal at the desk. The rest of this post is how I triage which exams to sit and which to skip, using lab cost, renewal burden and how the credential actually shows up in postings.
 

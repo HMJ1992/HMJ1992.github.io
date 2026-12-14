@@ -11,7 +11,9 @@ description: "A $320 million bitcoin sale reads as doubt, but below 1 times NAV 
 cover: /img/covers/8f5c0c4f.webp
 abbrlink: 8f5c0c4f
 ---
-**Bottom line:** The Block reports Standard Chartered cut its bitcoin targets through 2030 and that Metaplanet could sell more than $320 million of its BTC. For anyone holding a bitcoin treasury company rather than bitcoin, the number that matters is the premium to net asset value: above 1 the company accretes by issuing shares, below 1 it accretes by selling coins and buying them back.
+*
+
+The Block reports Standard Chartered cut its bitcoin targets through 2030 and that Metaplanet could sell more than $320 million of its BTC. For anyone holding a bitcoin treasury company rather than bitcoin, the number that matters is the premium to net asset value: above 1 the company accretes by issuing shares, below 1 it accretes by selling coins and buying them back.
 
 Treasury companies are a leverage structure dressed as an equity. They hold coins, they have shares, and the ratio between the two is the whole investment case. When the market pays more for a share than the coins inside it are worth, the company can issue new shares, buy more coins, and raise the coins-per-share figure without anyone mining anything. When the market pays less, the machine runs backwards: the cheapest way to add [coins per share](/posts/9d2c5e18/) is to sell coins and retire shares.
 

@@ -11,7 +11,9 @@ description: "Intel's 32 GB Arc Pro B65 Super fits a 32B model at 32k context an
 cover: /img/covers/b8f48ac6.webp
 abbrlink: b8f48ac6
 ---
-**Bottom line:** Intel's Arc Pro B65 Super puts 32 GB of VRAM in a workstation card with higher clocks than the B65 it replaces, per ServeTheHome. Thirty-two gigabytes changes which models fit and does almost nothing about which models run fast: at 32 GB the ceiling is memory bandwidth and context length, not capacity.
+*
+
+Intel's Arc Pro B65 Super puts 32 GB of VRAM in a workstation card with higher clocks than the B65 it replaces, per ServeTheHome. Thirty-two gigabytes changes which models fit and does almost nothing about which models run fast: at 32 GB the ceiling is memory bandwidth and context length, not capacity.
 
 The launch is a quiet one. Intel added the B65 Super to the Arc Pro line, kept the same 32 GB capacity, and raised the clocks. For anyone running local inference on a desktop, [the capacity number is the one that matters](/posts/a1e4f04c/), because it decides whether a model loads at all before any benchmark decides whether it is usable.
 

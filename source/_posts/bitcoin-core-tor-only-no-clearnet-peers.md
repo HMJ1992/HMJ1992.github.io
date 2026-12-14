@@ -15,7 +15,9 @@ cover: /img/covers/9d5db1b5.webp
 abbrlink: 9d5db1b5
 ---
 
-**Bottom line:** Forcing Bitcoin Core behind Tor only is a dozen lines of config plus a Tor daemon, and the cost is real but predictable — slower initial block download, a quieter mempool, and measurably less outbound traffic than a mixed clearnet node.
+
+
+Forcing Bitcoin Core behind Tor only is a dozen lines of config plus a Tor daemon, and the cost is real but predictable — slower initial block download, a quieter mempool, and measurably less outbound traffic than a mixed clearnet node.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 

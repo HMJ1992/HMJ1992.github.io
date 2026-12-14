@@ -11,7 +11,9 @@ description: "Q4 saw $9.97 billion of bitcoin long liquidations, yet open intere
 cover: /img/covers/88f5687c.webp
 abbrlink: "88f5687c"
 ---
-**Bottom line:** The $9.97 billion of bitcoin long liquidations in Q4 is a flow number, and the fact that open interest rose 9% after the crash says the leverage was renewed rather than cleared, so the next drop starts from a larger base than the one that just broke.
+*
+
+The $9.97 billion of bitcoin long liquidations in Q4 is a flow number, and the fact that open interest rose 9% after the crash says the leverage was renewed rather than cleared, so the next drop starts from a larger base than the one that just broke.
 
 The Block's liquidation dashboard, sourced from Coinalyze across Binance, Bybit, OKX and Hyperliquid, put Q4 long liquidations at $9.97 billion as of December 10. That is second only to the $12.66 billion in Q4 2025, the quarter that contained the October 10 liquidation event. For scale, Q3 2026 recorded $3.09 billion, so the quarter more than tripled with three weeks still on the clock.
 

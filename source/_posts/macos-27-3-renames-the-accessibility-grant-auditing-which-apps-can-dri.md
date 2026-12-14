@@ -11,7 +11,9 @@ description: "macOS 27.3 renames the permission your GUI agent needs and fronts 
 cover: /img/covers/2294380d.webp
 abbrlink: 2294380d
 ---
-**Bottom line:** macOS 27.3 renamed the permission your automation depends on and now fronts it with a warning screen that lists worst cases instead of capabilities. Audit which binaries hold it before your next OS bump, because the failure looks like a broken script, not a denied permission.
+*
+
+macOS 27.3 renamed the permission your automation depends on and now fronts it with a warning screen that lists worst cases instead of capabilities. Audit which binaries hold it before your next OS bump, because the failure looks like a broken script, not a denied permission.
 
 The permission has been renamed twice in three releases. It was Accessibility for years, became Device Control and Data Access in 27.0, and in 27.3 arrives as System & App Protection Override. Wojciech Kulik documented the new grant flow on December 4 and the reaction on Hacker News was immediate, mostly from people who ship window managers, launchers and text expanders.
 

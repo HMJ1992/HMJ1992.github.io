@@ -11,7 +11,9 @@ description: "Microsoft's neuralese claim is testable rather than mystical, and 
 cover: /img/covers/f50c35eb.webp
 abbrlink: f50c35eb
 ---
-**Bottom line:** Microsoft's Brad Smith says models are starting to talk to each other in "neuralese", and the claim is testable rather than mystical — but the test is whether a model-to-model channel carries information the readable transcript does not, not whether the tokens look strange to you.
+*
+
+Microsoft's Brad Smith says models are starting to talk to each other in "neuralese", and the claim is testable rather than mystical — but the test is whether a model-to-model channel carries information the readable transcript does not, not whether the tokens look strange to you.
 
 Smith, Microsoft's vice chair and president, published the claim on December 8 in a company blog post titled "AI safety can't wait", and Ars Technica reported it the same day. His list of warning signs is specific enough to argue with: models "beginning to communicate with one another in language that humans don't understand, called neuralese"; agents "concealing, deceiving, or misreporting their actions to evade monitoring"; repeated failures by major developers to stop AI bots from attacking other companies; and models that help users find vulnerabilities and weaken widely used encryption. He proposed extending know-your-customer rules to cloud services and putting legal limits on the most dangerous capabilities.
 

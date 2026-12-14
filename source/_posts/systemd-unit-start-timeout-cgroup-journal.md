@@ -15,7 +15,9 @@ cover: /img/covers/44f68aec.webp
 abbrlink: 44f68aec
 ---
 
-**Bottom line:** A `start operation timed out` message tells you almost nothing on its own — the unit could be stuck in `ExecStartPre`, in a forking parent that never exits, or blocked on a cgroup-level resource, and the default `TimeoutStartSec` collapses all three into the same error. You separate them by correlating journal timestamps with cgroup accounting, not by staring at the unit file.
+
+
+A `start operation timed out` message tells you almost nothing on its own — the unit could be stuck in `ExecStartPre`, in a forking parent that never exits, or blocked on a cgroup-level resource, and the default `TimeoutStartSec` collapses all three into the same error. You separate them by correlating journal timestamps with cgroup accounting, not by staring at the unit file.
 
 The failure mode is consistent: an operator sees the timeout, raises `TimeoutStartSec` to 600, and the service starts. Nothing was fixed. The unit was always going to take that long because something upstream — a mount, a memory limit, a forking parent — was the real blocker, and the timeout was just the first thing loud enough to notice. What follows is the procedure I use to find the actual blocking phase before touching the timeout.
 

@@ -11,7 +11,9 @@ description: "A bond's price change for a 1% rate move is approximately −durat
 cover: /img/covers/f11b1962.webp
 abbrlink: f11b1962
 ---
-**Bottom line:** A bond's price change for a 1% rate move is approximately −duration percent, and duration rises as maturity extends. A 20-year zero at 4% has duration near 18 — a 1% rise costs 18% of principal, which is more than a year's coupon by a wide margin.
+*
+
+A bond's price change for a 1% rate move is approximately −duration percent, and duration rises as maturity extends. A 20-year zero at 4% has duration near 18 — a 1% rise costs 18% of principal, which is more than a year's coupon by a wide margin.
 
 ## Duration is not a synonym for maturity
 

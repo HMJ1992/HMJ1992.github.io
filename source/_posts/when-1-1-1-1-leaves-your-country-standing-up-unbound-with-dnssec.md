@@ -11,7 +11,9 @@ description: "Cloudflare is pulling 1.1.1.1 from Belgium under threat of a daily
 cover: /img/covers/fee79975.webp
 abbrlink: "fee79975"
 ---
-**Bottom line:** If a public resolver can be withdrawn one country at a time, the only DNS dependency you control is one you run, and Unbound on a small box is a two-hour job with a configuration file you can read.
+*
+
+If a public resolver can be withdrawn one country at a time, the only DNS dependency you control is one you run, and Unbound on a small box is a two-hour job with a configuration file you can read.
 
 Tom's Hardware reported on December 11 that Cloudflare is set to remove the 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms, with the threat of a daily 100,000 euro fine behind the decision. The article's practical detail is the one that matters to anyone running equipment: devices configured to use that address stopped resolving.
 

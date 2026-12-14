@@ -11,7 +11,9 @@ description: "The MediaTek MT7601U now has a 32,808 byte open firmware build, bu
 cover: /img/covers/b58acc25.webp
 abbrlink: b58acc25
 ---
-**Bottom line:** The MT7601U's radio firmware can now be built from source at 32,808 bytes with LTO, which turns a six-dollar USB dongle from a closed black box into something you can patch, log, and run in access point mode. The catch is that it is a 1x1 2.4 GHz part, so this is a lab and IoT tool, not a router upgrade.
+*
+
+The MT7601U's radio firmware can now be built from source at 32,808 bytes with LTO, which turns a six-dollar USB dongle from a closed black box into something you can patch, log, and run in access point mode. The catch is that it is a 1x1 2.4 GHz part, so this is a lab and IoT tool, not a router upgrade.
 
 The repository appeared on Hacker News this week: open-mt7601u-fw, GPLv2, created November 21, three releases, one star. It builds a replacement RAM image for the MediaTek MT7601U, the chip inside an enormous number of cheap USB Wi-Fi adapters, and targets station operation with Linux's in-tree `mt7601u` driver.
 

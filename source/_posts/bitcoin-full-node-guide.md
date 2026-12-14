@@ -16,7 +16,9 @@ cover: /img/covers/3b8e1d07.webp
 abbrlink: 3b8e1d07
 ---
 
-**Bottom line:** A Bitcoin full node is cheap to run and easy to set up, but it does not
+
+
+A Bitcoin full node is cheap to run and easy to set up, but it does not
 give you privacy, anonymity, or income. What it gives you is verification: your wallet
 can check its own balance against the chain instead of asking a stranger. On a 1 TB SSD
 and a 100 Mbit connection, the [initial sync takes about a day](/posts/d5d67b9d/) and the steady-state cost

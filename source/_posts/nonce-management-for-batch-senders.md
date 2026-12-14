@@ -11,7 +11,9 @@ description: "A nonce is per-address, strictly sequential, and one gap stalls ev
 cover: /img/covers/1b4f526e.webp
 abbrlink: 1b4f526e
 ---
-**Bottom line:** A nonce is per-address, strictly sequential, and one gap stalls everything behind it. Batched senders must allocate nonces from a single serialised source, persist them, and reconcile against `eth_getTransactionCount` before each burst.
+*
+
+A nonce is per-address, strictly sequential, and one gap stalls everything behind it. Batched senders must allocate nonces from a single serialised source, persist them, and reconcile against `eth_getTransactionCount` before each burst.
 
 ## Why gaps are fatal
 

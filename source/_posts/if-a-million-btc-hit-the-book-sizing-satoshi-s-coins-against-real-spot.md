@@ -11,7 +11,9 @@ description: "A million coins is a supply number, not an impact number. Block we
 cover: /img/covers/3bfc77d3.webp
 abbrlink: "3bfc77d3"
 ---
-**Bottom line:** A million coins is a supply number, not a market-impact number. What the price does depends on how many coins can move in one block and how much bid sits within a few percent of the last trade, and both of those you can look up.
+*
+
+A million coins is a supply number, not a market-impact number. What the price does depends on how many coins can move in one block and how much bid sits within a few percent of the last trade, and both of those you can look up.
 
 BitGo chief executive Mike Belshe told The Block's The Starting Block podcast on 11 December that the bitcoin market would survive if Satoshi Nakamoto's estimated holdings were ever cracked and liquidated. His phrasing was that it would recover "pretty fast", and that it is unlikely an attacker could break all of the coins at once and dump them together. He also argued for retiring obsolete transaction formats after a migration window, and criticised Bitcoin Core developers for deferring the post-quantum problem.
 

@@ -15,7 +15,9 @@ cover: /img/covers/fa3f83be.webp
 abbrlink: fa3f83be
 ---
 
-**Bottom line:** Two VPS plans at the same price can differ by an order of magnitude in random write IOPS and P99 latency under fio, and the plan with the best sequential throughput is frequently the worst choice for a database.
+
+
+Two VPS plans at the same price can differ by an order of magnitude in random write IOPS and P99 latency under fio, and the plan with the best sequential throughput is frequently the worst choice for a database.
 
 I provisioned five budget VPS instances in the same price band, ran an identical fio suite against each, and the spread was larger than I expected. Sequential reads clustered within about 2x of each other. Random 4K writes at iodepth 32 did not: the slowest provider delivered roughly a tenth of the IOPS of the fastest, and its P99 write latency was over 20x higher. The provider that won the sequential write test finished fourth on random writes. If you pick a VPS by running `dd` once and looking at the MB/s figure, you will pick the wrong box for anything transactional.
 

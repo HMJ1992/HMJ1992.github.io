@@ -11,7 +11,9 @@ description: "Intel's PISA back end is landing in LLVM 24.1, which gives Intel G
 cover: /img/covers/edc3d0ef.webp
 abbrlink: edc3d0ef
 ---
-**Bottom line:** Intel's PISA back end began landing in LLVM this week and ships in LLVM 24.1 around the end of February, which gives Intel GPUs a documented portable ISA layer for the first time. That changes your build pipeline more than it changes your kernel code.
+*
+
+Intel's PISA back end began landing in LLVM this week and ships in LLVM 24.1 around the end of February, which gives Intel GPUs a documented portable ISA layer for the first time. That changes your build pipeline more than it changes your kernel code.
 
 Phoronix reported on 7 December that the initial PISA enablement has gone into mainline LLVM: target registration and a back-end stub, the IR intrinsics, the register file and instruction set with an MC layer, GlobalISel lowering, an instruction selector, the code generation pipeline with its lowering passes, and an assembly printer. That is a complete emission path rather than a sketch of one. The work is aimed at LLVM 24.1, due around the end of February, and the specification is published on GitHub rather than handed out under NDA.
 

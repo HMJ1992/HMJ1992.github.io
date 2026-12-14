@@ -11,7 +11,9 @@ description: "The regression only appears when one last-level cache serves fewer
 cover: /img/covers/8930022d.webp
 abbrlink: "8930022d"
 ---
-**Bottom line:** A 12 to 19% regression that only appears when one last-level cache serves fewer than 32 CPUs, which describes every desktop and most small servers. It has been in the kernel since 7.2 and the fix lands in 7.4-rc7.
+*
+
+A 12 to 19% regression that only appears when one last-level cache serves fewer than 32 CPUs, which describes every desktop and most small servers. It has been in the kernel since 7.2 and the fix lands in 7.4-rc7.
 
 Phoronix reported on 13 December that tomorrow's Linux 7.4-rc7 kernel carries a fix for a scheduler performance regression reported against small last-level cache systems. The bug report came from a 12-core Arm board, an Orange Pi 6, where CPU-bound multi-threaded work ran 12 to 19% slower than on 7.1 and earlier. [llama.cpp was among the affected workloads](/posts/4625b861/), which is how most people will meet this.
 

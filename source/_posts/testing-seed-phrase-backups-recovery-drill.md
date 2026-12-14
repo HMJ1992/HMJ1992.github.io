@@ -14,7 +14,9 @@ cover: /img/covers/459e039f.webp
 abbrlink: 459e039f
 ---
 
-**Bottom line:** A seed phrase backup that has never been restored from is a hypothesis, not a backup, and the only way to turn it into a fact is to wipe a device and rebuild from the paper.
+
+
+A seed phrase backup that has never been restored from is a hypothesis, not a backup, and the only way to turn it into a fact is to wipe a device and rebuild from the paper.
 
 I ran that drill last month on a COLDCARD Mk4 with a BIP-39 seed generated from dice rolls plus a passphrase, and the [wipe-and-restore](/posts/49b01238/) took about 40 minutes end to end. Roughly a third of that was the restore itself; the rest was verification, firmware handling, and discovering two failure modes that no amount of reading had prepared me for. This is what I did, in order, with the parts that went wrong left in.
 

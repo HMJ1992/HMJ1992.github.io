@@ -12,7 +12,9 @@ description: "The labs' December disclosure is unverifiable by design, so the ac
 cover: /img/covers/ab6c555f.webp
 abbrlink: ab6c555f
 ---
-**Bottom line:** [OI] and Anthropic said on December 5 that unreleased models found weaknesses in internet cryptography that have always existed, and the only part an operator can act on is the inventory: which curves and key types your systems actually depend on. NIST's post-quantum standards are unaffected, and the labs' migration target moved to the first half of 2027.
+*
+
+[OI] and Anthropic said on December 5 that unreleased models found weaknesses in internet cryptography that have always existed, and the only part an operator can act on is the inventory: which curves and key types your systems actually depend on. NIST's post-quantum standards are unaffected, and the labs' migration target moved to the first half of 2027.
 
 The joint statement is short and unusually careful. Researchers at both labs found, separately, weaknesses in "some of the cryptography that protects the internet", described them as mathematical and pre-existing, reported them to the US government, and then declined to publish methods or timelines. The NSA's December 2 advisory had already told agencies to move to post-quantum cryptography immediately. Both labs say their own migration, previously "several years out", now finishes in the first half of 2027, with critical systems earlier.
 

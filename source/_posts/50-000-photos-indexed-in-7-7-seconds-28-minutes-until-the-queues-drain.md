@@ -11,7 +11,9 @@ description: "The import counter and the job queue are different clocks, and the
 cover: /img/covers/d9156aab.webp
 abbrlink: d9156aab
 ---
-**Bottom line:** The photo counter and the job queue are two different clocks, and on Immich 3.4.2 the gap between them is the entire user experience — 50,000 files indexed in 7.7 seconds while the background queues ran another 28 minutes.
+*
+
+The photo counter and the job queue are two different clocks, and on Immich 3.4.2 the gap between them is the entire user experience — 50,000 files indexed in 7.7 seconds while the background queues ran another 28 minutes.
 
 FOSSFEED published the test on December 9. The setup was a Proxmox container with eight cores, [8 GiB of RAM](/posts/d82423d5/) and 512 MiB of swap, running Immich 3.4.2 with face recognition and smart search switched off. The library was synthetic: a small set of NASA images, cropped, resized, re-exposed, and given fictional capture dates so every file hashed differently. From the first file generated at 09:27 Eastern to the last queue draining at 17:19, the clock ran seven hours and fifty-two minutes, of which one hour thirty-one minutes was pauses between checkpoints.
 

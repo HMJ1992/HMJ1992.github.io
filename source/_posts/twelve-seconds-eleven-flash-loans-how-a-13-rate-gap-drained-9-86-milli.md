@@ -11,7 +11,9 @@ description: "The July audit named the stale epoch window and Hylo judged the ri
 cover: /img/covers/d6047484.webp
 abbrlink: "d6047484"
 ---
-**Bottom line:** The July audit named the exact window and the protocol priced the risk as small. That judgement cost $9.86 million of depositor money in twelve seconds.
+*
+
+The July audit named the exact window and the protocol priced the risk as small. That judgement cost $9.86 million of depositor money in twelve seconds.
 
 Hylo, a Solana lending and stablecoin protocol, lost about 9.86 million hyUSD on Friday evening after an attacker used 11 flash loans to open a gap between two exchange rates the protocol used for the same token. The Block reported the incident on 12 December, including the attacker's onchain victory message forty minutes later: "gg no re see you on x.com." Net proceeds were roughly $5.2 million.
 

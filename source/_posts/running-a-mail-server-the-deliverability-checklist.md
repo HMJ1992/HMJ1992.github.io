@@ -11,7 +11,9 @@ description: "Inbound mail is easy; landing in the inbox is a six-item checklist
 cover: /img/covers/a4d2d0f6.webp
 abbrlink: a4d2d0f6
 ---
-**Bottom line:** Inbound mail is easy; landing in the inbox is a six-item checklist that most self-hosters skip. SPF, DKIM, DMARC, rDNS, a static IP with no bad history and a warm-up schedule decide it — the software is the least of it.
+*
+
+Inbound mail is easy; landing in the inbox is a six-item checklist that most self-hosters skip. SPF, DKIM, DMARC, rDNS, a static IP with no bad history and a warm-up schedule decide it — the software is the least of it.
 
 ## The checklist
 

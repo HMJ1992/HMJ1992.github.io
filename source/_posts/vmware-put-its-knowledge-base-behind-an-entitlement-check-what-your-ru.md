@@ -11,7 +11,9 @@ description: "Broadcom now requires entitlement-verified logins for VMware KB ar
 cover: /img/covers/31413d27.webp
 abbrlink: "31413d27"
 ---
-**Bottom line:** If your runbook cites a knowledge base article you cannot open, the runbook is broken. Copy the facts you depend on into your own repository while you still hold the entitlement that lets you read them.
+*
+
+If your runbook cites a knowledge base article you cannot open, the runbook is broken. Copy the facts you depend on into your own repository while you still hold the entitlement that lets you read them.
 
 Ars Technica reported this week that Broadcom now requires authenticated, entitlement-verified logins to read VMware Knowledge Base articles. Users on r/vmware describe being able to see only articles matching their product entitlements and being unable to search the wider KB. Broadcom's statement to Ars frames it as security: the change is meant to prevent unrestricted access to sensitive technical documentation in what the spokesperson called the era of AI-accelerated security breaches.
 

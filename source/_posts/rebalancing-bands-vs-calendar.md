@@ -11,7 +11,9 @@ description: "Band rebalancing triggers on drift, costs less, and tracks the tar
 cover: /img/covers/d62a45fa.webp
 abbrlink: d62a45fa
 ---
-**Bottom line:** Band rebalancing triggers on drift, costs less, and tracks the target more tightly than calendar rebalancing. A 5% absolute band on a 60/40 portfolio historically triggers about once every 18 months; an annual schedule is either too early or too late by construction.
+*
+
+Band rebalancing triggers on drift, costs less, and tracks the target more tightly than calendar rebalancing. A 5% absolute band on a 60/40 portfolio historically triggers about once every 18 months; an annual schedule is either too early or too late by construction.
 
 ## Why calendar loses
 

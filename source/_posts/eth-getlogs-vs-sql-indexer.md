@@ -13,7 +13,9 @@ cover: /img/covers/ec8c39dd.webp
 abbrlink: ec8c39dd
 ---
 
-**Bottom line:** Pulling a month of ERC-20 `Transfer` events from a hosted RPC endpoint with `eth_getLogs` is possible but brittle — block-range caps, response size limits, and per-request billing make it a poor fit for anything past ad-hoc lookups. A local Postgres indexer turns the same query into a millisecond SQL scan and is the only sane way to do it repeatedly.
+
+
+Pulling a month of ERC-20 `Transfer` events from a hosted RPC endpoint with `eth_getLogs` is possible but brittle — block-range caps, response size limits, and per-request billing make it a poor fit for anything past ad-hoc lookups. A local Postgres indexer turns the same query into a millisecond SQL scan and is the only sane way to do it repeatedly.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 

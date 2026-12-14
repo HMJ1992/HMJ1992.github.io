@@ -11,7 +11,9 @@ description: "Staying at 100% and 45 °C is what ages a lithium cell; holding at
 cover: /img/covers/2bd90b0f.webp
 abbrlink: 2bd90b0f
 ---
-**Bottom line:** Staying at 100% and 45 °C is what ages a lithium cell; holding at 60–80% roughly halves the annual capacity loss. Every major vendor exposes a charge limit, and it is the single highest-value battery setting on a plugged-in machine.
+*
+
+Staying at 100% and 45 °C is what ages a lithium cell; holding at 60–80% roughly halves the annual capacity loss. Every major vendor exposes a charge limit, and it is the single highest-value battery setting on a plugged-in machine.
 
 ## What the data shows
 

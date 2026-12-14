@@ -11,7 +11,9 @@ description: "`approve` costs a storage write (~46k gas cold, ~29k warm) and lea
 cover: /img/covers/873292b4.webp
 abbrlink: 873292b4
 ---
-**Bottom line:** `approve` costs a storage write (~46k gas cold, ~29k warm) and leaks a standing allowance; `permit` (EIP-2612) costs one signature plus a combined call and leaves no allowance behind. Permit removes the approve-then-swap two-transaction pattern, at the cost of a signature that can be replayed if the nonce handling is sloppy.
+*
+
+`approve` costs a storage write (~46k gas cold, ~29k warm) and leaks a standing allowance; `permit` (EIP-2612) costs one signature plus a combined call and leaves no allowance behind. Permit removes the approve-then-swap two-transaction pattern, at the cost of a signature that can be replayed if the nonce handling is sloppy.
 
 ## The gas difference
 

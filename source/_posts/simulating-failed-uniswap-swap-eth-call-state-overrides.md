@@ -15,7 +15,9 @@ cover: /img/covers/b7de1e45.webp
 abbrlink: b7de1e45
 ---
 
-**Bottom line:** You can reproduce a reverted or sandwiched Uniswap V3 swap against a forked block with `eth_call` and state overrides, and read back the exact revert reason, gas consumed, and output amount without spending a wei or touching the mempool.
+
+
+You can reproduce a reverted or sandwiched Uniswap V3 swap against a forked block with `eth_call` and state overrides, and read back the exact revert reason, gas consumed, and output amount without spending a wei or touching the mempool.
 
 The mechanism is straightforward once you separate the two things `eth_call` gives you: a `defaultBlock` parameter (which block's state to execute against) and a `stateOverride` set (which accounts and slots to patch before execution). Fork the chain at a block, override the pool's slot0 or a holder's balance, call the router's `exactInputSingle`, and decode the result. EIP-1898 is relevant here because it lets you pin the call to a specific block hash rather than a number, which matters when you are comparing runs across a reorg or a re-org-prone testnet.
 

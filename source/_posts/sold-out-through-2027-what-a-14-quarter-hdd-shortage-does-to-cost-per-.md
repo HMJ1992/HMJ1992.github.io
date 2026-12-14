@@ -11,7 +11,9 @@ description: "Seagate has committed four quarters of capacity and margins went f
 cover: /img/covers/be4663ac.webp
 abbrlink: "be4663ac"
 ---
-**Bottom line:** Seagate has already sold the capacity it expects to make over the next four quarters, so the drive you planned to buy in March is not waiting for a discount. The only decision left is whether today's cost per usable terabyte beats changing the array.
+*
+
+Seagate has already sold the capacity it expects to make over the next four quarters, so the drive you planned to buy in March is not waiting for a discount. The only decision left is whether today's cost per usable terabyte beats changing the array.
 
 Tom's Hardware reported this week that Seagate has committed all the hard drive capacity it expects to produce across the next four quarters, and is still offering additional production at higher prices to test where demand breaks. Margins went from about 20% to about 60% through what the report describes as a 14-quarter shortage, and the company has not yet found a price ceiling. Sold out plus no ceiling is a specific combination: it means the supplier believes it can raise prices further without losing the order book.
 

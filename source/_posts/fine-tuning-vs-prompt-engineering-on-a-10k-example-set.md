@@ -11,7 +11,9 @@ description: "Fine-tuning wins when the task is narrow, stable and high-volume, 
 cover: /img/covers/86f58416.webp
 abbrlink: 86f58416
 ---
-**Bottom line:** Fine-tuning wins when the task is narrow, stable and high-volume, and loses when it needs current world knowledge. On a 10k-example set the realistic gain is 6–14 points on narrow classification and 0–4 points on open-ended generation. Start with prompts and a labelled eval set either way.
+*
+
+Fine-tuning wins when the task is narrow, stable and high-volume, and loses when it needs current world knowledge. On a 10k-example set the realistic gain is 6–14 points on narrow classification and 0–4 points on open-ended generation. Start with prompts and a labelled eval set either way.
 
 ## Decision table
 

@@ -11,7 +11,9 @@ description: "EXPO failure is almost always the memory controller or the board's
 cover: /img/covers/c412fa5c.webp
 abbrlink: c412fa5c
 ---
-**Bottom line:** EXPO failure is almost always the memory controller or the board's training, not the sticks. It shows up as cold-boot retries, WHEA errors under load, and silent single-bit corruption — none of which a MemTest86 pass at desktop temperature catches. Validate with a hot soak, not a cold one.
+*
+
+EXPO failure is almost always the memory controller or the board's training, not the sticks. It shows up as cold-boot retries, WHEA errors under load, and silent single-bit corruption — none of which a MemTest86 pass at desktop temperature catches. Validate with a hot soak, not a cold one.
 
 ## Why the cold pass lies
 

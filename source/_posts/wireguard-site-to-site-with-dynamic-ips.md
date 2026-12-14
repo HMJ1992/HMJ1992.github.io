@@ -11,7 +11,9 @@ description: "WireGuard has no built-in endpoint discovery, so a peer with a cha
 cover: /img/covers/8368f554.webp
 abbrlink: 8368f554
 ---
-**Bottom line:** WireGuard has no built-in endpoint discovery, so a peer with a changing IP needs one fixed relay, or a dynamic DNS name updated by the peer, plus `PersistentKeepalive` to hold the tunnel open. Both sides behind CGNAT needs a relay; one side with a public IP is enough.
+*
+
+WireGuard has no built-in endpoint discovery, so a peer with a changing IP needs one fixed relay, or a dynamic DNS name updated by the peer, plus `PersistentKeepalive` to hold the tunnel open. Both sides behind CGNAT needs a relay; one side with a public IP is enough.
 
 ## Pick a topology first
 

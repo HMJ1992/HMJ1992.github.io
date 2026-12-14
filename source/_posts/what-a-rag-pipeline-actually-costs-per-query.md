@@ -11,7 +11,9 @@ description: "Generation is roughly a third of a RAG query's cost. Chunking, emb
 cover: /img/covers/f960b89a.webp
 abbrlink: f960b89a
 ---
-**Bottom line:** Generation is roughly a third of a RAG query's cost. Chunking, embedding, reranking and the index host together are the other two thirds, and they are paid whether or not the answer is good. Model the whole pipeline before promising a price.
+*
+
+Generation is roughly a third of a RAG query's cost. Chunking, embedding, reranking and the index host together are the other two thirds, and they are paid whether or not the answer is good. Model the whole pipeline before promising a price.
 
 ## Cost per 1,000 queries
 

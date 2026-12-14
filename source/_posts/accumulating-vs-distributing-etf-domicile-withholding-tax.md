@@ -13,7 +13,9 @@ cover: /img/covers/f99bb8df.webp
 abbrlink: "f99bb8df"
 ---
 
-**Bottom line:** Whether an ETF is accumulating or distributing changes your dividend withholding tax drag by a measurable number of basis points per year, and the sign of that difference flips depending on your tax residency and the US treaty rate that applies to you.
+
+
+Whether an ETF is accumulating or distributing changes your dividend withholding tax drag by a measurable number of basis points per year, and the sign of that difference flips depending on your tax residency and the US treaty rate that applies to you.
 
 The mechanics are simple once you separate two things people routinely conflate: the withholding taken at the fund level (on the dividends the fund receives from underlying holdings) and the withholding taken at the investor level (on distributions the fund pays you, or on the fund's own US-source income if the fund is US-domiciled). Accumulation eliminates the second layer for non-US investors. It does nothing for the first layer, and it does nothing at all for a US investor, who cannot legally hold an accumulating US-domiciled ETF because US regulated investment companies are required to distribute income.
 

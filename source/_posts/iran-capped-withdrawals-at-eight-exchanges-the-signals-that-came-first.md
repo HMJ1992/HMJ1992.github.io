@@ -11,7 +11,9 @@ description: "Iran limited bank withdrawals at eight exchanges as the rial passe
 cover: /img/covers/1525b441.webp
 abbrlink: 1525b441
 ---
-**Bottom line:** Iran capped bank withdrawals at eight crypto exchanges this week while the rial passed 3 million per dollar and annual inflation reached 80%, per CoinDesk. The caps apply to the banking rail, not the chain, which means the on-chain withdrawal queue is the leading indicator and your exchange balance is the thing at risk.
+*
+
+Iran capped bank withdrawals at eight crypto exchanges this week while the rial passed 3 million per dollar and annual inflation reached 80%, per CoinDesk. The caps apply to the banking rail, not the chain, which means the on-chain withdrawal queue is the leading indicator and your exchange balance is the thing at risk.
 
 Read the mechanics carefully. A cap on bank withdrawals limits how much fiat a customer can pull out of an exchange into a bank account. It does not stop a crypto withdrawal, and it does not stop the exchange from slowing those down separately. What it does is squeeze the local price: if you can buy coins but not convert them to rial through the banking system, the local premium detaches from the global price and the exchange becomes a place where your balance is denominated in something you cannot exit at par.
 

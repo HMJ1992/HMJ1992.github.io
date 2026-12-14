@@ -11,7 +11,9 @@ description: "Roughly $414 million of early bitcoin moved after sixteen years, a
 cover: /img/covers/0cbd2185.webp
 abbrlink: 0cbd2185
 ---
-**Bottom line:** Roughly $414 million of bitcoin mined in 2010 moved this week for the first time, and The Block reports that most of it is attributed to one early miner rather than Satoshi. The interesting part is not the number, it is that a 16-year-old UTXO is a fingerprint: the age, the output type, and the fee it pays tell you who could have signed it long before anyone names them.
+*
+
+Roughly $414 million of bitcoin mined in 2010 moved this week for the first time, and The Block reports that most of it is attributed to one early miner rather than Satoshi. The interesting part is not the number, it is that a 16-year-old UTXO is a fingerprint: the age, the output type, and the fee it pays tell you who could have signed it long before anyone names them.
 
 The spend started appearing in mempool data on December 5. At $42,000 a coin, $414 million is about 9,860 BTC, or 197 block rewards at the 50 BTC subsidy that applied until the first halving at block 210,000. Those coins sat through four halvings, two bull markets, and the entire history of custodial exchanges without moving once. Then they moved.
 

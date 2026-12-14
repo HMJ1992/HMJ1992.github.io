@@ -15,7 +15,9 @@ cover: /img/covers/2b5c1107.webp
 abbrlink: 2b5c1107
 ---
 
-**Bottom line:** AWS Solutions Architect Associate and RHCSA still clear recruiter keyword screens for sysadmin roles; CompTIA A+/Network+ and most vendor-specific certs beyond the foundational tier get filtered out or ignored in practice.
+
+
+AWS Solutions Architect Associate and RHCSA still clear recruiter keyword screens for sysadmin roles; CompTIA A+/Network+ and most vendor-specific certs beyond the foundational tier get filtered out or ignored in practice.
 
 I ran a small experiment over the past few months: pulled a few hundred sysadmin and systems engineer postings from public job boards, ran them through a keyword extractor, and compared what the postings actually asked for against what a typical ATS will surface to a recruiter. The pattern was consistent enough to write down. Foundational certs get you past the first screen and then stop mattering. Two certs — AWS SAA and RHCSA — kept showing up as either a hard requirement or a strong differentiator. Everything else in the vendor-specific tier was mostly noise.
 

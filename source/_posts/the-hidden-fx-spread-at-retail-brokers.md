@@ -11,7 +11,9 @@ description: "Retail brokers monetise currency conversion through a spread of 0.
 cover: /img/covers/5d34ba5e.webp
 abbrlink: 5d34ba5e
 ---
-**Bottom line:** Retail brokers monetise currency conversion through a spread of 0.3–1.5% rather than a visible commission. On a $50,000 conversion that is $150–750 per trade, paid silently on every buy of a foreign-listed security and every withdrawal. Compare conversion cost as a percentage, not as a fee line.
+*
+
+Retail brokers monetise currency conversion through a spread of 0.3–1.5% rather than a visible commission. On a $50,000 conversion that is $150–750 per trade, paid silently on every buy of a foreign-listed security and every withdrawal. Compare conversion cost as a percentage, not as a fee line.
 
 ## Where it is charged
 

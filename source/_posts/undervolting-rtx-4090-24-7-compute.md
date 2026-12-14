@@ -14,7 +14,9 @@ cover: /img/covers/a75160f1.webp
 abbrlink: a75160f1
 ---
 
-**Bottom line:** Capping the RTX 4090's voltage/frequency curve at around 0.9 V pulls sustained board power from its ~450 W stock ceiling down to roughly 300 W while costing under 5% of steady-state compute throughput, which is the difference between a card that needs a dedicated circuit and one that runs quietly in a 3U chassis.
+
+
+Capping the RTX 4090's voltage/frequency curve at around 0.9 V pulls sustained board power from its ~450 W stock ceiling down to roughly 300 W while costing under 5% of steady-state compute throughput, which is the difference between a card that needs a dedicated circuit and one that runs quietly in a 3U chassis.
 
 The 4090 is an efficiency champion at low voltage because Ada's boost algorithm is chasing clocks past the point of diminishing returns. Above roughly 2.7 GHz the curve goes nearly vertical: each additional 50 MHz costs disproportionate voltage and therefore power, and power scales with the square of voltage. Cut the voltage ceiling and the card settles into the flat, efficient part of the curve. For a box that trains small models, runs inference, or renders overnight, the trade is almost always worth it. What follows is the exact curve, the `nvidia-smi` locks, and the pass criteria I use before I trust a card with a multi-day job.
 

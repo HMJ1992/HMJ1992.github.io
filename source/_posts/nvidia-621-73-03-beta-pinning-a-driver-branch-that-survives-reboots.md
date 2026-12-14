@@ -11,7 +11,9 @@ description: "NVIDIA's Vulkan beta landed while 620 is still the stable branch; 
 cover: /img/covers/a48effd4.webp
 abbrlink: a48effd4
 ---
-**Bottom line:** NVIDIA put 621.73.03 into its Vulkan beta channel while the current production branch is still 620, per Phoronix. A beta driver on a machine you reach over SSH is a bet you do not need to make: pin the branch you tested, hold it through kernel upgrades, and treat every version bump as a change with a rollback path.
+*
+
+NVIDIA put 621.73.03 into its Vulkan beta channel while the current production branch is still 620, per Phoronix. A beta driver on a machine you reach over SSH is a bet you do not need to make: pin the branch you tested, hold it through kernel upgrades, and treat every version bump as a change with a rollback path.
 
 The beta exists to test new Vulkan capabilities, which means it exists for people chasing a specific extension or a specific bug. If you are not one of those people, the correct response to a new number is to read the release notes, decide whether it fixes something you have, and otherwise stay where you are.
 

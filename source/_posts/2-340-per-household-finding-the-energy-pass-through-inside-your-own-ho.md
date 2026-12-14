@@ -11,7 +11,9 @@ description: "The Iran war bill is a cost, not a holding. Whether your portfolio
 cover: /img/covers/6de3613a.webp
 abbrlink: "6de3613a"
 ---
-**Bottom line:** $2,340 per household is a cost, not a holding. Whether your portfolio pays that bill or absorbs it depends on the energy weight inside your funds, and that number is in the holdings file, not in the headline.
+*
+
+$2,340 per household is a cost, not a holding. Whether your portfolio pays that bill or absorbs it depends on the energy weight inside your funds, and that number is in the holdings file, not in the headline.
 
 MarketWatch reported on 13 December that the Iran war is costing American families about $2,340 each, with the inflation showing up at the pump, in the grocery aisle and nearly everywhere else. The same piece notes that Federal Reserve rate hikes could make it worse. Two mechanisms in one story, and they hit a portfolio in completely different places.
 

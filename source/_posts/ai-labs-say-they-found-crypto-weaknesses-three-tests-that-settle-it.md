@@ -12,7 +12,9 @@ description: "OpenAI and Anthropic reported weaknesses in deployed cryptography 
 cover: /img/covers/5c1599ee.webp
 abbrlink: 5c1599ee
 ---
-**Bottom line:** OpenAI and Anthropic said on December 5 that their models found weaknesses in cryptography used online, and that NIST's post-quantum standards are unaffected. That sentence is testable in an afternoon: check whether the weakness is new, check whether it applies at the parameters you deploy, then reproduce it on one primitive. Until a reproducible artifact exists, the correct action is to inventory, not to panic.
+*
+
+OpenAI and Anthropic said on December 5 that their models found weaknesses in cryptography used online, and that NIST's post-quantum standards are unaffected. That sentence is testable in an afternoon: check whether the weakness is new, check whether it applies at the parameters you deploy, then reproduce it on one primitive. Until a reproducible artifact exists, the correct action is to inventory, not to panic.
 
 The joint statement is short and unusually careful. It names some cryptography in use online as weaker than assumed, endorses faster adoption of the post-quantum standards, and states that those standards are not affected. The Block reported the same day that both labs attributed the findings to their models, and CoinDesk reported that [bitcoin recovered to $44,600](/posts/8f5c0c4f/) after an earlier slide below $42,000 as researchers clarified that the underlying mathematical weaknesses are not new. Two labs, one statement, a 6% intraday bounce, and no paper.
 

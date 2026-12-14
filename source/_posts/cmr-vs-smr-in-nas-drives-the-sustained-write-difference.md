@@ -11,7 +11,9 @@ description: "SMR drives rewrite neighbouring tracks on every write and collapse
 cover: /img/covers/35b268a0.webp
 abbrlink: 35b268a0
 ---
-**Bottom line:** SMR drives rewrite neighbouring tracks on every write and collapse to 20–60 MB/s once the shingled band is saturated. For RAID rebuilds and large copies that is a 6–15× penalty and multi-day rebuilds. Check the model's recording technology before adding a disk to an array.
+*
+
+SMR drives rewrite neighbouring tracks on every write and collapse to 20–60 MB/s once the shingled band is saturated. For RAID rebuilds and large copies that is a 6–15× penalty and multi-day rebuilds. Check the model's recording technology before adding a disk to an array.
 
 ## The mechanism
 

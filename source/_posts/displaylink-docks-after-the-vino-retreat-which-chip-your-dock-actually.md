@@ -11,7 +11,9 @@ description: "Synaptics pushed back on the open Vino driver and the source is no
 cover: /img/covers/820077b8.webp
 abbrlink: 820077b8
 ---
-**Bottom line:** Synaptics has been sending legal threats over Vino, the reverse-engineered open-source Rust driver for modern DisplayLink hardware, and the driver's source is now partly redacted, per Phoronix. The practical consequence is small today and structural tomorrow: DisplayLink docks on Linux still run on the proprietary `evdi` module, and the only way to avoid that dependency is to stop buying docks that use it.
+*
+
+Synaptics has been sending legal threats over Vino, the reverse-engineered open-source Rust driver for modern DisplayLink hardware, and the driver's source is now partly redacted, per Phoronix. The practical consequence is small today and structural tomorrow: DisplayLink docks on Linux still run on the proprietary `evdi` module, and the only way to avoid that dependency is to stop buying docks that use it.
 
 DisplayLink is easy to misunderstand because [the cable looks like every other cable](/posts/af2bdd88/). A DisplayLink dock carries a compressed, encoded video stream over plain USB data lines and decompresses it in a chip inside the dock. A USB-C dock with DisplayPort alt mode carries actual DisplayPort lanes over the same connector. They cost similar amounts, they look similar, and they behave very differently on a kernel upgrade.
 

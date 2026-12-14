@@ -11,7 +11,9 @@ description: "The US withholds 30% on dividends paid to non-resident aliens by d
 cover: /img/covers/38ee7644.webp
 abbrlink: 38ee7644
 ---
-**Bottom line:** The US withholds 30% on dividends paid to non-resident aliens by default, reduced to 15% or lower under a treaty with a valid W-8BEN on file. Interest and capital gains are generally not withheld. The form is valid three calendar years and must be renewed.
+*
+
+The US withholds 30% on dividends paid to non-resident aliens by default, reduced to 15% or lower under a treaty with a valid W-8BEN on file. Interest and capital gains are generally not withheld. The form is valid three calendar years and must be renewed.
 
 ## The default and the treaty
 

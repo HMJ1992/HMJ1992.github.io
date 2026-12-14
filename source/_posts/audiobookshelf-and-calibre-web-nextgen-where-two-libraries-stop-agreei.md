@@ -11,7 +11,9 @@ description: "Audiobookshelf and Calibre-Web NextGen each do their half well and
 cover: /img/covers/98d38ce6.webp
 abbrlink: "98d38ce6"
 ---
-**Bottom line:** Audiobookshelf and Calibre-Web NextGen cover listening and reading well, and they will never agree on where you are in a book. Two libraries, two progress trackers, one metadata problem. Set that expectation before you invite the family, or the first support ticket will be about a bookmark.
+*
+
+Audiobookshelf and Calibre-Web NextGen cover listening and reading well, and they will never agree on where you are in a book. Two libraries, two progress trackers, one metadata problem. Set that expectation before you invite the family, or the first support ticket will be about a bookmark.
 
 Noted.lol's 2027 stack recommendation makes the split explicit: Audiobookshelf for listening, Calibre-Web NextGen for reading, and Shelfmark only when requests become a chore. The reasoning is about the people you are serving, not the software. Kindle households keep using their Kindles, and only the audiobook listeners install anything new.
 

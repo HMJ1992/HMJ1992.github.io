@@ -11,7 +11,9 @@ description: "Socket activation lets systemd hold the port and start the service
 cover: /img/covers/ec1b1897.webp
 abbrlink: ec1b1897
 ---
-**Bottom line:** Socket activation lets systemd hold the port and start the service on the first connection, so an idle service costs no memory and still gets a clean start. Good for occasional admin daemons; wrong for anything with a warm-up cost longer than the client timeout.
+*
+
+Socket activation lets systemd hold the port and start the service on the first connection, so an idle service costs no memory and still gets a clean start. Good for occasional admin daemons; wrong for anything with a warm-up cost longer than the client timeout.
 
 ## The two units
 

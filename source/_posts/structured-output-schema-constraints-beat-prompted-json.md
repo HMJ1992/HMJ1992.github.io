@@ -11,7 +11,9 @@ description: "Asking a model to \"reply in JSON\" fails on 2–8% of calls depen
 cover: /img/covers/2d795f89.webp
 abbrlink: 2d795f89
 ---
-**Bottom line:** Asking a model to "reply in JSON" fails on 2–8% of calls depending on schema complexity; grammar-constrained decoding fails on roughly 0% and costs the same. If you parse model output with a `try/except`, switch to a constrained mode.
+*
+
+Asking a model to "reply in JSON" fails on 2–8% of calls depending on schema complexity; grammar-constrained decoding fails on roughly 0% and costs the same. If you parse model output with a `try/except`, switch to a constrained mode.
 
 ## Three approaches, ranked
 

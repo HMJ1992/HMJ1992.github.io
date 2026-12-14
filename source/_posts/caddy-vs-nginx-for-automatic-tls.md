@@ -12,7 +12,9 @@ description: "Caddy gets a valid certificate with three lines of config and rene
 cover: /img/covers/f60389bc.webp
 abbrlink: f60389bc
 ---
-**Bottom line:** Caddy gets a valid certificate with three lines of config and renews it forever; Nginx needs certbot, a renewal hook, a reload path and a monitoring check. Nginx wins on throughput and ecosystem breadth. For a personal site, the operational difference dominates.
+*
+
+Caddy gets a valid certificate with three lines of config and renews it forever; Nginx needs certbot, a renewal hook, a reload path and a monitoring check. Nginx wins on throughput and ecosystem breadth. For a personal site, the operational difference dominates.
 
 ## The two configurations
 

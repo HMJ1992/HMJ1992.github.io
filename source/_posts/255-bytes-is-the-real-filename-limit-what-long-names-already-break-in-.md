@@ -11,7 +11,9 @@ description: "NAME_MAX has said 255 bytes for decades without the kernel enforci
 cover: /img/covers/f6e736ea.webp
 abbrlink: "f6e736ea"
 ---
-**Bottom line:** The kernel has had `NAME_MAX` at 255 bytes for decades without enforcing it at the virtual filesystem layer. Linus Torvalds now wants a real limit, likely 1 kB, and the interesting part is that 255 bytes is not 255 characters — a Chinese filename hits the wall at 85, an emoji at 63, and your backup tool hits it before your editor does.
+*
+
+The kernel has had `NAME_MAX` at 255 bytes for decades without enforcing it at the virtual filesystem layer. Linus Torvalds now wants a real limit, likely 1 kB, and the interesting part is that 255 bytes is not 255 characters — a Chinese filename hits the wall at 85, an emoji at 63, and your backup tool hits it before your editor does.
 
 Phoronix reported this week that FUSE fixes merged for Linux 7.4, dealing with directory listings containing very long filenames, prompted Torvalds to call for an enforced limit on path component length. His argument is that no real filesystem supports these names anyway, and that the VFS should stop accepting garbage rather than bending over backwards for a bad user.
 

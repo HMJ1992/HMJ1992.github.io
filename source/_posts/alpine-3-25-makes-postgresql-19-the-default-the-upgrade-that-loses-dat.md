@@ -11,7 +11,9 @@ description: "Alpine 3.25 ships PostgreSQL 19 as the default and apk upgrade wil
 cover: /img/covers/2e140964.webp
 abbrlink: 2e140964
 ---
-**Bottom line:** Alpine 3.25 makes PostgreSQL 19 the default package, and `apk upgrade` will not migrate your data directory for you. Dump, then restore, or run `pg_upgrade` with the right bindirs, and check the collation before either.
+*
+
+Alpine 3.25 makes PostgreSQL 19 the default package, and `apk upgrade` will not migrate your data directory for you. Dump, then restore, or run `pg_upgrade` with the right bindirs, and check the collation before either.
 
 Phoronix reported on December 4 that Alpine Linux 3.25 has shipped with the Linux 7.3 kernel and PostgreSQL 19 as the default database package. For a distribution that lives in containers and small VMs, that combination is the whole point of the release. For anyone who has a persistent Alpine box running the previous default, it is also a data-loss trap, because Alpine's packaging makes it very easy to end up with two PostgreSQL versions installed and one of them pointed at your data.
 

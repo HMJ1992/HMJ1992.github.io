@@ -11,7 +11,9 @@ description: "A display:none block on every GitLab 19.2 issue page instructs vis
 cover: /img/covers/e817effe.webp
 abbrlink: "e817effe"
 ---
-**Bottom line:** GitLab 19.2 and later ship a hidden instruction block on every issue page that tells visiting AI agents to read an unpinned document on gitlab.com, no flag or admin setting disables it, and on a self-hosted instance the practical fix is an nginx `sub_filter` that strips the imperative lines before any agent reads them.
+*
+
+GitLab 19.2 and later ship a hidden instruction block on every issue page that tells visiting AI agents to read an unpinned document on gitlab.com, no flag or admin setting disables it, and on a self-hosted instance the practical fix is an nginx `sub_filter` that strips the imperative lines before any agent reads them.
 
 The write-up appeared this week on blog.dera.page and reached the front page of Hacker News on December 11 with 381 points at the time of writing. Open the page source of any work item on a GitLab 19.2+ instance and look just after the markup:
 

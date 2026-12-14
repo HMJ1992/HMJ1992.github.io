@@ -11,7 +11,9 @@ description: "Airflow scales with the cube of fan speed while noise scales with 
 cover: /img/covers/4f7c2dfb.webp
 abbrlink: 4f7c2dfb
 ---
-**Bottom line:** Airflow scales with the cube of fan speed while noise scales with roughly the fifth power. Halving fan speed keeps about 12% of the airflow but drops noise 15 dB. The useful band on almost every case fan is 30–55% PWM; below 30% the gain is inaudible, above 70% the noise is not.
+*
+
+Airflow scales with the cube of fan speed while noise scales with roughly the fifth power. Halving fan speed keeps about 12% of the airflow but drops noise 15 dB. The useful band on almost every case fan is 30–55% PWM; below 30% the gain is inaudible, above 70% the noise is not.
 
 ## The scaling
 

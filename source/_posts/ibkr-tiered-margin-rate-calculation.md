@@ -15,7 +15,9 @@ cover: /img/covers/ab35df90.webp
 abbrlink: ab35df90
 ---
 
-**Bottom line:** IBKR does not apply a single headline margin rate to your whole debit balance — it splits the balance across published tiers, charges each slice at its own benchmark rate plus a spread, and blends the result, so the effective rate on a large loan is always lower than the top tier's rate but higher than the bottom tier's.
+
+
+IBKR does not apply a single headline margin rate to your whole debit balance — it splits the balance across published tiers, charges each slice at its own benchmark rate plus a spread, and blends the result, so the effective rate on a large loan is always lower than the top tier's rate but higher than the bottom tier's.
 
 The mechanics matter because the tier boundaries are where people get surprised. A balance that sits a few thousand dollars above a boundary pays the higher rate only on the excess, not on everything. Conversely, a balance that sits just below a boundary can pay a materially lower [blended rate](/posts/6c590ab1/) than one just above it, and the difference is not linear. This walks through a concrete borrowed balance against IBKR's published tiered schedule, computes the blended charge line by line, and shows where the boundaries actually bite.
 

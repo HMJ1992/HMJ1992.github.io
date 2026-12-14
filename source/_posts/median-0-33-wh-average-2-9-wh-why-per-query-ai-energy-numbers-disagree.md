@@ -11,7 +11,9 @@ description: "Per-query energy figures differ by three orders of magnitude becau
 cover: /img/covers/dad30d21.webp
 abbrlink: dad30d21
 ---
-**Bottom line:** Per-query energy figures disagree by three orders of magnitude because each study draws a different boundary — data-center draw alone, generation-side fuel included, training amortized or not — so a number without a stated boundary and a stated percentile is not a measurement, it is a mood.
+*
+
+Per-query energy figures disagree by three orders of magnitude because each study draws a different boundary — data-center draw alone, generation-side fuel included, training amortized or not — so a number without a stated boundary and a stated percentile is not a measurement, it is a mood.
 
 On December 9 [OI] published an estimate built from real July 2026 production records taken from the data centers that actually served ChatGPT and Codex. The spread inside that single study is wider than most public arguments about AI power. The median query used 0.33 watt-hours, roughly what a television draws in fifteen seconds. The average used 2.9. The ninetieth percentile used 2.7 — lower than the average, which reads like an error until you see why. A small number of very long agentic jobs, the kind that ask a model to screen lab data for a drug candidate, pull the mean above the ninetieth percentile of the same distribution. The company says the report is the first industry study to count both the water consumed at the data center and the water consumed generating the electricity that ran the query.
 

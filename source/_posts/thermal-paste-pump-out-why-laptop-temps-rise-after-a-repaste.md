@@ -11,7 +11,9 @@ description: "Pump-out is the paste being squeezed out of the die contact area b
 cover: /img/covers/ac7156fa.webp
 abbrlink: ac7156fa
 ---
-**Bottom line:** Pump-out is the paste being squeezed out of the die contact area by thermal cycling, and thin low-viscosity pastes do it fastest on bare-die laptop CPUs. Temps returning to pre-repaste levels in 3–9 months is pump-out, not a bad application — use a viscous paste or a phase-change pad.
+*
+
+Pump-out is the paste being squeezed out of the die contact area by thermal cycling, and thin low-viscosity pastes do it fastest on bare-die laptop CPUs. Temps returning to pre-repaste levels in 3–9 months is pump-out, not a bad application — use a viscous paste or a phase-change pad.
 
 ## The mechanism
 

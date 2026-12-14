@@ -11,7 +11,9 @@ description: "A pending transaction is priced below the current base fee. Raisin
 cover: /img/covers/59ee7c04.webp
 abbrlink: 59ee7c04
 ---
-**Bottom line:** A pending transaction is priced below the current base fee. Raising the value in the gas-price field is not enough on EIP-1559 chains — you must raise `maxFeePerGas` above base fee plus your intended priority fee, or replace the transaction.
+*
+
+A pending transaction is priced below the current base fee. Raising the value in the gas-price field is not enough on EIP-1559 chains — you must raise `maxFeePerGas` above base fee plus your intended priority fee, or replace the transaction.
 
 ## What the mempool is actually doing
 

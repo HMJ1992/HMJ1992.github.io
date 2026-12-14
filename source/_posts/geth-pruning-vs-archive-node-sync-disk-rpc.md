@@ -14,7 +14,9 @@ cover: /img/covers/5cf7aa0c.webp
 abbrlink: 5cf7aa0c
 ---
 
-**Bottom line:** A pruned full node gets you to the chain head in a fraction of the disk and time an archive node needs, but it silently drops the historical state required by `eth_call`, `eth_getBalance`, and `debug_trace*` at old blocks — so pick archive only if you actually query history, not because it sounds more complete.
+
+
+A pruned full node gets you to the chain head in a fraction of the disk and time an archive node needs, but it silently drops the historical state required by `eth_call`, `eth_getBalance`, and `debug_trace*` at old blocks — so pick archive only if you actually query history, not because it sounds more complete.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 

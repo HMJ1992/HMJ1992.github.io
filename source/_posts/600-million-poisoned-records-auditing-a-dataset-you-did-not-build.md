@@ -11,7 +11,9 @@ description: "A 600-million-record poisoning campaign against scraped data is ch
 cover: /img/covers/561a42db.webp
 abbrlink: 561a42db
 ---
-**Bottom line:** Any dataset you did not build yourself is untrusted at the row level, and a 600-million-record poisoning campaign is cheap enough that the attacker's budget is no longer the limiting factor. Provenance, near-duplicate clustering and a small evaluation set you generated yourself are the three checks that still work at that scale.
+*
+
+Any dataset you did not build yourself is untrusted at the row level, and a 600-million-record poisoning campaign is cheap enough that the attacker's budget is no longer the limiting factor. Provenance, near-duplicate clustering and a small evaluation set you generated yourself are the three checks that still work at that scale.
 
 Sogen Handa told Tom's Hardware this week that he generated roughly 600 million fake records with AI and published them through a deliberately flimsy website, on the theory that scrapers would hoover them up and sell them on. Whatever you think of the tactic, the numbers behind it are worth sitting with, because they say something unflattering about how training data gets bought.
 

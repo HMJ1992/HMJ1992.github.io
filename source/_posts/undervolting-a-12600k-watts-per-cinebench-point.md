@@ -11,7 +11,9 @@ description: "An undervolt is a performance-per-watt trade, not free lunch. On a
 cover: /img/covers/9df42e6d.webp
 abbrlink: 9df42e6d
 ---
-**Bottom line:** An undervolt is a performance-per-watt trade, not free lunch. On an i5-12600K, −120 mV offset cuts package power about 34% and Cinebench R23 multi falls 4% — 3.4 W per 100 points saved. Below about −150 mV you trade stability for almost nothing.
+*
+
+An undervolt is a performance-per-watt trade, not free lunch. On an i5-12600K, −120 mV offset cuts package power about 34% and Cinebench R23 multi falls 4% — 3.4 W per 100 points saved. Below about −150 mV you trade stability for almost nothing.
 
 ## Method
 

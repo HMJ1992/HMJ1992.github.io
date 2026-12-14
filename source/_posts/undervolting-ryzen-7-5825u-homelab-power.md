@@ -15,7 +15,9 @@ cover: /img/covers/3c2a3ce9.webp
 abbrlink: 3c2a3ce9
 ---
 
-**Bottom line:** A Ryzen 7 5825U in a 15W-class chassis can drop roughly 3–5W at idle and 8–12W under sustained all-core load once you cap PPT/EDC/TDC and apply a per-core Curve Optimizer offset — measured at the wall, not just in software telemetry.
+
+
+A Ryzen 7 5825U in a 15W-class chassis can drop roughly 3–5W at idle and 8–12W under sustained all-core load once you cap PPT/EDC/TDC and apply a per-core Curve Optimizer offset — measured at the wall, not just in software telemetry.
 
 The 5825U is a Barcelo (Zen 3) part: 8C/16T, 16MB L3, 15W nominal TDP, configurable by the OEM. In a homelab node it usually idles at 8–14W package power because the firmware ships a conservative power table and no undervolt. The two levers that actually move the needle are the SMU power limits (PPT/EDC/TDC) and Curve Optimizer (CO), a per-core voltage/frequency offset. This is what I changed, how I verified it, and where it went wrong.
 

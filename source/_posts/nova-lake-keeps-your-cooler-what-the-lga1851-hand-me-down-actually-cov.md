@@ -11,7 +11,9 @@ description: "Intel's next desktop chips need a new motherboard but not a new co
 cover: /img/covers/3a34752f.webp
 abbrlink: 3a34752f
 ---
-**Bottom line:** Reusing an LGA1851 cooler on Nova Lake saves the price of a block and changes nothing about the physics. A cooler that was adequate at 200 watts of spread-out heat is marginal at 200 watts concentrated into less silicon, and the mount is where that shows up first.
+*
+
+Reusing an LGA1851 cooler on Nova Lake saves the price of a block and changes nothing about the physics. A cooler that was adequate at 200 watts of spread-out heat is marginal at 200 watts concentrated into less silicon, and the mount is where that shows up first.
 
 Tom's Hardware reported this week that Intel's [Nova Lake processors](/posts/26d784d7/) will need a new motherboard but will keep cooler compatibility with existing LGA1851 hardware, with manufacturers confirming support. That is genuinely good news for anyone who bought a big tower cooler in the last two years. It is also the kind of compatibility claim that survives right up until someone runs a 250 watt sustained load on a cold plate designed for a different die layout.
 

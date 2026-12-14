@@ -11,7 +11,9 @@ description: "A buyback retires shares at the price paid, and memory makers tend
 cover: /img/covers/ee76ae3b.webp
 abbrlink: ee76ae3b
 ---
-**Bottom line:** A buyback's value depends on the price paid, and memory makers historically buy most aggressively near peak earnings, when their own shares are most expensive. Model the share count at three prices before you treat a buyback announcement as a catalyst — the announcement tells you management's confidence, the multiple tells you whether the confidence is being purchased with your capital.
+*
+
+A buyback's value depends on the price paid, and memory makers historically buy most aggressively near peak earnings, when their own shares are most expensive. Model the share count at three prices before you treat a buyback announcement as a catalyst — the announcement tells you management's confidence, the multiple tells you whether the confidence is being purchased with your capital.
 
 MarketWatch reported this week that Micron is preparing what one analyst called a historic buyback push, with Melius's Ben Reitzes arguing the shares could rise 80% over two years, and noting that "nobody believes it." That disbelief is the interesting part. Buybacks in cyclical semiconductors have a poor record not because managements are dishonest but because the cash arrives exactly when the cycle is hottest and the multiple is widest.
 

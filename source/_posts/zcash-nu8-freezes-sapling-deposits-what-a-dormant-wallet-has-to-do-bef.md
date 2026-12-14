@@ -11,7 +11,9 @@ description: "Zcash NU8 is live on testnet with post-quantum signatures and a Sa
 cover: /img/covers/6ccaf592.webp
 abbrlink: "6ccaf592"
 ---
-**Bottom line:** Zcash's NU8 upgrade went live on public testnet on 11 December with post-quantum signatures, a new transaction format, and a freeze on new deposits into the old Sapling pool. Mainnet is expected next week. If any of your ZEC sits in Sapling, the window to move it without publishing the amount is closing, and the move itself is the thing that reveals it.
+*
+
+Zcash's NU8 upgrade went live on public testnet on 11 December with post-quantum signatures, a new transaction format, and a freeze on new deposits into the old Sapling pool. Mainnet is expected next week. If any of your ZEC sits in Sapling, the window to move it without publishing the amount is closing, and the move itself is the thing that reveals it.
 
 Decrypt reported that NU8 activated at height 4,726,000 at 06:13 UTC on Friday, with post-quantum transparent addresses, version 7 transactions, and the Sapling deposit freeze all active. Node operators need zebrad 8.0.0-rc.0 or Zakura 1.9.3 to follow the upgraded test network. Zcash said the mainnet date was still to be determined, while Valar Group co-founder Dev Ojha told CoinDesk the network carrying real ZEC would upgrade the following week.
 

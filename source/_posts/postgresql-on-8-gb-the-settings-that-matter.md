@@ -11,7 +11,9 @@ description: "`shared_buffers`, `work_mem`, `effective_cache_size` and `max_conn
 cover: /img/covers/d82423d5.webp
 abbrlink: d82423d5
 ---
-**Bottom line:** `shared_buffers`, `work_mem`, `effective_cache_size` and `max_connections` decide whether an 8 GB box runs well or swaps. Four settings, set once from RAM. The hundred-parameter tuning guides mostly do not matter before these.
+*
+
+`shared_buffers`, `work_mem`, `effective_cache_size` and `max_connections` decide whether an 8 GB box runs well or swaps. Four settings, set once from RAM. The hundred-parameter tuning guides mostly do not matter before these.
 
 ## The four
 

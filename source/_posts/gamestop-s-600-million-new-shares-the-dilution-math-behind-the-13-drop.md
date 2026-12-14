@@ -11,7 +11,9 @@ description: "GameStop proposed up to 600 million new shares against 505 million
 cover: /img/covers/253e5ff8.webp
 abbrlink: "253e5ff8"
 ---
-**Bottom line:** GameStop's 13% drop is not the market pricing 600 million shares at once; it is the market pricing the option to issue them at any time, and the arithmetic is simple enough to run before the prospectus is filed.
+*
+
+GameStop's 13% drop is not the market pricing 600 million shares at once; it is the market pricing the option to issue them at any time, and the arithmetic is simple enough to run before the prospectus is filed.
 
 MarketWatch reported on December 10 that GameStop announced an offering of up to 600 million shares. The company currently has about 505 million shares outstanding, according to FactSet data cited by MarketWatch, with a public float of 421 million. Completing the offering in full would more than double the count. The stock fell 13%. The proceeds, the company said, could go toward matters like financing a bid for the much larger eBay.
 

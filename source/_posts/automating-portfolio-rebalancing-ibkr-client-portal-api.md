@@ -15,7 +15,9 @@ cover: /img/covers/6c590ab1.webp
 abbrlink: 6c590ab1
 ---
 
-**Bottom line:** Interactive Brokers' Client Portal Web API can drive a rebalancing script end to end, but the work lives in three places most people underestimate: the session lifecycle, the order-preview handshake, and the gap between what your target weights say and what the account actually holds.
+
+
+Interactive Brokers' Client Portal Web API can drive a rebalancing script end to end, but the work lives in three places most people underestimate: the session lifecycle, the order-preview handshake, and the gap between what your target weights say and what the account actually holds.
 
 The mechanics are not complicated once you have a working session. You authenticate, pull a snapshot of positions and cash, compute the drift against your [target allocation](/posts/9d2c5e18/), translate that drift into share quantities, then send the orders through the preview endpoint before you place them. What causes trouble is that the Client Portal API is a browser-backed gateway rather than a clean REST service, so authentication is stateful, tokens expire quietly, and the preview step is mandatory in practice because it is where IBKR surfaces margin, contract, and sizing rejections. Below is the loop I actually run, with the parts that bit me.
 

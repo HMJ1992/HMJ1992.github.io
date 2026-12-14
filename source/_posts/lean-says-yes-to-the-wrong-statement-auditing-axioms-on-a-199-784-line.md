@@ -11,7 +11,9 @@ description: "A green Lean build proves the kernel accepted your terms, not that
 cover: /img/covers/32017f8d.webp
 abbrlink: "32017f8d"
 ---
-**Bottom line:** A passing Lean build proves that the kernel accepted the terms you handed it. Whether those terms say what the paper says is a separate question, and it is the one you can audit in an afternoon.
+*
+
+A passing Lean build proves that the kernel accepted the terms you handed it. Whether those terms say what the paper says is a separate question, and it is the one you can audit in an afternoon.
 
 On 12 December a verification page went up for the extended Riemann hypothesis formalisation in the openai/math repository. It reports that everything passes. Sandboxed build, 210 seconds, zero errors. Challenge files compiled against a pristine Mathlib with five sorry warnings. Kernel replay of 2,008 modules, all accepted. Two independent kernels, lean4lean and nanoda, agree with the default one. The proof is 1,081 modules and 199,784 lines of Lean on top of Mathlib, checked on a 192-core EPYC 9R45 with Lean v4.34.1 against Mathlib at d13f23b7.
 
