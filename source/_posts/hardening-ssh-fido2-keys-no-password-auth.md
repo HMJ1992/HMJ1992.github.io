@@ -104,7 +104,7 @@ Keep an existing session open while you test a fresh login in a second terminal.
 
 ## Pitfalls and how to diagnose them
 
-These are the ones I hit, in the order I hit them.
+These are the ones that come up, in the order they tend to.
 
 **`ssh-keygen -t ed25519-sk` fails with "device not found" or "key type not supported".** Either the OpenSSH build lacks FIDO support (macOS system build is the usual culprit) or the token firmware is too old for ed25519. Check `ssh -V` and try `-t ecdsa-sk` as a fallback.
 

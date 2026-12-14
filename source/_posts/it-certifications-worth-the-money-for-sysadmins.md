@@ -19,7 +19,7 @@ abbrlink: 1d01a761
 
 Pay for performance-based, vendor-specific certifications that map to job postings you actually want, and skip the multiple-choice trivia unless an employer or contract explicitly requires it. The RHCSA and CKA reward hands-on skill and show up in real hiring filters; the AWS Solutions Architect – Associate is cheap enough to be worth it as a resume keyword; CompTIA and Cisco associate-level exams are mostly a tax on people who haven't picked a direction yet.
 
-I've hired sysadmins, sat on the other side of the interview table, and spent my own money on exams that turned out to be worthless. Here's the accounting I wish someone had handed me earlier: what each cert costs, what it demands to keep, and what the market actually does with it.
+The accounting that matters: what each cert costs, what it demands to keep, and what the market actually does with it.
 
 ## The only question that matters: does the exam test doing or reciting?
 

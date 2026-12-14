@@ -19,7 +19,7 @@ abbrlink: "25581af3"
 
 Moving Vaultwarden from SQLite to PostgreSQL is a database dump, a restore, and a copy of the data directory — the schema converts cleanly, but the attachment records hold relative paths that break if you move files, and the import leaves sequences behind the max IDs, so the first new user or cipher after cutover collides with a primary key.
 
-I did this on a small instance: a few dozen users, roughly 40 GB of data directory, of which almost everything was attachments. The dump took seconds. The part that cost me an evening was the attachment table and the sequences. Here is the sequence of operations I settled on, and the checks that tell you it worked.
+On a small instance — a few dozen users, roughly 40 GB of data directory, almost all of it attachments — the dump takes seconds. The part that costs the time is the attachment table and the sequences. Here is the sequence of operations, and the checks that tell you it worked.
 
 ## Inventory the data directory before you touch anything
 

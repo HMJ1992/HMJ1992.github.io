@@ -17,7 +17,7 @@ abbrlink: b4820271
 
 A restart policy only fires when the container's main process exits, so a process that stays alive but stops answering requests will sit there indefinitely — you need a `HEALTHCHECK` to turn "hung" into "unhealthy" and a restart policy to turn "unhealthy" into "restarted."
 
-Docker's restart policies are process supervisors, not service supervisors. `unless-stopped` will happily keep a wedged Node process running for a week because PID 1 never died. The fix is to define a health check that probes the actual serving path, set sane `interval`, `timeout`, `retries` and `start_period` values, and understand that Docker does not restart unhealthy containers on its own — you need something (Swarm, a compose-level wrapper, or an external watchdog) to act on the health status. This post covers the exact configuration I use and the failure modes I hit getting there.
+Docker's restart policies are process supervisors, not service supervisors. `unless-stopped` will happily keep a wedged Node process running for a week because PID 1 never died. The fix is to define a health check that probes the actual serving path, set sane `interval`, `timeout`, `retries` and `start_period` values, and understand that Docker does not restart unhealthy containers on its own — you need something (Swarm, a compose-level wrapper, or an external watchdog) to act on the health status. This post covers the exact configuration and the failure modes that come up getting there.
 
 ## Restart policies are exit-code handlers
 

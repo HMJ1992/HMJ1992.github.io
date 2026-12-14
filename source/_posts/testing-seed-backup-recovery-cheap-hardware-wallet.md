@@ -20,7 +20,7 @@ A seed backup you have never restored is a hypothesis, not a backup — and time
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-I run a small [cold-storage setup](/posts/3b8e1d07/) for a handful of accounts and treat [seed recovery](/posts/459e039f/) the same way I treat database restores: if it hasn't been tested on a schedule, assume it's broken. Over a couple of weekends I ran timed recovery drills across 12-, 18-, and 24-word BIP39 backups, with and without passphrases, on a sub-$60 hardware wallet, plus one deliberately corrupted share. The goal was not to compare brands. It was to find out how long a real restore takes, which steps fail silently, and what the failure modes look like when you're tired and reading from a paper card under bad light.
+Treat [seed recovery](/posts/459e039f/) the same way as database restores: if it hasn't been tested on a schedule, assume it's broken. A timed recovery drill across 12-, 18-, and 24-word BIP39 backups, with and without passphrases, on a sub-$60 hardware wallet, plus one deliberately corrupted share, answers the question that matters. Not which brand is better — how long a real restore takes, which steps fail silently, and what the failure modes look like when you're tired and reading from a paper card under bad light.
 
 ## What BIP39 actually commits you to
 
@@ -43,7 +43,7 @@ The wordlist design (first four letters unique, sorted, no near-duplicate pairs)
 
 ## The drill setup
 
-I used the reference Python implementation to generate test vectors and to independently verify what the hardware wallet displayed. Install it in a throwaway venv on an air-gapped or at least offline machine:
+The reference Python implementation generates test vectors and independently verifies what the hardware wallet displays. Install it in a throwaway venv on an air-gapped or at least offline machine:
 
 ```bash
 python3 -m venv ~/seeddrill && source ~/seeddrill/bin/activate
@@ -65,7 +65,7 @@ print(seed_nopass.hex()[:32])
 print(seed_pass.hex()[:32])
 ```
 
-I wrote the words to an index card by hand (deliberately, to simulate real backup media), then wiped the wallet and restored from the card. Each restore was timed from "wallet is blank" to "first receive address matches the pre-recorded address." I recorded three runs per configuration and report the median.
+Write the words to an index card by hand, to simulate real backup media, then wipe the wallet and restore from the card. Time each restore from "wallet is blank" to "first receive address matches the pre-recorded address." Three runs per configuration, median reported.
 
 | Configuration | Median restore time | Checksum rejections | Silent wrong-wallet events |
 |---|---|---|---|

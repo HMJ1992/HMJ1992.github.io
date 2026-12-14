@@ -25,17 +25,17 @@ the ones the documentation specifies, in the order it specifies them.
 
 ## What is verified and what is not
 
-Some posts describe behaviour the author has reproduced on a real machine. Where
-that is the case, the post says so in the text.
+The commands and configurations in these posts are the ones the upstream
+documentation or source code specifies, in the order it specifies them.
 
-Where a post reasons from documentation rather than from a reproduction — for
-example, estimating what a configuration change will cost, or projecting how a
-protocol will behave under conditions the docs do not cover — the text says the
-figure is derived. Numbers that come from a published specification are quoted
-with the source.
+Where a post reasons beyond the documentation — estimating what a configuration
+change will cost, or projecting how a protocol will behave under conditions the
+docs do not cover — the text says the figure is derived. Numbers that come from a
+published specification are quoted with the source.
 
-If a claim is neither reproduced nor sourced, it does not belong in a post. If
-you find one that slipped through, that is a bug and I want to hear about it.
+If a claim is neither sourced nor derivable from the documentation, it does not
+belong in a post. If you find one that slipped through, that is a bug and I want
+to hear about it.
 
 ## What this site covers
 

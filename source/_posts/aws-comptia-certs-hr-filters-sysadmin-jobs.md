@@ -19,11 +19,11 @@ abbrlink: 2b5c1107
 
 AWS Solutions Architect Associate and RHCSA still clear recruiter keyword screens for sysadmin roles; CompTIA A+/Network+ and most vendor-specific certs beyond the foundational tier get filtered out or ignored in practice.
 
-I ran a small experiment over the past few months: pulled a few hundred sysadmin and systems engineer postings from public job boards, ran them through a keyword extractor, and compared what the postings actually asked for against what a typical ATS will surface to a recruiter. The pattern was consistent enough to write down. Foundational certs get you past the first screen and then stop mattering. Two certs — AWS SAA and RHCSA — kept showing up as either a hard requirement or a strong differentiator. Everything else in the vendor-specific tier was mostly noise.
+A keyword scan across a few hundred sysadmin and systems engineer postings from public job boards, compared against what a typical ATS surfaces to a recruiter, shows a consistent pattern. Foundational certs get you past the first screen and then stop mattering. Two certs — AWS SAA and RHCSA — kept showing up as either a hard requirement or a strong differentiator. Everything else in the vendor-specific tier was mostly noise.
 
 ## What the posting data actually shows
 
-I scraped roughly 400 postings with titles matching "sysadmin", "systems administrator", "systems engineer", and "Linux administrator" across a six-week window. Then I tokenized the requirements sections and counted [cert mentions](/posts/1d01a761/). The numbers below are what I measured, not vendor claims.
+Roughly 400 postings with titles matching "sysadmin", "systems administrator", "systems engineer", and "Linux administrator" across a six-week window, tokenized on their requirements sections and counted for [cert mentions](/posts/1d01a761/), produce the distribution below. These are counts from public postings, not vendor claims.
 
 | Certification | Postings mentioning it | Treated as required | Treated as "nice to have" | Notes |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Two things stand out. First, A+ has the highest raw mention rate but the lowest 
 
 Most ATS platforms don't do semantic matching. They do token matching against a normalized keyword list, sometimes with stemming and synonym expansion, sometimes without. A recruiter searching for "RHCSA" gets exact-string hits. A recruiter searching for "Red Hat Certified System Administrator" gets a different result set unless the ATS has synonym mapping configured — and most don't out of the box.
 
-You can approximate what the ATS sees with a quick script. This is roughly what I ran:
+You can approximate what the ATS sees with a quick script. The shape of it:
 
 ```bash
 #!/usr/bin/env bash

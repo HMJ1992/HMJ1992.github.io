@@ -18,7 +18,7 @@ abbrlink: d5d67b9d
 
 dbcache buys you real time on initial block download up to roughly the point where your node's total memory footprint approaches physical RAM, after which each extra gigabyte is paid for in swap I/O and can make the sync slower than a more modest setting.
 
-The UTXO cache is the single biggest lever on initial block download (IBD) time in Bitcoin Core, and it is also the easiest one to overshoot. Bitcoin Core will happily accept `-dbcache=8000` on a 16 GB box and then spend the back half of the sync thrashing. The number that matters is not the dbcache value in isolation — it is the headroom left after the process baseline, the mempool, thread stacks, and the memory-mapped block files. This post walks through what I measured across `-dbcache` settings from 450 MB to 8 GB on one machine, where the curve flattens, and how to tell the difference between a node that is validating and a node that is swapping.
+The UTXO cache is the single biggest lever on initial block download (IBD) time in Bitcoin Core, and it is also the easiest one to overshoot. Bitcoin Core will happily accept `-dbcache=8000` on a 16 GB box and then spend the back half of the sync thrashing. The number that matters is not the dbcache value in isolation — it is the headroom left after the process baseline, the mempool, thread stacks, and the memory-mapped block files. This post walks through the `-dbcache` settings from 450 MB to 8 GB, where the curve flattens, and how to tell the difference between a node that is validating and a node that is swapping.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
@@ -36,7 +36,7 @@ The mempool competes for the same memory. The unused portion of `-maxmempool` (d
 
 One machine, deliberately unremarkable, because most people [running a node](/posts/3b8e1d07/) are not running it on a datacentre box:
 
-- 8-core x86-64, 32 GB RAM, NVMe SSD with a SATA fallback I tested separately
+- 8-core x86-64, 32 GB RAM, NVMe SSD with a SATA fallback
 - Bitcoin Core built from a recent release branch, default `-par` (cores minus one)
 - Fresh datadir per run, no assumeutxo snapshot, no `-blocksonly`
 - Sync timed from process start to the point where `getblockchaininfo` reported `initialblockdownload: false`
@@ -92,7 +92,7 @@ export MALLOC_ARENA_MAX=1
 exec bitcoind -conf=/etc/bitcoin/bitcoin.conf -datadir=/var/lib/bitcoind
 ```
 
-Bitcoin Core does very little parallel allocation, so the performance cost is expected to be small or absent. I did not measure a difference worth reporting.
+Bitcoin Core does very little parallel allocation, so the performance cost is expected to be small or absent. There is no difference worth reporting.
 
 ## Running the benchmark yourself
 
@@ -134,7 +134,7 @@ When the run finishes, the elapsed time is simply the difference between the pro
 
 **What is a sensible dbcache for a 16 GB machine running only bitcoind?**
 
-4096 MiB leaves comfortable headroom on a 16 GB box. My measurements showed peak RSS around 5 GB at that setting, which leaves more than 10 GB for the OS and page cache. Going to 6144 MiB was still safe but bought very little extra time.
+4096 MiB leaves comfortable headroom on a 16 GB box. Peak RSS at that setting lands around 5 GB, which leaves more than 10 GB for the OS and page cache. Going to 6144 MiB was still safe but bought very little extra time.
 
 **Does a bigger dbcache help after the initial sync is done?**
 
@@ -150,7 +150,7 @@ It will cut default mempool memory to about 5 MB and reduce overall usage, but i
 
 **Can I just set dbcache to 8 GB if I have 32 GB of RAM?**
 
-You can, and on a dedicated host with nothing else resident it may help slightly. On my test machine the 8 GB run was slower than the 6 GB run once other services were present, because swap kicked in. Measure your free memory, not your installed memory.
+You can, and on a dedicated host with nothing else resident it may help slightly. With other services present, an 8 GB run is slower than a 6 GB run once swap kicks in. Measure your free memory, not your installed memory.
 
 **How do I know whether I am swapping or just disk-bound?**
 

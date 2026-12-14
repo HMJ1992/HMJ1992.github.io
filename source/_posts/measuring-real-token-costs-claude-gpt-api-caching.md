@@ -78,11 +78,11 @@ Anthropic's cache lifetime is measured from the start of the request that writes
 
 This is the single biggest source of surprise cost. An agent that thinks for a while, calls a slow tool, then resumes will silently miss the cache and pay full input price plus a fresh write. On a 40k-token prefix at Sonnet 5.5 rates, that is $0.10 for the write instead of $0.004 for the read — a 25x difference on that request.
 
-The 1-hour cache exists for this. It costs $4/MTok to write versus $2.50, so 60% more on the write, but it survives tool latency, human-in-the-loop pauses, and rate-limit backoff. For any agent with a tool call in the loop, the 1-hour tier was cheaper in my measurements despite the higher write price.
+The 1-hour cache exists for this. It costs $4/MTok to write versus $2.50, so 60% more on the write, but it survives tool latency, human-in-the-loop pauses, and rate-limit backoff. For any agent with a tool call in the loop, the 1-hour tier comes out cheaper despite the higher write price.
 
 ## Retries are the hidden multiplier
 
-Both SDKs retry on 429 and 5xx by default. A retried request that already wrote a cache entry may write it again, and a retried request that hit a cache may hit it again — you pay for both. I saw [retry overhead](/posts/5589d21c/) between 3% and 11% of total spend depending on how aggressively I was running parallel requests against rate limits.
+Both SDKs retry on 429 and 5xx by default. A retried request that already wrote a cache entry may write it again, and a retried request that hit a cache may hit it again — you pay for both. [Retry overhead](/posts/5589d21c/) runs between 3% and 11% of total spend depending on how aggressively parallel requests are pushed against rate limits.
 
 Instrument it rather than guessing:
 
@@ -132,7 +132,7 @@ Almost always because your hit rate is low. Every cold request now pays the writ
 
 **Is the 1-hour cache worth 60% more on writes?**
 
-For agent loops with tool calls, in my measurements yes — the alternative is paying full input price plus a fresh write on every resumed turn. For a tight chat loop where requests are seconds apart, the 5-minute tier is strictly cheaper.
+For agent loops with tool calls, yes — the alternative is paying full input price plus a fresh write on every resumed turn. For a tight chat loop where requests are seconds apart, the 5-minute tier is strictly cheaper.
 
 **How do I estimate cost before running anything?**
 

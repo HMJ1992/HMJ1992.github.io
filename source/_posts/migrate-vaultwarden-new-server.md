@@ -15,9 +15,9 @@ cover: /img/covers/79ed6440.webp
 abbrlink: "79ed6440"
 ---
 
-The client keys do not need to rotate because the keys that encrypt vault items live in the database, not on the server's TLS layer. Move the SQLite database, the `rsa_key.*` files, and the attachments/sends directories together and in that order, point DNS at the new host, and clients keep decrypting exactly as before. I did this last month on a two-host swap with roughly 40 active devices and zero re-logins.
+The client keys do not need to rotate because the keys that encrypt vault items live in the database, not on the server's TLS layer. Move the SQLite database, the `rsa_key.*` files, and the attachments/sends directories together and in that order, point DNS at the new host, and clients keep decrypting exactly as before. A two-host swap with roughly 40 active devices does this with zero re-logins.
 
-The whole migration is a controlled copy plus a cutover, and the risk is not in the copy itself — it's in the ordering and in what you forget. If you bring over `db.sqlite3` but not `rsa_key.pem`, every client gets signed out and forces a re-auth against the new host. If you copy the database while the old instance is still writing, you get a torn WAL and a database that opens but is missing recent state. Below is the sequence I used, with a rollback checkpoint after each stage, so that at any point I could put the old host back and lose nothing.
+The whole migration is a controlled copy plus a cutover, and the risk is not in the copy itself — it's in the ordering and in what you forget. If you bring over `db.sqlite3` but not `rsa_key.pem`, every client gets signed out and forces a re-auth against the new host. If you copy the database while the old instance is still writing, you get a torn WAL and a database that opens but is missing recent state. Below is the sequence, with a rollback checkpoint after each stage, so that at any point the old host can go back and nothing is lost.
 
 ## What actually has to move
 

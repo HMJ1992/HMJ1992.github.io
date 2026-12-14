@@ -17,7 +17,7 @@ abbrlink: f0718bb9
 
 A WireGuard tunnel that works fine for SSH but hangs on large transfers is almost always a path MTU black hole, and you fix it by clamping TCP MSS to fit inside the tunnel, not by lowering the interface MTU and hoping.
 
-I hit this on a [site-to-site link](/posts/8368f554/) between two Proxmox hosts where the underlay crossed a PPPoE DSL circuit. Small packets flowed, `scp` of anything larger than a few hundred kilobytes stalled, and `ping -M do` from one side to the other failed at 1421 bytes. WireGuard itself was healthy — handshakes completed, `wg show` reported a recent handshake, and the tunnel interface was up with `mtu 1420`. The problem was that the underlay path could only carry 1492 bytes of IP payload, and something in the middle was dropping the ICMP Fragmentation Needed messages that should have told the sender to shrink its packets.
+The pattern shows up on a [site-to-site link](/posts/8368f554/) between two Proxmox hosts where the underlay crosses a PPPoE DSL circuit. Small packets flowed, `scp` of anything larger than a few hundred kilobytes stalled, and `ping -M do` from one side to the other failed at 1421 bytes. WireGuard itself was healthy — handshakes completed, `wg show` reported a recent handshake, and the tunnel interface was up with `mtu 1420`. The problem was that the underlay path could only carry 1492 bytes of IP payload, and something in the middle was dropping the ICMP Fragmentation Needed messages that should have told the sender to shrink its packets.
 
 ## Why WireGuard tunnels break PMTU
 
@@ -29,7 +29,7 @@ RFC 8899 calls this out directly: classical PMTUD "is subject to protocol failur
 
 ## Reproducing it
 
-Set up two hosts with a WireGuard link where the underlay MTU is smaller than the tunnel MTU plus overhead. On a lab pair I used a Linux bridge with `mtu 1480` between the two physical NICs to simulate the constrained path.
+Set up two hosts with a WireGuard link where the underlay MTU is smaller than the tunnel MTU plus overhead. A lab pair with a Linux bridge at `mtu 1480` between the two physical NICs reproduces the constrained path.
 
 Confirm the tunnel is up:
 
@@ -79,7 +79,7 @@ Throughput collapses to a few hundred kbit/s or stalls entirely after the first 
 
 The correct fix is to clamp the TCP MSS on packets entering the tunnel so that the resulting TCP segments, once encapsulated, fit inside the underlay path MTU. This is what every VPN concentrator does and it's what you should do on any [WireGuard endpoint that terminates TCP](/posts/ad183e80/).
 
-With iptables (1.8.13 on the hosts I tested):
+With iptables (1.8.13):
 
 ```
 iptables -t mangle -A FORWARD -o wg0 -p tcp --tcp-flags SYN,RST SYN \

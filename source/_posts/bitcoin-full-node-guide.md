@@ -42,7 +42,7 @@ matters, [you need Tor](/posts/9d5db1b5/), which is a separate setup.
 
 ## Hardware: the real numbers
 
-I measured this on a mini PC (Intel N100, 16 GB RAM) with a 2 TB NVMe drive, running
+The reference figures come from a mini PC (Intel N100, 16 GB RAM) with a 2 TB NVMe drive, running
 Ubuntu 24.04.
 
 | Resource | Initial sync | Steady state |
@@ -239,7 +239,7 @@ provider's terms first.
 **How much bandwidth does it really use per month?**
 
 Steady state on a well-connected node that serves peers was 40–60 GB/month down and
-20–35 GB up in my measurements. With `blocksonly=1` the download drops by roughly 70%
+20–35 GB up in practice. With `blocksonly=1` the download drops by roughly 70%
 because you stop relaying unconfirmed transactions.
 
 **Do I need 2 TB or is 1 TB enough?**

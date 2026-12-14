@@ -19,7 +19,7 @@ Pulling a month of ERC-20 `Transfer` events from a hosted RPC endpoint with `eth
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-The task was simple on paper: get every ERC-20 `Transfer` event for a specific token over a 30-day window, then answer questions about [holder concentration](/posts/56d73ad5/) and [transfer velocity](/posts/49c8c939/). I tried the obvious path first — point a script at a [hosted RPC provider](/posts/5cf7aa0c/) and call `eth_getLogs` with a block range covering the month. Then I built a small Postgres indexer and ran the same query against it. This is what I found, with the numbers and the failure modes.
+The task was simple on paper: get every ERC-20 `Transfer` event for a specific token over a 30-day window, then answer questions about [holder concentration](/posts/56d73ad5/) and [transfer velocity](/posts/49c8c939/). The obvious path is to point a script at a [hosted RPC provider](/posts/5cf7aa0c/) and call `eth_getLogs` with a block range covering the month. The other is a small Postgres indexer answering the same query. What follows is where each one breaks, with the numbers and the failure modes.
 
 ## How eth_getLogs actually behaves
 
@@ -49,7 +49,7 @@ That works fine for a few thousand blocks. The problem is the word "month." At r
 
 Provider documentation is explicit about this. On the free tier, most chains cap a single `eth_getLogs` query at 10 blocks. Pay-as-you-go tiers typically allow up to 10,000 blocks per call, with a note that wider ranges are "less likely to succeed." Responses are also capped at 150MB regardless of plan. Enterprise tiers lift the block cap but not the response cap.
 
-So a 216,000-block month becomes, at best, 22 sequential calls at 10,000 blocks each — and each of those calls must succeed. In practice I found that even 10,000-block windows over a busy token like USDC regularly blew past the 150MB response cap, forcing me to halve the window again. The effective chunk size ended up being closer to 2,000–4,000 blocks for high-volume tokens.
+So a 216,000-block month becomes, at best, 22 sequential calls at 10,000 blocks each — and each of those calls must succeed. In practice even 10,000-block windows over a busy token like USDC regularly blow past the 150MB response cap, which forces the window to be halved again. The effective chunk size ended up being closer to 2,000–4,000 blocks for high-volume tokens.
 
 | Constraint | Free tier | Pay-as-you-go | Enterprise | Effect on a 30-day query |
 |---|---|---|---|---|
@@ -64,7 +64,7 @@ The compute-unit figure matters more than it looks. A `eth_getLogs` call costs 6
 
 The second wall is time. Hosted providers enforce per-request timeouts — typically 10–30 seconds depending on tier. A 10,000-block query over a token with heavy transfer volume can take long enough to hit that ceiling, especially when the provider is under load. When it does, you get a JSON-RPC error object with a message like `query timeout exceeded` or an HTTP 504, and the entire chunk is lost. You have to retry with a smaller range.
 
-I wrote a retry loop that halves the block range on timeout and backs off exponentially. It works, but it means the actual number of calls is unpredictable — a nominal 22-call job turned into 60+ calls on a bad afternoon. That unpredictability is fine for a one-off script and unacceptable for anything on a schedule.
+A retry loop that halves the block range on timeout and backs off exponentially works, but it makes the actual number of calls unpredictable — a nominal 22-call job turned into 60+ calls on a bad afternoon. That unpredictability is fine for a one-off script and unacceptable for anything on a schedule.
 
 ```bash
 # Chunked pull with halving-on-timeout, writing NDJSON

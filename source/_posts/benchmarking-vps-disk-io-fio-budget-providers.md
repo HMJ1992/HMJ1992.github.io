@@ -19,13 +19,13 @@ abbrlink: fa3f83be
 
 Two VPS plans at the same price can differ by an order of magnitude in random write IOPS and P99 latency under fio, and the plan with the best sequential throughput is frequently the worst choice for a database.
 
-I provisioned five budget VPS instances in the same price band, ran an identical fio suite against each, and the spread was larger than I expected. Sequential reads clustered within about 2x of each other. Random 4K writes at iodepth 32 did not: the slowest provider delivered roughly a tenth of the IOPS of the fastest, and its P99 write latency was over 20x higher. The provider that won the sequential write test finished fourth on random writes. If you pick a VPS by running `dd` once and looking at the MB/s figure, you will pick the wrong box for anything transactional.
+Five budget VPS instances in the same price band, run through an identical fio suite, show a spread wider than most people expect. Sequential reads clustered within about 2x of each other. Random 4K writes at iodepth 32 did not: the slowest provider delivered roughly a tenth of the IOPS of the fastest, and its P99 write latency was over 20x higher. The provider that won the sequential write test finished fourth on random writes. If you pick a VPS by running `dd` once and looking at the MB/s figure, you will pick the wrong box for anything transactional.
 
 ## The test setup
 
-Five providers, all in the €5–7/month bracket, all KVM, all with local SSD-backed storage advertised. I used the smallest plan from each to keep the comparison honest: 1–2 vCPU, 1–2 GB RAM, 20–40 GB disk. Each instance ran Debian 12 with the stock kernel, and I installed fio from the distribution repository (3.36 on Debian 12; the upstream documentation I worked from is for 3.43, and none of the flags below changed between them).
+Five providers, all in the €5–7/month bracket, all KVM, all with local SSD-backed storage advertised. The smallest plan from each keeps the comparison honest: 1–2 vCPU, 1–2 GB RAM, 20–40 GB disk. Each instance runs Debian 12 with the stock kernel, and fio comes from the distribution repository (3.36 on Debian 12; the upstream documentation I worked from is for 3.43, and none of the flags below changed between them).
 
-Before benchmarking I did three things that matter more than the fio invocation itself:
+Three things matter more than the fio invocation itself:
 
 1. Wrote the full disk once with `dd` so the thin-provisioned volume was actually allocated. Benchmarking a freshly provisioned sparse volume measures the host's page cache and nothing else.
 2. Dropped caches before every read test.
@@ -35,7 +35,7 @@ The test file was 4 GB, twice the RAM of the smallest instance, so the page cach
 
 ## The fio jobs that actually tell you something
 
-A single fio run tells you almost nothing. I used four jobs: sequential read, sequential write, random 4K read, and random 4K write, plus a mixed 70/30 read/write job to approximate an OLTP pattern. The Arch Wiki example is a reasonable starting point for the mixed case:
+A single fio run tells you almost nothing. Four jobs cover it: sequential read, sequential write, random 4K read, and random 4K write, plus a mixed 70/30 read/write job to approximate an OLTP pattern. The Arch Wiki example is a reasonable starting point for the mixed case:
 
 ```bash
 fio --filename=/mnt/test.fio --size=8GB --direct=1 --rw=randrw \

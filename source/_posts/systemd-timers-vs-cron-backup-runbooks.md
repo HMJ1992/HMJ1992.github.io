@@ -24,7 +24,7 @@ Cron schedules a command for a wall-clock time and forgets it. If the host is do
 
 Read `crontab(5)` closely and the daemon is simple by design: "run this command at this time on this date." Each user has a crontab, commands run as the crontab owner, `SHELL` is `/bin/sh`, `LOGNAME` and `HOME` come from `/etc/passwd`, and `MAILTO` decides where output goes. There is `RANDOM_DELAY` for staggering startups and `CRON_TZ` for timezone, but nothing for "did last night's run succeed," nothing for "run this if we missed it," and nothing that starts a different unit when the job fails.
 
-In practice you end up writing a wrapper: flock, timestamp file, mail on nonzero exit, exit-code logging. I have maintained that wrapper at three jobs. It is exactly the thing you should not be hand-rolling in 2026 when the init system already has a scheduler with dependency ordering and failure propagation.
+In practice you end up writing a wrapper: flock, timestamp file, mail on nonzero exit, exit-code logging. That wrapper is exactly the thing you should not be hand-rolling in 2026 when the init system already has a scheduler with dependency ordering and failure propagation.
 
 ## The migration: one rsync job
 
@@ -157,7 +157,7 @@ systemctl show nas-backup.service -p Result -p ExecMainStatus -p ActiveEnterTime
 
 **Why not just add a catch-up check at the top of the cron script?**
 
-You can, and I did for years. The script checks a timestamp file, runs if the last success is older than 24 hours, and writes a new timestamp. The problem is the timestamp file itself: it lives on the same disk, needs the same locking, and if the script is killed mid-run you can't tell whether the backup completed or just started. systemd's persistent timestamp is maintained by the manager and tied to the unit's actual trigger, not a marker your script wrote.
+You can, and plenty of setups do. The script checks a timestamp file, runs if the last success is older than 24 hours, and writes a new timestamp. The problem is the timestamp file itself: it lives on the same disk, needs the same locking, and if the script is killed mid-run you can't tell whether the backup completed or just started. systemd's persistent timestamp is maintained by the manager and tied to the unit's actual trigger, not a marker your script wrote.
 
 **Does Persistent=true re-run a job that already ran successfully?**
 

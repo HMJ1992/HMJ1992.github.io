@@ -189,7 +189,7 @@ It is still useful, but the jobs change. With password auth off, fail2ban mostly
 
 **Should I move SSH to a non-standard port?**
 
-It reduces the volume of automated noise reaching the daemon, but it is obscurity, not security. My measurement showed the nftables default-drop policy already handled the port-scan traffic, so the port change mostly saves log space. If you do it, change the port in `sshd_config`, the nftables rule, and the fail2ban jail together, or you will spend an evening debugging silence.
+It reduces the volume of automated noise reaching the daemon, but it is obscurity, not security. An nftables default-drop policy already handles the port-scan traffic, so the port change mostly saves log space. If you do it, change the port in `sshd_config`, the nftables rule, and the fail2ban jail together, or you will spend an evening debugging silence.
 
 **What is the difference between `MaxAuthTries` and a fail2ban `maxretry`?**
 

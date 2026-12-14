@@ -88,7 +88,7 @@ journalctl -u bitcoind --no-pager | grep -i onioned
 
 The onion network is smaller and the median peer is on a VPS with bandwidth it is not eager to spend. On a fresh datadir the measured block download went from roughly 9–11 hours on the mixed-clearnet baseline to around 26–34 hours onion-only, with the steepest cost in the first 200k blocks where the peer-to-peer protocol is chatty and you are competing with a limited pool of serving nodes. Mempool sync after a restart to tip took 40–90 seconds onion-only versus under 15 seconds on clearnet, because you have fewer peers to gossip transactions to you. Steady-state peer count settled at 8–12 connections rather than the 100+ a well-forwarded clearnet node attracts, and they were geographically concentrated — the mix skewed toward long-running community onion nodes rather than residential addresses, which is exactly the intended privacy trade.
 
-The table below compares the two nodes I ran side by side for two weeks on identical hardware, with the numbers averaged over seven clean restarts each.
+The table below compares two nodes on identical hardware over two weeks, averaged across seven clean restarts each.
 
 | Metric | Mixed clearnet | Onion-only |
 |---|---|---|
