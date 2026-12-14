@@ -134,12 +134,19 @@ for (const f of files) {
 
   // cross-post sentence reuse. Boilerplate is excluded: the finance disclaimer and
   // the bottom-line convention are supposed to repeat verbatim across posts.
+  // The Sources section is excluded too: two posts on systemd both citing
+  // systemd.timer and systemd.unit is correct sourcing, not duplicate content.
+  // Leaving it in flagged those two posts on every run and would have pushed
+  // future writers to cite worse sources just to look unique.
   const isBoilerplate = s =>
     /Not investment advice/i.test(s) ||
     /editorial policy/i.test(s) ||
     /^\*\*Bottom line:\*\*/i.test(s);
 
-  const sentences = noCode
+  const srcAt = noCode.search(/^##\s+Sources\s*$/im);
+  const prose = srcAt > 0 ? noCode.slice(0, srcAt) : noCode;
+
+  const sentences = prose
     .split(/(?<=[.!?])\s+/)
     .map(s => s.trim())
     .filter(s => s.split(/\s+/).length > 12 && !isBoilerplate(s));
