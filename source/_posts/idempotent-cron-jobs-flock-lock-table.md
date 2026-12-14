@@ -166,3 +166,8 @@ Yes, and the pattern is the same: `SET key value NX PX <ttl>` in Redis, or a lea
 **How do I test that this actually works?**
 
 Run the job under `flock` from two terminals simultaneously and confirm the second exits with your `-E` code. Then simulate the cross-host case by pointing two shells at the same database with different `HOST` values. Finally, `kill -9` a running job and confirm the next invocation acquires the lock only after `expires_at` passes. All three tests take a few minutes and catch every mistake listed above.
+
+## Sources
+
+- [man7.org — flock.1](https://man7.org/linux/man-pages/man1/flock.1.html)
+- [postgresql.org — sql select](https://www.postgresql.org/docs/current/sql-select.html)

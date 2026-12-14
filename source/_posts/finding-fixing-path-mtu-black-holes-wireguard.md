@@ -177,3 +177,9 @@ Both, if traffic flows in both directions and both endpoints terminate TCP. The 
 **What about UDP traffic inside the tunnel — does MSS clamping help?**
 
 No. MSS clamping only rewrites the TCP MSS option in SYN packets. UDP applications that send large datagrams need to do their own PMTU discovery (QUIC does this per RFC 8899) or you need to lower the tunnel MTU so the application's datagrams fit. For most homelab and small-office use, TCP is the traffic that matters and MSS clamping is sufficient.
+
+## Sources
+
+- [wireguard.com — known limitations](https://www.wireguard.com/known-limitations/)
+- [rfc-editor.org — rfc8899](https://www.rfc-editor.org/rfc/rfc8899)
+- [man7.org — iptables.8](https://man7.org/linux/man-pages/man8/iptables.8.html)

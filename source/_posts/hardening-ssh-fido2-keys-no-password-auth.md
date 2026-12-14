@@ -149,3 +149,9 @@ No. Once `PasswordAuthentication` and `KbdInteractiveAuthentication` are both of
 **How do I move my key to a new laptop?**
 
 Run `ssh-keygen -K` on the new machine with the token plugged in, matching the `application` string you used originally. It downloads the resident key stub into the current directory; move it to `~/.ssh` and set permissions to `600`.
+
+## Sources
+
+- [openssh.com — release 8.2](https://www.openssh.com/txt/release-8.2)
+- [developers.yubico.com — SSH](https://developers.yubico.com/SSH/)
+- [man.openbsd.org — sshd config](https://man.openbsd.org/sshd_config)

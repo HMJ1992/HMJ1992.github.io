@@ -206,3 +206,9 @@ Compare the same journalctl count before and after. A healthy result is a large 
 **What should I check first on a freshly provisioned VPS?**
 
 Before anything else: `sshd -T` for the effective config, `nft list ruleset` for what is actually loaded, and a 24-hour `journalctl -u ssh` count to establish your own baseline. Then add your key, disable password auth, load the nftables policy, and only then enable fail2ban.
+
+## Sources
+
+- [ssh.com — sshd config](https://www.ssh.com/academy/ssh/sshd_config)
+- [wiki.nftables.org — Main Page](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page)
+- [github.com — fail2ban](https://github.com/fail2ban/fail2ban)

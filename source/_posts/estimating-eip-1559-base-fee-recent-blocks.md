@@ -206,3 +206,8 @@ The base fee is unchanged. This is the equilibrium state, and on mainnet it happ
 **Does this formula apply to L2s?**
 
 Usually, with caveats. Most optimistic rollups and several other L2s implement EIP-1559 on their execution layer with the same formula, but the gas limit, elasticity multiplier, and the relationship between L2 gas and L1 data costs differ. Always read the chain's configuration rather than assuming mainnet constants, and validate against two consecutive blocks before trusting a prediction.
+
+## Sources
+
+- [eips.ethereum.org — eip 1559](https://eips.ethereum.org/EIPS/eip-1559)
+- [ethereum.org — gas](https://ethereum.org/en/developers/docs/gas/)

@@ -178,3 +178,8 @@ Prefill processes all prompt tokens in parallel and saturates the compute units;
 **Can I run a 70B model at q4 on two 24 GB cards?**
 
 Yes, with tensor or layer sharding, provided the combined VRAM covers weights plus KV plus per-GPU overhead. At 4K context you need roughly 44 GB total, which fits across 48 GB with little margin. At 32K context you will need KV quantisation or a third card.
+
+## Sources
+
+- [docs.nvidia.com — index](https://docs.nvidia.com/deploy/nvml-api/index.html)
+- [github.com — llama.cpp](https://github.com/ggml-org/llama.cpp)

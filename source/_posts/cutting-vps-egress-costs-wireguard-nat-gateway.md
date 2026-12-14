@@ -155,3 +155,9 @@ For a single static tunnel between two Linux hosts, WireGuard is less configurat
 **How do I revoke a workload's access?**
 
 Remove its `[Peer]` block from the gateway config, run `wg syncconf wg0 <(wg-quick strip wg0)`, and delete the key on the workload. The tunnel drops immediately and no other peer is affected.
+
+## Sources
+
+- [wireguard.com — quickstart](https://www.wireguard.com/quickstart/)
+- [aws.amazon.com — pricing](https://aws.amazon.com/vpc/pricing/)
+- [man7.org — iptables.8](https://man7.org/linux/man-pages/man8/iptables.8.html)

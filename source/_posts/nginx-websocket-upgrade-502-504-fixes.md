@@ -166,3 +166,9 @@ That is the documented default for `proxy_read_timeout`: Nginx closes the connec
 **Does `proxy_buffering off` matter for WebSockets?**
 
 It is not required for the upgrade to succeed, but leaving buffering on can add latency to small frames because Nginx waits to fill a buffer before relaying. For anything latency-sensitive, turn it off on the WebSocket location.
+
+## Sources
+
+- [nginx.org — websocket](https://nginx.org/en/docs/http/websocket.html)
+- [nginx.org — ngx http proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_read_timeout)
+- [datatracker.ietf.org — rfc6455](https://datatracker.ietf.org/doc/html/rfc6455)

@@ -155,3 +155,9 @@ RHCSA and CKA are valid three years and renew by retaking the current exam. AWS 
 **Can I pass the CKA without production Kubernetes experience?**
 
 You can, but it's harder than the marketing suggests. The exam is 30% troubleshooting on a live cluster, and troubleshooting is the skill that comes from breaking things and fixing them. Build a kind or minikube cluster, break it deliberately, and fix it under a timer. If you can't do that reliably, the two-hour clock will beat you regardless of how many practice questions you've done.
+
+## Sources
+
+- [redhat.com — rhcsa](https://www.redhat.com/en/services/certification/rhcsa)
+- [training.linuxfoundation.org — certified kubernetes administrator cka](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/)
+- [aws.amazon.com — certified solutions architect associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)

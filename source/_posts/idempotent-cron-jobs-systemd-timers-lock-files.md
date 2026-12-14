@@ -167,3 +167,9 @@ With `Persistent=true`, systemd records the last trigger on disk and fires the t
 **How do I confirm the timer and service are behaving without waiting a day?**
 
 Use `systemctl list-timers --all` to see `NEXT` and `LAST`, `systemctl show -p Result -p ExecMainStatus` for the last outcome, and `journalctl -u <name>.service -u <name>.timer -o short-precise` for a timestamped trace. Triggering a run by hand with `systemctl start` while holding the lock in another shell verifies the 75 exit path immediately.
+
+## Sources
+
+- [freedesktop.org — systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html)
+- [freedesktop.org — systemd.exec](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
+- [man7.org — flock.1](https://man7.org/linux/man-pages/man1/flock.1.html)

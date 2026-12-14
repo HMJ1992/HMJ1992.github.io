@@ -161,3 +161,9 @@ Outbound connections drop and `bitcoind` reconnects through the SOCKS proxy once
 **Is an onion-only node still useful to the network?**
 
 Yes, but differently. You will relay fewer addresses and serve fewer peers, but onion-to-onion connectivity among nodes that care about it is thin enough that a stable, well-behaved hidden service node is genuinely useful. Keep it up, keep the listener published, and you contribute to the part of the network you chose to operate in.
+
+## Sources
+
+- [github.com — tor.md](https://github.com/bitcoin/bitcoin/blob/master/doc/tor.md)
+- [github.com — bitcoin conf.md](https://github.com/bitcoin/bitcoin/blob/master/doc/bitcoin-conf.md)
+- [github.com — net.cpp](https://github.com/bitcoin/bitcoin/blob/master/src/net.cpp)

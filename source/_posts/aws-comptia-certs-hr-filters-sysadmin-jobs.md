@@ -159,3 +159,9 @@ CKA is growing in relevance, especially for platform and infrastructure roles, b
 **Should I list certs I'm studying for?**
 
 Only if you have a scheduled exam date and can state it. "In progress" without a date reads as aspirational. With a date, it signals current engagement and gives the interviewer something concrete to ask about.
+
+## Sources
+
+- [aws.training — certification](https://www.aws.training/certification)
+- [redhat.com — rhcsa](https://www.redhat.com/en/services/certification/rhcsa)
+- [comptia.org — certifications](https://www.comptia.org/certifications)

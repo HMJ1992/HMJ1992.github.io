@@ -155,3 +155,9 @@ You can, and on a dedicated host with nothing else resident it may help slightly
 **How do I know whether I am swapping or just disk-bound?**
 
 `vmstat 5` shows swap-in and swap-out directly; persistent nonzero values mean thrashing and a too-large cache. `iostat -x 5` distinguishes a saturated disk from an idle one. High `%util` with high write latency points at the flush path, which is where a larger dbcache earns its keep; low `%util` with pegged CPU points at script verification instead.
+
+## Sources
+
+- [github.com — reduce memory.md](https://github.com/bitcoin/bitcoin/blob/master/doc/reduce-memory.md)
+- [github.com — init.cpp](https://github.com/bitcoin/bitcoin/blob/master/src/init.cpp)
+- [github.com — bitcoin conf.md](https://github.com/bitcoin/bitcoin/blob/master/doc/bitcoin-conf.md)

@@ -155,3 +155,8 @@ The master fingerprint, the derivation path and script type for each account, th
 **Does a Shamir or XOR backup need a different drill?**
 
 Yes, and it needs more of them. Those schemes fail at the share level, so you need to test that any qualifying subset restores the wallet and that a non-qualifying subset does not. Test the loss case deliberately: remove one share and confirm the recovery fails cleanly rather than producing a wrong wallet.
+
+## Sources
+
+- [github.com — bip 0039.mediawiki](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [coldcard.com — docs](https://coldcard.com/docs/)

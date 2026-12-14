@@ -149,3 +149,9 @@ No, they complement them. AWS describes certifications as validating broad techn
 **How do I decide between RHCSA and CKA when I do both Linux and containers?**
 
 Look at the posting's first responsibility. If it leads with host-level administration — patching, storage, services, SELinux — sit RHCSA. If it leads with workload orchestration and cluster operations, sit CKA. If it genuinely splits, take the performance-based exam that matches the team you would join, then add the other within the year. Both are hands-on, so neither will waste your time the way a padded multiple-choice badge will.
+
+## Sources
+
+- [aws.amazon.com — certification](https://aws.amazon.com/certification/)
+- [redhat.com — rhcsa](https://www.redhat.com/en/services/certification/rhcsa)
+- [training.linuxfoundation.org — certified kubernetes administrator cka](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/)

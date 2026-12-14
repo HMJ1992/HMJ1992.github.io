@@ -152,3 +152,9 @@ Section 8.2 states plainly that the DoH server can see the client IP, the query,
 **What actually reduces the metadata leak?**
 
 Running your own recursive resolver removes the third-party resolver from the trust set. Query name minimization (RFC 9156) reduces what each authoritative server learns. ECH, where deployed, hides SNI. None of these hide destination IP, and none are defaults you get for free by enabling DoH.
+
+## Sources
+
+- [rfc-editor.org — rfc8484](https://www.rfc-editor.org/rfc/rfc8484)
+- [developers.cloudflare.com — dns over https](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/)
+- [rfc-editor.org — rfc7858](https://www.rfc-editor.org/rfc/rfc7858)

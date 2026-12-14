@@ -250,3 +250,9 @@ For a small instance, yes — `pg_dump` is consistent and does not block readers
 **How do I roll back if the migration goes wrong?**
 
 Keep the final SQLite backup and the old data directory untouched until you have run the new instance for a week. Rollback is stopping the Postgres-backed container, restoring the old `db.sqlite3` and directory, and starting the old compose file. Nothing in the migration is destructive to the source if you never write to it after the dump.
+
+## Sources
+
+- [github.com — Using Docker Compose](https://github.com/dani-garcia/vaultwarden/wiki/Using-Docker-Compose)
+- [github.com — Backing up your vault](https://github.com/dani-garcia/vaultwarden/wiki/Backing-up-your-vault)
+- [postgresql.org — app pgdump](https://www.postgresql.org/docs/current/app-pgdump.html)

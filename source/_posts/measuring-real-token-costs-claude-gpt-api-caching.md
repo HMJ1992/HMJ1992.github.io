@@ -141,3 +141,9 @@ Multiply each token class by its own rate and sum: uncached input at base, cache
 **Does the cache survive a model version change?**
 
 No. Cache entries are tied to the model. Pinning a version and only bumping it deliberately keeps your hit rate stable; floating to a moving alias means every rollout silently resets your cache and shows up as a cost spike you did not schedule.
+
+## Sources
+
+- [docs.anthropic.com — prompt caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching)
+- [platform.openai.com — prompt caching](https://platform.openai.com/docs/guides/prompt-caching)
+- [docs.anthropic.com — pricing](https://docs.anthropic.com/en/docs/about-claude/pricing)

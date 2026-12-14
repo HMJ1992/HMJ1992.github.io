@@ -137,3 +137,9 @@ Yes. To reconstruct a failed member's data, ZFS reads the surviving members of e
 **How many drives can I lose in a four-mirror pool?**
 
 Up to four, but only if each failure lands in a different mirror vdev. If two drives in the same mirror fail before you replace the first, that vdev is lost and the pool with it. RAIDZ2's two-failure tolerance has no such condition — any two drives can fail and the pool survives.
+
+## Sources
+
+- [openzfs.github.io — RAIDZ](https://openzfs.github.io/openzfs-docs/Basic%20Concepts/RAIDZ.html)
+- [openzfs.github.io — zpool create.8](https://openzfs.github.io/openzfs-docs/man/master/8/zpool-create.8.html)
+- [openzfs.github.io — zpool status.8](https://openzfs.github.io/openzfs-docs/man/master/8/zpool-status.8.html)

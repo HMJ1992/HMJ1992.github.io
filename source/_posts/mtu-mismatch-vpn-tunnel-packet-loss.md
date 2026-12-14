@@ -154,3 +154,9 @@ Either a firewall drops ICMP wholesale, or a middlebox drops the oversized packe
 **How do I know the clamp value is right?**
 
 Add 40 to your intended MSS (TCP and IP headers) and confirm it is less than or equal to the inner interface MTU. Then verify on the wire that SYNs carry that MSS in both directions. If both hold, TCP endpoints cannot originate a segment larger than the tunnel can carry, which is the entire point.
+
+## Sources
+
+- [wireguard.com — quickstart](https://www.wireguard.com/quickstart/)
+- [man7.org — ping.8](https://man7.org/linux/man-pages/man8/ping.8.html)
+- [rfc-editor.org — rfc8899](https://www.rfc-editor.org/rfc/rfc8899)

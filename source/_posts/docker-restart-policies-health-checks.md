@@ -166,3 +166,9 @@ Usually a missing `start_period` in one of the two, or a compose file that overr
 **Should I use `on-failure` for a web service?**
 
 Only if you want the service to stay down after a clean exit. For anything that should always be running, `unless-stopped` is the safer default; `on-failure` is for jobs where exit 0 means "done, don't restart me."
+
+## Sources
+
+- [docs.docker.com — start containers automatically](https://docs.docker.com/engine/containers/start-containers-automatically/)
+- [docs.docker.com — dockerfile](https://docs.docker.com/reference/dockerfile/#healthcheck)
+- [docs.docker.com — 05 services](https://docs.docker.com/compose/compose-file/05-services/#healthcheck)

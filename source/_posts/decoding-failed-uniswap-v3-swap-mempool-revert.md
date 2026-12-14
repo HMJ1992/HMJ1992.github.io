@@ -139,3 +139,8 @@ The call trace nests one `swap` frame per pool. The innermost frame that reverts
 **Is replaying a failed transaction against the parent block always accurate?**
 
 It is accurate for the state at the end of the parent block. It does not reproduce intra-block ordering, so it cannot tell you what would have happened if your transaction had landed at a different index in the same block. For ordering questions you need the block's full transaction list and, ideally, a trace of the transactions around yours.
+
+## Sources
+
+- [geth.ethereum.org — ns debug](https://geth.ethereum.org/docs/interacting-with-geth/rpc/ns-debug)
+- [eips.ethereum.org — eip 1559](https://eips.ethereum.org/EIPS/eip-1559)

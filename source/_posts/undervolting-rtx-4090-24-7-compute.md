@@ -182,3 +182,9 @@ Start at a 300 W power limit and a 2100–2550 MHz clock band, run the three gat
 **How do I revert everything quickly?**
 
 For Afterburner, click the reset button and re-apply. For `nvidia-smi`, restore the defaults with `sudo nvidia-smi -pl <stock>`, `sudo nvidia-smi -rgc` and `sudo nvidia-smi -rmc`, then disable the systemd unit. Keep the stock values recorded from `nvidia-smi -q -d POWER` before you change anything, so you can put them back exactly.
+
+## Sources
+
+- [nvidia.com — rtx 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [docs.nvidia.com — index](https://docs.nvidia.com/deploy/nvidia-smi/index.html)
+- [github.com — nvidia settings](https://github.com/NVIDIA/nvidia-settings)

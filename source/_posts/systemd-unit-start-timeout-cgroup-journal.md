@@ -139,3 +139,9 @@ The cgroup emptied, which means every process in it exited. For a `Type=forking`
 **Can a memory limit cause a start timeout rather than an OOM kill?**
 
 Yes, when `MemoryHigh=` is set without `MemoryMax=`. The kernel throttles the cgroup and reclaims aggressively instead of killing, so the process makes slow progress and the start exceeds its budget. Watch `memory.current` against `MemoryHigh` and check `memory.events` for `high` increments during the attempt.
+
+## Sources
+
+- [freedesktop.org — systemd.service](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html)
+- [freedesktop.org — systemd.exec](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
+- [docs.kernel.org — cgroup v2](https://docs.kernel.org/admin-guide/cgroup-v2.html)

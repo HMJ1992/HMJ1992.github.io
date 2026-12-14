@@ -149,3 +149,9 @@ The PBKDF2 step is fast everywhere; entry UX dominates. Cheap devices with slowe
 **What should I store with the backup to make drills verifiable?**
 
 A hash of the expected account xpub (or the first receive address) and, if you use a passphrase, a separate indicator that lets you detect a wrong passphrase without storing the passphrase itself. Never store the seed and the verification data in the same place.
+
+## Sources
+
+- [github.com — bip 0039.mediawiki](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [github.com — python mnemonic](https://github.com/trezor/python-mnemonic)
+- [coldcard.com — docs](https://coldcard.com/docs/)

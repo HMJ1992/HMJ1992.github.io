@@ -190,3 +190,9 @@ That state means the stop job has sent SIGTERM and is waiting for the cgroup to 
 **Does changing `DefaultTimeoutStopSec` require a reboot?**
 
 Manager configuration is read at daemon start. `systemctl daemon-reexec` re-executes the manager and picks up `system.conf` changes without a full reboot; `daemon-reload` only reloads unit files, not manager configuration.
+
+## Sources
+
+- [freedesktop.org — systemd.service](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html)
+- [freedesktop.org — systemd system.conf](https://www.freedesktop.org/software/systemd/man/latest/systemd-system.conf.html)
+- [freedesktop.org — systemd.kill](https://www.freedesktop.org/software/systemd/man/latest/systemd.kill.html)

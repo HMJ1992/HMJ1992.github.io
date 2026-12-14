@@ -166,3 +166,8 @@ Not reliably without external power. Bus-powered hubs will brown out under spin-
 **What happens to the battery if I leave it in?**
 
 It degrades, and a swollen battery in a machine running 24/7 is a fire risk. Pull it if the laptop runs on mains, or set a charge threshold in firmware if the vendor exposes one. Many business laptops let you cap charging at 50-80%, which is the best compromise if you want the battery as a poor man's UPS.
+
+## Sources
+
+- [openwrt.org — usb drives](https://openwrt.org/docs/guide-user/storage/usb-drives)
+- [smartmontools.org](https://www.smartmontools.org/)

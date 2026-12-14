@@ -130,3 +130,8 @@ Compare the withheld amount on your statement to the gross distribution. If the 
 **What happens to the fund-level withholding if I sell the ETF?**
 
 Nothing. It was already deducted at the fund level and is embedded in the price you paid and the price you sold at. There is no separate reclaim event. The only withholding you can potentially reclaim is the investor-level withholding on distributions, and only if it exceeded your treaty rate due to a documentation failure.
+
+## Sources
+
+- [IRS — NRA withholding](https://www.irs.gov/individuals/international-taxpayers/nra-withholding)
+- [IRS Publication 515 — Withholding of Tax on Nonresident Aliens and Foreign Entities (PDF)](https://www.irs.gov/pub/irs-pdf/p515.pdf)

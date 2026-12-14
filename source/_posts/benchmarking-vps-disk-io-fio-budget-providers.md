@@ -153,3 +153,9 @@ No. Budget hosts have noisy neighbours and the variance between runs on the same
 **What should I run first when a new VPS arrives?**
 
 Write the disk full once with `dd`, then run the four-job fio suite at iodepth 1 and 32, then check `/sys/block/<dev>/queue/scheduler` and `nr_requests`. That sequence takes about fifteen minutes and tells you more than any provider's spec sheet.
+
+## Sources
+
+- [fio.readthedocs.io — fio doc](https://fio.readthedocs.io/en/latest/fio_doc.html)
+- [wiki.archlinux.org — Benchmarking](https://wiki.archlinux.org/title/Benchmarking)
+- [kernel.org — stat](https://www.kernel.org/doc/html/latest/block/stat.html)

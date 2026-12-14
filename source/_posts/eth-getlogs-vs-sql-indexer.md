@@ -155,3 +155,9 @@ No. You only need blocks from your start point forward, so a full node synced fr
 **What about tax and accounting implications of the data I pull?**
 
 The on-chain data is just data — the tax treatment depends on your jurisdiction and what the transfers represent. Consult a qualified accountant; nothing in the query mechanics changes the reporting obligation.
+
+## Sources
+
+- [ethereum.org — json rpc](https://ethereum.org/en/developers/docs/apis/json-rpc/#eth_getlogs)
+- [docs.alchemy.com — eth getlogs](https://docs.alchemy.com/reference/eth-getlogs)
+- [github.com — ethereum etl](https://github.com/blockchain-etl/ethereum-etl)

@@ -155,3 +155,9 @@ Stop Forgejo, restore the database backup, put the old binary back at its origin
 **How long should I wait before trusting the new instance?**
 
 Until `forgejo doctor check --all` reports no problems and your manual checklist passes end to end. The upgrade guide is blunt about this: restoring the pre-upgrade backup is easy immediately after, but a problem discovered days later cannot be fixed by rollback without losing everything since.
+
+## Sources
+
+- [forgejo.org — installation](https://forgejo.org/docs/latest/admin/installation/)
+- [forgejo.org — upgrade](https://forgejo.org/docs/latest/admin/upgrade/)
+- [docs.gitea.com — command line](https://docs.gitea.com/administration/command-line)

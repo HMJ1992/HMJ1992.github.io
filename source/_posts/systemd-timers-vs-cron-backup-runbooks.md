@@ -178,3 +178,9 @@ Use `OnCalendar=` with a calendar expression that spreads them, or keep `Randomi
 **What's the minimum version of systemd I need?**
 
 `Persistent=` and `OnFailure=` have been in systemd since the early versions; `RandomizedDelaySec=` and `AccuracySec=` are also long-standing. The directives referenced here are all in systemd 262 per the current `systemd.unit(5)` documentation. If you're on a distribution with systemd older than 240 or so, check `systemctl --version` and test in a VM before migrating production jobs.
+
+## Sources
+
+- [freedesktop.org — systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html)
+- [freedesktop.org — systemd.unit](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
+- [man7.org — crontab.5](https://man7.org/linux/man-pages/man5/crontab.5.html)
