@@ -46,7 +46,7 @@ The last line is the whole argument. At batch 1, a decode step that pulls 100 MB
 
 ## Measure the fabric before the model
 
-The failure mode on a cluster like this is not a crash. It is a model that loads, answers the first prompt in two seconds, and then sits at 4 tokens per second because [the interconnect is running at a quarter of its rated speed](/posts/42ccadc8/) or because one node negotiated a narrower link.
+The failure mode on a cluster like this is not a crash. It is a model that loads, answers the first prompt in two seconds, and then sits at 4 tokens per second because [the interconnect is running at a quarter of its rated speed](/posts/42ccadc8/) or because [one node negotiated a narrower link](/posts/15ea7f46/).
 
 ```bash
 # per-node topology as the driver sees it

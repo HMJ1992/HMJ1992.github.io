@@ -3,9 +3,7 @@ title: "FastFlowLM on Linux Fails at XRT Before It Fails at the NPU"
 date: 2026-12-14 09:32:57
 updated: 2026-12-14 09:32:57
 tags:
-  - ryzen-ai
-  - npu
-  - local-llm
+  - cost
 categories:
   - Self-Hosted
 keywords: "ryzen-ai, npu, local-llm, fastflowlm on linux fails at xrt before it fails at the npu"
@@ -124,3 +122,25 @@ Then run the smallest model on the list rather than the one you actually wanted,
 - [ROCm/FastFlowLM repository](https://github.com/ROCm/FastFlowLM)
 - [FastFlowLM v1.0.16 release notes](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.16)
 - [XRT documentation](https://xilinx.github.io/XRT/master/html/index.html)
+
+## FAQ
+
+**Why does FastFlowLM fail with "no such device with index 0" when the NPU is detected?**
+
+`flm run` goes through XRT, not the kernel DRM node that `flm validate` reads. The amdxdna driver can present /dev/accel/accel0 and pass validation while XRT's amdxdna plugin still cannot open device index 0. A passing validation therefore does not guarantee the model will run.
+
+**What is the difference between `flm validate` and `flm run` on Linux?**
+
+Validation reads the kernel DRM device directly, while running a model uses the XRT userspace stack. They are two separate paths to the same NPU. This is why a validation output can look correct and a model can still die at startup.
+
+**What packages do I need to install for FastFlowLM on Ubuntu 24.04?**
+
+Add the AMD XRT PPA, then install libxrt-npu2 and amdxdna-dkms, reboot, and install the FastFlowLM .deb from the release page. The order matters because the driver must be present before the runtime looks for a device.
+
+**Why does the NPU probe correctly but refuse to run models?**
+
+The runtime pins memory for command buffers, so RLIMIT_MEMLOCK must be unlimited. If `ulimit -l` prints a number instead of unlimited, add soft and hard memlock unlimited lines to /etc/security/limits.conf and reboot. The NPU can probe and still refuse to run without this.
+
+**Which AMD hardware does FastFlowLM's NPU backend support?**
+
+It is XDNA2 only: Strix Point and Kraken Point in the 300 series, Strix Halo in the Max 300 series, Gorgon Point in the 400 series, and the Z2 Extreme handhelds. An older Ryzen with a first-generation NPU is not a supported target, and driver work does not change that.

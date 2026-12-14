@@ -88,7 +88,7 @@ The first should return addresses and an RRSIG. The second must fail, because `d
 
 ## What DNSSEC does not do
 
-DNSSEC signs answers. It does not encrypt questions, and it does not stop a network from blocking an IP address. A resolver that validates correctly will still fail to reach a host that the local network drops, and it will still show your ISP which authoritative servers you asked.
+DNSSEC signs answers. It does not encrypt questions, and it does not stop a network from blocking an IP address. A resolver that validates correctly will still fail to reach a host that [the local network drops](/posts/dea153d1/), and it will still show your ISP which authoritative servers you asked.
 
 | Mechanism | Hides the query from your ISP | Detects tampering | Blocks a domain |
 |---|---|---|---|
@@ -97,7 +97,7 @@ DNSSEC signs answers. It does not encrypt questions, and it does not stop a netw
 | DNS over TLS to an upstream | yes, from the network | yes | no |
 | Local blocklist in Unbound | no | no | yes |
 
-That table is the honest version of the privacy pitch. If your threat model includes the local network, you need an encrypted transport to an upstream you trust, which reintroduces the jurisdiction problem you were trying to escape. If your threat model is a vendor withdrawing a service, a local recursive resolver is the direct fix.
+That table is the honest version of the privacy pitch. If your threat model includes the local network, you need an encrypted transport to an upstream you trust, which reintroduces the [jurisdiction problem](/posts/f99bb8df/) you were trying to escape. If your threat model is a vendor withdrawing a service, a local recursive resolver is the direct fix.
 
 ## The forwarder on your router is not a resolver
 

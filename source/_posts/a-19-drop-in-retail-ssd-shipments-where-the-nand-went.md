@@ -27,7 +27,7 @@ Two numbers moving in opposite directions is the whole story. Unit shipments dow
 | Branded consumer drives sold through retail | OEM drives bundled into prebuilt PCs |
 | Unit count, not revenue or bytes | NAND wafer output |
 
-That right-hand column is where the explanation lives. A fab does not care whether a wafer becomes a client drive or an [enterprise drive](/posts/a5e25fde/). It cares about dollars per wafer, and enterprise drives have carried a better margin for several quarters. When a fab reallocates capacity toward a customer who signs a twelve-month contract, the retail channel does not get a smaller allocation because demand fell. It gets a smaller allocation because it lost the bidding.
+That right-hand column is where the explanation lives. A fab does not care whether a wafer becomes a client drive or an [enterprise drive](/posts/a5e25fde/). It cares about dollars per wafer, and enterprise drives have carried a better margin for several quarters. When a fab reallocates capacity toward a customer who signs a [twelve-month contract](/posts/79ed6440/), the retail channel does not get a smaller allocation because demand fell. It gets a smaller allocation because it lost the bidding.
 
 Which reframes the causality. The 19% is not primarily a demand number. It is the visible end of an allocation decision, and the demand weakness TrendForce cites is partly a consequence of the price that allocation produced.
 
