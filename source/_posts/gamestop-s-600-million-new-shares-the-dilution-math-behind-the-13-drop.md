@@ -50,7 +50,7 @@ for price in (20, 30, 40, 50):
     print(f"at ${price}: raises ${proceeds/1e9:.1f}B, EPS ${eps:.2f}")
 ```
 
-With $150 million of annual net income and the full 600 million shares sold, earnings per share falls by more than half regardless of price. The price only changes how much cash arrives. That is the part worth internalising: dilution is a claim on future earnings, and the cash raised is a separate question about whether management can earn more with it than the shares cost.
+With $150 million of annual net income and the full 600 million shares sold, earnings per share falls by more than half regardless of price. The price only changes how much cash arrives. That is the part worth internalising: dilution is a claim on [future earnings](/posts/f11b1962/), and the cash raised is a separate question about whether management can earn more with it than the shares cost.
 
 If the company raises $18 billion at $30 and earns 5% on it, that is $900 million a year before tax, which would more than cover the dilution at any plausible current earnings level. If it spends the money on a bid for a larger retailer at a full price, the return is whatever eBay's future cash flows are, minus the premium.
 

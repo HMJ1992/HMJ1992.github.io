@@ -19,7 +19,7 @@ The rest of this note is about the plumbing between a working kernel driver and 
 
 ## The device has two doors and they are not the same door
 
-The kernel presents the NPU as a DRM accelerator device. The module is amdxdna, the node is /dev/accel/accel0, and firmware is loaded when the device probes. That path is what `flm validate` reads, and it is the path the kernel documentation describes under the accel subsystem.
+The kernel presents the NPU as [a DRM accelerator device](/posts/ec1b1897/). The module is amdxdna, the node is /dev/accel/accel0, and firmware is loaded when the device probes. That path is what `flm validate` reads, and it is the path the kernel documentation describes under the accel subsystem.
 
 `flm run` does not go through that node. It goes through XRT, which is a separate userspace stack with its own plugin for the amdxdna driver. The project's Linux guide states the consequence plainly: validation uses the kernel DRM device directly, while running a model uses XRT, so a passing validation does not guarantee that XRT can open device index 0. That single sentence explains the most common report on the issue tracker, which is a model that lists correctly and then dies with no such device with index 0.
 

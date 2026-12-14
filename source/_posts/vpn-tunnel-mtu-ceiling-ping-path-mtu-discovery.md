@@ -15,7 +15,7 @@ abbrlink: "f81fd1b7"
 
 A VPN tunnel that stalls on large transfers is usually not losing packets at random; it is carrying packets larger than one link inside the tunnel can forward, and the ICMP message that would explain this never reaches the sender.
 
-Path MTU discovery (PMTUD) is supposed to prevent that. An endpoint sets the Don't Fragment (DF) bit, a router that cannot forward the datagram without fragmenting it returns an ICMP "fragmentation needed" message, and the sender lowers its datagram size. When that ICMP message is dropped by a firewall in the middle, PMTUD blackholes: the sender keeps assuming the large size, the packet keeps being discarded, small packets go through fine, and the symptom looks exactly like bad-loss congestion. The fix is mechanical. Sweep payload sizes with DF set to find the real ceiling, then pin it permanently on the interface so every flow — not just the one that recovered — uses a size that fits.
+Path MTU discovery (PMTUD) is supposed to prevent that. An endpoint sets the Don't Fragment (DF) bit, a router that cannot forward the datagram without fragmenting it returns an ICMP "fragmentation needed" message, and the sender lowers its datagram size. When that ICMP message is dropped by a firewall in the middle, [PMTUD blackholes](/posts/f0718bb9/): the sender keeps assuming the large size, the packet keeps being discarded, small packets go through fine, and the symptom looks exactly like bad-loss congestion. The fix is mechanical. Sweep payload sizes with DF set to find the real ceiling, then pin it permanently on the interface so every flow — not just the one that recovered — uses a size that fits.
 
 ## Why tunnels expose MTU mismatches
 
@@ -60,7 +60,7 @@ echo "largest working payload: $lo (IP datagram $((lo+28)))"
 
 This converges in about eleven probes across the usual 1400-byte range. Note the 28: 20 bytes of IPv4 header plus 8 bytes of ICMP header. Repeat with `-6` on an IPv6 path, where the IP header is 40 bytes and the ICMPv6 header is 8, so the datagram size is the payload plus 48.
 
-For the usual short-payload links, the working values are the ones already standardized: RFC 1191 discards old defaults and by RFC 4821 the conventional pair is 1500 for Ethernet and 576 for the IPv4 minimum. Table 7-1 of RFC 1191 contains a compact summary of common MTUs, which is what the two-number check above is effectively reproducing. Setting an MTU of 1500 over a link whose true minus-encapsulation size is 1420 is the classic mismatch. Setting 1420 when 1420 works leaves throughput on the table.
+For the usual short-payload links, the working values are the ones already standardized: RFC 1191 discards old defaults and by RFC 4821 the conventional pair is 1500 for Ethernet and 576 for the IPv4 minimum. Table 7-1 of RFC 1191 contains a compact summary of common MTUs, which is what the two-number check above is effectively reproducing. Setting an MTU of 1500 over a link whose true minus-encapsulation size is 1420 is the [classic mismatch](/posts/dea153d1/). Setting 1420 when 1420 works leaves throughput on the table.
 
 A table makes the relationships explicit. Pick the row that matches what the tunnel probe found:
 

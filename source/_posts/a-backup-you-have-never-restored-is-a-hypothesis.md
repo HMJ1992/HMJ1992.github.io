@@ -15,7 +15,7 @@ abbrlink: 123e7830
 
 A backup job that reports success proves only that bytes were written somewhere. The only claim that survives contact with an outage is a restore you have performed and timed, on a machine that did not host the original — and if that drill is not scheduled, it will not happen.
 
-Noted.lol published a review of Arkeep this week, a self-hosted backup tool, and the review did the thing most reviews skip: it ran a local restore, forced a deliberate failure, and checked the tool's Prometheus metrics. That combination is the right test. A backup product that cannot tell you it failed is a log file with optimistic wording.
+Noted.lol published a review of Arkeep this week, a self-hosted backup tool, and the review did the thing most reviews skip: it ran a local restore, forced a deliberate failure, and checked the tool's Prometheus metrics. That combination is the right test. A backup product that cannot tell you it failed is [a log file](/posts/965693e8/) with optimistic wording.
 
 ## Four levels of proof
 

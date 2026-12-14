@@ -13,7 +13,7 @@ abbrlink: 56d73ad5
 ---
 *
 
-Every live infinite approval is an unauthenticated key to your balance. Enumerate approvals, rank them by contract age, owner type and TVL at risk, and revoke everything you are not actively using. This is a 20-minute job that removes most of the tail risk from ordinary DeFi use.
+Every live [infinite approval](/posts/873292b4/) is an unauthenticated key to your balance. Enumerate approvals, rank them by contract age, owner type and TVL at risk, and revoke everything you are not actively using. This is a 20-minute job that removes most of the tail risk from ordinary DeFi use.
 
 ## Enumerate
 

@@ -42,7 +42,7 @@ The trade-off is honest and worth stating plainly:
 | Failure mode | Vendor outage | Your server, your problem |
 | Break-glass access | Vendor support | Your backup |
 
-If losing access to your passwords because you forgot to renew a VPS sounds worse
+If [losing access to your passwords](/posts/79ed6440/) because you forgot to renew a VPS sounds worse
 than paying $10 a year, self-hosting is the wrong choice. If you want the vault to
 live on hardware you control and you are willing to run a backup, it is excellent.
 

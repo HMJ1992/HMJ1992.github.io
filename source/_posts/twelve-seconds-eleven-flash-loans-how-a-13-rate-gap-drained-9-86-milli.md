@@ -72,7 +72,7 @@ Read that sequence without the benefit of hindsight and it is not obviously negl
 
 The asymmetry is the lesson, and it generalises past this incident. Any acknowledged finding whose blast radius is "the whole TVL" needs a compensating control, not a judgement call. A cap on how far the live rate may deviate from the epoch rate before the swap path halts would have turned a $9.86 million loss into a paused market for one epoch.
 
-There is a second-order version of this that is easier to miss. The auditor wrote down a number, "low intra-epoch value differentials", and that number was an estimate of typical movement made from historical data. Estimates of typical movement are exactly the wrong input for a bound on catastrophic movement, because the distribution of rate gaps on a stake pool is not symmetric: the ordinary case is a few basis points and the tail case is whatever an attacker with an $18 million flash loan decides it should be. Sizing a control by the median is how a protocol ends up with no control at all.
+There is a second-order version of this that is easier to miss. The auditor wrote down a number, "low intra-epoch value differentials", and that number was an estimate of typical movement made from historical data. Estimates of typical movement are exactly the wrong input for a bound on catastrophic movement, because the distribution of rate gaps on a stake pool is not symmetric: the ordinary case is a few basis points and the tail case is whatever an [attacker with an $18 million flash loan](/posts/5b0f7f6a/) decides it should be. Sizing a control by the median is how a protocol ends up with no control at all.
 
 ## The check you can run on your own protocol today
 

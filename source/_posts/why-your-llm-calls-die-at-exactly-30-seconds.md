@@ -17,7 +17,7 @@ Most OpenAI-compatible SDKs ship with a 30-second default read timeout and no re
 
 ## The symptom
 
-You log a request, it takes 31 seconds, and you get `APITimeoutError` or `ReadTimeout`. Then a retry succeeds in 4 seconds. You conclude the provider is unstable. It usually isn't: the p99 latency for a 2,000-token completion at 40 tokens/second is 50 seconds, so a 30-second ceiling truncates the tail by construction.
+You log a request, it takes 31 seconds, and you get `APITimeoutError` or `ReadTimeout`. Then a retry succeeds in 4 seconds. You conclude [the provider is unstable](/posts/5c1599ee/). It usually isn't: the p99 latency for a 2,000-token completion at 40 tokens/second is 50 seconds, so a 30-second ceiling truncates the tail by construction.
 
 The maths is boring and decisive. At 40 tok/s:
 
@@ -113,7 +113,7 @@ Also bound `max_tokens`. A runaway generation hits neither the timeout nor the t
 Triage in this order, each ruling out one layer:
 
 1. `time_to_first_byte` alone is long → connection or queueing, not generation
-2. TTFB normal, throughput low → [provider-side throttling](/posts/5a7b3c21/); check 429 rate
+2. [TTFB normal](/posts/029dd73b/), throughput low → [provider-side throttling](/posts/5a7b3c21/); check 429 rate
 3. Both normal, occasional total failure → DNS or proxy; check resolution time per request
 4. Fails only on the first request of a process → TLS handshake cost, not timeout
 

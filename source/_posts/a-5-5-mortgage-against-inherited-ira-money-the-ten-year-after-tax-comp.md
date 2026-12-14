@@ -47,7 +47,7 @@ An inherited IRA from a non-spouse decedent generally has to be emptied within t
 
 The third row is the one that rarely gets modelled and often wins. Paying down $100,000 in year one and the rest as distributions happen naturally reduces the interest bill without spiking a single year's income. The mortgage becomes a smaller, cheaper obligation rather than a binary.
 
-The second row has a trap that deserves naming. Keeping a 5.5% mortgage while holding a portfolio is [a leveraged bet](/posts/ab35df90/) that the portfolio beats 5.5% after tax over ten years. That bet has historically paid, and it has not paid in every decade. The guaranteed 5.5% is a risk-free rate, and risk-free rates above 5% are rare enough that they deserve respect.
+The second row has a trap that deserves naming. Keeping a 5.5% mortgage while [holding a portfolio](/posts/9d2c5e18/) is [a leveraged bet](/posts/ab35df90/) that the portfolio beats 5.5% after tax over ten years. That bet has historically paid, and it has not paid in every decade. The guaranteed 5.5% is a risk-free rate, and [risk-free rates above 5%](/posts/f65fdc25/) are rare enough that they deserve respect.
 
 There is also a liquidity argument on the other side that gets overstated. Retiring the mortgage converts a liquid asset into home equity, and home equity is the least liquid thing in most balance sheets. At 55 with an inherited account, the flexibility of the IRA is worth something real, and emptying a third of it into a house is a decision you cannot reverse cheaply if the roof, the job or a family situation changes.
 

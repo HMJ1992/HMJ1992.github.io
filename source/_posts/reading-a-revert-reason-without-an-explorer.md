@@ -80,7 +80,7 @@ Run `eth_call` with the real sender and real calldata in the send path. On rever
 
 ## What to keep in the logs
 
-Block, selector, decoded reason, and the fee ratio at failure. The decoded reason alone is useless for a trend; with the block you can tell whether a contract change preceded the spike.
+Block, selector, decoded reason, and [the fee ratio at failure](/posts/59ee7c04/). The decoded reason alone is useless for a trend; with the block you can tell whether a contract change preceded the spike.
 
 ## FAQ
 

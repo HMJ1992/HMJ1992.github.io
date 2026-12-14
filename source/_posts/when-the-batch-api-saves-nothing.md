@@ -48,7 +48,7 @@ Without that `assert`, silent holes appear where a batch item expired and nothin
 
 Backfills of historical rows, nightly re-summarisation, bulk classification of a static corpus, [evaluation runs over a fixed set](/posts/dc7052ae/). All have a human to notice a day's delay and a natural retry window.
 
-Realtime belongs to: synchronous user requests, anything a second request depends on, and jobs under roughly 500k tokens where the dollar saving is smaller than the review cost.
+Realtime belongs to: synchronous user requests, anything a second request depends on, and jobs under roughly 500k tokens where [the dollar saving](/posts/347ebab6/) is smaller than the review cost.
 
 ## Operational guardrails if you do batch
 

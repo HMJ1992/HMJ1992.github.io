@@ -13,7 +13,7 @@ abbrlink: f5fee6c6
 ---
 *
 
-3-2-1 means three copies, two media, one offsite. Restic to B2 covers the offsite leg with client-side encryption and cheap storage; two local copies on different media cover the rest. The plan fails at the restore drill, not at the upload — so the drill is the deliverable.
+3-2-1 means three copies, two media, one offsite. Restic to B2 covers the offsite leg with client-side encryption and cheap storage; two local copies on different media cover the rest. The plan fails at the restore drill, not at the upload — so [the drill is the deliverable](/posts/123e7830/).
 
 ## The shape
 

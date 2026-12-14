@@ -17,7 +17,7 @@ abbrlink: 1d01a761
 
 
 
-Pay for performance-based, vendor-specific certifications that map to job postings you actually want, and skip the multiple-choice trivia unless an employer or contract explicitly requires it. The RHCSA and CKA reward hands-on skill and show up in real hiring filters; the AWS Solutions Architect – Associate is cheap enough to be worth it as a resume keyword; CompTIA and Cisco associate-level exams are mostly a tax on people who haven't picked a direction yet.
+Pay for performance-based, vendor-specific certifications that map to job postings you actually want, and skip the multiple-choice trivia unless an employer or contract explicitly requires it. The RHCSA and CKA reward hands-on skill and show up in [real hiring filters](/posts/6ef2549d/); the AWS Solutions Architect – Associate is cheap enough to be worth it as a resume keyword; CompTIA and Cisco associate-level exams are mostly a tax on people who haven't picked a direction yet.
 
 The accounting that matters: what each cert costs, what it demands to keep, and what the market actually does with it.
 

@@ -15,7 +15,7 @@ abbrlink: "dea153d1"
 
 
 
-If your VPN tunnel carries small packets fine but stalls on large ones, you almost certainly have a path MTU black hole hiding behind a TCP MSS clamp on the outer tunnel, and you fix it by measuring the real payload ceiling and then setting a per-interface MTU plus an MSS clamp on the inner link.
+If your VPN tunnel carries small packets fine but stalls on large ones, you almost certainly have a [path MTU black hole](/posts/f0718bb9/) hiding behind a TCP MSS clamp on the outer tunnel, and you fix it by [measuring the real payload ceiling](/posts/f81fd1b7/) and then setting a per-interface MTU plus an MSS clamp on the inner link.
 
 TCP MSS clamping is a negotiation trick, not a fix. It rewrites the MSS field in SYN packets so the two TCP endpoints agree on a smaller segment size than the path could carry. That works for TCP. It does nothing for the outer encapsulation overhead, nothing for UDP, nothing for ICMP, and nothing for the case where the clamp is applied at the wrong layer. What survives is a path where TCP happens to be sized correctly and everything else walks into a black hole. The signature shows up on a WireGuard link where SSH sessions are perfect and `git clone` over HTTPS hangs at random, with the clamp on the wrong interface.
 

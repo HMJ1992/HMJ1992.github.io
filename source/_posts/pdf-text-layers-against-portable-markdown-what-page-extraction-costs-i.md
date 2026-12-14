@@ -13,7 +13,7 @@ abbrlink: "80b84253"
 ---
 *
 
-A PDF is a print format with a text layer bolted on; a Portable Markdown file is text with its layout attached. For anything feeding a model, the second one removes an extraction step that costs tokens, reordering, and silent failure on scanned pages. The format is young — its viewer needs WebAssembly — so use it where you control the source, not where you receive documents from strangers.
+A PDF is a print format with a text layer bolted on; a Portable Markdown file is text with its layout attached. For anything feeding a model, the second one removes an extraction step that [costs tokens, reordering](/posts/5a2dad84/), and silent failure on scanned pages. The format is young — its viewer needs WebAssembly — so use it where you control the source, not where you receive documents from strangers.
 
 Portable Markdown surfaced on Hacker News this week with a single claim worth testing: one file that reads as text and prints as pages. A `.pmd` file is Markdown plus a small CSS subset, with fonts and images embedded as base64 or as text sections, and a layout model specified in whole numbers so that the same file breaks into the same lines and pages on every machine. It can also emit a tagged PDF with outline, links, form fields and notes.
 
@@ -30,7 +30,7 @@ Take a 20-page report, 500 words a page, two columns. Extraction from the text l
 | HTML | Boilerplate strip | Navigation, cookie banners, footers | No |
 | Portable Markdown | Read the text section | Style and asset sections, which you skip | Yes, by specification |
 
-The overhead column is the one that bites. A footer of twelve words on twenty pages is 240 words of noise that appears nowhere in the source document but lands in your context window, and it lands between the sentences you care about, which is worse than at the end.
+The overhead column is the one that bites. A footer of twelve words on twenty pages is 240 words of noise that appears nowhere in the source document but [lands in your context window](/posts/010d3dd1/), and it lands between the sentences you care about, which is worse than at the end.
 
 ## Measuring it on your own corpus instead of trusting a table
 

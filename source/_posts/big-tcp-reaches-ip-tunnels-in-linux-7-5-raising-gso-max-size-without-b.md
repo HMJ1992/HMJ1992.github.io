@@ -40,7 +40,7 @@ This is the part that gets misread. BIG TCP does not put a 64 KB packet on an Et
 
 The receive side does the mirror image: the NIC or the driver aggregates incoming segments into a large GRO unit, and the stack processes one skb instead of forty-four. Fewer trips through the networking stack per byte is the entire performance gain.
 
-What that means for you: path MTU discovery, MSS clamping and any middlebox that mangles fragments behave exactly as before. If you have a working tunnel today, enabling BIG TCP does not create a black hole. If you have a broken one, it will not fix it either.
+What that means for you: [path MTU discovery](/posts/1991ac58/), MSS clamping and any middlebox that mangles fragments behave exactly as before. If you have a working tunnel today, enabling BIG TCP does not create a black hole. If you have a broken one, it will not fix it either.
 
 ## Turn it on and prove it
 

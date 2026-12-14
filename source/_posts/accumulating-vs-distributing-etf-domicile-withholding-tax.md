@@ -23,7 +23,7 @@ The mechanics are simple once you separate two things people routinely conflate:
 
 ## The two withholding layers, and which one you actually control
 
-Layer one is fund-level. An Irish-domiciled ETF holding US equities receives US dividends. Under the US-Ireland treaty, the fund is treated as the beneficial owner in most cases and suffers 15% US withholding on those dividends rather than the 30% statutory default for foreign persons. That 15% is gone before the ETF's net asset value is struck. You cannot recover it, regardless of your own residency, unless your own treaty position with the US happens to be better and the fund structure passes through a credit, which most don't.
+Layer one is fund-level. An Irish-domiciled ETF holding US equities receives US dividends. Under the [US-Ireland treaty](/posts/38ee7644/), the fund is treated as the beneficial owner in most cases and suffers 15% US withholding on those dividends rather than the 30% statutory default for foreign persons. That 15% is gone before the ETF's net asset value is struck. You cannot recover it, regardless of your own residency, unless your own treaty position with the US happens to be better and the fund structure passes through a credit, which most don't.
 
 Layer two is investor-level. This exists only when the fund pays out a distribution. A US-domiciled ETF distributing US-source dividends to a non-US investor triggers withholding under IRC 1441-1443 at 30%, reduced by treaty. A German investor claiming treaty benefits gets 15% on dividends. A UK investor gets 15%. A Canadian investor gets 15%. A resident of a country with no dividend article, or one who fails to file the right W-8BEN, gets 30%.
 

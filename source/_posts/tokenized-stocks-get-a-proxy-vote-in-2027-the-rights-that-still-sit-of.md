@@ -32,7 +32,7 @@ Ownership of a stock is not one thing. It is a set of claims, and different part
 | Tender and dissenters' rights | Beneficial owner | Corporate actions are the hard case |
 | Legal standing | Holder of record at the transfer agent | Unchanged by a token |
 
-The bottom row is why this matters. A token issued against a share held in custody gives you an economic claim on the custodian, not a legal relationship with the issuer. You cannot attend a meeting, you cannot sue for books and records, and you cannot vote unless someone builds a pipe from your token balance to the issuer's tabulator. That pipe is what DTCC and Broadridge are building.
+The bottom row is why this matters. A token issued against a share held in custody gives you an [economic claim on the custodian](/posts/38ee7644/), not a legal relationship with the issuer. You cannot attend a meeting, you cannot sue for books and records, and you cannot vote unless someone builds a pipe from your token balance to the issuer's tabulator. That pipe is what DTCC and Broadridge are building.
 
 ## The record date is the whole game
 

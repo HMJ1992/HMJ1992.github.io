@@ -30,7 +30,7 @@ A 90 W draw at 78% pulls 115 W from the wall; at 88% it pulls 102 W. Thirteen wa
 
 ## Sizing for a homelab
 
-Match the unit to twice the *sustained* load, not the peak. A 90 W server wants 200–250 W, where it idles at 36–45% — near the efficient band and with headroom for spin-up spikes.
+Match the unit to twice the *sustained* load, not the peak. A [90 W server](/posts/122b1095/) wants 200–250 W, where it idles at 36–45% — near the efficient band and with headroom for spin-up spikes.
 
 | Sustained | Peak | Right size |
 |---|---|---|
