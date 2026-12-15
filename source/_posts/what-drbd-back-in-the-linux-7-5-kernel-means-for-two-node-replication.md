@@ -163,3 +163,25 @@ Run the capture block on both nodes now, before the kernel package arrives, and 
 - [The DRBD 9 User Guide, LINBIT](https://linbit.com/drbd-user-guide/drbd-guide-9_0-en/)
 - [LINBIT drbd-utils repository](https://github.com/LINBIT/drbd-utils)
 - [CONFIG_BLK_DEV_DRBD in the Linux kernel Kconfig](https://github.com/torvalds/linux/blob/master/drivers/block/drbd/Kconfig)
+
+## FAQ
+
+**What is the main difference between the in-tree DRBD module and the out-of-tree module?**
+
+The in-tree module ships with a distribution kernel but stopped tracking upstream DRBD over a decade ago, staying near the DRBD 8 era. LINBIT kept developing DRBD 9 out of tree, which is why most DRBD 9 deployments load a module built against the running kernel through DKMS or a vendor package. Linux 7.5 narrows that gap by bringing DRBD 9.x compatibility, a TCP transport and DAX/PMEM metadata access into the mainline block tree.
+
+**How do I check which DRBD module the kernel is actually loading?**
+
+Run `modinfo -F filename drbd` on each node before the kernel upgrade, then run it again after. A different file path means you are running different code than you planned for. This matters because a distribution can ship both an in-tree module and an out-of-tree kmod package, and which one loads depends on package ordering, modprobe aliases and initramfs contents.
+
+**Which DRBD protocol should a two-node setup use?**
+
+Protocol C is the DRBD default and fits LAN pairs and the usual HA default. Both nodes write to disk before a write is acknowledged, so no acknowledged write is lost, but writes stall while the peer is unreachable and each synchronous write costs at least one network round trip. On a 1 ms RTT link that is roughly 1 ms of added latency per write. Protocol A or B is often the better trade for stretched pairs.
+
+**How do I recover from DRBD split brain?**
+
+Pick the node whose data you want to keep. On the node whose changes you are discarding, run `drbdadm disconnect r0`, then `drbdadm secondary r0`, then `drbdadm connect --discard-my-data r0`; on the surviving Primary, run `drbdadm connect r0`. The discarded side rolls back its local changes and receives the surviving side's modifications rather than being forced through a full device resync. Do not skip the demotion step, and do not use `--discard-my-data` on the node you intend to keep.
+
+**Why does `cat /proc/drbd` no longer show useful status?**
+
+The DRBD 9 user guide marks `cat /proc/drbd` as deprecated for status information. Use `drbdadm status r0` and the state subcommands instead, which report connection state, disk state and replication state for each peer. A healthy connected pair reports `Established` for the connection and `UpToDate` for the local and peer disks.

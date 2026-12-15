@@ -48,7 +48,7 @@ Duration is the only thing that matters here, and it is measurable per rung. The
 | 10-year | ~8.5 | −2.13% | −4.25% | −6.38% |
 | 30-year | ~17.0 | −4.25% | −8.50% | −12.75% |
 
-The arithmetic is linear and it understates losses on the long end, because convexity works against you when yields rise but the first-order duration term dominates for moves this size. What the table is really showing is the asymmetry of the decision. If you are right about two more hikes, the 30-year rung costs you roughly 8.5% of principal before you collect a coupon. If you are wrong and the committee stops, you give up carry on the short end.
+The arithmetic is linear and it understates losses [on the long end](/posts/9cf6f44b/), because convexity works against you when yields rise but the first-order duration term dominates for moves this size. What the table is really showing is the asymmetry of the decision. If you are right about two more hikes, the 30-year rung costs you roughly 8.5% of principal before you collect a coupon. If you are wrong and the committee stops, you give up carry on the short end.
 
 ```python
 # Derived. Replace duration and yield with the actual security's figures.
