@@ -16,7 +16,7 @@ abbrlink: "9cf6f44b"
 
 Tags are the mechanism Tailscale provides for giving a non-user device its own identity, and once a fleet of remote development boxes is tagged by role, the access policy stops being "admins can reach everything" and becomes a small number of explicit port grants.
 
-The workflow is mechanical: define tags and their owners in the `tagOwners` section of the tailnet policy file, apply those tags at enrollment with an auth key or the `tailscale up --advertise-tags` flag, then write `acls` (or the newer `grants`) that reference the tags as sources and destinations. The awkward parts show up afterward, when a box that used to belong to a person becomes a service identity: user-based authentication disappears, SSH rules change, and some of the conveniences of owning every machine go with it.
+The workflow is mechanical: define tags and their owners in the `tagOwners` section of the tailnet policy file, apply those tags at enrollment with an auth key or the `tailscale up --advertise-tags` flag, then write `acls` (or the newer `grants`) that reference the tags as sources and destinations. The awkward parts show up afterward, when a box that used to belong to a person becomes a service identity: user-based authentication disappears, [SSH rules change](/posts/3e03d385/), and some of the conveniences of owning every machine go with it.
 
 ## How tag identity actually works
 

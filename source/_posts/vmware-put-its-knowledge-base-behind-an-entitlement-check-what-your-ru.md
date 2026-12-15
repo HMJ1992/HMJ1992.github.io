@@ -17,7 +17,7 @@ If your runbook cites a knowledge base article you cannot open, the runbook is b
 
 Ars Technica reported this week that Broadcom now requires authenticated, entitlement-verified logins to read VMware Knowledge Base articles. Users on r/vmware describe being able to see only articles matching their product entitlements and being unable to search the wider KB. Broadcom's statement to Ars frames it as security: the change is meant to prevent unrestricted access to sensitive technical documentation in what the spokesperson called the era of AI-accelerated security breaches.
 
-The stated justification is worth taking seriously on its own terms. A KB article that names an unpatched flaw, a default credential or an internal endpoint is a reconnaissance document, and there is a real argument for gating it. The problem is what gets gated along with it.
+The stated justification is worth taking seriously on its own terms. A KB article that names an [unpatched flaw](/posts/2f50482d/), a default credential or an internal endpoint is a reconnaissance document, and there is a real argument for gating it. The problem is what gets gated along with it.
 
 ## What you lose and what you keep
 

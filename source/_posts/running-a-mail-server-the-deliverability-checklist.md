@@ -47,7 +47,7 @@ Start at `p=none` with a `rua` address, read the aggregate reports for two weeks
 
 ## The IP problem
 
-A residential IP is heavily penalised and often blocked outright on port 25 by the ISP. A cheap VPS with a clean, dedicated IPv4 is the right base. Check the IP against the Spamhaus blocklist before buying and again monthly.
+A residential IP is heavily penalised and often blocked outright on port 25 by the ISP. A cheap VPS with a clean, dedicated IPv4 is the right base. Check the IP against [the Spamhaus blocklist](/posts/2f50482d/) before buying and again monthly.
 
 ## Warm-up
 

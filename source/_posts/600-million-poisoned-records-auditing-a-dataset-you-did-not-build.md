@@ -19,7 +19,7 @@ Sogen Handa told Tom's Hardware this week that he generated roughly 600 million 
 
 ## What 600 million records costs to make
 
-The campaign is only interesting because it is affordable. Take a record as 150 to 250 tokens of synthetic text. At 200 tokens, 600 million rows is 120 billion tokens. At a bulk API price of 15 cents per million input tokens and 60 cents per million output, generating that volume costs somewhere in the low five figures. Generating it once, at low quality, with a smaller local model, costs less than the electricity.
+The campaign is only interesting because it is affordable. Take a record as 150 to 250 tokens of synthetic text. At 200 tokens, 600 million rows is 120 billion tokens. At a [bulk API price](/posts/5a2dad84/) of 15 cents per million input tokens and 60 cents per million output, generating that volume costs somewhere in the low five figures. Generating it once, at low quality, with a smaller local model, costs less than the electricity.
 
 | Item | Value | Note |
 |---|---|---|

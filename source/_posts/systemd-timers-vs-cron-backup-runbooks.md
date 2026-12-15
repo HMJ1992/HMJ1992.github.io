@@ -87,7 +87,7 @@ Install and enable with `systemctl daemon-reload && systemctl enable --now nas-b
 
 ## Failure tracking with OnFailure
 
-`OnFailure=nas-backup-failed.service` starts another unit when the backup exits nonzero or times out. That unit can be a simple alert:
+`OnFailure=nas-backup-failed.service` starts another unit when the backup [exits nonzero or times out](/posts/7d141026/). That unit can be a simple alert:
 
 ```ini
 # /etc/systemd/system/nas-backup-failed.service

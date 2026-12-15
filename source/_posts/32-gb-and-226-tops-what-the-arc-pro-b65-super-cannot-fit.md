@@ -79,7 +79,7 @@ vllm serve Qwen/Qwen2.5-32B-Instruct-AWQ \
 
 The card is designed to be pooled, up to four per system, and 4 × 32 GB = 128 GB is enough to hold a 70B at 4-bit with room for a long context. What you get for that is capacity, not throughput.
 
-Tensor parallelism splits every layer across cards, so every token requires an all-reduce between them. PCIe Gen5 x16 is fast in bandwidth terms and slow in latency terms compared with NVLink, and decode is latency-bound. Expect prefill to scale close to linearly and decode to scale at maybe 2 to 2.5 times on four cards for a model that fits on one. The honest use of four cards is the model that does not fit on one.
+Tensor parallelism splits every layer across cards, so every token requires an all-reduce between them. PCIe Gen5 x16 is fast in bandwidth terms and slow in latency terms compared with NVLink, and decode is latency-bound. Expect prefill to scale close to linearly and decode to scale at maybe 2 to 2.5 times on [four cards for a model](/posts/b36e6437/) that fits on one. The honest use of four cards is the model that does not fit on one.
 
 ## The power and the price of the last 15 percent
 

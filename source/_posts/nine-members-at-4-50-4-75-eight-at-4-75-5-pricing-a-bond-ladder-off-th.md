@@ -82,7 +82,7 @@ for balance in (25_000, 100_000, 500_000):
     print(f"${balance:>7,} -> ${balance * 0.0025:>8,.0f}/yr per 25 bp")
 ```
 
-Two more hikes on a $100,000 margin balance is $500 a year of additional interest, which is more than the coupon difference between adjacent rungs on most ladders. If you are financing a position, the financing cost is the higher-order term and it is the one that responds immediately.
+Two more hikes on a $100,000 margin balance is $500 a year of additional interest, which is more than the coupon difference between adjacent rungs on most ladders. If you are financing a position, the financing cost is [the higher-order term](/posts/d62a45fa/) and it is the one that responds immediately.
 
 ## What to do before the January meeting
 

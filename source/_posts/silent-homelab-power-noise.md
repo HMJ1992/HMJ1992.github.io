@@ -89,7 +89,7 @@ workload. The R730 is cheap to buy and expensive to run; the arithmetic flips wi
 
 ## Fix 2 — Let the disks sleep
 
-Eight 3.5" drives at 7–9 W each is 56–72 W doing nothing. `hdparm` spindown with a
+[Eight 3.5" drives](/posts/be4663ac/) at 7–9 W each is 56–72 W doing nothing. `hdparm` spindown with a
 sensible timeout, applied via udev so it survives reboots:
 
 ```bash

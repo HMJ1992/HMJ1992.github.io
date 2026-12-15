@@ -59,7 +59,7 @@ for t in ("VTI", "VXUS", "SCHD"):
     print(f"{t}: energy weight {energy_weight(t, rows):.2%}")
 ```
 
-Run it against the funds you actually own, weight the result by position size, and you have a single number: the fraction of your equity exposure that benefits from the energy pass-through. For a broad US index that number has historically sat in the low single digits, and it moves. Pull the current file rather than trusting a figure quoted in an article, including this one.
+Run it against the funds you actually own, weight the result by position size, and you have a single number: the fraction of your equity exposure that benefits from the energy pass-through. For a [broad US index](/posts/9d2c5e18/) that number has historically sat in the low single digits, and it moves. Pull the current file rather than trusting a figure quoted in an article, including this one.
 
 Two complications worth knowing before you act on the output. Sector labels are inconsistent across issuers, so an integrated oil major and an oil services company may land in different buckets. And a fund that holds no energy stocks still has energy exposure through freight and input costs in everything else it owns, which is a cost channel rather than a revenue channel.
 

@@ -98,7 +98,7 @@ kill $SMI_PID
 awk -F', ' '{s+=$2; n++} END {printf "mean draw: %.1f W over %d samples\n", s/n, n}' power.csv
 ```
 
-Discard the first and last few samples — they capture idle-to-load and load-to-idle transitions. For a 350 W card doing decode-only work, I typically see 60–75% of TDP sustained, because decode is memory-bandwidth-bound and the SMs sit partly idle. Prefill-heavy workloads push closer to TDP. This matters: if you use TDP in your cost calculation you will overstate energy cost by 25–40% for chat-style workloads.
+Discard the first and last few samples — they capture idle-to-load and load-to-idle transitions. For a 350 W card doing decode-only work, I typically see 60–75% of TDP sustained, because decode is memory-bandwidth-bound and the SMs sit partly idle. Prefill-heavy workloads push closer to TDP. This matters: if you use TDP in your cost calculation you will [overstate energy cost](/posts/dad30d21/) by 25–40% for chat-style workloads.
 
 For multi-GPU, sum `power.draw` across devices. For datacenter parts with NVLink, remember that the interconnect draws power too and is not always attributed to the GPU's own sensor.
 

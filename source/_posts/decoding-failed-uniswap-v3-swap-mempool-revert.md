@@ -68,7 +68,7 @@ Read the trace from the outside in. The outermost frame is the router call. The 
 
 ## Pinning state with eth_call
 
-`debug_traceTransaction` replays the original transaction with the original gas. To test counterfactuals — "would this have succeeded with a 1% higher slippage bound?" — you need `eth_call` against the exact block, with the exact pre-state. Use the block number of the failed transaction minus one, or use the block itself with `stateOverride` if your provider supports it.
+`debug_traceTransaction` replays the original transaction with the original gas. To test counterfactuals — "would this have succeeded with a 1% higher slippage bound?" — you need `eth_call` against the exact block, with the [exact pre-state](/posts/b7de1e45/). Use the block number of the failed transaction minus one, or use the block itself with `stateOverride` if your provider supports it.
 
 ```bash
 # Re-run the same calldata against the parent block state

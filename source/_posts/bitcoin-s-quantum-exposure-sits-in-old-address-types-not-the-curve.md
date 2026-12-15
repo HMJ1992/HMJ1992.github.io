@@ -36,7 +36,7 @@ Taproot is the row people get wrong. The output key is a tweaked public key, not
 
 ## The $414 million that moved
 
-The Block reported this week that about $414 million of the earliest mined bitcoin began moving for the first time, with researchers attributing most of the transfers to a single early miner rather than to Satoshi Nakamoto. Those coins were mined into P2PK outputs, which means their public keys have been visible on chain for fifteen years.
+The Block reported this week that about $414 million of the [earliest mined bitcoin began moving](/posts/0cbd2185/) for the first time, with researchers attributing most of the transfers to a single early miner rather than to Satoshi Nakamoto. Those coins were mined into P2PK outputs, which means their public keys have been visible on chain for fifteen years.
 
 Here is the part that reads backwards until you think about it: moving those coins does not increase their exposure, it reduces it. The keys were already public. Spending them into a fresh P2PKH or P2WPKH address puts the coins behind a hash, and a hash is the one part of the stack that Shor's algorithm does not touch.
 

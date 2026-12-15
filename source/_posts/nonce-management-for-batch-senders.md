@@ -35,7 +35,7 @@ class Nonce:
             return n
 ```
 
-Seed with `"pending"` so in-flight transactions are counted, then reconcile every 30 s against `"latest"`: if onchain + broadcast > local, raise local.
+Seed with `"pending"` so [in-flight transactions](/posts/5b0f7f6a/) are counted, then reconcile every 30 s against `"latest"`: if onchain + broadcast > local, raise local.
 
 ## Recovery
 

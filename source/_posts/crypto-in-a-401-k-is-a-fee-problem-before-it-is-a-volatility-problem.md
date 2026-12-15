@@ -13,7 +13,7 @@ abbrlink: 5a8eb1d8
 ---
 *
 
-A crypto sleeve inside a 401(k) will be decided by three numbers that have nothing to do with price forecasts — the wrapper's expense ratio, the plan's per-participant recordkeeping fee, and the volatility drag on a rebalanced allocation. If those three do not leave room for a return, the allocation is a fee product with a chart attached.
+A crypto sleeve inside a 401(k) will be decided by three numbers that have nothing to do with price forecasts — the wrapper's expense ratio, the plan's per-participant recordkeeping fee, and the volatility drag on a [rebalanced allocation](/posts/9d2c5e18/). If those three do not leave room for a return, the allocation is a fee product with a chart attached.
 
 The Block reported this week that the Department of Labor cleared a regulatory path for crypto in 401(k) plans, publishing a rule that outlines the steps plan managers should take when considering alternative assets, while acknowledging volatility concerns. The rule is a process document. It tells fiduciaries to document prudence, not that the asset is prudent. Anyone whose plan adds a sleeve will be paying for that process whether or not the sleeve earns anything.
 

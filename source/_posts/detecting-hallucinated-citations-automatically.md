@@ -78,7 +78,7 @@ Ship when the existence check is above 0.95 precision. Below that, reviewers lea
 
 ## Boundary conditions
 
-Retrievals need the full text, and many publishers block automated fetch — an existence check that passes while the support check cannot fetch reports "verified" for an unread paper. Mark fetch failure as `unchecked`, never as `pass`.
+[Retrievals need the full text](/posts/80b84253/), and many publishers block automated fetch — an existence check that passes while the support check cannot fetch reports "verified" for an unread paper. Mark fetch failure as `unchecked`, never as `pass`.
 
 Multi-source claims (three papers behind one sentence) need support from any one source, not all. Splitting the sentence per source is more accurate and more work; start with the coarse version and measure how often it misfires.
 
