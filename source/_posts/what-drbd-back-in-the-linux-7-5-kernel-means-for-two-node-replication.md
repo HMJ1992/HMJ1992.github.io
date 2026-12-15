@@ -3,10 +3,8 @@ title: "What DRBD Back in the Linux 7.5 Kernel Means for Two-Node Replication"
 date: 2026-12-15 09:28:52
 updated: 2026-12-15 09:28:52
 tags:
-  - drbd
   - linux
   - storage
-  - replication
 categories:
   - Self-Hosted
 keywords: "drbd, linux, storage, replication, what drbd back in the linux 7 5 kernel means for two node replication"
