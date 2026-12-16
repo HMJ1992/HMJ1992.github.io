@@ -3,10 +3,7 @@ title: "Checking for Working CXL Memory on a Linux Host"
 date: 2026-12-16 09:28:01
 updated: 2026-12-16 09:28:01
 tags:
-  - CXL
-  - Linux kernel
-  - server memory
-  - PCIe
+  - hardware
 categories:
   - Hardware
 keywords: "CXL, Linux kernel, server memory, PCIe, checking for working cxl memory on a linux host"
