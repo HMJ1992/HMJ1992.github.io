@@ -42,7 +42,7 @@ The practical consequence is that consumer SSD pricing now tracks a market you d
 | Retail brand promotions | Retailer listings, clearance SKUs | Immediate, but only on old stock |
 | Fab capacity announcements | Supplier earnings calls | Two to four quarters to supply |
 
-None of those are forecasts. They are the inputs that decide whether the drive you want is in stock at the price you saw last month. If you are planning a build for next spring, the enterprise contract trend is the only leading indicator you can check for free, and it is published quarterly by the same firm that produced the 19% figure.
+None of those are forecasts. They are the inputs that decide whether the drive you want is in stock at the price you saw last month. If you are planning a build for next spring, the [enterprise contract trend](/posts/be4663ac/) is the only leading indicator you can check for free, and it is published quarterly by the same firm that produced the 19% figure.
 
 ## The build decision, priced per usable terabyte
 

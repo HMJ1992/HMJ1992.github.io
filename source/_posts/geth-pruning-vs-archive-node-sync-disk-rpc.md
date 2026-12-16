@@ -86,7 +86,7 @@ The sync-time gap is the headline. Snap sync pulls state snapshots rather than r
 
 ## Which RPC methods break on a pruned node
 
-This is the part that surprises people. A pruned node answers everything about the head and recent history, then falls off a cliff for old blocks. The failure mode is a JSON-RPC error — typically "missing trie node" or "historical state not available" — not a wrong answer, which is at least honest but breaks naive clients that assume any block number works.
+This is the part that surprises people. A pruned node answers everything about the head and recent history, then falls off a cliff for old blocks. The failure mode is a JSON-RPC error — typically "[missing trie node](/posts/7eec822b/)" or "historical state not available" — not a wrong answer, which is at least honest but breaks naive clients that assume any block number works.
 
 | Method | Pruned full | Archive |
 |---|---|---|

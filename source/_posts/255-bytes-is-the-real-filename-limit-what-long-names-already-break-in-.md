@@ -55,7 +55,7 @@ Run that against a media library and the output explains a class of backup failu
 
 ## Why this is a backup problem before it is a kernel problem
 
-A homelab's exposure is not the local filesystem, which is consistent. It is the second and third copies: the external drive formatted differently, the cloud bucket with its own key constraints, the encrypted container that halves the usable name length. Each hop re-encodes the name and each hop can fail.
+A homelab's exposure is not the local filesystem, which is consistent. It is the second and third copies: [the external drive formatted differently](/posts/e23df6d3/), the cloud bucket with its own key constraints, the encrypted container that halves the usable name length. Each hop re-encodes the name and each hop can fail.
 
 The practical rule is to keep the longest component in any tree under 140 bytes, which survives eCryptfs and every UTF-8 filesystem in common use. That is a naming policy, not a kernel patch, and it is enforceable today with a pre-commit check or a cron job that runs the script above and mails you the offenders.
 

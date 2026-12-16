@@ -14,7 +14,7 @@ cover: /img/covers/33b2f541.webp
 abbrlink: "33b2f541"
 ---
 
-Parsing the `x-ratelimit-remaining-tokens` and `x-ratelimit-reset-tokens` headers on every response lets an agent pipeline compute a live token budget for the current window and sleep exactly until the reset, instead of guessing with fixed exponential backoff. Fixed backoff either waits longer than necessary (wasting wall-clock latency on a pipeline that could have proceeded) or waits too little and walks straight into a 429 storm when tool-calling fan-out multiplies concurrent requests. The headers are the ground truth; backoff is a heuristic that ignores them.
+Parsing the `x-ratelimit-remaining-tokens` and `x-ratelimit-reset-tokens` headers on every response lets an agent pipeline compute a live [token budget](/posts/5a2dad84/) for the current window and sleep exactly until the reset, instead of guessing with fixed [exponential backoff](/posts/5589d21c/). Fixed backoff either waits longer than necessary (wasting wall-clock latency on a pipeline that could have proceeded) or waits too little and walks straight into a 429 storm when tool-calling fan-out multiplies concurrent requests. The headers are the ground truth; backoff is a heuristic that ignores them.
 
 The mechanics are simple. OpenAI returns rate limit information on responses, and the documented headers include the remaining request and token counts plus the time until the limit resets. A pipeline that reads those values on every call — not just on 429s — can maintain a per-minute token budget, decide whether the next request fits, and sleep precisely until the window rolls over. That is a different failure model from exponential backoff, which reacts to 429s after they happen rather than avoiding them.
 

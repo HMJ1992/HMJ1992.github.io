@@ -59,7 +59,7 @@ Week 1: 20 messages a day. Week 2: 100. Week 3: 500. Sudden volume from a new IP
 
 ## The honest cost
 
-Three to five hours setup and about [20 minutes a month](/posts/f5fee6c6/). If that is unappealing, a mail relay or a hosted mailbox with a custom domain gets 90% of the result for the same money.
+Three to five hours setup and about [20 minutes a month](/posts/f5fee6c6/). If that is unappealing, a mail relay or [a hosted mailbox with a custom domain](/posts/123e7830/) gets 90% of the result for the same money.
 
 ## Operating notes
 

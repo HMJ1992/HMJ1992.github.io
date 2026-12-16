@@ -25,7 +25,7 @@ The commonly cited estimate for Satoshi's holdings is around one million BTC, de
 
 The relevant property of those coins is not their size. It is their age and their output type. Many early outputs pay to a public key directly rather than to a hash of one, which means the [public key is already on the chain](/posts/395b410b/). That is the exposure a quantum computer would exploit, and it is why Belshe's point about retiring old formats is about those coins specifically rather than about bitcoin generally.
 
-Belshe's other claim, that an attacker could not crack all of them at once, is doing more work than it looks. Cracking one key does not give you the next, so a theft would be incremental: whoever did it would have to spend time and compute per coin, and would be selling into a market that can see the coins moving. The scenario where a million BTC arrive as one event requires an assumption nobody has argued for, which is that a single machine becomes able to break a million keys in one pass.
+Belshe's other claim, that an attacker could not crack all of them at once, is doing more work than it looks. Cracking one key does not give you the next, so a theft would be incremental: whoever did it would have to spend time and compute per coin, and would be selling into a market that can see the [coins moving](/posts/555eed1b/). The scenario where a million BTC arrive as one event requires an assumption nobody has argued for, which is that a single machine becomes able to break a million keys in one pass.
 
 ## The block ceiling is the real brake
 
@@ -64,7 +64,7 @@ Run it with a realistic `other_tx_share` and the number for a million inputs lan
 
 The block ceiling bounds how fast coins arrive. The [order book](/posts/6de3613a/) bounds what they cost. Those are different numbers and the second one is the one that moves the price.
 
-Spot depth within a few percent of the mid is the quantity to measure, and it is measurable on any exchange that publishes an order book. Pull the book, walk it, and compute the average fill price for a given notional.
+Spot depth within a few percent of the mid is the quantity to measure, and it is measurable on any exchange that publishes an [order book](/posts/88f5687c/). Pull the book, walk it, and compute the average fill price for a given notional.
 
 ```bash
 # walk a public order book and price a sale, no API key needed on most venues

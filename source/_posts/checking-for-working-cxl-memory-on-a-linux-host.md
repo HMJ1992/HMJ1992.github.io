@@ -67,7 +67,7 @@ A memory device with no matching region is the case worth understanding. The dev
 
 ## The slot check that saves the purchase
 
-This is where the Penguin Solutions remark bites. A slot that sits behind a PCIe switch chip is advertised with the same connector and the same lane count as one wired straight to the processor, and the marketing sheet says CXL-ready either way. The difference is visible in the PCIe topology and in the device's extended capabilities:
+This is where the Penguin Solutions remark bites. A slot that sits behind a [PCIe switch chip](/posts/1af5b19e/) is advertised with the same connector and the same lane count as one wired straight to the processor, and the marketing sheet says CXL-ready either way. The difference is visible in the PCIe topology and in the device's extended capabilities:
 
 ```bash
 # is the slot behind a switch, or straight off the root complex

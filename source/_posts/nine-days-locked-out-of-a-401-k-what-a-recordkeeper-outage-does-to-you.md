@@ -56,7 +56,7 @@ A hash manifest looks excessive until someone asks whether the statement you are
 
 ## The loan repayment that is still being deducted
 
-A 401(k) loan is repaid through payroll, and the repayment schedule lives in the recordkeeper's system. If that system is offline, the deduction usually keeps happening at payroll and the credit may not post until the recordkeeper is back, which leaves a participant who looks delinquent through no fault of their own.
+[A 401(k) loan is repaid through payroll](/posts/ab35df90/), and the repayment schedule lives in the recordkeeper's system. If that system is offline, the deduction usually keeps happening at payroll and the credit may not post until the recordkeeper is back, which leaves a participant who looks delinquent through no fault of their own.
 
 The consequence of a missed payment is not cosmetic: an outstanding loan that goes unpaid past the plan's cure period can be treated as a distribution, with tax and a possible early-withdrawal penalty attached. That is the one place where a nine-day outage can cost real money rather than convenience, and it is the reason to ask HR in writing whether loan repayments in the outage window were credited and whether any cure period has been extended.
 

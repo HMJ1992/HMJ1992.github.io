@@ -26,7 +26,7 @@ There is a practical trap in that arrangement. A distribution can ship both an i
 
 ## The two-node model and what protocol C costs
 
-[DRBD mirrors a block device between hosts over TCP](/posts/427794a0/). It is shared-nothing: each node keeps its own copy of the data and its own metadata, and writes are ordered by the DRBD state machine. A resource contains one or more volumes; each volume has a local backing device, a device node such as `/dev/drbd0`, and a peer connection. One node holds the Primary role and serves reads and writes. The other holds Secondary and writes to its backing device only when the Primary tells it to.
+[DRBD mirrors a block device between hosts over TCP](/posts/427794a0/). It is shared-nothing: each node keeps its own copy of the data and its own metadata, and writes are ordered by the DRBD state machine. A resource contains one or more volumes; each volume has a local [backing device](/posts/044ff407/), a device node such as `/dev/drbd0`, and a peer connection. One node holds the Primary role and serves reads and writes. The other holds Secondary and writes to its backing device only when the Primary tells it to.
 
 Role and disk state are separate things. A node can be Primary with a Diskless disk state, for example after its local device fails, and a Secondary can be UpToDate. `drbdadm` reports the two separately, which matters when you decide whether a node is fit to promote.
 

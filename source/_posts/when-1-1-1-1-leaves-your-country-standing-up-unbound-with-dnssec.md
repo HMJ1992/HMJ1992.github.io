@@ -97,7 +97,7 @@ DNSSEC signs answers. It does not encrypt questions, and it does not stop a netw
 | DNS over TLS to an upstream | yes, from the network | yes | no |
 | Local blocklist in Unbound | no | no | yes |
 
-That table is the honest version of the privacy pitch. If your threat model includes the local network, you need an encrypted transport to an upstream you trust, which reintroduces the [jurisdiction problem](/posts/f99bb8df/) you were trying to escape. If your threat model is a vendor withdrawing a service, a local recursive resolver is the direct fix.
+That table is the honest version of the privacy pitch. If your threat model includes the local network, you need an [encrypted transport](/posts/f443d01e/) to an upstream you trust, which reintroduces the [jurisdiction problem](/posts/f99bb8df/) you were trying to escape. If your threat model is a vendor withdrawing a service, a local recursive resolver is the direct fix.
 
 ## The forwarder on your router is not a resolver
 

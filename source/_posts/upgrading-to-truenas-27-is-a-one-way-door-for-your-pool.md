@@ -13,7 +13,7 @@ abbrlink: e23df6d3
 ---
 *
 
-Upgrading TrueNAS is two upgrades, and only one of them is reversible. The boot environment rolls back the operating system; the pool upgrade does not roll back, and once a feature flag is enabled an older ZFS cannot import the pool at all — so read the flag list before you click, not after.
+Upgrading TrueNAS is two upgrades, and only one of them is reversible. The [boot environment](/posts/f644f327/) rolls back the operating system; the pool upgrade does not roll back, and once a feature flag is enabled an older ZFS cannot import the pool at all — so read the flag list before you click, not after.
 
 Phoronix reported this week that TrueNAS 27 is out, built on Linux 6.18 LTS and OpenZFS 2.4. That is a bigger jump than the version number suggests, because OpenZFS 2.4 lands on top of feature work from 2.2 and 2.3 — block cloning, raidz expansion, fast dedup — and each of those is a pool-level change with a one-way latch.
 
