@@ -48,7 +48,7 @@ Retail listings often omit it. "NAS drive" is not a guarantee — several 5400 r
 
 ## If you already have one
 
-Cap concurrent writes to it, keep it out of parity arrays where possible, and put a large CMR drive as the parity member so at least one side of the rebuild can keep up. Never mix SMR into a striped set without expecting the striped member to set the array's speed.
+Cap concurrent writes to it, keep it out of parity arrays where possible, and put a [large CMR drive](/posts/be4663ac/) as the parity member so at least one side of the rebuild can keep up. Never mix SMR into a striped set without expecting the striped member to set the array's speed.
 
 ## Operating notes
 

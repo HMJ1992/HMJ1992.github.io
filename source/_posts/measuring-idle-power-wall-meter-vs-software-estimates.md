@@ -17,7 +17,7 @@ Software power reporting on desktop CPUs and boards is uncorrected, misses the V
 
 ## What software reports
 
-Package power from the CPU's RAPL counters covers the cores and iGPU only. Not covered: VRM conversion loss (5–12%), [PSU efficiency loss](/posts/7be1c566/) (12–22% at low load), SATA disks (5–8 W each), chipset, NICs, fans, RGB.
+Package power from the CPU's RAPL counters covers the cores and iGPU only. Not covered: VRM conversion loss (5–12%), [PSU efficiency loss](/posts/7be1c566/) (12–22% at low load), [SATA disks](/posts/122b1095/) (5–8 W each), chipset, NICs, fans, RGB.
 
 A reported 22 W package on a machine with four disks and a bronze PSU is 70–95 W at the wall.
 

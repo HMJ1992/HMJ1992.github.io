@@ -61,7 +61,7 @@ docker exec -it vaultwarden /vaultwarden backup
 sqlite3 data/db.sqlite3 ".backup '/srv/backups/vw-db-$(date '+%Y%m%d-%H%M').sqlite3'"
 ```
 
-Then stop the container so the filesystem copy of attachments is consistent with that database snapshot:
+Then stop the container so the [filesystem copy of attachments](/posts/044ff407/) is consistent with that database snapshot:
 
 ```bash
 docker stop vaultwarden

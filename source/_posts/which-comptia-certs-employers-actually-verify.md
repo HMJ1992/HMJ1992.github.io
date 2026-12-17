@@ -25,9 +25,9 @@ There are two different things employers do with a certification claim, and conf
 
 The first is a background check. HR or a screening vendor takes the certification name and credential ID from the candidate, queries the issuing body's public verification service, and confirms that the record exists, is current, and belongs to that person. This is a binary pass/fail step. It happens before day one and it gates the offer.
 
-The second is a skills screen. A hiring manager reads "Security+" on a CV and treats it as a rough proxy for baseline knowledge. Nobody queries a database. Nobody checks the expiry date.
+The second is a [skills screen](/posts/2b5c1107/). A hiring manager reads "Security+" on a CV and treats it as a rough proxy for baseline knowledge. Nobody queries a database. Nobody checks the expiry date.
 
-Only the first one is verification. The second is inference, and it is why people overestimate how much a long certification list matters. A recruiter confirming an A+ takes ninety seconds. A recruiter confirming a PenTest+ usually does not happen at all, because the job requisition never asked for it and the screening template has no field for it.
+Only the first one is verification. The second is inference, and it is why people overestimate how much a [long certification list](/posts/6ef2549d/) matters. A recruiter confirming an A+ takes ninety seconds. A recruiter confirming a PenTest+ usually does not happen at all, because the job requisition never asked for it and the screening template has no field for it.
 
 CompTIA's own certification pages organise the catalogue by job role, which is a useful tell. A+ is listed against Help Desk Support Specialist. Network+ against Network Administrator. Security+ against Security Analyst. Those are the roles that appear in volume hiring pipelines, which is exactly where standardized background checks get applied. The specialist certifications map to narrower roles — Cloud+ to Cloud Architect, PenTest+ to Penetration & Vulnerability Testers & Analyst, Server+ to Network Administrator — and narrow roles are hired individually, not through a screening vendor with a fixed checklist.
 

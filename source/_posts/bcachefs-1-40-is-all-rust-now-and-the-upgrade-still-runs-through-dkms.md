@@ -13,13 +13,13 @@ abbrlink: "16248f62"
 ---
 Bcachefs 1.40.2 finished its package builds this week, and Phoronix's benchmark of the release, published on 16 December, leads with something you rarely see attached to a filesystem: the code is now 100% Rust, with no C left in the codebase.
 
-Read past the language-war framing. The part that affects a pool mounted on your own machine tonight is narrower. A storage engine changed implementation language, the kernel stopped shipping it, and the upgrade path is now a DKMS module plus a userspace tool that has to be at least as new as the filesystem's own on-disk version. The language is the least of the three things that can stop a mount.
+Read past the language-war framing. The part that affects a pool mounted on your own machine tonight is narrower. A storage engine changed implementation language, the kernel stopped shipping it, and the upgrade path is now a DKMS module plus a userspace tool that has to be at least as new as the filesystem's own [on-disk version](/posts/e23df6d3/). The language is the least of the three things that can stop a mount.
 
 ## What the release changes, and what it does not
 
 Phoronix describes 1.40 as the significant out-of-tree update, and that word is doing real work. The project site states the status plainly: as of 6.18, bcachefs is no longer distributed with the kernel and ships as a DKMS module instead, supporting Linux 6.16 and later. Anyone who formatted an array expecting the module to arrive with a kernel upgrade is now maintaining it the way ZFS users always have.
 
-The packaging consequence is bigger than the language change. A module built by DKMS is rebuilt for each kernel you install, so a routine kernel update is also a storage-module update, and a failed rebuild means the module is simply absent for the running kernel rather than stale but working. The project's manual notes that mount.bcachefs attempts the modprobe itself and reports when that fails, which almost always means the module is not installed for the kernel you booted.
+The packaging consequence is bigger than the language change. A module built by DKMS is rebuilt for each kernel you install, so a routine kernel update is also a [storage-module update](/posts/04dc10d5/), and a failed rebuild means the module is simply absent for the running kernel rather than stale but working. The project's manual notes that mount.bcachefs attempts the modprobe itself and reports when that fails, which almost always means the module is not installed for the kernel you booted.
 
 Distribution coverage is uneven on purpose. Arch and NixOS users get everything from the distro's bcachefs-tools package. Debian and Ubuntu users are pointed at apt.bcachefs.org, Fedora at a Copr repository, openSUSE at the build service.
 
