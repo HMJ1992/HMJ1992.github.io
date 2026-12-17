@@ -1,13 +1,11 @@
 User-agent: *
 Allow: /
 
-# Pagination duplicates the home page listing; no indexing value.
-# Kept as Disallow rather than noindex: these pages carry no noindex tag, so
-# blocking the crawl is the only thing stopping 20 duplicate listings from
-# entering the index. If they ever need to be removed after being indexed,
-# switch to noindex + crawlable instead — a Disallow'd URL can never be read
-# and so never dropped.
-Disallow: /page/
+# Pagination is now noindex + crawlable (see tools/thin_archive_noindex.py).
+# Blocking the crawl instead meant Google could never read the noindex and so
+# could never drop the 20 duplicate listings it had already discovered.
+# Keeping the rule would repeat the /vendors/ mistake: blocked URLs stay in
+# Search Console forever.
 
 # /vendors/ used to be blocked here. The directory does not exist in this repo
 # or the theme, and the live URL returns 404 (checked 2026-12-14). Leaving the
