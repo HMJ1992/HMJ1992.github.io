@@ -3,10 +3,7 @@ title: "Bcachefs 1.40 Is All Rust Now and the Upgrade Still Runs Through DKMS"
 date: 2026-12-17 09:34:08
 updated: 2026-12-17 09:34:08
 tags:
-  - bcachefs
-  - filesystem
   - linux
-  - self-hosted storage
 categories:
   - Self-Hosted
 keywords: "bcachefs, filesystem, linux, self-hosted storage, bcachefs 1 40 is all rust now and the upgrade still runs through dkms"

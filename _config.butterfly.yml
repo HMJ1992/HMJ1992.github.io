@@ -14,6 +14,7 @@ menu:
     Tools: /categories/ai/tools/
     AI Hardware: /categories/ai/ai-hardware/
     Local LLM: /categories/ai/local-llm/
+    Agents: /categories/ai/agents/
   Crypto & Web3||fa-solid fa-coins||hide:
     DeFi: /categories/crypto/defi/
     Ethereum: /categories/crypto/ethereum/
