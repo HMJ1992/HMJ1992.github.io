@@ -134,3 +134,25 @@ Paste those three outputs into the vendor ticket before you order anything. Thei
 - [Overview — The Linux Kernel documentation](https://docs.kernel.org/driver-api/cxl/linux/overview.html)
 - [CEDT - CXL Early Discovery Table — The Linux Kernel documentation](https://docs.kernel.org/driver-api/cxl/platform/acpi/cedt.html)
 - [cxl-list — Documentation for Linux PMEM and CXL tools](https://pmem.io/ndctl/cxl/cxl-list.html)
+
+## FAQ
+
+**Does my server actually support CXL memory?**
+
+A slot can train and pass burn-in yet still be unable to carry a CXL.mem transaction. Phil Pokorny of Penguin Solutions said many server slots are "not actually CXL capable" because PCIe switch chips between the processor and slot block the protocol. Check your own rack, since the only CXL platform you can test is the one you have.
+
+**How do I check whether a slot is CXL-capable?**
+
+Run lspci -t to see whether the slot sits behind a switch or straight off the root complex, then check the device's extended capabilities with lspci -vv. A Designated Vendor-Specific Extended Capability is how a CXL device advertises itself on the link, and its absence settles the argument. Also ask the vendor for the riser block diagram, since the switch is invisible to tools that run after boot.
+
+**What firmware tables must exist before Linux sees a CXL device?**
+
+The CEDT carries CHBS records for host bridges and CFMWS records for fixed memory windows, SRAT gives those windows a proximity domain, and the ACPI0017 root object marks the CXL hierarchy. The window also appears in the EFI memory map with the EFI_MEMORY_SP attribute, soft-reserving it so the page allocator does not claim it first. That path needs CONFIG_EFI_SOFT_RESERVE and can be disabled with nosoftreserve.
+
+**Why does my CXL memory device show up but provide no usable memory?**
+
+A memory device with no matching region answers mailbox commands and reports firmware version, label storage size and NUMA node, yet contributes no address space to the page allocator. Usually the decoders were never committed, either because the BIOS left them unprogrammed or because the window is smaller than the device. The kernel can commit them at runtime, but only inside the range the root decoder already owns.
+
+**How do I turn a committed CXL region into system RAM?**
+
+Use daxctl to reconfigure the device into system-ram mode, then confirm with numactl -H and read the device's numa_node. The memory then appears as its own NUMA node with a distance value, which is how you steer work onto or away from it. Do not read those distances as nanoseconds; they are relative weights, so measure latency on your own hardware.

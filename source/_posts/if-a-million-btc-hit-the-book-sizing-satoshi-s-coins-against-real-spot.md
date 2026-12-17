@@ -29,7 +29,7 @@ Belshe's other claim, that an attacker could not crack all of them at once, is d
 
 ## The block ceiling is the real brake
 
-This is where the discussion usually stops being quantitative, and it does not have to. Bitcoin's block weight limit is 4 million weight units, and for a transaction with no witness data the weight is four times its size, so a block holds about 1 million virtual bytes of legacy input data.
+This is where the discussion usually stops being quantitative, and it does not have to. Bitcoin's [block weight limit](/posts/16248f62/) is 4 million weight units, and for a transaction with no witness data the weight is four times its size, so a block holds about 1 million virtual bytes of legacy input data.
 
 | Quantity | Value | Where it comes from |
 |---|---|---|

@@ -125,3 +125,25 @@ Do the superblock dump first, confirm the DKMS entry matches the kernel you are 
 - [bcachefs: Principles of Operation (PDF)](https://bcachefs.org/bcachefs-principles-of-operation.pdf)
 - [bcachefs-tools Debian and Ubuntu repository](https://apt.bcachefs.org/)
 - [bcachefs.8 manual page](https://github.com/koverstreet/bcachefs-tools/blob/master/bcachefs.8)
+
+## FAQ
+
+**Does bcachefs 1.40 still ship with the Linux kernel?**
+
+No. As of kernel 6.18, bcachefs is no longer distributed with the kernel and ships as a DKMS module instead, supporting Linux 6.16 and later. A DKMS module is rebuilt for each kernel you install, so a routine kernel update is also a storage-module update.
+
+**Why won't my bcachefs filesystem mount after a kernel update?**
+
+The DKMS module rebuild probably failed, leaving the module absent for the running kernel. mount.bcachefs attempts the modprobe itself and reports when that fails, which almost always means the module is not installed for the kernel you booted. Check the DKMS build state with `dkms status bcachefs`.
+
+**What is the difference between compatible and incompatible version upgrades?**
+
+Mounting with version_upgrade=compatible is the default: compatible metadata upgrades may be applied automatically, and an older kernel may downgrade those compatible version fields when it mounts the filesystem. The incompatible value exists for a deliberate one-way upgrade that may prevent mounting with older kernels.
+
+**Can I use older bcachefs-tools with a newer filesystem?**
+
+Not reliably. Tools cannot open a filesystem whose on-disk version is newer than the tools themselves. The manual documents fsck running entirely in userspace with -K as the escape hatch, which exists precisely because an older bcachefs-tools binary may not be able to handle a newer filesystem version.
+
+**Does the 1.40 benchmark apply to an in-place upgrade of my existing pool?**
+
+Only partly. Both releases in the comparison were formatted fresh with their own tooling, so the results fold together the code rewrite and anything that moved in what the tools write at format time. An in-place upgrade gets only the first half, and the test used a single NVMe with default mount options rather than a multi-disk array.

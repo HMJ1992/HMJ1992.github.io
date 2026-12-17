@@ -29,7 +29,7 @@ RTF below 1 is [faster than realtime](/posts/7f7f1e45/). RTF of 2 means a 10-min
 
 ## Representative results
 
-60-second clean speech, 6-core desktop CPU, no GPU:
+60-second clean speech, [6-core desktop CPU](/posts/3a7abb88/), no GPU:
 
 | Model | Params | RTF (CPU) | WER (clean) |
 |---|---|---|---|

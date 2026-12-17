@@ -15,7 +15,7 @@ abbrlink: "f443d01e"
 
 Both filters block the same name. AdGuard Home saves you a daemon, Pi-hole gives you per-group policy. Neither fixes the thing that actually takes a home network down, which is the second DNS entry in your router pointing at something unfiltered.
 
-FOSSFEED published a comparison on 12 December that ran AdGuard Home 1.0.2 and Pi-hole FTL 6.9 on an isolated network with the same two jobs: answer one local test name, block another. Both returned the expected answers over TCP and UDP. The author is explicit that it is a behavioural check rather than a speed benchmark, which is the right scope and also the reason the useful conclusions are all about operations rather than throughput.
+FOSSFEED published a comparison on 12 December that ran AdGuard Home 1.0.2 and Pi-hole FTL 6.9 on an isolated network with the same two jobs: answer one local test name, block another. Both returned the expected answers over TCP and UDP. The author is explicit that it is a behavioural check rather than a speed benchmark, which is [the right scope](/posts/9140c6b4/) and also the reason the useful conclusions are all about operations rather than throughput.
 
 That framing matters because the choice between these two is not usually decided by blocking. Default blocklists differ, and anyone who cares will replace them. It is decided by how you want to run DNS and manage exceptions, and those are the parts that cost you time at 11pm.
 
