@@ -112,3 +112,25 @@ Time one request against your worst folder. Write down three numbers, the byte c
 - [FileBrowser Quantum API reference](https://filebrowserquantum.com/en/docs/reference/api/)
 - [useListingVirtualization.ts](https://github.com/gtsteffaniak/filebrowser/blob/main/frontend/src/composables/useListingVirtualization.ts)
 - [listing-performance.spec.ts](https://github.com/gtsteffaniak/filebrowser/blob/main/frontend/tests/playwright/performance/listing-performance.spec.ts)
+
+## FAQ
+
+**Why does a folder with 77,080 files crash the browser when the server responds in 1,147 milliseconds?**
+
+The server returns the entire folder listing in a single JSON response, so the renderer must parse a multi-megabyte body and build store objects for every entry before painting anything. In the published test the crash occurred before the first row was painted, meaning the failure happened ahead of the virtual list. Server-side fixes like more RAM or faster storage cannot shorten a stall that begins after the response has arrived.
+
+**Does FileBrowser Quantum paginate large folder listings?**
+
+No. The `GET /api/resources` endpoint takes only `path` and `source`, and the handler serialises the folder's `folders` and `files` arrays in full with no `limit`, `page` or `offset` parameter. The only offsets in the handler belong to resumable chunked uploads. Whatever sits in the directory arrives in one JSON document.
+
+**At what folder size does the front end switch to virtualized rendering?**
+
+`useListingVirtualization.ts` sets `DEFAULT_MIN_ITEMS = 40`. Below forty entries the listing renders everything; above it, only rows on and near the screen are rendered, padded by `OVERSCAN_VIEWPORTS = 0.18` screens and starting from an estimated 56 pixels per row. A 77,080-file folder therefore produces a few dozen DOM elements, not 77,080.
+
+**Does splitting a large library into subfolders fix the crash?**
+
+Only at the level you land on. In the test, a nested root of 26,000 author folders still crashed because that single view held 26,000 entries, while opening a book folder with three files produced a first row in 0.14 s. A million files are fine if every folder a person opens holds a few hundred entries; a hundred thousand break the first page if that page is flat.
+
+**How can I tell whether my server or my browser is the bottleneck?**
+
+Time one request with `curl` against `/api/resources` and record the HTTP code, `time_total` and byte count, then open the same folder in the interface. A small byte count with a multi-second total points to the index or disk; a large byte count with a sub-second total means the server is fine and the page is drowning in JSON. Adding `&skipExtendedAttrs=true` shrinks the payload without changing the file list.
