@@ -56,7 +56,7 @@ With the values above, a container that hangs at t=0 is marked unhealthy at roug
 
 ## Compose configuration that actually recovers
 
-The compose equivalent, with the restart policy and health check paired:
+The compose equivalent, with the [restart policy and health check paired](/posts/f13aeb0c/):
 
 ```yaml
 services:

@@ -15,7 +15,7 @@ abbrlink: "f13aeb0c"
 
 A failing Docker healthcheck does not restart a container. The health status is metadata: Docker records it, `docker ps` displays it, and nothing in the engine acts on an `unhealthy` result unless something else is configured to act. That gap between "the probe says the app is broken" and "the container gets recycled" is where most production surprises live.
 
-The engine has two independent mechanisms. The healthcheck, defined in the Dockerfile `HEALTHCHECK` instruction or the Compose `healthcheck` block, runs a command inside the container on an interval and records one of three states: `starting`, `healthy`, or `unhealthy`. The restart policy, set with `--restart` or `restart:` in Compose, decides what the engine does when the container's main process exits. A healthcheck never causes a process exit. A restart policy never reads health status. They touch the same container and never talk to each other.
+The engine has two independent mechanisms. The healthcheck, defined in the Dockerfile `HEALTHCHECK` instruction or the Compose `healthcheck` block, runs a command inside the container on an interval and records one of three states: `starting`, `healthy`, or `unhealthy`. The [restart policy](/posts/b4820271/), set with `--restart` or `restart:` in Compose, decides what the engine does when the container's main process exits. A healthcheck never causes a process exit. A restart policy never reads health status. They touch the same container and never talk to each other.
 
 ## What the healthcheck actually does
 

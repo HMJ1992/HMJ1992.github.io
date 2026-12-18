@@ -11,7 +11,7 @@ description: "A 77,080 file folder answered HTTP 200 in 1.1 seconds and still ki
 cover: /img/covers/3d176a37.webp
 abbrlink: "3d176a37"
 ---
-A folder with 77,080 files answered HTTP 200 in 1,147 milliseconds and still took the tab down with it. The test that produced that number was published by FOSSFEED on 17 December, run against FileBrowser Quantum v2.1.0-stable on a Virtio-backed SSD with Chromium capped at 1 GiB, and the split it exposes is worth more than the headline: the server finished the listing, the renderer never painted a row.
+A folder with 77,080 files answered HTTP 200 in 1,147 milliseconds and still took the tab down with it. The test that produced that number was published by FOSSFEED on 17 December, run against FileBrowser Quantum v2.1.0-stable on a [Virtio-backed SSD](/posts/1465a1ad/) with Chromium capped at 1 GiB, and the split it exposes is worth more than the headline: the server finished the listing, the renderer never painted a row.
 
 Most slow file manager reports get diagnosed as a disk problem or an index problem. Both are plausible until you time them separately. Once you do, the shape of the failure changes. Four hundred and eight milliseconds at 27,000 entries and 1,147 milliseconds at 77,080 is not a server that gave up, and 0.14 s for a three-file book folder is not a disk that cannot keep up.
 
@@ -26,7 +26,7 @@ Most slow file manager reports get diagnosed as a disk problem or an index probl
 | 26,000, nested root of a library split into author folders | HTTP 200 in 482 ms | none, crashed |
 | 3, one book folder opened directly | not timed | 0.14 s, median of four runs |
 
-The render timings include loading and rendering the page, not just the listing request, so they are a ceiling on the cost of the listing itself. The fixtures were 1 KiB text files, which means nothing here measures thumbnail or cover generation for real ebooks, and nothing here compares the Virtio SSD against the spinning disks in the author's own media server. The write-up also says the logs do not establish why the renderer died, only that the server had already answered.
+The render timings include loading and rendering the page, not just the listing request, so they are a ceiling on the cost of the listing itself. The fixtures were 1 KiB text files, which means nothing here measures thumbnail or cover generation for real ebooks, and nothing here compares the Virtio SSD against the spinning disks in the author's own [media server](/posts/044ff407/). The write-up also says the logs do not establish why the renderer died, only that the server had already answered.
 
 ## The endpoint returns the entire folder
 
