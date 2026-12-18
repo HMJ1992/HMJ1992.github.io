@@ -3,10 +3,7 @@ title: "File Browser Quantum and the 77,080 File Folder the Renderer Gave Up On"
 date: 2026-12-18 09:30:41
 updated: 2026-12-18 09:30:41
 tags:
-  - self-hosted
-  - filebrowser
-  - performance
-  - webdav
+  - self-hosting
 categories:
   - Self-Hosted
 keywords: "self-hosted, filebrowser, performance, webdav, file browser quantum and the 77 080 file folder the renderer gave up o"
