@@ -32,9 +32,9 @@ menu:
   Servers & Network||fa-solid fa-server||hide:
     VPS: /categories/servers/vps/
     Networking: /categories/servers/networking/
+    Docker: /categories/servers/docker/
     Linux: /categories/servers/linux/
     Web Servers: /categories/servers/web-servers/
-    Docker: /categories/servers/docker/
   Software||fa-solid fa-code||hide:
     Self-Hosted: /categories/software/self-hosted/
     Automation: /categories/software/automation/

@@ -3,11 +3,7 @@ title: "Binding SR-IOV Virtual Functions to vfio-pci Without Breaking the Host"
 date: 2026-12-19 09:29:17
 updated: 2026-12-19 09:29:17
 tags:
-  - sr-iov
-  - vfio
-  - pci passthrough
-  - kvm
-  - linux kernel
+  - cost
 categories:
   - Self-Hosted
 keywords: "sr-iov, vfio, pci passthrough, kvm, linux kernel, binding sr iov virtual functions to vfio pci without breaking the host"
