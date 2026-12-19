@@ -91,7 +91,7 @@ docker run -d --name autoheal \
   willfarrell/autoheal
 ```
 
-Containers opt in with `--label autoheal=true`. The sidecar needs access to the Docker socket, which is root-equivalent on the host; treat that as a real privilege grant, not a convenience.
+Containers opt in with `--label autoheal=true`. The sidecar needs access to the [Docker socket](/posts/044ff407/), which is root-equivalent on the host; treat that as a real privilege grant, not a convenience.
 
 The second is a healthcheck command that exits the main process on failure, so the restart policy takes over. This is blunt but effective: if the probe fails, the container kills itself, and `--restart=always` brings it back. The command must signal PID 1 rather than exit, because the healthcheck runs in a child process.
 

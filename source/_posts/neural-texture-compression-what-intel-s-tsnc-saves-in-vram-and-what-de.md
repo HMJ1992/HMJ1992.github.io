@@ -48,7 +48,7 @@ print("set total, BC7:", round(size_mb(4096, 4096, 1.0) * per_set, 1), "MB")
 print("set total, TSNC:", round(size_mb(4096, 4096, 4.0/18) * per_set, 1), "MB")
 ```
 
-The set arithmetic is why neural compression is being aimed at materials rather than at single textures. Five 4K maps in BC7 cost about 112 MB; the same set at the claimed ratio costs about 25 MB. On a 12 GB card streaming a scene, that difference is the difference between two texture sets resident and five.
+The set arithmetic is why neural compression is being aimed at materials rather than at single textures. Five 4K maps in BC7 cost about 112 MB; the same set at the claimed ratio costs about 25 MB. On a [12 GB card streaming a scene](/posts/a1e4f04c/), that difference is the difference between two texture sets resident and five.
 
 ## The cost that the ratio does not show
 

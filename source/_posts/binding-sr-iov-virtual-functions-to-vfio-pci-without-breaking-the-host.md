@@ -13,7 +13,7 @@ abbrlink: "4d173d72"
 ---
 Linux 7.5 will ship the infrastructure that lets a Rust PCI driver create SR-IOV virtual functions, and the series from Danilo Krummrich is already queued in driver-core-next ahead of a merge window that Phoronix says opens next week. It is a bit over a thousand lines of new code, and it changes nothing about the failure that stops most people on the first attempt: the virtual function gets claimed by a host driver before anyone has a chance to bind it to vfio-pci.
 
-The sysfs interface involved here has been frozen since 2012. sriov_totalvfs and sriov_numvfs arrived that November, sriov_drivers_autoprobe followed in April 2017, and the kernel's own howto still recommends the sysfs route over a driver module parameter for anything new. A Rust front end does not get to renegotiate an interface userspace has depended on for fourteen years, so the sequence below is the one you would have written in 2013.
+The sysfs interface involved here has been frozen since 2012. sriov_totalvfs and sriov_numvfs arrived that November, sriov_drivers_autoprobe followed in April 2017, and the kernel's own howto still recommends the sysfs route over a [driver module parameter](/posts/ec1b1897/) for anything new. A Rust front end does not get to renegotiate an interface userspace has depended on for fourteen years, so the sequence below is the one you would have written in 2013.
 
 What makes it worth writing down now is that the failure is silent. Nothing errors. You create four VFs, they appear in lspci, you start the guest, and it either sees no device at all or sees one that transmits into the host stack with no queue behind it. Both ends report a healthy device while no packets move.
 

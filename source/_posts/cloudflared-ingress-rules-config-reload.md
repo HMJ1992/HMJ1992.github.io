@@ -24,7 +24,7 @@ The catch-all is not optional. Any configuration file that contains an `ingress`
 That gives three practical consequences:
 
 - **Order is the only priority mechanism.** There is no weight field, no `priority:` key, no implicit "most specific hostname wins."
-- **A rule with both `hostname` and `path` is more restrictive than one with `hostname` alone**, so it must appear earlier if the narrower route is meant to win. Put `static.example.com` with a path regex above the bare `static.example.com` rule, or the bare rule swallows everything.
+- **A rule with both `hostname` and `path` is more restrictive than one with `hostname` alone**, so it must appear earlier if the narrower route is meant to win. Put `static.example.com` with a [path regex](/posts/374e2caf/) above the bare `static.example.com` rule, or the bare rule swallows everything.
 - **The catch-all must be last.** The docs are explicit: configurations containing ingress rules "must always include a catch-all rule that concludes the file."
 
 Wildcards follow the same first-match logic. `*.example.com` matches `alpha.example.com` and `beta.example.com`, but `cloudflared` does not support wildcards in the middle of a hostname — `test.*.example.com` is not valid. Because `*` is a single-label wildcard, a rule for `*.example.com` will not match `example.com` itself, so the apex needs its own rule above or below it depending on intent.

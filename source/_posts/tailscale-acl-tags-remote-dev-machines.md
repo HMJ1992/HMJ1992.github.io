@@ -84,7 +84,7 @@ tailscale up --advertise-tags=tag:dev-box --ssh --accept-routes
 
 `--advertise-tags` requires the operator to be an owner of the tag (any Owner/Admin/Network admin qualifies). Passing `--ssh` enables the Tailscale SSH server on that box; `--accept-routes` is only relevant if it consumes subnet routes from a router.
 
-For unattended provisioning — ephemeral cloud instances, CI runners, a freshly imaged homelab node — use an auth key minted with the tags attached, and the device never gets a user identity at all:
+For unattended provisioning — ephemeral cloud instances, CI runners, a freshly imaged [homelab node](/posts/122b1095/) — use an auth key minted with the tags attached, and the device never gets a user identity at all:
 
 ```bash
 # create a tagged, single-use, expiry-limited key via the admin console or API,
