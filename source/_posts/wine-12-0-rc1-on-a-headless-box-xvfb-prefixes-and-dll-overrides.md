@@ -14,7 +14,7 @@ abbrlink: 13a744ff
 ---
 *
 
-Wine 12.0-RC1 and its Staging counterpart landed this week, with the Staging build adding a DualSense controller fix, per Phoronix. If you run a Windows-only app on a Linux server, the release candidate is not the interesting part: the interesting part is that the modern Wine build no longer needs a desktop, and a headless Xvfb display is enough to keep it running as a service.
+Wine 12.0-RC1 and its Staging counterpart landed this week, with the Staging build adding a DualSense controller fix, per Phoronix. If you run a Windows-only app [on a Linux server](/posts/4d173d72/), the release candidate is not the interesting part: the interesting part is that the modern Wine build no longer needs a desktop, and a headless Xvfb display is enough to keep it running as a service.
 
 The pattern is common in homelabs. There is one program that only exists for Windows, it is used twice a week, and it needs a machine that stays on. Running a full desktop for it is wasteful; running it in a container without a display fails at the first window. The middle path is a 640 by 480 virtual display that nobody ever sees.
 

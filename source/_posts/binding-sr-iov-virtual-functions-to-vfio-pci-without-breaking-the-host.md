@@ -128,3 +128,25 @@ So take the host you were about to configure, run the iommu_group listing on one
 - [VFIO - Virtual Function I/O](https://docs.kernel.org/driver-api/vfio.html)
 - [sysfs-bus-pci ABI documentation](https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-bus-pci)
 - [libvirt host device management](https://libvirt.org/drvnodedev.html)
+
+## FAQ
+
+**Why does my SR-IOV virtual function get claimed by the host driver before I can bind it to vfio-pci?**
+
+sriov_drivers_autoprobe defaults to 1, so the kernel binds each new VF to whatever driver claims that vendor and device ID as soon as it appears. By the time your script looks for unbound devices, none are left. Writing 0 to the file after the VFs exist does nothing, because the setting only applies to VFs enabled afterwards.
+
+**Can I change sriov_numvfs from one non-zero value to another?**
+
+No. The kernel does not resize a pool in place, and the ABI documentation gives the exact case of writing 2 when the current value is neither 0 nor 2. You must write 0 to sriov_numvfs first, every time. A new non-zero value fails unless the old one is 0.
+
+**Why is my VF not assignable to a guest even though it shows up in lspci?**
+
+VFIO hands out an IOMMU group, not a device, and the group only becomes usable when every device in it is bound to a VFIO driver or unbound from any host driver. If the group holds anything beyond the VF and its siblings, such as a USB controller, the group is not viable. That surfaces in libvirt as a vague complaint about the device not being assignable.
+
+**Should I bind the VF with new_id or driver_override?**
+
+Use driver_override. new_id matches a vendor and device ID and therefore captures every device with that ID, so on a pool of four identical VFs it takes all four. driver_override is per device, but it does not unbind the device from its current driver and does not load the module, so unbind first and make sure vfio-pci is loaded before setting the override and triggering a probe.
+
+**Do the VF settings survive a reboot?**
+
+No. A reboot puts the PF back to zero VFs with autoprobe at 1, because these are runtime values rather than configuration. Rebuild them with a oneshot unit ordered ahead of the hypervisor so the VFs exist before libvirt starts a domain that references them. The down script should write 0 to sriov_numvfs rather than trusting the reboot to clear things.
