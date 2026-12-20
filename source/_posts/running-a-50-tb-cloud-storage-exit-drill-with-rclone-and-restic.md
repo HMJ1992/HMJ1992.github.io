@@ -3,9 +3,7 @@ title: "Running a 50 TB Cloud Storage Exit Drill With rclone and restic"
 date: 2026-12-20 09:30:03
 updated: 2026-12-20 09:30:03
 tags:
-  - backup
-  - restic
-  - rclone
+  - cost
 categories:
   - Self-Hosted
 keywords: "backup, restic, rclone, running a 50 tb cloud storage exit drill with rclone and restic"

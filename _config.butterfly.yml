@@ -35,6 +35,7 @@ menu:
     Docker: /categories/servers/docker/
     Linux: /categories/servers/linux/
     Web Servers: /categories/servers/web-servers/
+    Cloudflare: /categories/servers/cloudflare/
   Software||fa-solid fa-code||hide:
     Self-Hosted: /categories/software/self-hosted/
     Automation: /categories/software/automation/
