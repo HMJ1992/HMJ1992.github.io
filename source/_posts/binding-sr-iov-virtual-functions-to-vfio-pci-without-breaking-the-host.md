@@ -17,7 +17,7 @@ The sysfs interface involved here has been frozen since 2012. sriov_totalvfs and
 
 What makes it worth writing down now is that the failure is silent. Nothing errors. You create four VFs, they appear in lspci, you start the guest, and it either sees no device at all or sees one that transmits into the host stack with no queue behind it. Both ends report a healthy device while no packets move.
 
-Three things go wrong, and they go wrong in a fixed order: the count, the bind, and the group. Getting the order wrong costs an afternoon. Getting the group wrong costs a host reboot.
+Three things go wrong, and they go wrong in a fixed order: the count, the bind, and the group. Getting the order wrong costs an afternoon. Getting the group wrong costs a [host reboot](/posts/e23df6d3/).
 
 ## What enabling VFs actually creates
 

@@ -45,7 +45,7 @@ Here's the comparison that should drive your decision. Figures come from the ven
 
 Two things jump out. First, the CKA at $445 is the best value in the table when you factor in what it includes: 12 months to schedule and take the exam, two exam attempts, and two attempts at the Killer.sh exam simulator (36 hours of access per activation). You're buying a practice environment and a retry, not just a seat. Second, the RHCSA's real cost is higher than the exam fee because it's an all-or-nothing performance exam — most people fail their first attempt, so budget for two.
 
-The CompTIA row is where people burn money. Three exams at $250–$400 each, all multiple-choice, all expiring in three years, and the CEU maintenance is a paperwork tax. If you're not targeting a role that names CompTIA explicitly, that's $900+ you could put toward an RHCSA or CKA.
+The [CompTIA row](/posts/9140c6b4/) is where people burn money. Three exams at $250–$400 each, all multiple-choice, all expiring in three years, and the CEU maintenance is a paperwork tax. If you're not targeting a role that names CompTIA explicitly, that's $900+ you could put toward an RHCSA or CKA.
 
 ## What the exams actually test (and why it maps to the job)
 

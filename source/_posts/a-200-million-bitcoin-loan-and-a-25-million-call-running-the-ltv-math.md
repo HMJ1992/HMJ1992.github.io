@@ -81,7 +81,7 @@ Rehypothecation is the one people skip. If the custodian can lend your pledged c
 | $250k to $1M | 2.5% | 97.5% |
 | Over $1M | 5% to 20% | 80% to 95% |
 
-A 0.5 percent maintenance margin sounds generous until you notice it means a half-percent move liquidates you, and the liquidation engine sells into the same order book everyone else is selling into. The distance from entry to liquidation is not a risk parameter you get to choose; it is set by the venue.
+A 0.5 percent maintenance margin sounds generous until you notice it means a half-percent move liquidates you, and the [liquidation engine sells into the same order book](/posts/88f5687c/) everyone else is selling into. The distance from entry to liquidation is not a risk parameter you get to choose; it is set by the venue.
 
 ## What the call actually forces
 

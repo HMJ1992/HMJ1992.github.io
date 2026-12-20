@@ -15,7 +15,7 @@ cover: /img/covers/deb6a0a7.webp
 abbrlink: "deb6a0a7"
 ---
 
-The card that wins on tokens per joule is usually not the one with the highest peak throughput or the most VRAM — it is the one whose idle and steady-state wall-plug draw stays lowest once the request queue drains and the GPU stops bursting.
+The card that wins on tokens per joule is usually not the one with the highest peak throughput or the most VRAM — it is the one whose idle and steady-state [wall-plug draw](/posts/347ebab6/) stays lowest once the request queue drains and the GPU stops bursting.
 
 That distinction matters for anyone running vLLM at home or in a small rack. Peak benchmark numbers are measured over short, saturated runs where the GPU is pinned at its boost clock. A local serving box spends most of its life in a different regime: a handful of requests, gaps between them, KV cache pressure from long contexts, and a power supply that keeps converting wall AC into heat whether or not tokens are coming out. Tokens per joule is the metric that captures this, and it is the one that decides your electricity bill per million tokens far more reliably than a tokens/sec headline.
 
@@ -25,7 +25,7 @@ Tokens per joule is throughput divided by sustained wall-plug power: `tok/s ÷ W
 
 First, "power" has to mean wall-plug draw, not `nvidia-smi` board power. Board power excludes PSU conversion losses (typically 4–10% at the loads a single GPU sees), CPU and host RAM draw, and fan power. On a single-GPU box those overheads are a meaningful fraction of the total, so a card that looks efficient on board power can lose on wall power.
 
-Second, "sustained" has to mean sustained. A 30-second `vllm bench` run measures boost-clock behaviour. A 30-minute run with realistic inter-request gaps measures the regime you actually pay for. The gap between the two is where most of the disagreement between published benchmarks and home reality lives.
+Second, "sustained" has to mean sustained. A 30-second `vllm bench` run measures boost-clock behaviour. A 30-minute run with realistic inter-request gaps measures the regime you actually pay for. The gap between the two is where most of the disagreement between [published benchmarks](/posts/dad30d21/) and home reality lives.
 
 The practical formula for a serving box:
 

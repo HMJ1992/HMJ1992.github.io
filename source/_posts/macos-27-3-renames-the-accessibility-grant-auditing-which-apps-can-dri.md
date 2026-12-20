@@ -91,7 +91,7 @@ Notarization means Apple scanned the binary for known malware and tied it to a D
 | Signed with Developer ID | signature chain intact | grant is scoped |
 | Held the Accessibility grant | can synthesize input | can read secure fields |
 
-So the audit question is not "is this app safe". It is "does this binary need to synthesize input, and is it the only one that does". On a typical developer laptop the answer is no: a launcher, a window manager, a clipboard history tool and two agents all hold the same all-or-nothing boolean, and any one of them could type into a terminal.
+So [the audit question](/posts/e082785a/) is not "is this app safe". It is "does this binary need to synthesize input, and is it the only one that does". On a typical developer laptop the answer is no: a launcher, a window manager, a clipboard history tool and two agents all hold the same all-or-nothing boolean, and any one of them could type into a terminal.
 
 ## What to do before the upgrade lands
 

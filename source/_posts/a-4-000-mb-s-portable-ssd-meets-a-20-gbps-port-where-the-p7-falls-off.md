@@ -84,7 +84,7 @@ Watch the reported bandwidth over time, not just the average. A drive that avera
 
 A 1 TB portable drive does not give you 1,000 GiB. Drive vendors sell decimal terabytes; operating systems report binary units. The gap is about 7%, so a 1 TB drive shows as roughly 931 GiB, and over-provisioning for the controller takes a little more.
 
-The cable is the second thing that silently caps a fast drive. Passive USB4 and Thunderbolt 4 cables at 40 Gbps are typically limited to about 0.8 metres; longer passive cables fall back to 20 Gbps, and active cables cost more. If the drive is on a two-metre cable from a desk hub, you are probably negotiating 20 Gbps no matter what the box says.
+The cable is the second thing that silently caps a fast drive. [Passive USB4 and Thunderbolt 4 cables](/posts/1af5b19e/) at 40 Gbps are typically limited to about 0.8 metres; longer passive cables fall back to 20 Gbps, and active cables cost more. If the drive is on a two-metre cable from a desk hub, you are probably negotiating 20 Gbps no matter what the box says.
 
 Heat is the third. Portable SSDs have no fan and a metal shell, and a sustained write heats the controller until it throttles. That is one reason the burst and sustained numbers diverge so much in reviews that measure for more than a minute. A drive that is warm to the touch after a large copy is behaving normally; a drive that is hot enough to be uncomfortable is throttling.
 

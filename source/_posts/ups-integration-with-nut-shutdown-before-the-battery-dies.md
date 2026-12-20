@@ -13,7 +13,7 @@ abbrlink: 6793bd06
 ---
 *
 
-A UPS buys time to shut down cleanly, and without NUT the machine runs until the battery collapses and the filesystem takes the hit. NUT watches the UPS, triggers a shutdown at a set charge, and turns the machine back on when mains returns if the BIOS allows it.
+A UPS buys time to shut down cleanly, and without NUT the machine runs until the battery collapses and the [filesystem takes the hit](/posts/965693e8/). NUT watches the UPS, triggers a shutdown at a set charge, and turns the machine back on when mains returns if the BIOS allows it.
 
 ## Components
 

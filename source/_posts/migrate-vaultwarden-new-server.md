@@ -21,7 +21,7 @@ The whole migration is a controlled copy plus a cutover, and the risk is not in 
 
 ## What actually has to move
 
-Vaultwarden's default data layout is small and flat. Everything important sits under `DATA_FOLDER` (default `data/` next to the binary):
+[Vaultwarden's default data layout](/posts/7c1f4a92/) is small and flat. Everything important sits under `DATA_FOLDER` (default `data/` next to the binary):
 
 ```
 data

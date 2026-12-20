@@ -14,7 +14,7 @@ abbrlink: "04dc10d5"
 ---
 The DRBD driver in the mainline Linux kernel is getting a long-overdue rebuild in Linux 7.5, according to a Phoronix report on December 14. The merge brings roughly fifteen years of changes from the out-of-tree code into the kernel tree, including DRBD 9.x compatibility, a TCP transport and DAX/PMEM metadata access.
 
-For most homelab and small-production pairs, DRBD has meant one of two things: the in-tree module that ships with a distribution kernel but stopped tracking upstream DRBD over a decade ago, or LINBIT's out-of-tree module loaded through DKMS or a vendor package. The 7.5 work narrows that gap. The size of the change is worth pausing over: 61,956 lines added and 14,956 removed in the driver, closer to importing a new subsystem than to a bug-fix series. If you run a two-node mirror today, the upgrade path is less about new features and more about which module actually loads after the kernel changes.
+For most homelab and small-production pairs, DRBD has meant one of two things: the in-tree module that ships with a distribution kernel but stopped tracking upstream DRBD over a decade ago, or LINBIT's out-of-tree module loaded [through DKMS or a vendor package](/posts/16248f62/). The 7.5 work narrows that gap. The size of the change is worth pausing over: 61,956 lines added and 14,956 removed in the driver, closer to importing a new subsystem than to a bug-fix series. If you run a two-node mirror today, the upgrade path is less about new features and more about which module actually loads after the kernel changes.
 
 ## What actually changed in Linux 7.5
 
