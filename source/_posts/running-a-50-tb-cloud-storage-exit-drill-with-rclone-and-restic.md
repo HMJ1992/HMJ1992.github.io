@@ -120,3 +120,25 @@ The drill fits in one afternoon. Pick last month's snapshot, restore a directory
 - [restic: Working with repositories, checking integrity](https://restic.readthedocs.io/en/stable/045_working_with_repos.html)
 - [restic manual: stats and counting modes](https://restic.readthedocs.io/en/stable/manual_rest.html)
 - [Backblaze B2 Cloud Storage pricing](https://www.backblaze.com/cloud-storage/pricing)
+
+## FAQ
+
+**Can you restore your data if your cloud storage provider shuts down and stops answering?**
+
+Yes, but only if you have a direct read path that does not depend on the provider's console. In the Nine PBS case, the disks were still intact, but the station had no way to reach them until a court order released the hardware and a third party did the retrieval. Authorization, custody and readability fail as separate things, and only readability is something you can test in advance.
+
+**What does `rclone check` actually verify compared with a SHA-256 manifest?**
+
+`rclone check` compares sizes and MD5 or SHA1 hashes as the two backends report them, and it downloads nothing unless `--download` is passed. Both sides of that check trust a hash the provider stored, so a backend that lost a pack file can still return a hash record that looks fine. A SHA-256 manifest you build yourself before the data leaves gives you a test the provider has no say in.
+
+**How much of a 50 TB restic repository does `--read-data-subset=3/12` read each month?**
+
+Passing `n/t` divides the pack files into t roughly equal groups and reads only group n. On a 50 TB repository each run reads about 4.17 TB, which at 1 Gbps is 9.3 hours at line rate and at a 200 Mbps uplink is 46 hours. The `n/t` form guarantees that if the job runs twelve times you have read everything once.
+
+**What does it cost to pull 50 TB out of Backblaze B2?**
+
+At the published rate and a steady 50 TB stored, the free egress allowance is 150 TB a month, so pulling the entire archive back costs nothing in fees. If a move exceeded the allowance, 50 TB at $0.01 per GB is $500. Storing 50 TB is $347.50 a month, and both figures are derived from published rates, ignoring taxes and volume discounts.
+
+**How long does it take to download 50 TB?**
+
+Fifty terabytes, counted in decimal as providers count it, is 400 terabits: about 111 hours, or 4.6 days, at 1 Gbps and perfect line rate. A 10 Gbps port makes it 11 hours, while a 200 Mbps uplink makes it 23 days. Retries, small-object listing round trips and provider-side throttles add to that, so raise rclone's `--transfers` default of 4 on a long, fat link.

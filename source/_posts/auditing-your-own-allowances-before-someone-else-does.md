@@ -41,7 +41,7 @@ An infinite approval to a contract created two weeks ago by an EOA with no audit
 
 ## Revoke
 
-`approve(spender, 0)` per spender. Batch through a revoker contract to save gas: one transaction, a loop of zeroing approvals.
+`approve(spender, 0)` per spender. [Batch through a revoker contract](/posts/63d3c41a/) to save gas: one transaction, a loop of zeroing approvals.
 
 ```solidity
 function revoke(address[] calldata tokens, address spender) external {
