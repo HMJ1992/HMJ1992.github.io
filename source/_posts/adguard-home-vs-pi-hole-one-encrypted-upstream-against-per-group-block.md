@@ -90,7 +90,7 @@ Read the first line of the result rather than the middle. A single `0.0.0.0` or 
 
 The fix is either a second filtered resolver on a different machine with the same rules, or a secondary entry that points at the primary again so a dead primary produces a failure instead of a leak. A failure is louder and easier to diagnose than a silent bypass.
 
-The five-attempt method is worth keeping as a script rather than a one-off, because the failure it catches comes back. Every time a device rejoins the network, every time a DHCP lease renews with a different option set, and every time someone reboots the router after a firmware update, the secondary can change. Run the five attempts after any of those events and you will catch the leak while it is still a curiosity.
+The five-attempt method is worth keeping as a script rather than a one-off, because the failure it catches comes back. Every time a device rejoins the network, every time a DHCP lease renews with a different option set, and every time someone [reboots the router after a firmware update](/posts/da1a166f/), the secondary can change. Run the five attempts after any of those events and you will catch the leak while it is still a curiosity.
 
 ## Choosing by the shape of your exception list
 

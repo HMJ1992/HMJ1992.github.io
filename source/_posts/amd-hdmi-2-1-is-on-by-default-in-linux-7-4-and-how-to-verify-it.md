@@ -114,3 +114,25 @@ On Fedora or RHEL, grubby --set-default with the older vmlinuz path selects that
 - [Linux kernel command-line parameters](https://docs.kernel.org/admin-guide/kernel-parameters.html)
 - [HDMI specification overview](https://www.hdmi.org/spec/index)
 - [edid-decode](https://git.linuxtv.org/edid-decode.git/about/)
+
+## FAQ
+
+**Does AMD HDMI 2.1 work by default in Linux 7.4?**
+
+Yes. Linux 7.4 was tagged on December 20 with Fixed Rate Link, variable refresh rate and auto low latency mode enabled by default in the amdgpu driver. The driver now picks the faster link when the display and cable support it instead of starting from older signalling rates.
+
+**Can I disable HDMI 2.1 with an amdgpu module parameter?**
+
+No. The amdgpu module-parameter documentation lists settings for VRAM limits, display core, power features and RAS, but nothing for HDMI 2.1 or FRL. The enablement is compiled into the driver as the default, so reverting means booting the previous kernel.
+
+**How do I check whether my HDMI link negotiated FRL?**
+
+Read the connector in sysfs and decode the display's EDID. The status file reads connected or disconnected, and edid-decode reports the HDMI Forum block including the maximum FRL rate the display advertises. If there is no HDMI Forum block, no kernel change will give you FRL on that panel.
+
+**Why did my display drop to 1920x1080 or go black after upgrading?**
+
+The new default is failing over on your link. Pin the output to a conservative mode by adding `video=HDMI-A-1:3840x2160@60` to the kernel arguments, which tests whether the failure is in the high-rate link. If the panel is happy at 60 Hz and unhappy at 120, check the cable and the display's FRL support next.
+
+**Do I need to build the kernel myself to get this?**
+
+Only if your distribution has not rebased onto 7.4 yet. Distribution packages and mainline build services have to wait for the tarball, and the change arrives when your distribution rebases onto 7.4, not from a package version bump inside 7.3. A mainline build is the fast path, but it is unsigned and out-of-tree modules need rebuilding.

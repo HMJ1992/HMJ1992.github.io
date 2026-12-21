@@ -13,7 +13,7 @@ abbrlink: 8933ab1b
 ---
 *
 
-A 1.1-trillion-parameter mixture-of-experts model does fit across eight GB10 nodes, but the terabyte of pooled memory is the easy part. What decides whether it serves at a usable rate is the 200 Gb/s link between nodes, and that is the number to measure before you buy anything.
+A 1.1-trillion-parameter mixture-of-experts model does fit across [eight GB10 nodes](/posts/e4c70738/), but the terabyte of pooled memory is the easy part. What decides whether it serves at a usable rate is the 200 Gb/s link between nodes, and that is the number to measure before you buy anything.
 
 ServeTheHome ran Amazon's new open-weight Ergo model, 1.1T parameters in an MoE layout, on an eight-node GB10 cluster this week and got it answering prompts. The interesting part of that write-up is not the parameter count. It is that eight boxes with 128 GB each are being treated as one machine, which only works if the traffic between them stays small. For dense models it does not. For MoE it sometimes does, and the difference is arithmetic you can do on a napkin.
 
