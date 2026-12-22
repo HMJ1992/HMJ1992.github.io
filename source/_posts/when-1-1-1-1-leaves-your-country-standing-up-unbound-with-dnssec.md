@@ -17,7 +17,7 @@ If a public resolver can be withdrawn one country at a time, the only DNS depend
 
 Tom's Hardware reported on December 11 that Cloudflare is set to remove the 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms, with the threat of a daily 100,000 euro fine behind the decision. The article's practical detail is the one that matters to anyone running equipment: devices configured to use that address stopped resolving.
 
-A DNS server is not a website you can route around. It is the first hop for every connection your network makes, and it is usually configured once, in a DHCP option, a router field or a firmware default that nobody has looked at since installation. When the resolver at that address goes away, the network does not degrade gracefully. It fails at the moment a user types a hostname.
+A DNS server is not a website you can route around. It is the first hop for every connection your network makes, and it is usually configured once, in a DHCP option, a router field or [a firmware default](/posts/69140792/) that nobody has looked at since installation. When the resolver at that address goes away, the network does not degrade gracefully. It fails at the moment a user types a hostname.
 
 ## The three choices, and what each costs
 

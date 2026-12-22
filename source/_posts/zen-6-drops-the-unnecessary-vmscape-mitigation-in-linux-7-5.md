@@ -5,7 +5,6 @@ updated: 2026-12-22 09:28:55
 tags:
   - linux
   - security
-  - amd
   - hardware
 categories:
   - Hardware
@@ -116,3 +115,25 @@ Run it after a 7.5 upgrade, and treat any Zen 6 host whose string still names a 
 - [[GIT PULL] x86/bugs for v7.5-rc1](https://lore.kernel.org/lkml/20261219042513.GAayYHKUD7GUb5SG2x@fat_crate.local/)
 - [Linux 7.5 Merges Change So AMD Zen 6 CPUs Don't Apply VMScape Mitigation](https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape)
 - [Linux 7.4 To Land New BTB CTX Isolation Feature Of AMD Zen 6](https://www.phoronix.com/news/AMD-Zen-6-BTB-CTX-Linux-7.4)
+
+## FAQ
+
+**Why does a Zen 6 EPYC show "Not affected" for vmscape on Linux 7.5?**
+
+Zen 6 tags branch target buffer entries with the context a branch came from, keeping user and kernel, and guest and host, apart. Because a guest can no longer steer the predictor a host userspace process will consume, the kernel marks these CPUs as not affected. The change is four added lines and one deleted line in `arch/x86/kernel/cpu/common.c`.
+
+**Which commit added the Zen 6 VMSCAPE change?**
+
+The commit is "x86/cpu: Mark CPUs with BTB context tagging as not affected by VMSCAPE", dated 6 December and ending at `e4e26d3aaf03`. It arrived in the x86/bugs pull request Borislav Petkov sent for v7.5-rc1, under the tag `x86_bugs_for_v7.5_rc1`, which carries that single commit.
+
+**What does "Mitigation: IBPB before exit to userspace" mean?**
+
+It is conditional IBPB, the default when `CONFIG_MITIGATION_VMSCAPE=y`. The kernel records whether a CPU has run a potentially malicious guest and issues an IBPB before the first exit to userspace after that VM-exit. If userspace did not run between the exit and the next entry, no IBPB is issued.
+
+**What values does the vmscape= boot parameter accept?**
+
+It takes three values: `off` disables the mitigation, `ibpb` selects conditional IBPB, and `force` enables detection and mitigation even on processors not known to be affected. On Zen 6, `force` would bring back the mitigation the 7.5 commit removed. Reading `/proc/cmdline` shows what the running kernel actually received.
+
+**Does the vmscape file tell me everything about VMSCAPE protection?**
+
+No. One machine can be covered by two separate mechanisms at once: Spectre-v2 protection governs context switches, and VMSCAPE adds a check tied to the transition out of a guest. The vmscape string can look reassuring while the spectre_v2 string still shows penalties. With SMT enabled, complete protection also needs STIBP, which the vmscape file does not show.
