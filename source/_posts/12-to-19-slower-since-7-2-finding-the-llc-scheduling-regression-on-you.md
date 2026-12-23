@@ -15,7 +15,7 @@ abbrlink: "8930022d"
 
 A 12 to 19% regression that only appears when one last-level cache serves fewer than 32 CPUs, which describes every desktop and most small servers. It has been in the kernel since 7.2 and the fix lands in 7.4-rc7.
 
-Phoronix reported on 13 December that tomorrow's Linux 7.4-rc7 kernel carries a fix for a scheduler performance regression reported against small last-level cache systems. The bug report came from a 12-core Arm board, an Orange Pi 6, where CPU-bound multi-threaded work ran 12 to 19% slower than on 7.1 and earlier. [llama.cpp was among the affected workloads](/posts/4625b861/), which is how most people will meet this.
+Phoronix reported on 13 December that tomorrow's [Linux 7.4-rc7 kernel](/posts/a814cda8/) carries a fix for a scheduler performance regression reported against small last-level cache systems. The bug report came from a 12-core Arm board, an Orange Pi 6, where CPU-bound multi-threaded work ran 12 to 19% slower than on 7.1 and earlier. [llama.cpp was among the affected workloads](/posts/4625b861/), which is how most people will meet this.
 
 The cause is a change to idle-CPU selection introduced in commit 61ea17a63719, "sched/fair: Add SIS_UTIL support to select_idle_capacity()". The scheduler limits how many CPUs it scans when looking for an idle core, and the limit is derived from the size of the last-level cache. On a system with a large LLC the cap is generous. On a system with a small one it is not, and the scheduler stops looking early on a machine where looking further costs almost nothing.
 

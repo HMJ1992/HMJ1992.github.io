@@ -69,7 +69,7 @@ Services are not limited to HTTP. The same `ingress` list can carry `ssh://local
 
 ## Validate before you restart
 
-The expensive mistake is editing the config, restarting the connector, and discovering the ordering problem from a user report. `cloudflared` ships validation and route-testing commands that catch this before the restart.
+The expensive mistake is editing the config, [restarting the connector](/posts/7d141026/), and discovering the ordering problem from a user report. `cloudflared` ships validation and route-testing commands that catch this before the restart.
 
 Validate the file's structure and rule syntax:
 

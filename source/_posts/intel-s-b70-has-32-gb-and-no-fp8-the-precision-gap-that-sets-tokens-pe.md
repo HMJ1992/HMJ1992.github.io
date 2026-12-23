@@ -65,7 +65,7 @@ Those layer and head numbers are an example of the formula, not a claim about a 
 
 ## Power, cooling and the partner cards
 
-The reference card is a 230 W dual-slot blower with a single 8-pin connector, and partners are allowed to raise the board power to 310 W. That 80 W spread is the difference between a card that fits a standard workstation and one that needs a case with real airflow, and it buys clock headroom rather than memory.
+The reference card is a [230 W dual-slot blower](/posts/af2bdd88/) with a single 8-pin connector, and partners are allowed to raise the board power to 310 W. That 80 W spread is the difference between a card that fits a standard workstation and one that needs a case with real airflow, and it buys clock headroom rather than memory.
 
 | Configuration | Board power | Connector | What it implies |
 |---|---|---|---|

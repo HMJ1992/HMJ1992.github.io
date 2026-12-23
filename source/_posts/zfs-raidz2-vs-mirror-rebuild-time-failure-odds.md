@@ -14,13 +14,13 @@ cover: /img/covers/e4c70738.webp
 abbrlink: "e4c70738"
 ---
 
-A 6-wide raidz2 pool tolerates two simultaneous drive failures, but the rebuild that follows a single failure is bandwidth-bound and can run 10-40x longer than a mirror resilver, so the layout decision hinges on the probability of a second failure arriving during that window rather than on the redundancy count alone.
+A 6-wide raidz2 pool tolerates two simultaneous drive failures, but the [rebuild that follows a single failure](/posts/da6166dd/) is bandwidth-bound and can run 10-40x longer than a mirror resilver, so the layout decision hinges on the probability of a second failure arriving during that window rather than on the redundancy count alone.
 
 The arithmetic of redundancy is easy: raidz2 survives two losses, a two-way mirror survives one. What that comparison omits is time. A mirror resilver copies the contents of one surviving drive onto a replacement, and the only drives doing work are the two members of that mirror. A raidz2 rebuild must reconstruct every block from parity across the entire vdev, which means all six drives read in parallel and the replacement drive writes at its own sustained rate. The pool is degraded for the whole duration, and the risk of a second failure is a function of how long that duration is.
 
 ## What actually happens during a rebuild
 
-When a leaf vdev in a raidz2 pool is replaced, ZFS walks the allocated block tree and reconstructs each block from the surviving data and parity columns. Reads are spread across the remaining drives, so aggregate read throughput can be high, but the bottleneck is almost always the write side: a single replacement disk accepting sequential writes at its sustained inner-track rate. On a conventional 7200 rpm SATA drive that figure sits in the low hundreds of MB/s, and it degrades as the head moves toward the slower inner tracks.
+When a leaf vdev in a raidz2 pool is replaced, ZFS walks the allocated block tree and reconstructs each block from the surviving data and parity columns. Reads are spread across the remaining drives, so aggregate read throughput can be high, but the bottleneck is almost always the write side: a single replacement disk accepting sequential writes at its [sustained inner-track rate](/posts/35b268a0/). On a conventional 7200 rpm SATA drive that figure sits in the low hundreds of MB/s, and it degrades as the head moves toward the slower inner tracks.
 
 A mirror resilver is a different shape of problem. The surviving mirror member is read sequentially and the replacement is written sequentially. No parity computation is involved, no other drives participate, and the amount of data to move is the size of the mirror's allocated blocks, not the whole vdev's.
 

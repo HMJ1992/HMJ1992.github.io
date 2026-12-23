@@ -14,7 +14,7 @@ cover: /img/covers/9fa5243d.webp
 abbrlink: "9fa5243d"
 ---
 
-`flock` prevents concurrent runs; it does nothing about a run that starts, half-finishes, and dies. Idempotency on failure needs two more pieces: a scheduler that notices the missed run, and a completion marker the job itself checks before doing work.
+`flock` prevents concurrent runs; it does nothing about a run that starts, half-finishes, and dies. Idempotency on failure needs two more pieces: a scheduler that notices the missed run, and a [completion marker](/posts/f9f837e8/) the job itself checks before doing work.
 
 A cron job wrapped in `flock` is protected against overlap and nothing else. If the process is killed mid-run — OOM, reboot, a deploy that restarts the box — the lock is released by the kernel, the next invocation acquires it immediately, and the job either re-applies work it already did or, worse, assumes the previous run finished and skips the remainder. The lock was never the problem. The problem is that "did this run complete?" is a question the job never asks. The pattern below answers it with a marker file written only after the work succeeds, a systemd timer with `Persistent=true` to catch runs missed while the machine was down, and `flock` retained for the one thing it does well: keeping two invocations from stepping on each other.
 

@@ -19,7 +19,7 @@ On the evidence collected by Tom's Hardware, only expansion is in production. Me
 
 ## Firmware carves the window before Linux sees a device
 
-Linux does not invent CXL address space; the firmware describes it and the kernel validates it. The kernel documentation traces the chain: the CEDT, the CXL Early Discovery Table, carries CHBS records for host bridges and CFMWS records for fixed memory windows, SRAT gives those windows a proximity domain, and the ACPI0017 root object marks the CXL hierarchy. The window also appears in the EFI memory map with the EFI_MEMORY_SP attribute, which soft-reserves it so the page allocator does not claim it before the CXL driver has had a look. That path is built with CONFIG_EFI_SOFT_RESERVE and can be disabled at boot with the nosoftreserve parameter.
+Linux does not invent CXL address space; the firmware describes it and the kernel validates it. The [kernel documentation](/posts/a814cda8/) traces the chain: the CEDT, the CXL Early Discovery Table, carries CHBS records for host bridges and CFMWS records for fixed memory windows, SRAT gives those windows a proximity domain, and the ACPI0017 root object marks the CXL hierarchy. The window also appears in the EFI memory map with the EFI_MEMORY_SP attribute, which soft-reserves it so the page allocator does not claim it before the CXL driver has had a look. That path is built with CONFIG_EFI_SOFT_RESERVE and can be disabled at boot with the nosoftreserve parameter.
 
 If the firmware skipped any of that, no amount of module loading will produce memory. Start at the top of the stack:
 

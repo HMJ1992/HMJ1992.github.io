@@ -43,7 +43,7 @@ Get-WindowsDriver -Online |
   Format-Table -AutoSize
 ```
 
-The output is the driver store, not the loaded set, so it also catches packages staged by an OEM image. Look for `ProviderName` values along the Sonic/Roxio/Corel lineage and for dates in the 2005–2012 range. A CDROM-class driver dated 2007 on a 2026 machine is not a driver anyone is maintaining.
+The output is the [driver store](/posts/2bd737dc/), not the loaded set, so it also catches packages staged by an OEM image. Look for `ProviderName` values along the Sonic/Roxio/Corel lineage and for dates in the 2005–2012 range. A CDROM-class driver dated 2007 on a 2026 machine is not a driver anyone is maintaining.
 
 ```powershell
 Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e965-e325-11ce-bfc1-08002be10318}' |
