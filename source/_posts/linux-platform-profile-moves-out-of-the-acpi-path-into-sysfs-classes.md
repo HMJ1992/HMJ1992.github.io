@@ -135,3 +135,25 @@ Anything that reads a choice list should prefer `/sys/class/platform-profile/*/c
 - [sysfs-platform_profile ABI description, torvalds/linux](https://github.com/torvalds/linux/blob/master/Documentation/ABI/obsolete/sysfs-platform_profile)
 - [Platform Profile Handling Overhauled In Linux 7.5, Phoronix](https://www.phoronix.com/news/Linux-7.5-Platform-Profile)
 - [power-profiles-daemon README, upower](https://gitlab.freedesktop.org/upower/power-profiles-daemon)
+
+## FAQ
+
+**Will scripts that read `/sys/firmware/acpi/platform_profile` still work on Linux 7.5?**
+
+Yes, as long as the kernel is built with `CONFIG_PLATFORM_PROFILE_LEGACY`, which is enabled by default for now. The old path still returns a profile, but accessing either legacy attribute emits a one-time deprecation notice. The legacy files are intended for removal after the 2028 LTS kernel.
+
+**What kernel config option keeps the old ACPI platform profile files available?**
+
+`CONFIG_PLATFORM_PROFILE_LEGACY`. On active ACPI systems the legacy files require this option, which is enabled by default for the time being. The class devices under `/sys/class/platform-profile/` remain available without it, so a build can drop the aggregate path without losing the class interface.
+
+**Where is the new platform profile interface in sysfs?**
+
+Under `/sys/class/platform-profile/platform-profile-X/`, where `X` is a number assigned per handler. Each directory has `profile` (readable and writable), `choices` (read-only), and `name` (read-only). A machine with one handler exposes one directory; a machine with both an embedded controller handler and an ACPI handler exposes two.
+
+**Why does the class interface show multiple platform-profile directories?**
+
+The class interface is per-handler rather than aggregated, and the rework allows several handlers to be exposed at once. `X` is assigned per handler, so a machine with an embedded controller handler and an ACPI handler exposes two directories. This also means the class interface carries less information than the single ACPI file it replaces.
+
+**How do I stop power-profiles-daemon from overwriting my platform profile selection?**
+
+Add `BlockDrivers=platform_profile` under `[Daemon]` in `/etc/power-profiles-daemon.conf`, then run `systemctl try-restart power-profiles-daemon.service`. The same block can be applied for a single run with `--block-driver=platform_profile`. Blocking the driver makes the daemon skip it, handing the choice to your own tooling.
