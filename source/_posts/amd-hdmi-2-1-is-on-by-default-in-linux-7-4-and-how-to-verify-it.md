@@ -13,13 +13,13 @@ description: "Linux 7.4 ships with Fixed Rate Link, VRR and ALLM over HDMI 2.1 o
 cover: /img/covers/da1a166f.webp
 abbrlink: "da1a166f"
 ---
-AMD's HDMI 2.1 support stopped sitting behind a disabled-by-default flag on December 20, when Linux 7.4 was tagged with Fixed Rate Link, variable refresh rate and auto low latency mode enabled by default in the amdgpu driver. Phoronix covered the release the same day and called it the final kernel of 2026; the long-term branch for the year had not been named, and Greg Kroah-Hartman had previously suggested 7.3 would be the one.
+AMD's HDMI 2.1 support stopped sitting behind a disabled-by-default flag on December 20, when Linux 7.4 was tagged with Fixed Rate Link, variable refresh rate and auto low latency mode enabled by default in [the amdgpu driver](/posts/2bd737dc/). Phoronix covered the release the same day and called it the final kernel of 2026; the long-term branch for the year had not been named, and Greg Kroah-Hartman had previously suggested 7.3 would be the one.
 
 The short version for anyone driving a 4K or 1440p high-refresh panel over HDMI from a Radeon card or an AMD APU: the driver now picks the faster link when the display and the cable support it, instead of starting from the older signalling rates. Phoronix reported that HDMI 2.1 Fixed Rate Link support reached amdgpu in Linux 7.2 but shipped disabled, held back until the variable refresh work was finished. The 7.4 merge brought FreeSync, VRR and auto low latency mode over HDMI 2.1 and flipped the default.
 
 ## What turning it on by default actually changes
 
-Nothing in the boot command line. The amdgpu module-parameter documentation lists settings for VRAM limits, display core, power features and RAS, but nothing for HDMI 2.1 or FRL, and the enablement is compiled into the driver as the default rather than exposed as a switch. That matters for support: if a panel behaves badly after an upgrade, there is no amdgpu.hdmi21=0 line to add. Reverting means booting the previous kernel.
+Nothing in the boot command line. The amdgpu module-parameter documentation lists settings for VRAM limits, display core, power features and RAS, but nothing for HDMI 2.1 or FRL, and the enablement is compiled into the driver as the default rather than exposed as a switch. That matters for support: if a panel behaves badly after an upgrade, there is no amdgpu.hdmi21=0 line to add. Reverting means booting [the previous kernel](/posts/b58acc25/).
 
 At the electrical level the difference is the lane encoding. An HDMI 2.0 link runs TMDS at 18 Gbps raw and encodes 8 bits into 10, leaving 14.4 Gbps for video. HDMI 2.1 adds Fixed Rate Link, four lanes at 3, 6, 8, 10 or 12 Gbps each for a maximum of 48 Gbps raw, encoded 16 bits into 18. The useful payload at the top rate is 42.67 Gbps, and the lane rate can be stepped down to whatever the cable and display negotiate.
 

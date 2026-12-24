@@ -38,7 +38,7 @@ Immich runs a recognition model per upload and stores embeddings in the vector c
 | Index build | 4 h (GPU-assisted 1 h) | 11 h |
 | DB size | 2.4 GB | 380 MB |
 
-Immich's Postgres is the operational weight: back it up like production data, because the vector index is not rebuildable without re-running recognition over every file.
+Immich's Postgres is the operational weight: [back it up like production data](/posts/123e7830/), because the vector index is not rebuildable without re-running recognition over every file.
 
 ## Backups
 

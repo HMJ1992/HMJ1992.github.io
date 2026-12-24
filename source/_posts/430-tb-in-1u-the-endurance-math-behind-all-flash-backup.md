@@ -98,7 +98,7 @@ Failure domain design matters more than drive endurance here. Fourteen drives in
 | Cache exhausted | native QLC write speed | ingestion stalls |
 | Background drain | cache refills slowly | next burst inherits a full cache |
 
-This is why the vendor puts a faster tier in front and why sequential large-block writes matter. A backup stream that writes 1 MB blocks sequentially drains a QLC cache far more gracefully than a workload of small random writes, which is another argument for keeping databases on primary storage and only shipping their backups here.
+This is why the vendor puts a faster tier in front and why [sequential large-block writes](/posts/35b268a0/) matter. A backup stream that writes 1 MB blocks sequentially drains a QLC cache far more gracefully than a workload of small random writes, which is another argument for keeping databases on primary storage and only shipping their backups here.
 
 When you benchmark such an array yourself, write at least three times the cache size before recording a number. A one-terabyte test that finishes inside the cache measures the cache.
 
