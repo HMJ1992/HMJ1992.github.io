@@ -100,3 +100,25 @@ Take three screenshots ten seconds apart, run the Select-String command against 
 - [Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot](https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks)
 - [NVIDIA App](https://www.nvidia.com/en-us/software/nvidia-app/)
 - [Get-Counter](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-counter)
+
+## FAQ
+
+**How much data does the Nvidia overlay write after a single screenshot?**
+
+The reported figure is about 157 GB of application-level writes per launch, from rewriting a 5.3 MB gallery index roughly 30,000 times. The poster estimates only about 30 GB of that reaches the SSD, roughly one fifth. The rest is absorbed before it hits the drive.
+
+**How long does the overlay take to rebuild the gallery index?**
+
+On the poster's gallery of about 27,000 files, one rebuild took around 40 minutes. The drive's own counter showed 16 GB written in 26 minutes during a rebuild, roughly 37 GB per hour. That works out to about 11 files per second.
+
+**How do I check whether my overlay is saving a bad checksum?**
+
+Read the overlay log at CxNative_NVIDIA Overlay.log and compare the last CRC entries using Select-String. If the last two lines carrying a CRC value differ, the saved checksum will be rejected at the next comparison and a rebuild is armed. Repeat the screenshot test several times, because the race is intermittent and one match does not clear the machine.
+
+**Does this damage my SSD or use up its endurance?**
+
+The arithmetic in the report puts roughly 1.33 TB of actual flash writes on the drive across 51 days. Against a 1 TB drive rated at 600 terabytes written, that is about 0.22% of endurance. The visible cost is processor time and latency, not flash wear.
+
+**What workarounds stop the overlay from rebuilding the index?**
+
+Recording a one-second video as the last capture before shutdown reportedly leaves a correct checksum behind, replacing the bad one a screenshot wrote. Turning the overlay off stops the writes immediately, at the cost of screenshots, recording and the on-screen statistics panel. If a rebuild has already started, let it finish rather than closing the overlay and triggering a second full pass.

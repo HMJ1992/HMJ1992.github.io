@@ -27,7 +27,7 @@ A DNS server is not a website you can route around. It is the first hop for ever
 | Public resolver (1.1.1.1, 8.8.8.8) | The operator, in full | Operator's home country | Whatever the operator applies | Withdrawal, as in Belgium |
 | Local Unbound, recursive | Nobody upstream sees the full list | Yours | Yours | Your box goes down |
 
-The privacy argument for a local resolver is often overstated. With qname minimisation and DNSSEC you stop sending full query names to a single third party, but your ISP still sees the destination IP of every connection you make. A local resolver does not make you anonymous. It makes you independent of a resolver vendor's legal exposure, which is a different and more durable benefit.
+The privacy argument for a local resolver is often overstated. With qname minimisation and DNSSEC you stop sending full query names to a single third party, but [your ISP still sees the destination IP](/posts/94c9e92e/) of every connection you make. A local resolver does not make you anonymous. It makes you independent of a resolver vendor's legal exposure, which is a different and more durable benefit.
 
 ## A configuration you can audit
 
