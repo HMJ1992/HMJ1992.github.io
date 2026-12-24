@@ -3,10 +3,7 @@ title: "Nvidia App Overlay Rewrites Its Gallery Index and Hammers Your SSD"
 date: 2026-12-24 09:24:50
 updated: 2026-12-24 09:24:50
 tags:
-  - NVIDIA
-  - Windows
-  - SSD
-  - Storage
+  - storage
 categories:
   - Hardware
 keywords: "NVIDIA, Windows, SSD, Storage, nvidia app overlay rewrites its gallery index and hammers your ssd"
