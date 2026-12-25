@@ -15,7 +15,7 @@ cover: /img/covers/94c9e92e.webp
 abbrlink: "94c9e92e"
 ---
 
-A VPN hides DNS from your ISP only when the query is actually carried inside the tunnel to the VPN provider's resolver. Everything else — a plaintext query to port 53 on a LAN resolver, a DoH request to a third-party endpoint, or a split-tunnel route that excludes the resolver's address — leaves the tunnel and is visible to the network operator on the path.
+A VPN hides DNS from your ISP only when the query is actually carried inside the tunnel to the VPN provider's resolver. Everything else — a plaintext query to port 53 on a LAN resolver, a [DoH request to a third-party endpoint](/posts/f15face8/), or a split-tunnel route that excludes the resolver's address — leaves the tunnel and is visible to the network operator on the path.
 
 The confusion is structural. A VPN encrypts packets between the client and the VPN gateway, and it rewrites the default route so those packets go through the tunnel. DNS is just another application protocol riding on top of IP. If the resolver address is inside the tunnel's allowed IPs, the query is encrypted and the ISP sees only ciphertext to the VPN endpoint. If it is not, the query goes out the physical interface in whatever form the client sends it — UDP/53 in cleartext, or TLS to a DoH endpoint that the ISP can still see by SNI and destination IP, even though the query name inside is encrypted. The VPN is doing its job in both cases; the question is whether DNS was ever pointed at the tunnel.
 

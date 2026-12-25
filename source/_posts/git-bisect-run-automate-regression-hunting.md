@@ -59,7 +59,7 @@ fi
 
 Two design points matter. First, the build failure path exits 125, not 1. Second, the test invocation is narrow. Running the full suite at every midpoint is slow and can surface unrelated flakiness that turns a clean bisect into a noisy one. The regression under investigation should be pinned to one test or one small group.
 
-For projects where the build is expensive, a build cache keyed on `git rev-parse HEAD` avoids rebuilding identical trees. The script can check the cache, restore if present, and only invoke the compiler on a miss.
+For projects where the build is expensive, a [build cache](/posts/dacf1510/) keyed on `git rev-parse HEAD` avoids rebuilding identical trees. The script can check the cache, restore if present, and only invoke the compiler on a miss.
 
 ## Driving the bisect
 

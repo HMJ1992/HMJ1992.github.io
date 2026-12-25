@@ -15,13 +15,13 @@ Fifty terabytes of St. Louis television history came back to Nine PBS on Decembe
 
 Notice what is missing from that story. [Nobody restored from a backup](/posts/123e7830/). The bytes sat on disks the whole time; what the station did not have was a way to read them. Authorization, custody and readability failed as three separate things, and only the last of them is something an operator can test before an invoice or a lawsuit arrives.
 
-An exit drill answers one question: if the provider stops answering tomorrow, how many days and how many dollars separate you from a working copy? The commands below are documented rclone and restic flags. The prices come from a vendor page read on December 20, 2026, and every number marked derived is arithmetic on published figures rather than a benchmark someone ran in a lab.
+An exit drill answers one question: if the provider stops answering tomorrow, how many days and how many dollars separate you from a [working copy](/posts/e23df6d3/)? The commands below are documented rclone and restic flags. The prices come from a vendor page read on December 20, 2026, and every number marked derived is arithmetic on published figures rather than a benchmark someone ran in a lab.
 
 ## Three things that fail together when a provider vanishes
 
 Read the Nine PBS case as a failure chain. Each link breaks on its own schedule, and each is testable in advance.
 
-The provider is a company. When it becomes delinquent with a state registry and stops operating, the console that issued your keys stops existing, and nobody is left to sign a renewal or answer a support ticket. The hardware belongs to somebody, usually under a lease: a healthy data center can own the racks, owe nothing to the dying provider's customers, and still refuse to release disks, because handing them over is a legal act rather than a technical one. And the archive is a pile of files that only means something with a working catalog and readable media attached; in St. Louis that took a third party who could image the drives without touching other tenants' data.
+The provider is a company. When it becomes delinquent with a state registry and stops operating, the console that issued your keys stops existing, and nobody is left to sign a renewal or answer a support ticket. The hardware belongs to somebody, usually under a lease: a healthy data center can own the racks, owe nothing to the dying provider's customers, and still refuse to release disks, because handing them over is a legal act rather than a technical one. And the archive is a pile of files that only means something with a working catalog and [readable media](/posts/b0f70441/) attached; in St. Louis that took a third party who could image the drives without touching other tenants' data.
 
 | Layer | What it looked like at Nine PBS | What you can test before it fails |
 |---|---|---|

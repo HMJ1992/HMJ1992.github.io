@@ -25,7 +25,7 @@ One million vectors at each width, float32:
 | 768 | 3.07 GB | 4.6 GB | $27.60 |
 | 1,536 | 6.14 GB | 9.2 GB | $55.20 |
 
-[Quantisation](/posts/5a7b3c21/) to int8 divides that by four; binary quantisation by 32 with a rescoring pass. Width decides the floor.
+[Quantisation](/posts/5a7b3c21/) to int8 divides that by four; binary [quantisation](/posts/5a2dad84/) by 32 with a rescoring pass. Width decides the floor.
 
 ## The recall experiment
 

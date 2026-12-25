@@ -13,7 +13,7 @@ abbrlink: 029dd73b
 ---
 *
 
-A cross-encoder reranker on 100 candidates at 10k-document scale beats no reranker by 12–18 NDCG points on both local and API paths. The API version adds 180–400 ms of network round trip; the local version needs ~1.5 GB of VRAM to hit similar quality. Choose on infrastructure, not on the price per thousand reranks.
+A cross-encoder reranker on 100 candidates at 10k-document scale beats no reranker by 12–18 NDCG points on both local and API paths. The API version adds 180–400 ms of network round trip; the local version needs [~1.5 GB of VRAM](/posts/b51b740e/) to hit similar quality. Choose on infrastructure, not on the price per thousand reranks.
 
 ## The setup
 

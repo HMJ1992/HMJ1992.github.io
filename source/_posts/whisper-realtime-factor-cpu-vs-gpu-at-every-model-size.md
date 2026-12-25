@@ -74,7 +74,7 @@ for i in 1 2 3; do
 done
 ```
 
-Record the CPU model and the ambient temperature alongside. A 10 °C warmer room shifts RTF about 8% through throttling, which is larger than most of the settings you will test.
+Record the CPU model and the [ambient temperature](/posts/dad30d21/) alongside. A 10 °C warmer room shifts RTF about 8% through throttling, which is larger than most of the settings you will test.
 
 ## Boundary conditions
 

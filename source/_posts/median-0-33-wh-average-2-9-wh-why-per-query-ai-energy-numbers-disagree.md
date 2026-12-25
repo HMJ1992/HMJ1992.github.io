@@ -71,7 +71,7 @@ for label, wh in (("median", wh_per_query_median), ("average", wh_per_query_aver
 
 Run that and the interesting number is not the dollar figure. It is the ratio. An 8.8× spread between two statistics from the same study, applied to the same traffic, is the entire uncertainty band you are arguing about when you quote a single number in a slide.
 
-If your own metered draw and query count imply something far outside that band, you are not looking at a model efficiency question. You are looking at retries, at [context that gets resent on every turn](/posts/129dd8e7/), or at a queue that holds requests open while a GPU idles. Those show up as watt-hours per query and they are fixable in your code, not in the vendor's data center.
+If your own metered draw and query count imply something far outside that band, you are not looking at a model efficiency question. You are looking at retries, at [context that gets resent on every turn](/posts/129dd8e7/), or at a queue that holds requests open while a GPU idles. Those show up as [watt-hours per query](/posts/b51b740e/) and they are fixable in your code, not in the vendor's data center.
 
 ## Where the per-query figure stops being useful
 

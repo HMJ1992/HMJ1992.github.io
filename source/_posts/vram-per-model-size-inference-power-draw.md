@@ -15,7 +15,7 @@ cover: /img/covers/b51b740e.webp
 abbrlink: "b51b740e"
 ---
 
-Weights are not the memory budget. For a decoder-only transformer served by vLLM, the VRAM you need is the quantized weight footprint plus the KV cache for every concurrent token plus a fixed overhead for CUDA graphs and the runtime, and the watts you burn per generated token scale with batch size, not with model size alone. Buyers who compare cards on weight size alone end up with a GPU that fits the checkpoint and OOMs on the first long prompt.
+Weights are not the memory budget. For a decoder-only transformer served by vLLM, the VRAM you need is the quantized weight footprint plus the KV cache for every concurrent token plus a fixed overhead for CUDA graphs and the runtime, and [the watts you burn per generated token](/posts/347ebab6/) scale with batch size, not with model size alone. Buyers who compare cards on weight size alone end up with a GPU that fits the checkpoint and OOMs on the first long prompt.
 
 The arithmetic is simple enough to do before purchase. Hugging Face's quantization documentation gives the baseline: models load in bf16 at 2 bytes per parameter, so an 8B model needs about 16 GB for weights in bf16, about 8 GB at 8 bits, and about 4–5 GB at 4 bits. Everything above that is serving headroom, and the headroom is where the interesting decisions live.
 
@@ -89,7 +89,7 @@ A workable model for a buyer's spreadsheet, using typical board power for the cl
 | 70B, 4-bit, batch 1, TP=2 | 700 | 15–25 | 28–47 |
 | 70B, 4-bit, batch 16, TP=2 | 800 | 150–250 | 3.2–5.3 |
 
-The ranges are wide because throughput depends on prompt length, output length, kernel backend, and whether speculative decoding is enabled. The ratios are the stable part: batching cuts joules per token by roughly an order of magnitude, and a 70B model costs roughly ten times the energy per token of an 8B model at the same batch size. If the workload is interactive single-user chat, the 70B number is the one that shows up on the electricity bill. If the workload is batch summarization, the batched numbers apply and the gap narrows.
+The ranges are wide because throughput depends on prompt length, output length, kernel backend, and whether speculative decoding is enabled. The ratios are the stable part: batching cuts [joules per token](/posts/deb6a0a7/) by roughly an order of magnitude, and a 70B model costs roughly ten times the energy per token of an 8B model at the same batch size. If the workload is interactive single-user chat, the 70B number is the one that shows up on the electricity bill. If the workload is batch summarization, the batched numbers apply and the gap narrows.
 
 Price per token/sec follows directly. Take the card's purchase price, divide by the aggregate throughput at the target batch size, and you have capital cost per token/sec. Do the same with joules per token and your electricity rate for operating cost. The two rarely point at the same card: the cheapest capital cost per token/sec is usually a mid-range card running an 8B model at high batch, while the cheapest energy per token is the same configuration with a more efficient power supply and a lower-wattage board.
 

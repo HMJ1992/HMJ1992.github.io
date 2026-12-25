@@ -32,7 +32,7 @@ Wine still expects an X server for anything with a window. `Xvfb` provides one i
 | `winetricks` | Runtime components | missing `d3dx9`, `mscorefonts`, `.NET` |
 | `wineserver` | Background process manager | zombie processes, hangs on exit |
 
-Prefix size is the number nobody plans for. A bare 64-bit prefix is a few hundred megabytes; add `dotnet48`, a browser engine, or a large application and it passes two gigabytes quickly. On a small VPS that is the difference between a container that fits and one that fills the disk during an install, and Wine does not fail gracefully when it runs out of space, it leaves a half-written prefix that refuses to boot.
+Prefix size is the number nobody plans for. A bare 64-bit prefix is a few hundred megabytes; add `dotnet48`, a browser engine, or a large application and it passes two gigabytes quickly. On a small VPS that is the difference between a container that fits and one that [fills the disk during an install](/posts/f6e736ea/), and Wine does not fail gracefully when it runs out of space, it leaves a half-written prefix that refuses to boot.
 
 The prefix is the unit of state. [Back it up before an upgrade](/posts/044ff407/) and the app survives anything; lose it and you reinstall.
 
