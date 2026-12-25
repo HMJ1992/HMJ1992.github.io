@@ -129,3 +129,25 @@ Save the configuration above as `Downloads.wsb` next to the Downloads folder rat
 - [Use and configure Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file)
 - [Windows Sandbox sample configuration files](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-sample-configuration)
 - [Enable-WindowsOptionalFeature](https://learn.microsoft.com/en-us/powershell/module/dism/enable-windowsoptionalfeature)
+
+## FAQ
+
+**Do I need Windows Pro to use Windows Sandbox?**
+
+Yes. Windows Sandbox is supported on Pro, Enterprise, Education, and Pro Education/SE editions. Microsoft's documentation states plainly that Home is not supported. On a supported edition the feature needs no download.
+
+**Why is the Windows Sandbox checkbox greyed out?**
+
+The checkbox appears greyed out when the requirements are not met, rather than reporting an error. Edition, firmware virtualization, RAM, CPU cores, and free disk space are the gates. A false from the firmware virtualization check means the CPU extensions are switched off in firmware setup, and no Windows-side change fixes that.
+
+**Can I share a folder from my host machine into the sandbox?**
+
+Yes, using `MappedFolders` in the `.wsb` file. `HostFolder` is the directory on the host and must already exist, since a missing host folder makes the container fail to start. `SandboxFolder` is the destination inside, created if absent, and `ReadOnly` defaults to false.
+
+**Does anything I create inside the sandbox survive after it closes?**
+
+No. The sandbox deletes all software, files and state when the window closes. With a read-only mapping, nothing written inside reaches the host folder either. Edits to a mapped folder persist only when `ReadOnly` is set to false.
+
+**Can I run more than one sandbox at a time?**
+
+No. Only one sandbox can run at a time. Each launch starts from a clean instance, and host-installed applications are not available inside, so anything needed there has to be installed in the session.
