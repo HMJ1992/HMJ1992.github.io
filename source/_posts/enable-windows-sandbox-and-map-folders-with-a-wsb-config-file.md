@@ -3,8 +3,7 @@ title: "Enable Windows Sandbox and Map Folders With a wsb Config File"
 date: 2026-12-25 09:26:30
 updated: 2026-12-25 09:26:30
 tags:
-  - windows
-  - virtualization
+  - cost
 categories:
   - Self-Hosted
 keywords: "windows, virtualization, enable windows sandbox and map folders with a wsb config file"
