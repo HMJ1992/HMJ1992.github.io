@@ -54,7 +54,7 @@ The `.backup` command uses SQLite's Online Backup API, which is the documented w
 
 ## Dump, convert, restore
 
-`pg_dump` only handles PostgreSQL; there is no SQLite equivalent in the Postgres toolchain, so the SQLite side is read directly. There is no supported Vaultwarden utility that rewrites the schema between engines, so the practical route is: dump SQLite as portable SQL, load it into Postgres, then fix what the load got wrong. `pg_dump` documentation is worth reading for the restore flags even though it is the wrong tool for the SQLite half — its archive format and `pg_restore` behaviour are what you will use if you ever move *between* Postgres versions later.
+`pg_dump` only handles PostgreSQL; there is no SQLite equivalent in the Postgres toolchain, so the SQLite side is read directly. There is no supported Vaultwarden utility that rewrites the schema between engines, so the practical route is: dump SQLite as portable SQL, load it into Postgres, then fix what the load got wrong. `pg_dump` documentation is worth reading for the restore flags even though it is the wrong tool for the SQLite half — its archive format and `pg_restore` behaviour are what you will use if you ever [move *between* Postgres versions later](/posts/ec8780e3/).
 
 Dumping SQLite in a form Postgres will accept:
 
