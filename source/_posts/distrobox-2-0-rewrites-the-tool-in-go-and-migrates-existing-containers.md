@@ -3,10 +3,8 @@ title: "Distrobox 2.0 Rewrites the Tool in Go and Migrates Existing Containers"
 date: 2026-12-26 09:35:43
 updated: 2026-12-26 09:35:43
 tags:
-  - distrobox
-  - podman
-  - linux containers
-  - go rewrite
+  - self-hosting
+  - linux
 categories:
   - Self-Hosted
 keywords: "distrobox, podman, linux containers, go rewrite, distrobox 2 0 rewrites the tool in go and migrates existing containers"
@@ -128,3 +126,25 @@ curl -fsSL https://raw.githubusercontent.com/89luca89/distrobox/legacy/install |
 - [Distrobox documentation: configuration, installation and migrate](https://github.com/89luca89/distrobox/blob/main/docs/README.md)
 - [Announcing the next generation of Distrobox](https://github.com/89luca89/distrobox/blob/main/docs/posts/announcing_distrobox_next.md)
 - [Distrobox install script](https://github.com/89luca89/distrobox/blob/main/install)
+
+## FAQ
+
+**Does Distrobox 2.0 break my existing containers?**
+
+No. The release notes state that v1 containers that depend on the `distrobox-*` entry points keep running, and existing `.distrobox` folders and scripts carry over. To move a container to the v2 mount layout, run `distrobox migrate`, which recreates it from a committed image.
+
+**Why did my `.distroboxrc` stop expanding `$HOME` and `$PATH`?**
+
+Version 2 parses config files as INI rather than sourcing them as shell, so values are taken literally. Variable expansion, command substitution and conditionals no longer work, and arbitrary shell logic in `.distroboxrc` is never executed. Use absolute paths instead, and grep for `$` or backticks to find affected lines.
+
+**What does `distrobox migrate` actually do to a container?**
+
+It stops, commits, removes and recreates the container rather than editing it in place. The stopped container is committed to a local image tagged `<name>:migrate-<UTC timestamp>`, the old container is force-removed, v2 helper scripts are provisioned, and the container is created again from that image. `--dry-run` prints the steps without provisioning files.
+
+**Why does the install script give me a release candidate instead of 2.0.0?**
+
+The script's `V2_VERSION` variable is set to `2.0.0-rc.4`, so passing `--v2` alone installs a release candidate. Naming the version explicitly, with `--version 2.0.0`, installs the stable tag published on 25 December. The script picks the v1 path for tags starting with `1.` and the v2 path for anything else.
+
+**Do my exported binaries and apps survive the upgrade?**
+
+No. The release candidate announcement states that exported bins and apps must be recreated after upgrading. Containers themselves still run, but exports are not carried over, so plan to re-run your export commands once the migration is complete.

@@ -76,6 +76,17 @@ def canonical(t):
     return k
 
 
+def top_category(head):
+    """第一个顶层分类，小写。'Self-Hosted' -> 'self-hosted'。"""
+    cm = re.search(r"^categories:\s*\n[ \t]*- *(.+)$", head, re.M)
+    if cm:
+        return cm.group(1).strip().strip("\"'").lower()
+    fm = re.search(r"^categories:\s*\[(.+?)\]", head, re.M)
+    if fm:
+        return fm.group(1).split(",")[0].strip().strip("\"'").lower()
+    return ""
+
+
 def main():
     dry = "--dry" in sys.argv
     posts = read_posts()
@@ -97,6 +108,17 @@ def main():
 
     keep = {t for t, n in counts.items() if n >= MIN_POSTS}
 
+    # 同一分类里被保留的标签，给「所有标签都被剪掉」的文章兜底用。
+    # 2026-12-26 事故：新文章 4 个标签都只用了 1 次 → 全被剪 → 兜底取
+    # 「全局最多人用的标签」= cost，把 distrobox 文章打成 cost。兜底必须
+    # 先看同分类；同分类也没有就给分类名对应的标签；再没有就别动。
+    cat_tags = collections.defaultdict(collections.Counter)
+    for _p, head, _t, canon in folded:
+        tc = top_category(head) or ""
+        for c in canon:
+            if c in keep:
+                cat_tags[tc][c] += 1
+
     # Pass 2: rewrite front matter.
     changed = 0
     dropped_total = 0
@@ -110,18 +132,18 @@ def main():
             # the post's top-level category instead — that always has siblings.
             cm = re.search(r"^categories:\s*\n[ \t]*- *(.+)$", head, re.M)
             fallback = cm.group(1).strip().strip("\"'").lower() if cm else ""
+            fallback = canonical(fallback) if fallback else ""
             if fallback in keep:
                 final = [fallback]
             else:
-                # Category name may not be a tag (e.g. "Crypto & Web3"); reuse the
-                # most common kept tag for the same category instead.
-                final = []
-                for c in canon:
-                    if c in keep:
-                        final = [c]
-                        break
-                if not final:
-                    final = sorted(keep, key=lambda t: -counts[t])[:1]
+                tc = top_category(head) or ""
+                same = cat_tags.get(tc) or collections.Counter()
+                if same:
+                    final = [same.most_common(1)[0][0]]
+                else:
+                    # 没有同分类的保留标签：宁可留原文标签，也不能换成无关的
+                    # 全局常见标签（cost 那次就是这么来的）。
+                    continue
 
         if final:
             block = "tags:\n" + "".join(f"  - {t}\n" for t in final)
