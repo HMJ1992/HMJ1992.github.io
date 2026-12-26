@@ -112,3 +112,9 @@ No. A 2010 output spent in 2026 was signed by whoever held the key in 2026, whic
 **What does the fee rate say about who is spending old coins?**
 
 Fee rate is a proxy for the software. A wallet built in 2010 had no fee estimator because there was no fee market, so those spends often carry the flat 10,000 satoshi fee of that era or whatever the modern wallet that imported the key chose. A round fee with one input suggests an imported key; a competitive rate with many inputs suggests current tooling.
+
+## Sources
+
+- [Dormant Bitcoin Whales Move $343M in 45 Hours](https://www.bitkub.com/en/blog/dormant-bitcoin-whales-move-over-343m-in-45-hour-spree-fCNhNDTCDLzFfEEKmSLyXK)
+- [OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC - Decrypt](https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc)
+- [Bitcoin OG moves $714M in dormant BTC as reactivation surge continues — TradingV](https://www.tradingview.com/news/cryptobriefing:1abfb6708094b:0-bitcoin-og-moves-714m-in-dormant-btc-as-reactivation-surge-continues/)

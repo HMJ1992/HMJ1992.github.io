@@ -126,3 +126,8 @@ Choose Nginx when you need raw request throughput (roughly 1.4×), third-party m
 **Can I run Caddy and Nginx together?**
 
 Yes. A legitimate split is Caddy in front for TLS and Nginx behind for WAF rules and rewrite chains. This puts each tool where it is strongest, with Caddy handling certificates and Nginx handling the rule-heavy work.
+
+## Sources
+
+- [tls (Caddyfile directive) — Caddy Documentation](https://caddyserver.com/docs/caddyfile/directives/tls)
+- [Automatic HTTPS — Caddy Documentation](https://ii.scwy.net/doc/caddy/docs/automatic-https)

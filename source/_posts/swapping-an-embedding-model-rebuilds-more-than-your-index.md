@@ -149,3 +149,8 @@ A shadow index embeds a representative sample with both old and new models, keep
 **Does quantization fix a mixed-space index after a model swap?**
 
 No. Quantization only makes a correct index affordable by reducing storage, such as int8 at 4× reduction or binary at 32×. It does not repair an index where half the documents sit in one vector space and half in another. Do the rebuild first, then compress.
+
+## Sources
+
+- [GitHub - allenai/SPECTER2 · GitHub](https://github.com/allenai/specter2)
+- [allenai (Ai2)](https://huggingface.co/allenai)

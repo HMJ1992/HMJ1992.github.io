@@ -102,3 +102,8 @@ Target 30–40% of the window, not 100%. Retrieve 5–10 chunks rather than 50, 
 **How do I test whether long context hurts my own task?**
 
 Write 20 questions whose answers need evidence from three or more separated positions, then run them at 8k, 32k and your intended length, scoring exact-match on the joined facts. If accuracy drops more than 20 points, you need decomposition or a reranker. Run the set on every prompt change, in CI if possible.
+
+## Sources
+
+- [[2404.06654] RULER: What's the Real Context Size of Your Long-Context Language M](https://arxiv.org/abs/2404.06654)
+- [GitHub - NVIDIA/RULER: This repo contains the source code for RULER: What’s the](https://github.com/NVIDIA/RULER)

@@ -116,3 +116,9 @@ Q4_K_M at 16k to 32k context is the practical target. The 19.5 GB of weights lea
 **How do I check that llama.cpp is actually using the Intel GPU instead of the CPU?**
 
 The server log prints the device list at startup and the per-layer offload count. If it reports zero layers on SYCL, the build did not find the runtime and every token is running on CPU; `-ngl 99` puts every layer on the device when the backend engages.
+
+## Sources
+
+- [Intel Arc Pro B65 Super vs RTX 3090, 5090 & R9700 (32GB)](https://www.alekseialeinikov.com/en/blog/topics/lab/intel-arc-pro-b65-super-vs-rtx-3090-vs-rtx-5090-local-ai)
+- [Intel Arc Pro B65 32GB Specs and Power for Workstations](https://gpuvendor.com/blog/intel-arc-pro-b65-32gb-workstation-gpu-specs-power)
+- [Access Denied](https://www.intel.com/content/www/us/en/products/docs/discrete-gpus/arc-pro/overview.html)

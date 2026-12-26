@@ -102,3 +102,9 @@ Hold out the last 30% of the period untouched until the parameter choice is fina
 **What does a fitted parameter curve look like compared with a real one?**
 
 A factor that only works at 12.0 and dies at 11.5 and 12.5 is fitted. A factor with a flat parameter plateau across a 20% range survives out-of-sample. Plateau width is a better out-of-sample predictor than the maximum.
+
+## Sources
+
+- [Deflated Sharpe Ratio (Bailey-Lopez de Prado) Calculator](https://metricgate.com/docs/deflated-johnson-sharpe-ratio/)
+- [Deflated Sharpe Ratio (Bailey & López de Prado) Explained](https://usekeel.io/learn/deflated-sharpe-ratio)
+- [Deflated Sharpe Ratio: Formula and Python (2026) | Quantt](https://www.quantt.co.uk/resources/deflated-sharpe-ratio)

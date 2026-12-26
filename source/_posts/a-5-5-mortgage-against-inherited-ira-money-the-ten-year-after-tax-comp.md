@@ -109,3 +109,9 @@ Only if you itemise, and itemising only beats the standard deduction when your i
 **What happens if I pay down the mortgage gradually instead of all at once?**
 
 Paying down $100,000 in year one cuts annual interest from $16,500 to $11,000 the following year, which is $5,500 of guaranteed cash flow before any tax effect. Spreading distributions over ten years reduces the interest bill without spiking a single year's income. The article calls this the cheapest version of the decision and notes it rarely gets modelled.
+
+## Sources
+
+- [Inherited IRA Distribution Rules | Charles Schwab](https://www.schwab.com/ira/inherited-and-custodial-ira/inherited-ira-withdrawal-rules)
+- [Inherited IRA RMD Rules & SECURE Act 2.0 | Vanguard](https://investor.vanguard.com/investor-resources-education/retirement/rmd-rules-for-inherited-iras)
+- [Final RMD rules retain 10-year rule for inherited retirement accounts | Grant Th](https://www.grantthornton.com/insights/newsletters/tax/2024/hot-topics/jul-30/final-rmd-rules-retain-10-year-rule-for-inherited-retirement-accounts)

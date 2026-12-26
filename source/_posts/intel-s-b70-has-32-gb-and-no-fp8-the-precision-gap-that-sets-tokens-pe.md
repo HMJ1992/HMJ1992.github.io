@@ -112,3 +112,8 @@ The per-token KV cache is 2 x layers x kv_heads x head_dim x bytes_per_element. 
 **How much power does a four-card B70 node draw?**
 
 At the 230 W reference board power, four cards plus a server is a 1.5 kW node before drives and fans. Partners may raise board power to 310 W, which pushes it closer to 1.8 kW. That difference decides whether you need a 30 A circuit or a 60 A one.
+
+## Sources
+
+- [www.servethehome.com](https://www.servethehome.com/intel-arc-pro-b70-review/)
+- [www.intel.com](https://www.intel.com/content/www/us/en/products/sku/241800/intel-arc-pro-b70-graphics/specifications.html)

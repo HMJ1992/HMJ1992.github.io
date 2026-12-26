@@ -112,3 +112,9 @@ Decode is a memory problem, but prefill is a compute problem, and the 48-SM GPU 
 **What should I check before blaming cooling for throttling on a GB10 box?**
 
 The whole system shares a 240 W USB-C adapter between the SoC, memory, NIC and SSD, so sustained inference runs close to the adapter's limit. A cheap brick that cannot hold its rating under load causes throttling that looks thermal. A watt meter at the wall during a long generation should sit steady rather than sawtooth.
+
+## Sources
+
+- [Hardware Overview — DGX Spark User Guide](https://docs.nvidia.com/dgx/dgx-spark/hardware.html)
+- [NVIDIA DGX Spark Review The GB10 Machine is so Freaking Cool - Page 2 of 4 - Ser](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/2/)
+- [NVIDIA GB10 Specs | TechPowerUp GPU Database](https://www.techpowerup.com/gpu-specs/gb10.c4342)

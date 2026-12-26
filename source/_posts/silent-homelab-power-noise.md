@@ -219,3 +219,8 @@ idle draw varies and you want the daily total.
 For a homelab drawing 200 W continuously, a small battery plus time-of-use tariff can
 shift cost but not consumption. Solar is a house-level decision, not a rack-level one.
 The rack-level equivalent is simply using less, which the fixes above do.
+
+## Sources
+
+- [www.dell.com](https://www.dell.com/support/manuals/en-us/poweredge-r730/r730_ompublication/)
+- [www.dell.com](https://www.dell.com/support/manuals/en-us/idrac9-lifecycle-controller-v3.3-series/idrac9_3.30/thermal-settings)

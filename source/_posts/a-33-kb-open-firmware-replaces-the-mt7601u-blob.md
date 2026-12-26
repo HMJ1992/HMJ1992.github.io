@@ -112,3 +112,9 @@ In practice you will see 40 to 70 Mbps of TCP throughput in a quiet band, and mu
 **What is the difference between mt7601u.bin and mt7601u-verbose.bin?**
 
 `mt7601u.bin` carries binary calibration and runtime events, while `mt7601u-verbose.bin` carries human-readable calibration records. The verbose image prints the calibration records the vendor kept to itself, which helps when diagnosing a dongle that associates slowly and stays there. Diff the two images before installing either.
+
+## Sources
+
+- [GitHub - matu6968/open-mt7601u-fw: The firmware for MediaTek MT7601U USB NICs ·](https://github.com/matu6968/open-mt7601u-fw)
+- [Open source firmware for MediaTek MT7601U USB WiFi cards | Hacker News](https://news.ycombinator.com/item?id=50788025)
+- [matu6968/open-mt7601u-fw — GitHub trending stats & insights | Trendshift](https://trendshift.io/repositories/400186)

@@ -106,3 +106,8 @@ Rate limiting is the control for this. A service logging in a loop fills 1 GB in
 **Why does my journal ignore its configured limit?**
 
 A journal that ignores its own limit means the config file has a syntax error and journald silently kept the defaults. Verify with `journalctl --disk-usage` and `du -sh /var/log/journal`: usage should sit under the configured `SystemMaxUse` and shrink after a spike.
+
+## Sources
+
+- [www.freedesktop.org](https://www.freedesktop.org/software/systemd/man/journald.conf.html)
+- [www.freedesktop.org](https://www.freedesktop.org/software/systemd/man/journalctl.html)

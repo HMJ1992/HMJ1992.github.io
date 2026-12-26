@@ -92,3 +92,8 @@ Every new device needs a config block on both ends, a shared key, a NAT rule and
 **Can I avoid Tailscale's coordination server seeing my device list?**
 
 Yes, by self-hosting with headscale to keep the control plane without the vendor. Headscale is also an option if you want WireGuard with a control plane but a strict no-third-party rule.
+
+## Sources
+
+- [DERP servers · Tailscale Docs](https://tailscale.com/kb/1232/derp-servers)
+- [WireGuard: fast, modern, secure VPN tunnel](https://www.wireguard.com/)

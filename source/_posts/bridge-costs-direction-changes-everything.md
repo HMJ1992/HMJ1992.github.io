@@ -91,3 +91,9 @@ Bridge back only what you need rather than the whole balance each time, and batc
 **Should I use a native or third-party fast bridge?**
 
 Use the native fast bridge when it charges under 0.15% — a third-party bridge adds a contract and an operator for roughly the same money. Above 0.5%, compare the fee against waiting out the challenge period at your position size. Third-party bridges add contract risk for the same cost.
+
+## Sources
+
+- [ETH Optimism Bridge — Fees, Time, ETH↔WETH, Best Routes, Safety Checklist & Trou](https://eth-optimism-bridge.github.io/)
+- [Bridge Fee Calculator: Compare Cross-Chain Bridge Costs | Spark](https://www.spark.money/tools/bridge-fee-calculator)
+- [Bridging from a parent chain to a child chain](https://docs.arbitrum.io/how-arbitrum-works/arbos/l1-l2-messaging)

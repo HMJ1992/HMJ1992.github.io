@@ -122,3 +122,9 @@ Use one directory per book with the audio files inside, because Audiobookshelf's
 **What test shows whether the Audiobookshelf setup actually works?**
 
 Download a title, put the phone in airplane mode, play it, then reconnect and check whether the position appears on a second device. This exercises authentication, offline storage, sync and the conflict resolution path in one go, and it fails loudly on the parts that only break when the network is bad. Do the same for reading by sending one EPUB to a Kindle before importing anything else.
+
+## Sources
+
+- [Sync Audiobookshelf listening progress, completion status, and reading history i](https://github.com/dgahagan/shelf/issues/193)
+- [Listen History | Audiobookshelf](https://audiobookshelf.org/docs/documentation/mobile-apps/listen-history/)
+- [Audiobookshelf API Reference](https://api.audiobookshelf.org/)

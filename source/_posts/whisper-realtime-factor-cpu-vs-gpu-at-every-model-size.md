@@ -112,3 +112,8 @@ On the tested hardware, `large-v3` runs at RTF 0.12 on an RTX 3060 12GB with flo
 **Why does my Whisper RTF double with the same settings?**
 
 RTF doubling with unchanged settings points to thermal throttle, so check package temperature first. A 10 °C warmer room shifts RTF about 8% through throttling. A gradual rise over days is more likely page cache pressure from other work than Whisper itself.
+
+## Sources
+
+- [github.com](https://github.com/openai/whisper)
+- [github.com](https://github.com/ggerganov/whisper.cpp)

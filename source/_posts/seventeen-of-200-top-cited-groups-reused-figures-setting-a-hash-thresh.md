@@ -114,3 +114,8 @@ No. None of the hash variants survive a crop, so a panel cropped to its central 
 **Why do western blots produce false positives in a hash scan?**
 
 Western blots and gel images are bands on a gradient, and two independent blots of the same protein at the same exposure look alike to a perceptual hash. That is where a naive scan generates accusations that end up retracted. A control set drawn from the same journal and year is not optional for blot work.
+
+## Sources
+
+- [github.com](https://github.com/JohannesBuchner/imagehash)
+- [pypi.org](https://pypi.org/project/ImageHash/)

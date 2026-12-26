@@ -119,3 +119,9 @@ Espresso says its experimental method lets holders lock coins against future qua
 **How do I check which of my Bitcoin outputs are exposed?**
 
 Bitcoin Core can report the script type of every output you control. Running a loop over `bitcoin-cli listunspent` and matching each `scriptPubKey` against the known patterns prints a label per output. Anything listed as P2PK or P2TR is exposed at rest today; everything else is exposed only during a spend.
+
+## Sources
+
+- [Bitcoin Quantum Risk 2027: Addresses Ranked | QuanChain](https://www.quanchain.ai/guides/bitcoin-quantum-risk-assessment-guide)
+- [Bitcoin Quantum Readiness: A Guide for Institutional Holders](https://bitcoinsuisse.com/industry-blog/bitcoin-quantum-readiness-institutional-holders)
+- [Transaction - Bitcoin Wiki](https://en.bitcoin.it/wiki/Transaction)

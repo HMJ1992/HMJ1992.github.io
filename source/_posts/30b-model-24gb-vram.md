@@ -234,3 +234,9 @@ weights do — q4 KV is noticeably worse and not recommended.
 You can, if the sum of weights plus both KV caches fits. On 24 GB that means two 8B
 models at Q5 with 8k context each, which is a reasonable setup for a router-plus-worker
 architecture. Two 14B models will not fit.
+
+## Sources
+
+- [KV Cache Q4 vs Q8 (llama.cpp): What to Set | Patrick Hughes](https://bmdpat.com/blog/kv-cache-q4-vs-q8-in-llama-cpp-explained-2026)
+- [KV Cache Quantization Benchmarks on DGX Spark — q4_0 vs q8_0 vs f16 (llama.cpp,](https://forums.developer.nvidia.com/t/kv-cache-quantization-benchmarks-on-dgx-spark-q4-0-vs-q8-0-vs-f16-llama-cpp-nemotron-30b-128k-context/365138)
+- [Asymmetric KV q8/q4 cache to preserve precision while reducing memory usage · gg](https://github.com/ggml-org/llama.cpp/discussions/23470)

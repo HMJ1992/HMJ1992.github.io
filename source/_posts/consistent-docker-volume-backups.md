@@ -109,3 +109,8 @@ Application-level dumps are consistent by construction and usually smaller than 
 **How do I verify that a Docker volume backup actually restores?**
 
 Monthly, restore the newest archive into a scratch volume, start the container on it, and query a row count. Automate the query assertion so a broken archive fails the job. A backup that has never been restored is a hypothesis.
+
+## Sources
+
+- [How to Back Up Docker Volumes the Right Way (and Restore Them Fast) | Pluton Blo](https://usepluton.com/blog/backup-docker-volume/)
+- [docker-volume-backup/README.md at main · offen/docker-volume-backup · GitHub](https://github.com/offen/docker-volume-backup/blob/main/README.md)

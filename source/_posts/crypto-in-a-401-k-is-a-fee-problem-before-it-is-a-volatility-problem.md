@@ -128,3 +128,8 @@ Volatility drag is the return lost to variance in a rebalanced allocation, rough
 **How should a plan cap a crypto allocation?**
 
 Cap the allocation at a level the plan can defend if the asset falls 70%. A 5% cap loses 3.5% of the portfolio in that scenario, which is survivable and explainable; a 20% cap loses 14%, which invites litigation. Set a review trigger before launch, such as a tracking difference threshold for two consecutive quarters or an asset floor after a year.
+
+## Sources
+
+- [Access Denied](https://www.dol.gov/agencies/ebsa)
+- [Federal Register :: Agencies - Employee Benefits Security Administration](https://www.federalregister.gov/agencies/employee-benefits-security-administration)

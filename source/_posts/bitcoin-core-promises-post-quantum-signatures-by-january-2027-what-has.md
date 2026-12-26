@@ -117,3 +117,9 @@ ML-DSA-44 signatures are 2,420 bytes with a 1,312-byte public key, against 64 by
 **What can I do now, before any post-quantum soft fork activates?**
 
 Stop reusing addresses, since that is the only action that changes your exposure today and keeps a hash-protected output from becoming key-exposed. Also inventory what you hold in P2PK and Taproot outputs, and keep a signed offline record of which wallet version produced each address type.
+
+## Sources
+
+- [Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027 — Tr](https://www.tradingview.com/news/cryptonews:87f438702094b:0-nine-bitcoin-core-devs-pledge-post-quantum-proposals-by-end-of-january-2027/)
+- [GitHub - bitcoin/bitcoin: Bitcoin Core integration/staging tree · GitHub](https://github.com/bitcoin/bitcoin)
+- [FIPS 205, Stateless Hash-Based Digital Signature Standard | CSRC](https://csrc.nist.gov/pubs/fips/205/final)

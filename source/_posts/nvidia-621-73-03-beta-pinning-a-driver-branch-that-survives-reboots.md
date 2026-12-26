@@ -140,3 +140,8 @@ Keep the previous kernel installed and make GRUB show the menu, with `GRUB_TIMEO
 **Should I install the 621.73.03 beta driver?**
 
 Take it only if a release note names your bug or you need a Vulkan extension the 620 branch does not expose. Otherwise the beta's value is information, which is cheaper to get from someone else's report than from your own outage. A middle path is running the beta on your development machine while keeping the production box on the stable branch and comparing the two.
+
+## Sources
+
+- [Vulkan Driver Support | NVIDIA Developer](https://developer.nvidia.com/vulkan-driver)
+- [Unix Drivers | NVIDIA](https://www.nvidia.com/en-us/drivers/unix/)

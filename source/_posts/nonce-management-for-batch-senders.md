@@ -96,3 +96,8 @@ Reconcile every thirty seconds against `"pending"`, not `"latest"`. Pending incl
 **What should I do if two senders need to share one address?**
 
 Give each sender its own address rather than a shared nonce counter. Two senders sharing an address need a distributed lock on the counter or they will collide. If throughput requires more than about 50 transactions per minute, add addresses rather than tightening the broadcast interval.
+
+## Sources
+
+- [JSON-RPC API | ethereum.org](https://ethereum.org/en/developers/docs/apis/json-rpc/)
+- [GitHub - ethereum/go-ethereum: Go implementation of the Ethereum protocol · GitH](https://github.com/ethereum/go-ethereum)

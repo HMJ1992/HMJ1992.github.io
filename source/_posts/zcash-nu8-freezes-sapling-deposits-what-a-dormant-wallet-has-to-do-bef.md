@@ -109,3 +109,8 @@ About 24 seconds, according to Zakura, against nearly 11 minutes for an existing
 **What should I do before the Zcash mainnet activation?**
 
 Find out which pool your ZEC is in, since a shielded balance is either Sapling or Orchard. If it is Sapling, withdraw and re-shield into Orchard, or move to a transparent Bonsai address after activation if you will trade privacy for post-quantum safety. If you run a node, update now and follow testnet for a week rather than updating at activation.
+
+## Sources
+
+- [zips.z.cash](https://zips.z.cash/)
+- [github.com](https://github.com/ZcashFoundation/zebra)

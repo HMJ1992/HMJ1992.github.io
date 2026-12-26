@@ -119,3 +119,8 @@ You need a relay: a cheap VPS with two peers, `AllowedIPs` on each pointing at t
 **A handshake succeeds but no traffic passes — what should I check?**
 
 Check `wg show` for a handshake age under 180 s, then ping and curl an internal service. A fresh handshake with no traffic points to a routing or MTU problem, not a crypto one. If PPPoE is in the path, try MTU 1420 or lower — a black hole is the classic symptom of 1500.
+
+## Sources
+
+- [wg(8) - Linux manual page](https://man7.org/linux/man-pages/man8/wg.8.html)
+- [Installation - WireGuard](https://www.wireguard.com/install/)

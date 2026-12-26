@@ -140,3 +140,9 @@ At 5 GB/s, restoring 10 TB takes about 33 minutes; at 2 GB/s it takes 1.4 hours;
 **How long does rebuilding a 30.72 TB drive take?**
 
 At 500 MB/s a 30.72 TB rebuild takes 17 hours; at 2 GB/s it takes 4.3 hours. During that window the array runs degraded and surviving drives absorb extra writes, because a rebuild writes a full drive's worth of data across the remaining members. An array at 80% utilization has room for this; one at 95% does not.
+
+## Sources
+
+- [Cohesity's new 430TB QLC flash appliance wants to ...](https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device)
+- [Cohesity CX10K Series | Datasheet](https://www.cohesity.com/resources/datasheet/cohesity-cx10k-series/)
+- [6600-ion-nvme-ssd-product-brief. ...](https://www.micron.com/content/dam/micron/global/public/products/storage/ssds/data-center/6600/6600-ion-nvme-ssd-product-brief.pdf)

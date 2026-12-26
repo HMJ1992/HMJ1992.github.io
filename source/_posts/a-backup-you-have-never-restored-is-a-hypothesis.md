@@ -140,3 +140,9 @@ Hardlinks become separate files, so a 500 GB mail store becomes 2 TB. Sparse fil
 **How do I make sure the restore drill actually runs?**
 
 Wire the drill to the scheduler, then expose the result as a metric by pushing a timestamp and status to node_exporter's textfile collector. Alert when the timestamp is older than eight days. That single alert covers the drill silently stopping because the repository password changed, the target disk filled, or the tool's CLI changed its flags after an update.
+
+## Sources
+
+- [restic-restore(1) — Arch manual pages](https://man.archlinux.org/man/restic-restore.1.en)
+- [Manually Restore a Cloud Backup with Restic - Local](https://localwp.com/help-docs/troubleshooting/manually-restore-a-cloud-backup-with-restic/)
+- [GitHub - restic/restic: Fast, secure, efficient backup program · GitHub](https://github.com/restic/restic)

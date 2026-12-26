@@ -115,3 +115,8 @@ Search the filing for "remediation" and read the dates. A weakness with a remedi
 **Do the new risk factors change the earnings model?**
 
 Most do not. Boilerplate volatility language and succession-planning risk do not move the earnings model, though succession is a real governance flag. Material weaknesses widen your error bars without moving the midpoint. Only a restatement forces you to redo arithmetic, and an unquantified contingency becomes modelable only if a reserve has been established.
+
+## Sources
+
+- [NVIDIA Corporation - Financial Info - SEC Filings](https://investor.nvidia.com/financial-info/sec-filings/default.aspx)
+- [SEC.gov | Your Request Originates from an Undeclared Automated Tool](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q)

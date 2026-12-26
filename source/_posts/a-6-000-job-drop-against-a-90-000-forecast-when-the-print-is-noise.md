@@ -134,3 +134,8 @@ November is a month where seasonal factors do heavy lifting because of the holid
 **When should you trade the payrolls print rather than wait?**
 
 Write down the consensus, the three-month average, and the four-week claims average before the release, then compare the new three-month average to the old one afterward. If it moved by less than 30,000, the print changed nothing and any position is a bet on positioning rather than on data. If you do trade the print, the second hour is where the information is and where the spread is narrower, since the first thirty minutes are dominated by the reaction to the reaction.
+
+## Sources
+
+- [United States Non Farm Payrolls](https://tradingeconomics.com/united-states/non-farm-payrolls)
+- [Access Denied](https://www.bls.gov/ces/)

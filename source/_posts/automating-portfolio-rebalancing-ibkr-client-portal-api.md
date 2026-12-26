@@ -199,3 +199,8 @@ The endpoints are the same, but buying power behaves differently. In a cash acco
 **Does the API account for taxes or wash-sale rules when I rebalance?**
 
 No. The API validates orders against contract, sizing, and margin constraints. It does not model your tax situation or enforce wash-sale windows. Those are your responsibility, either in your script's logic or in how often you rebalance in taxable accounts.
+
+## Sources
+
+- [Preview Order / WhatIf Order](https://www.interactivebrokers.com/docs/web-api/v1/endpoints/orders/preview-order-what-if-order)
+- [Authenticating with the IBKR Client Portal REST API](https://www.interactivebrokers.com/campus/traders-insight/authenticating-with-the-ibkr-client-portal-rest-api/)

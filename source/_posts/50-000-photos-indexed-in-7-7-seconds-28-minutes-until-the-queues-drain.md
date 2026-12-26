@@ -109,3 +109,9 @@ Explore → View All took 19.2 and 18.9 seconds to show first thumbnails, with a
 **How much free disk space should I budget for a large Immich library?**
 
 At 50,000 photos, 3.21 GiB of total footprint against 981 MiB of originals works out to roughly 2.3 bytes of derived data per byte of original. At 500,000, 9.59 GiB of originals coincided with a 28.63 GiB drop in free space, roughly 3 bytes per byte including database growth. The article's planning rule is to budget four to six times the original library size in free space.
+
+## Sources
+
+- [Immich current version, release history and CVE alerts | versionPing](https://versionping.app/products/immich)
+- [v3.4.0-rc.2 · immich-app/immich · Discussion #32986 · GitHub](https://github.com/immich-app/immich/discussions/32986)
+- [Immich Blog](https://immich.app/blog)

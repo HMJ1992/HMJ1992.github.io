@@ -140,3 +140,8 @@ Use a 120-second `timeout`, `max_retries` of 2, nginx `proxy_read_timeout` of 30
 **Can retrying after a timeout cost me more?**
 
 Yes. Retrying a non-idempotent request after a timeout can double your bill if the original request eventually completed server-side. For generations this is usually acceptable; for tool calls with side effects it is not. Tag requests with an idempotency key where supported, or log usage deltas so double billing is visible.
+
+## Sources
+
+- [GitHub - openai/openai-python: The official Python library for the OpenAI API ·](https://github.com/openai/openai-python)
+- [API Overview | OpenAI API Reference](https://platform.openai.com/docs/api-reference)

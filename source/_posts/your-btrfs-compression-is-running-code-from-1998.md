@@ -129,3 +129,8 @@ Defragmenting breaks reflinks, so snapshot-heavy setups lose shared extents and 
 **Is there any reason to keep `compress=zlib` on Btrfs?**
 
 Almost never on a modern CPU. The old argument that zlib decompresses faster than zstd no longer holds, since zstd decompression runs at gigabytes per second and Btrfs read costs dwarf decompression anyway. The honest reasons are a very old kernel or a distro kernel predating Btrfs zstd support.
+
+## Sources
+
+- [github.com](https://github.com/torvalds/linux/tree/master/lib/zlib_deflate)
+- [btrfs.readthedocs.io](https://btrfs.readthedocs.io/en/latest/Compression.html)

@@ -101,3 +101,8 @@ A delta above the expected VRM and PSU loss points to something unaccounted for:
 **In what order should I reduce idle power?**
 
 Start with `hdparm -S` or `smartctl` spindown on archival disks, then disable unused NICs and RGB controllers. Next run `powertop --auto-tune` after auditing it, then undervolt the CPU and cap PL1. Replace a bronze PSU with a gold one last.
+
+## Sources
+
+- [Power Capping Framework — The Linux Kernel documentation](https://www.kernel.org/doc/html/latest/power/powercap/powercap.html)
+- [80 PLUS® | PSU Efficiency Certification Program | CLEAResult](https://www.clearesult.com/80plus/)

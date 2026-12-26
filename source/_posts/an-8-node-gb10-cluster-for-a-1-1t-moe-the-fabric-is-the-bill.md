@@ -119,3 +119,8 @@ Run the collective benchmarks on the actual cluster at your actual message sizes
 **Should I buy eight GB10 nodes or rent hosted GPUs?**
 
 Buy only if the weights must stay on your premises. Eight nodes plus a switch is a five-figure capital purchase with a three-year depreciation curve, while hosted GPUs bill by the hour and let you walk away when the next architecture lands. The break-even is monthly token volume times the gap between your cost per million tokens and the provider's.
+
+## Sources
+
+- [Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster - ServeTheHome](https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/)
+- [Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster | ServeTheHome](https://forums.servethehome.com/index.php?threads/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster.56910/)

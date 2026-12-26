@@ -90,3 +90,8 @@ For Immich, run `pg_dump` plus the `library/` tree in one consistent pass, becau
 **Can I run Immich and PhotoPrism against the same photo library?**
 
 Yes, this is common and works. Run Immich as the app and PhotoPrism as a read-only browser over the same originals. PhotoPrism indexes your files without touching them, so it can safely sit alongside Immich's managed tree.
+
+## Sources
+
+- [docs.immich.app](https://docs.immich.app/)
+- [github.com](https://github.com/immich-app/immich)

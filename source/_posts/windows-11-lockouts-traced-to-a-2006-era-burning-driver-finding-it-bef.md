@@ -132,3 +132,8 @@ Boot into Safe Mode, where the filter still loads but the failing path is bypass
 **How can I tell whether a lockout is the filter driver or something else?**
 
 The confirming test is Safe Mode: if the machine logs in normally with the optical stack bypassed, you are looking at an early-load driver, and the CDROM class is the first place to look if the machine ever had disc-authoring software. A login screen that rejects credentials points instead to the profile service or domain trust, which is far more common and unrelated.
+
+## Sources
+
+- [Tom's Hardware: For The Hardcore PC Enthusiast](https://www.tomshardware.com/)
+- [Windows release health | Microsoft Learn](https://learn.microsoft.com/en-us/windows/release-health/)

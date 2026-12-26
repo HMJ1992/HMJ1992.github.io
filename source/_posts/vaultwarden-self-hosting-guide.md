@@ -335,3 +335,8 @@ The vault is encrypted at rest with a key derived from your master password, so 
 image does not expose the passwords. The realistic risks are operational: an
 unpatched container, a leaked admin token, or a backup stored unencrypted. Address
 those three and the setup is sound.
+
+## Sources
+
+- [Home · dani-garcia/vaultwarden Wiki · GitHub](https://github.com/dani-garcia/vaultwarden/wiki)
+- [Welcome — Caddy Documentation](https://caddyserver.com/docs/)

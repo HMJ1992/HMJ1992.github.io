@@ -174,3 +174,8 @@ Adding subkeys keeps the primary key and its fingerprint, so existing signatures
 **How do I update known_hosts for machines I cannot reach with UpdateHostKeys?**
 
 Batch the update from a jump host you already trust. Run ssh-keyscan for the hosts to collect the new keys, hash the hostnames with ssh-keygen -H, then merge and deduplicate them into your known_hosts with sort -u.
+
+## Sources
+
+- [man.openbsd.org](https://man.openbsd.org/ssh-keygen)
+- [man.openbsd.org](https://man.openbsd.org/sshd_config)

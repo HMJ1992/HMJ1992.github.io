@@ -126,3 +126,9 @@ Work backwards from the liquidation price you are willing to accept. If the cont
 **What should I check about a prediction market before posting margin?**
 
 Read how the market resolves, not how it trades: the resolution source must name the filing, segment, and treatment of one-off items. Check whether liquidation is automatic and at what buffer, whether the venue socialises losses beyond posted margin, and whether the oracle is a single reporter.
+
+## Sources
+
+- [Proto Joins Prediction Market Race with $5M Seed Round led by Multicoin Capital](https://solanafloor.com/news/proto-joins-prediction-market-race-5m-seed-multicoin-capital)
+- [Proto Prediction Markets: $5M Multicoin Seed for 10x Leveraged Scalar Markets on](https://solanacompass.com/news/proto-raises-5m-led-by-multicoin-for-leveraged-scalar-prediction-markets-on-solana)
+- [Proto Raises $5M to Launch Leveraged Scalar Prediction Markets on Solana | KuCoi](https://www.kucoin.com/news/flash/proto-raises-5m-to-launch-leveraged-scalar-prediction-markets-on-solana)

@@ -129,3 +129,8 @@ At 14 GB/s a 128 KB block arrives every 9 microseconds, and the kernel must keep
 **What workloads should not use a read-intensive drive?**
 
 Log ingestion at 5 TB/day exceeds 1 DWPD after overhead, VM datastores suffer random write amplification, and video scratch is sustained sequential write, which is the whole job. A backup target with nightly fulls is marginal and depends entirely on the dedup ratio. Read-heavy drives suit anything written once and read many times, such as model weight loading.
+
+## Sources
+
+- [www.kioxia.com](https://www.kioxia.com/en-jp/business/ssd/data-center-ssd/cd9p-r.html)
+- [www.tomshardware.com](https://www.tomshardware.com/pc-components/ssds)

@@ -94,3 +94,8 @@ A 12-word seed pasted into a Solana wallet derives an ed25519 key at `m/44'/501'
 **Can a BIP-39 passphrase cause an empty account?**
 
 Yes. A BIP-39 passphrase produces an entirely separate wallet set from the same words. Losing the passphrase loses those accounts even with the seed intact, so record that it exists, separately from the seed.
+
+## Sources
+
+- [eth_account — eth-account 0.14.0 documentation](https://eth-account.readthedocs.io/en/stable/eth_account.html)
+- [bips/bip-0044.mediawiki at master · bitcoin/bips · GitHub](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)

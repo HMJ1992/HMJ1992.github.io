@@ -113,3 +113,8 @@ A mock token with 18 decimals passes everything a real 6-decimal token reverts o
 **How do I handle fee-on-transfer tokens in accounting?**
 
 Compare `balanceOf` before and after every deposit and credit the delta, not the argument. A 5% tax token silently breaks a ledger built on the argument value, and the discrepancy compounds with each deposit until a withdrawal underflows.
+
+## Sources
+
+- [ERC-20: Token Standard](https://eips.ethereum.org/EIPS/eip-20)
+- [ERC20 | OpenZeppelin Docs](https://docs.openzeppelin.com/contracts/5.x/api/token/erc20)

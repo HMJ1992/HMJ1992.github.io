@@ -91,3 +91,9 @@ One block is the right interval. Shorter and the private path serves no purpose;
 **What maxFeePerGas should I set on a private relay?**
 
 Keep maxFeePerGas within 3× of base. Private relays penalise wild fee ceilings and builders drop them, and the private path has no mempool to sit in until the base fee catches up. A priority fee above the 60th percentile is usually enough.
+
+## Sources
+
+- [MEV Protection - Block MEV With Flashbots Protect RPC](https://docs.flashbots.net/flashbots-protect/overview)
+- [Welcome to bloXroute | bloXroute Documentation](https://docs.bloxroute.com/)
+- [GitHub - PBS-Foundation/mev-boost: MEV-Boost allows Ethereum validators to sourc](https://github.com/flashbots/mev-boost)

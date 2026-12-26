@@ -114,3 +114,8 @@ Treat `no` as a fail and `partial` as needing human review. Emit `partial` as a 
 **What should I do when the full text can't be fetched for the support check?**
 
 Mark fetch failure as `unchecked`, never as `pass`. Many publishers block automated fetch, so an existence check can pass while the support check cannot retrieve the paper — reporting "verified" for an unread paper.
+
+## Sources
+
+- [Home Page](https://doi.org/)
+- [api.crossref.org](https://api.crossref.org/works)

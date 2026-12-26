@@ -147,3 +147,8 @@ The JSON output format is disabled by default in SearXNG, so an API client recei
 **What should I log to tell whether my retrieval is too fat?**
 
 Log prompt tokens, retrieved token count, prefill time and answer tokens per turn. If retrieved tokens exceed 70 percent of the prompt, you are paying for boilerplate. If prefill time exceeds half the total latency, the answer is fine and the retrieval is fat.
+
+## Sources
+
+- [SearXNG Documentation (2026.12.25+9d6818d9a)](https://docs.searxng.org/)
+- [GitHub - searxng/searxng: SearXNG is a free internet metasearch engine which agg](https://github.com/searxng/searxng)

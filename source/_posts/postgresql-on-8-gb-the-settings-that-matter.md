@@ -108,3 +108,8 @@ Cap `max_connections` at 40, because beyond roughly that number on 8 GB throughp
 **How do I know if my settings are wrong rather than my queries?**
 
 Check two signals: a cache miss ratio above 2%, or a `work_mem` spill count rising in the log. Either means the settings are wrong, not the query. You can compute the miss ratio from `pg_stat_database` and find the slowest statements via `pg_stat_statements` ordered by mean execution time.
+
+## Sources
+
+- [www.postgresql.org](https://www.postgresql.org/docs/current/runtime-config-resource.html)
+- [www.postgresql.org](https://www.postgresql.org/docs/current/runtime-config-query.html)

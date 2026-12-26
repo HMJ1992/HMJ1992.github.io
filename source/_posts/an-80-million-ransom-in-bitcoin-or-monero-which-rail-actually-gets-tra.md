@@ -133,3 +133,9 @@ At the $47,500 level quoted alongside the Decrypt report, $80 million is roughly
 **What should a company do before a ransom demand arrives?**
 
 Write a payment policy now that names which currencies you will not pay and why. That written policy is worth more during an incident than any technical control because it removes a decision that otherwise has to be made at two in the morning. Also put the person who will make the call on the document.
+
+## Sources
+
+- [Nestlé and the USD 80 million extortion: what's confirmed and what isn't – HIT B](https://www.hitcommunications.com/en-us/blog/nestle-data-breach-80-million-ransom-notihit)
+- [Swiss food maker Nestle probing possible cyberattack after hackers demand US$80](https://www.straitstimes.com/business/swiss-food-maker-nestle-probing-possible-cyberattack-after-hackers-demand-us80-million)
+- [Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand](https://finance.yahoo.com/markets/crypto/articles/nestl-says-breached-amid-80-100007174.html)

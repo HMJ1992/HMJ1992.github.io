@@ -96,3 +96,8 @@ Trade to the target, not to the band edge. Trading to the edge leaves the portfo
 **How many trades per year is too many with band rebalancing?**
 
 Above two trades a year means the bands are too tight for the volatility. Widen bands to 7–8% and re-measure. Targets that keep needing trades are the wrong targets, not a band problem.
+
+## Sources
+
+- [www.vanguard.com](https://www.vanguard.com/pdf/ISGRA.pdf)
+- [www.bogleheads.org](https://www.bogleheads.org/wiki/Rebalancing)

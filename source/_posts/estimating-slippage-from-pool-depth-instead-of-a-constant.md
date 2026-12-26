@@ -96,3 +96,8 @@ Split when computed impact exceeds 3%, into tranches of about 1% impact each, sp
 **Why not just set a 5% tolerance to avoid reverts?**
 
 On a $10k swap a 5% ceiling invites a sandwich worth up to 5%, which you hand over for free. Tight tolerance plus retry is strictly better than a loose ceiling. Two reverts with a widening tolerance is how a 5% ceiling happens by accident.
+
+## Sources
+
+- [docs.uniswap.org](https://docs.uniswap.org/contracts/v2/reference/smart-contracts/pair)
+- [Implement a Swap | Uniswap Developers](https://docs.uniswap.org/contracts/v2/guides/smart-contract-integration/trading-from-a-smart-contract)

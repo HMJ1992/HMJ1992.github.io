@@ -95,3 +95,8 @@ Once every two to three months, discharge to 5% and charge full in one uninterru
 **When is battery capacity loss covered by warranty?**
 
 Under 80% retention inside two years is warranty territory. Most vendors cover above 30% loss in that window, but only with readings recorded before the claim, so track `charge_full` against `charge_full_design` monthly.
+
+## Sources
+
+- [support.lenovo.com](https://support.lenovo.com/us/en/solutions/ht500006)
+- [www.dell.com](https://www.dell.com/support/kbdoc/en-us/000130117)

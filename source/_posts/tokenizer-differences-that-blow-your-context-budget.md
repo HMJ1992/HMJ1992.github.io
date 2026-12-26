@@ -113,3 +113,8 @@ Reserve by fraction, not by character count. If the system prompt and tools take
 **Why does slicing text by characters break truncation?**
 
 Slicing a string at `n` characters can cut a multi-byte token in half, producing a replacement character and a slightly larger token count than expected. Truncation must be token-aware: slice with `enc.decode(enc.encode(text)[:limit])` instead of by character index.
+
+## Sources
+
+- [Count tokens in a Message - Claude API Reference](https://docs.anthropic.com/en/api/messages-count-tokens)
+- [GitHub - openai/tiktoken: tiktoken is a fast BPE tokeniser for use with OpenAI's](https://github.com/openai/tiktoken)

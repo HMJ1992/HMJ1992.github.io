@@ -107,3 +107,8 @@ The model gives Nvidia visibility into location, identity and utilisation. That 
 **Is a retained-ownership contract a lease for accounting purposes?**
 
 Yes. A finance lease puts an asset and a liability on the balance sheet and front-loads interest expense, while an operating lease keeps the asset off the lessee's balance sheet and spreads the cost evenly. For the vendor, the distinction decides whether revenue arrives at delivery or over four years.
+
+## Sources
+
+- [Tom's Hardware: For The Hardcore PC Enthusiast](https://www.tomshardware.com)
+- [BBC News - Breaking news, video and the latest top stories from the U.S. and aro](https://www.bbc.com/news)

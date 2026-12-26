@@ -112,3 +112,9 @@ Update Ledger OS first if needed, then the Bitcoin app to 2.6.0, and only then m
 **What should Nano S owners do about Taproot funds?**
 
 The Nano S cannot run the newer app, so owners should move Taproot funds immediately to a native SegWit account, pay a fee high enough to confirm quickly, verify the destination on the device screen, and not use Taproot on that account again. Verifying on the device display protects against clipboard replacement malware during a hurried migration.
+
+## Sources
+
+- [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+- [Ledger Taproot Bitcoin and Ordinals Loss Investigation | Hall Attorneys](https://www.hallattorneys.com/investigations/ledger-taproot)
+- [Ledger Taproot Flaw: Is Your Ledger Safe? What to Do Now](https://onrampbitcoin.com/knowledge-center/ledger-taproot-flaw-what-to-do)

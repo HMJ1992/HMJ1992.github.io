@@ -122,3 +122,8 @@ Drive vendors sell decimal terabytes while operating systems report binary units
 **What causes a "40 Gbps" drive to run at about 2,000 MB/s?**
 
 Usually the cable or port negotiated 20 Gbps instead of 40. Passive USB4 and Thunderbolt 4 cables at 40 Gbps are typically limited to about 0.8 metres, and longer passive cables fall back to 20 Gbps. A charge-only or damaged cable, or a hub splitting one 10 Gbps uplink, produces the same result; check with `lsusb -t`.
+
+## Sources
+
+- [Samsung Portable SSD P7 1TB review: A bursty, good first impression | Tom's Hard](https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review)
+- [Portable SSD P7 1TB External SSD USB4® | Samsung US](https://www.samsung.com/us/memory-storage/portable-ssd/p7-1tb-external-ssd-usb-4-sku-mu-pf1t0g-am/)

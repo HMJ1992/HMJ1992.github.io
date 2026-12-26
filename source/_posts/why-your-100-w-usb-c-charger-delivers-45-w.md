@@ -96,3 +96,8 @@ Read `/sys/class/power_supply/ucsi-source-psy-*/voltage_now` and `current_max`, 
 **Are cheap USB-C cables that claim 5 A safe?**
 
 Unmarked cables claiming 5 A can overheat at 5 A. Below 3 A nothing bad happens; a mis-rated 5 A cable is the one that melts. Prefer cables with a visible wattage marking and an e-marker chip.
+
+## Sources
+
+- [www.usb.org](https://www.usb.org/documents)
+- [www.usb.org](https://www.usb.org/usb-charger-pd)

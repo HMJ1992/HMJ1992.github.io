@@ -126,3 +126,9 @@ Raise the device setting with `ip link set dev <tunnel> gso_max_size 196608`, an
 **When can BIG TCP make a tunnel slower?**
 
 Lossy paths are the main exception: larger GSO units mean larger retransmission units, so a link with one percent loss can get slower rather than faster. Small flows like a single SSH session or a DNS query will not notice. A receive path that cannot aggregate, such as a driver lacking GRO cells or out-of-order packets across a bond, returns the segmentation cost without the savings.
+
+## Sources
+
+- [BIG TCP for UDP tunnels [LWN.net]](https://lwn.net/Articles/1074873/)
+- [Linux-Kernel Archive: Re: [PATCH net-next 0/6] ip tunnels: Enable BIG TCP packet](https://lkml.iu.edu/2611.3/00930.html)
+- [BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For...](https://daily.dev/posts/1pq6jwilm)

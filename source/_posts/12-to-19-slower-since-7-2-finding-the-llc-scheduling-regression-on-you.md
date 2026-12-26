@@ -121,3 +121,9 @@ Run a fixed CPU-bound workload with one process per core three times on the same
 **Should I wait for 7.4 stable or patch now?**
 
 If you run CPU-bound multi-threaded work on a machine in the affected window and are on 7.2 or 7.3, take the back-port rather than waiting. Phoronix expects 7.4 stable around 20 December, but two weeks of a 15% throughput loss is a real number. The patch is a scan-depth change, not a scheduler rewrite.
+
+## Sources
+
+- [Linux-Kernel Archive: Re: [REGRESSION] sched/fair: SIS_UTIL limit in select_idle](https://lkml.iu.edu/2611.3/04277.html)
+- [sched/fair: allow disabling sched_balance_newidle with sched_relax_domain_level](https://lwn.net/Articles/972694/)
+- [[v1] sched/fair: Revert max_newidle_lb_cost bump | Patchew](https://patchew.org/linux/20251203202933.826777-3-sashal@kernel.org/)

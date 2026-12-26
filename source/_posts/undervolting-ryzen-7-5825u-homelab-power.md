@@ -176,3 +176,8 @@ At the measured deltas — roughly 3W idle and 11W under sustained load — a no
 **Do I need `ryzen_smu` or is `ryzenadj` enough?**
 
 `ryzenadj` needs the SMU mailbox interface, which on most kernels means the `ryzen_smu` module or an equivalent. If `ryzenadj --info` fails to read limits, load the module first (`sudo modprobe ryzen_smu`) and retry before assuming the firmware is locked.
+
+## Sources
+
+- [AMD ׀ together we advance_AI](https://www.amd.com/en/products/apu/amd-ryzen-7-5825u)
+- [linux/tools/power/x86/turbostat/turbostat.c at master · torvalds/linux · GitHub](https://github.com/torvalds/linux/blob/master/tools/power/x86/turbostat/turbostat.c)

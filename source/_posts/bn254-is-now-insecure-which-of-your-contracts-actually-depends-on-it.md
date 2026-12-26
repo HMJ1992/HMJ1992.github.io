@@ -118,3 +118,8 @@ A broken curve does not hand someone your keys; it lets them satisfy a verifier 
 **What should Tornado Cash users do about their deposits?**
 
 They were told to withdraw calmly over the coming weeks, one transaction per deposit, to a fresh address each time. Gas costs scale with the number of deposits, so estimate the total before starting. Never share the note, and only enter it into an interface you trust, since fake sites and fake recovery services will appear.
+
+## Sources
+
+- [Ethereum Says BN254 Curve Is Insecure: What to Do · PlayCISO](https://playciso.com/blog/ethereum-bn254-curve-insecure-tornado-cash)
+- [Sixteen Days After Ethereum Foundation Warns BN254 Is Insecure, ZKsync Rushes to](https://finance.biggo.com/news/c8c2b707-3510-44a4-9749-558eced6603a)

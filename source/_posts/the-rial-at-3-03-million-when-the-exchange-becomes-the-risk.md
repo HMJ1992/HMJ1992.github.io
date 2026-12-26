@@ -140,3 +140,8 @@ At 74.5 percent annual inflation, a deposit earning 30 percent is a 25 percent a
 **Which hedges still work when a currency freezes?**
 
 A local currency forward works in a devaluation but not in a freeze, because settlement is blocked. USD assets held abroad and stablecoins held in self-custody work in both, provided you can exit. The freeze is a reminder that the exit is the part governments control.
+
+## Sources
+
+- [www.coindesk.com](https://www.coindesk.com/)
+- [www.iranintl.com](https://www.iranintl.com/en)

@@ -124,3 +124,8 @@ P2PK outputs are exposed from creation, which is why early mining outputs are th
 **Can an individual do the same wallet rotation as an exchange?**
 
 Yes, with the same steps at a smaller scale: a hardware wallet, a written address list and a test transaction. Move the largest balances to fresh native SegWit or taproot addresses, one transaction per destination, and use a fresh change address every time.
+
+## Sources
+
+- [bips/bip-0141.mediawiki at master · bitcoin/bips · GitHub](https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki)
+- [604,431 BTC Move to Fresh Addresses Amid Cryptography Threats | Galaxy](https://www.galaxy.com/insights/research/bitcoin-post-quantum-address-migration)

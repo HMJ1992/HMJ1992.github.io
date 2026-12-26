@@ -133,3 +133,9 @@ Run `lspci -nn | grep -i -E "neural|npu|vpu"` and `ls /dev/accel*` to see whethe
 **How do I benchmark my own workload instead of trusting a chip score?**
 
 With Ollama, run `ollama run llama3.2:8b --verbose` on a fixed prompt and grep the "eval rate" line. With llama.cpp, run `./llama-cli -m model.Q8_0.gguf -p "hello" -n 128 --no-display-prompt` and grep "prompt eval" and "eval time". Run each three times, take the median, and compare against the bandwidth ceiling.
+
+## Sources
+
+- [New Geekbench AI 1.0 Benchmark Analysis and Early Results - Signal65](https://signal65.com/research/ai/new-geekbench-ai-1-0-benchmark-analysis-and-early-results/)
+- [Tom's Hardware: For The Hardcore PC Enthusiast](https://www.tomshardware.com/)
+- [How we test AI PCs: The process of lab testing Copilot+ and other AI PCs | Lapto](https://www.laptopmag.com/laptops/how-we-test-ai-pcs)

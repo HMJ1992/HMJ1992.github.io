@@ -142,3 +142,9 @@ A 2026 video citing a 2014 mouse study as current practice describes a different
 **What should I do if the top search results are all reviews or editorials?**
 
 If the top five results are all reviews, editorials, or papers in journals you cannot find an impact factor for, the claim is unsupported. That is a result, not a failure of the search. The query tests whether the video's author had anything specific in mind.
+
+## Sources
+
+- [Brazilian Court Orders Google to Pay for AI Fake Doctor Channels](https://www.yahoo.com/news/world/articles/brazilian-court-orders-google-pay-151430551.html)
+- [Attorney General's Office investigation into Google over AI-generated fake docto](https://digitalpolicyalert.org/change/21396-attorney-generals-office-investigation-into-google-over-ai-generated-fake-doctor-videos-on-youtube)
+- [Justice condemns Google to pay R $ 2 million for fake AI](https://jurinews.com.br/en/destaques-ultimas/justice-condemns-google-to-pay-r-2-million-for-channels-with-fake-doctors-on-youtube)

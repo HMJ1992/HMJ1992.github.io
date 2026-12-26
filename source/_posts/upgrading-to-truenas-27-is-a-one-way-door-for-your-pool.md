@@ -147,3 +147,8 @@ Record the pre-upgrade state, snapshot everything that matters, verify the last 
 **What should I verify after upgrading to TrueNAS 27?**
 
 Verify NIC link speed, SMB share auth and ACL inheritance, NFS client mounts, jails and containers starting with volumes mounted, and SMART and temperature output with drives enumerated. Capture the pre-upgrade output of those commands and diff it after reboot. A common surprise is a 10 GbE link negotiating at 1 GbE because
+
+## Sources
+
+- [TrueNAS Documentation Hub](https://www.truenas.com/docs/)
+- [Releases · openzfs/zfs · GitHub](https://github.com/openzfs/zfs/releases)

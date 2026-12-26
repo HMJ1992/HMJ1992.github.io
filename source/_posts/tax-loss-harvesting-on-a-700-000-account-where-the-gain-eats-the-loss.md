@@ -125,3 +125,8 @@ A dollar of loss offsetting ordinary income at 37% is worth $0.37 now; the same 
 **Can tax-loss harvesting pay for a 1% adviser fee on a $700,000 account?**
 
 No. A 1% fee on $700,000 is $7,000 a year, while the annual value of harvesting $3,000 of losses against ordinary income is at most about $1,100. The strategy cannot pay for the advice that recommends it — an argument against treating it as the reason for the relationship, not against the advice.
+
+## Sources
+
+- [Topic no. 409, Capital gains and losses | Internal Revenue Service](https://www.irs.gov/taxtopics/tc409)
+- [26 U.S. Code § 1091 - Loss from wash sales of stock or securities | U.S. Code |](https://www.law.cornell.edu/uscode/text/26/1091)

@@ -97,3 +97,9 @@ Twenty minutes is a reasonable default. A deadline that spans a chain halt or a 
 **How do I revoke an approval?**
 
 Call `approve(spender, 0)`, which costs about 29,000 gas on a warm slot. After any session with an unaudited contract, revoke the same day, and run a weekly sweep of everything untouched for thirty days. Revoking is far cheaper than a drained token position.
+
+## Sources
+
+- [Permit Signature (EIP-2612) - Spark Glossary | Spark](https://www.spark.money/glossary/permit-signature)
+- [How To Approve Token Transfers Without Spending Gas Using EIP-2612 | Quicknode G](https://www.quicknode.com/guides/ethereum-development/transactions/how-to-use-erc20-permit-approval)
+- [EIP-2612: Gasless approvals | TENET Docs](https://docs.usdt0.to/technical-documentation/token-features/eip-2612)

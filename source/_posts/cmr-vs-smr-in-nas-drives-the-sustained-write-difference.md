@@ -91,3 +91,9 @@ Run a `fio` 30 GB sequential write and read the per-interval chart. A cliff to u
 **What should I do if I already have an SMR drive in my NAS?**
 
 Cap concurrent writes to it and keep it out of parity arrays where possible. If it must be in an array, put a large CMR drive as the parity member so at least one side of the rebuild can keep up. Never mix SMR into a striped set without expecting the striped member to set the array's speed.
+
+## Sources
+
+- [After four years of SMR storage, here's what we love—and what comes next - Dropb](https://dropbox.tech/infrastructure/four-years-of-smr-storage-what-we-love-and-whats-next)
+- [What is SMR? How Shingled Magnetic Recording Works](https://pcbstore.com.bd/glossary/smr)
+- [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0967066118300595)

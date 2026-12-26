@@ -113,3 +113,9 @@ Prefill has to pull the experts the prompt activates: a short prompt that activa
 **Why don't more GPUs make a host-bound setup much faster?**
 
 The experts still live in host RAM, so every token crosses PCIe, and the link becomes the bottleneck instead of the host. Four cards give 192 GB of VRAM, but the host bandwidth ceiling was already about 87 tokens per second at 4 GB per token. First-token latency gets worse.
+
+## Sources
+
+- [DeepSeek V4.1 Flash 1214 Benchmark Results for Data Analysis | Plotly](https://plotly.com/blog/deepseek-v4-1-flash-1214-plotly-data-analytics-bench/)
+- [DeepSeek V4.1 Flash 1214 Models - Intelligence, Performance & Price Comparison |](https://artificialanalysis.ai/models/deepseek-v4-1-flash)
+- [DeepSeek V4.1 Flash 1214 API & Playground | Fireworks AI](https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214)

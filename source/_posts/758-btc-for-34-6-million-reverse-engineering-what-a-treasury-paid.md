@@ -121,3 +121,9 @@ It does not disclose the share count, the issuance price, or whether the cash ca
 **What should a treasury company be compared against?**
 
 Spot bitcoin, which has no management team, no dilution and no operating losses, and tracks the coin one for one. A treasury stock has to earn any premium through accretion — issuing equity above coin value, buying below it, or running an operating business that generates cash. Everything else is narrative.
+
+## Sources
+
+- [Strive Adds 758 Bitcoin for $34.6 Million, Becomes No. 2 Corporate Holder With Z](https://finance.biggo.com/news/870b079f-ec90-4127-9bb4-9001145b2414)
+- [Strive (ASST) Buys 758 Bitcoin For $34.6 Million, Claims No. 2 Public Holder Spo](https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin)
+- [Strive buys 758 Bitcoin, bringing total holdings to 44,210 BTC — TradingView New](https://www.tradingview.com/news/cryptobriefing:2a7d17c60094b:0-strive-buys-758-bitcoin-bringing-total-holdings-to-44-210-btc/)

@@ -112,3 +112,8 @@ Confirm reach at your actual lane rate, since a figure quoted at 56 Gb/s tells y
 **When is a passive DAC still the right choice over an AEC?**
 
 A three-metre in-rack link at 56 Gb/s does not need a DSP. Buying one adds a failure domain, a firmware dependency, and a support relationship to solve a problem you did not have. The AEC earns its place when the run exceeds what the channel allows or the cable must be thinner for airflow.
+
+## Sources
+
+- [www.marvell.com](https://www.marvell.com/products/electro-optics.html)
+- [www.servethehome.com](https://www.servethehome.com/)

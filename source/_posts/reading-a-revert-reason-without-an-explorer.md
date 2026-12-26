@@ -103,3 +103,8 @@ A revert that vanishes on the current block was a state race; one that reproduce
 **How do I decode a custom error without a verified source?**
 
 Use `cast 4byte <selector>` when the selector is public. For a private contract, take the ABI from the verified source or your build output and decode with `eth_abi` using that ABI's error types. An unresolvable selector still narrows the search to an exact 4-byte match in the contract's error definitions.
+
+## Sources
+
+- [docs.soliditylang.org](https://docs.soliditylang.org/en/latest/control-structures.html)
+- [docs.ethers.org](https://docs.ethers.org/v6/api/providers/)

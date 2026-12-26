@@ -113,3 +113,9 @@ Enable "restore on AC power loss" (AC restore → power on) in the BIOS and run 
 **How do I test that the whole setup actually works?**
 
 Pull mains at the wall on purpose, with work open. Confirm the notification fires, shutdown starts on schedule, the machine powers off before the battery empties, and it returns when mains returns. A UPS that has never been tested is a heavy box.
+
+## Sources
+
+- [networkupstools.org](https://networkupstools.org/docs/man/upsmon.conf.html)
+- [networkupstools.org](https://networkupstools.org/docs/man/ups.conf.html)
+- [networkupstools.org](https://networkupstools.org/docs/user-manual.chunked/index.html)

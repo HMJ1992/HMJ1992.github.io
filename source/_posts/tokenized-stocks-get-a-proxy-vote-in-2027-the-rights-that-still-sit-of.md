@@ -117,3 +117,8 @@ You can query the token contract for your balance and total supply at a given bl
 **Why are corporate actions harder than voting?**
 
 Splits, mergers, tender offers, spin-offs and rights issues each require the wrapper to act at a specific moment, with a failure mode where the token keeps trading while the underlying has changed. In a two-for-one split, every price on the venue is wrong by a factor of two until the contract or ratio is adjusted. In a merger, the token represents a share that no longer exists.
+
+## Sources
+
+- [www.dtcc.com](https://www.dtcc.com)
+- [www.broadridge.com](https://www.broadridge.com)

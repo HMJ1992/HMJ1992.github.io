@@ -265,3 +265,9 @@ The disk. Specifically, consumer NVMe drives with a small SLC cache that throttl
 under sustained writes during the initial sync, and USB enclosures that drop off the
 bus. Both produce the same symptom: the node falls behind, then the database needs a
 reindex. A drive with a real endurance rating avoids it.
+
+## Sources
+
+- [Bitcoin Node Storage Calculator: Disk Space by Pruning Level | Spark](https://www.spark.money/tools/bitcoin-node-storage-calculator)
+- [Running Bitcoin full node requirements 2025 updated - Knowledgebase - Bacloud.co](https://www.bacloud.com/en/knowledgebase/204/running-bitcoin-full-node-requirements-2025-updated.html)
+- [GitHub - bitcoin/bitcoin: Bitcoin Core integration/staging tree · GitHub](https://github.com/bitcoin/bitcoin)

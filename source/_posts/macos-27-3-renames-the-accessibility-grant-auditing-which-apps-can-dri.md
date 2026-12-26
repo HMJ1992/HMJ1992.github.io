@@ -132,3 +132,8 @@ When the grant is missing or revoked, `AXIsProcessTrusted()` returns false and a
 **How do I find which binaries hold the Accessibility grant?**
 
 Query the TCC database for rows where `service='kTCCServiceAccessibility'` and `auth_value=2`, which means allowed. The system-wide database at `/Library/Application Support/com.apple.TCC/TCC.db` is protected, so reading it needs Full Disk Access for your terminal. TCC keys on code signature and bundle path, so an app that moves to a new path is a different principal and gets asked again.
+
+## Sources
+
+- [Find what you need with Spotlight on Mac - Apple Support](https://support.apple.com/guide/mac-help/control-access-to-your-privacy-mchlp1008/mac)
+- [AXUIElement | Apple Developer Documentation](https://developer.apple.com/documentation/applicationservices/axuielement)

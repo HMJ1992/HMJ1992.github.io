@@ -126,3 +126,9 @@ It protects funds but not information. A read-only key can still read positions,
 **How do I check whether my trading tooling exposes data without authentication?**
 
 Request every URL your tooling touches without credentials. Anything that returns data instead of a 401 or 403 is a leak, regardless of what the vendor calls it. Public market data is supposed to return 200; a read endpoint that answers without a signature is the same class of bug one layer down.
+
+## Sources
+
+- [Binance Patches Notification Leak That Exposed Users' Live Trades, Researchers S](https://finance.biggo.com/news/64a79e53-4ecb-4f35-a2ff-3369417bbc53)
+- [Binance patches flaw that let outsiders see users' trades and positions in real](https://primexbt.com/news/binance-patches-flaw-that-let-outsiders-see-users-trades-and-positions-in-real-t/)
+- [Binance Flaw Let Outsiders Read Over 63,000 User Alerts](https://finance.yahoo.com/markets/crypto/articles/binance-flaw-let-outsiders-read-152356957.html)

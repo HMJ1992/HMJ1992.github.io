@@ -121,3 +121,8 @@ A target is a forecast of the coin, not of the company. Cutting the 2030 target 
 **How can I check a treasury company's mNAV myself?**
 
 Three inputs, all public: coins held, shares outstanding, and price. Pull them quarterly from the disclosure, not from a tweet, and recompute the ratio. Keep an append-only file with one line per quarterly disclosure; the trend across four lines shows whether the premium is a stable feature of the structure or a phase that has ended.
+
+## Sources
+
+- [The Block: Bitcoin, Ethereum & Crypto News | Live Prices, Data & Indices](https://www.theblock.co)
+- [Metaplanet - Bitcoin Treasury Company](https://metaplanet.jp/en/)

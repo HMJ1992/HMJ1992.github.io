@@ -127,3 +127,8 @@ CrowdStrike estimated the compute bill at $1,400 to $2,800 at public DeepSeek pr
 **What log signals reveal an agent-driven login burst?**
 
 Look for more than 50 distinct users failing from one /24 in ten minutes, outbound TLS to a model API endpoint from a server subnet that has no business calling it, and thousands of short-lived Python processes from one parent process. The egress signal is the easiest for small companies and homelabs to implement, since most already log outbound connections.
+
+## Sources
+
+- [Vapor Panda Used Artex in Campaign Hitting 290 Organizations | TMC Insight](https://insight.tmcnet.com/insight/vapor-panda-used-artex-in-campaign-hitting-290-organizations-901cb1)
+- [New Details on VAPOR PANDA’s Global ARTEX Campaign | CrowdStrike](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)

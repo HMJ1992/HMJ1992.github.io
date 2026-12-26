@@ -121,3 +121,8 @@ USB 3.2 Gen 1 gives 5 Gbit/s on the wire, far below the 25.92 Gbit/s raw of four
 **How much CPU does a DisplayLink dock use?**
 
 The CPU cost lands on your cores, not the dock. A single 4K60 stream typically shows a measurable share of one core, and two 4K streams more than one core. Under 3% is fine for an office monitor; above 10% on an idle desktop, something is redrawing continuously rather than the dock being at fault.
+
+## Sources
+
+- [GitHub - DisplayLink/evdi: Extensible Virtual Display Interface · GitHub](https://github.com/DisplayLink/evdi)
+- [DisplayLink GPU Agnostic Display Solutions](https://www.synaptics.com/products/displaylink-graphics)

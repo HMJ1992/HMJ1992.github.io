@@ -94,3 +94,8 @@ Run TestMem5 with the anta777 Extreme profile for 60+ minutes after 30 minutes o
 **Should I run four DIMMs at EXPO speed?**
 
 Four sticks at EXPO speed is a different, much harder problem class due to higher load per channel and more training variance. Drop one speed bin and accept it, or run two DIMMs in slots A2/B2 instead.
+
+## Sources
+
+- [AMD Socket AM5 Chipset](https://www.amd.com/en/products/processors/chipsets/am5.html)
+- [GitHub - integralfx/MemTestHelper: C# WPF to automate HCI MemTest · GitHub](https://github.com/integralfx/MemTestHelper)

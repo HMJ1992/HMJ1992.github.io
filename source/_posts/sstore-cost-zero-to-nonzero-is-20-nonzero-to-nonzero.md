@@ -91,3 +91,8 @@ Since EIP-3529, refunds are capped at 20% of transaction gas. Clearing ten slots
 **How should I measure the gas impact of a storage layout change?**
 
 Snapshot gas before and after the storage change, not the total transaction. Use `forge snapshot --diff` for the per-function delta, which is the only figure a layout change should be judged on. Also compare storage layout across versions, since a struct field reorder can silently change which slots are zero.
+
+## Sources
+
+- [EIP-3529: Reduction in refunds](https://eips.ethereum.org/EIPS/eip-3529)
+- [Opcodes for the EVM | ethereum.org](https://ethereum.org/en/developers/docs/evm/opcodes/)

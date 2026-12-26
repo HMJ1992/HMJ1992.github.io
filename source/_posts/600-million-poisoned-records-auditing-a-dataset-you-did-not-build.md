@@ -136,3 +136,9 @@ Count distinct registrable domains per 10,000 rows. A healthy crawl spreads acro
 **How much does eval set contamination inflate benchmark scores?**
 
 Under the assumption that a memorized item scores near 100 percent, a contaminated fraction f adds roughly f times the gap to the ceiling. On a 70% baseline, 1% contamination adds about 3 points, 5% adds about 12 points, and 20% means the model memorizes answers. These are a sanity model, not a measurement.
+
+## Sources
+
+- [A Japanese Artist Built a Trap for Hackers Using 600 Million Fake Identities On](https://tech.yahoo.com/cybersecurity/articles/japanese-artist-built-trap-hackers-172305678.html)
+- [Japanese Artist Uses AI to Generate 600 Million Fake Records to Disrupt Stolen D](https://ainewsreport.org/blog/japanese-artist-uses-ai-to-generate-600-million-fake-records-to-disrupt-stolen-data-market)
+- [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future)

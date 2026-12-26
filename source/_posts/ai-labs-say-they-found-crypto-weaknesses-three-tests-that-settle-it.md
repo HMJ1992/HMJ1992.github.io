@@ -109,3 +109,8 @@ Key exchange can be swapped in a maintenance window, and old traffic stays safe 
 **What should I do before the paper is published?**
 
 Write the inventory: every endpoint, key size, and algorithm, with issue and expiry dates. Mark which keys are long-lived signatures, since those carry a multi-year exposure window. The inventory does not depend on any lab being right, and it turns the next announcement into a diff against a list you already have.
+
+## Sources
+
+- [Newsroom \ Anthropic](https://www.anthropic.com/news)
+- [OpenAI News | OpenAI](https://openai.com/news/)

@@ -106,3 +106,8 @@ Likely raw high-cardinality series such as per-core CPU kept for the full 30-day
 **How do I stop alert rules from paging me constantly?**
 
 Give every rule a `for:` so a brief blip does not fire. Route warnings to a muted channel and send only criticals to the phone. Any rule that fires more than twice a week without prompting action should be widened or deleted.
+
+## Sources
+
+- [Query functions | Prometheus](https://prometheus.io/docs/prometheus/latest/querying/functions/)
+- [GitHub - prometheus/node_exporter: Exporter for machine metrics · GitHub](https://github.com/prometheus/node_exporter)

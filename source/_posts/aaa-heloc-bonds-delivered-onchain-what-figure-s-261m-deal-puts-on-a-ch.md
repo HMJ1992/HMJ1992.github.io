@@ -111,3 +111,8 @@ Ask how shares are held, what the policy engine allows without a second approver
 **Who financed the investors' positions, and why does that matter?**
 
 Both investors financed their positions through Figure's Prime lending marketplace, meaning the same group originated the loans, issued the bonds, provided the marketplace and lent against the position. That is not fraud, and Figure has done it for years offchain. It does mean the "onchain" label describes the rails, not the independence of the parties.
+
+## Sources
+
+- [tZERO.com](https://www.tzero.com)
+- [Figure - Fast, Easy Online HELOC Lender](https://www.figure.com)

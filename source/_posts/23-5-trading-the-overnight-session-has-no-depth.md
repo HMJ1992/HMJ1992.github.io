@@ -138,3 +138,8 @@ In the futures market, which is open nearly 24 hours and is deep. Equity overnig
 **Does a limit order protect me from an overnight halt?**
 
 No. If a stock trips a limit-up or limit-down band overnight, the overnight session has no reopening auction of its own and your position waits for the primary market to open. A limit order that cannot execute is not a hedge against that gap risk.
+
+## Sources
+
+- [The New York Stock Exchange | NYSE](https://www.nyse.com/)
+- [NYSE and Nasdaq Move to 23-Hour Trading Day: Overnight Session Is An Evolution,](https://www.jonesday.com/en/insights/2026/09/nyse-and-nasdaq-move-to-23hour-trading-day-overnight-session-is-an-evolution-but-not-yet-a-revolution)

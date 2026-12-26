@@ -105,3 +105,8 @@ An owner that is a fresh EOA with no timelock is a red flag, because a single EO
 **What should I do if I can't finish the checks in time?**
 
 Grant an exact allowance, watch the first transaction, then call `approve(spender, 0)` to revoke. That bounds the blast radius to one call. If the checks take longer than four minutes because the source is confusing, that is itself the signal — you are about to approve code you cannot read.
+
+## Sources
+
+- [Welcome to the Etherscan API - Etherscan](https://docs.etherscan.io/)
+- [ERC-1967: Proxy Storage Slots](https://eips.ethereum.org/EIPS/eip-1967)

@@ -130,3 +130,8 @@ Leave `TimeStopSec` empty in the service unit for services that should persist a
 **How do I verify socket activation is working?**
 
 Run `systemctl start demo.socket`, then check `ss -lntp` to confirm PID 1 owns the port. A `curl` to the port triggers the service, and `systemctl status demo.service` should show it active. This confirms the handover end to end.
+
+## Sources
+
+- [systemd.socket](https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html)
+- [systemd for Developers I](https://0pointer.de/blog/projects/socket-activation.html)

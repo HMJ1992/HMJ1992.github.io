@@ -122,3 +122,9 @@ Because large brands with contracted NAND supply can hold a shelf price through 
 **Should I buy a smaller SSD now or wait for prices to fall?**
 
 Price your build per usable terabyte rather than per drive, because the layout decision dominates the timing decision. A mirror layout doubles your cost per usable terabyte, which is often larger than the difference between buying this quarter and next. Buying small in a mirror is the most expensive per usable terabyte you can get.
+
+## Sources
+
+- [TrendForce SSD Shipments Data: Retail Fell 19%](https://www.remio.ai/post/trendforce-ssd-shipments-data-retail-fell-19)
+- [Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices — seven o](https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out)
+- [Global retail SSD shipments fell 19% worldwide in 2025 | NeoTeo](https://www.neoteo.com/en/global-retail-ssd-shipments-fell-19-in-2025-trendforce-reports)

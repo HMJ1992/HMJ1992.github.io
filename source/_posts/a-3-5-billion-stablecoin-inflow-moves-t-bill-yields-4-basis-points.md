@@ -136,3 +136,8 @@ The same $3.5 billion inflow lifted the dollar 0.3 percent against a broad baske
 **What should a Treasury bill buyer do differently?**
 
 Check the ten-day stablecoin supply change before rolling a maturing bill. If a large inflow above a few billion is visible, waiting about a fortnight for the decay costs nothing and captures a few basis points. The rule is worth single-digit basis points a year and requires only a calendar reminder.
+
+## Sources
+
+- [Stablecoins and safe asset prices](https://ideas.repec.org/p/bis/biswps/1270.html)
+- [Stablecoins and safe asset prices](https://www.bis.org/publications/working-paper-1270-stablecoins-and-safe-asset-prices)

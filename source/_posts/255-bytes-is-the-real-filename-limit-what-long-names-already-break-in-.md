@@ -106,3 +106,8 @@ Keep the longest component in any tree under 140 bytes, which survives eCryptfs 
 **How do I find filenames that are risky for backups?**
 
 Run a scan that lists every path component over 200 bytes, which catches names that are legal today but will collide with the proposed limit, with eCryptfs, or with a Windows destination. Run it against your photos and documents trees and shorten anything over 140 bytes, keeping the full title in metadata. Then test one deliberately long name through a full backup and restore.
+
+## Sources
+
+- [Linus Torvalds Slams Linux's "Garbage Naming Practices" & Proposes 1KB File Name](https://eu.36kr.com/en/p/4114073363433217)
+- [Proposal to Increase Long Filename Limit Support · Issue #928 · kdave/btrfs-prog](https://github.com/kdave/btrfs-progs/issues/928)

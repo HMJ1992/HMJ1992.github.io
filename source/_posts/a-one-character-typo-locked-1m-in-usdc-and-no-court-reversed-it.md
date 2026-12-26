@@ -128,3 +128,8 @@ An attacker generates an address whose first and last four characters match one 
 **What can I actually do to recover funds sent to a wrong address?**
 
 If it's an exchange or custodial deposit address, contact the operator immediately with the transaction hash — custodians can credit internal transfers that arrived without the expected memo, often for a fee. If the address has on-chain activity, a polite message with a recovery bounty occasionally works as a negotiation. If it has never moved and holds nothing else, assume the key is lost.
+
+## Sources
+
+- [ERC-55: Mixed-case checksum address encoding](https://eips.ethereum.org/EIPS/eip-55)
+- [GitHub - circlefin/stablecoin-evm: Source repository for smart contracts used by](https://github.com/circlefin/stablecoin-evm)

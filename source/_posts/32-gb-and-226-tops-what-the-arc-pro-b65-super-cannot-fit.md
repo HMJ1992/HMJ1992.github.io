@@ -122,3 +122,9 @@ No. Tensor parallelism requires an all-reduce between cards for every token, and
 **Is the Arc Pro B65 Super more efficient than the B65?**
 
 No. The Super is 15 percent faster on paper than the B65 for 30 percent more power, giving 0.87 TOPS per watt against the B65's 0.99. The B65 at 200 W is the efficiency pick, while the Super is the latency pick, and the extra 29 TOPS show up in time-to-first-token on long prompts.
+
+## Sources
+
+- [Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster - ServeTh](https://www.servethehome.com/intel-arc-pro-b65-super/)
+- [SPARKLE - Products - SPARKLE Intel® Arc™ Pro B65 SUPER 32GB Blower](https://www.sparkle.com.tw/en/products/view/1086e6acD997)
+- [Access Denied](https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc/arc-pro/overview.html)

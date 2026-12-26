@@ -122,3 +122,8 @@ HNSW search time scales with dimension because distance computation does. At one
 **Should I choose quantisation before or after picking dimensions?**
 
 Choose quantisation first. With binary quantisation, width matters less because the rescoring pass recovers ranking, and 1,536 binary vectors are smaller than 256 float32 vectors. Quantisation changes the storage maths, so deciding it after width means redoing the trade-off.
+
+## Sources
+
+- [[2205.13147] Matryoshka Representation Learning](https://arxiv.org/abs/2205.13147)
+- [GitHub - nmslib/hnswlib: Header-only C++/python library for fast approximate nea](https://github.com/nmslib/hnswlib)

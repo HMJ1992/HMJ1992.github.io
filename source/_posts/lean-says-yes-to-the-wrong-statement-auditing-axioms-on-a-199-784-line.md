@@ -119,3 +119,8 @@ A formalised statement can drop hypotheses, making it weaker and easier to prove
 **What is `native_decide` and why does it matter?**
 
 `native_decide` is a compiler-trust escape: it evaluates the proposition in compiled code and trusts the result. That is a defensible engineering choice and a real assumption, so it belongs in the same sentence as the theorem, not in a footnote. Counting escapes alongside the axiom list is where nearly all real problems live.
+
+## Sources
+
+- [github.com](https://github.com/digama0/lean4lean)
+- [github.com](https://github.com/ammkrn/nanoda_lib)

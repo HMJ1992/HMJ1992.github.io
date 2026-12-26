@@ -112,3 +112,8 @@ Backfills of historical rows, nightly re-summarisation, bulk classification of a
 **What guardrails should I put in place if I do use batch?**
 
 Use one batch per logical unit capped at 5k items so a failure is scoped, and carry the primary key in `custom_id`, never an array index. Store a manifest of the batch on disk so an expired batch can be rebuilt, and alert on batch age over 6 hours.
+
+## Sources
+
+- [Batch API | OpenAI API](https://platform.openai.com/docs/guides/batch)
+- [Batch processing - Claude Platform Docs](https://docs.anthropic.com/en/docs/build-with-claude/batch-processing)

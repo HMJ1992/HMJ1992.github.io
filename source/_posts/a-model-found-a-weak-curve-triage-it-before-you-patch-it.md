@@ -141,3 +141,8 @@ Four commands cover most of a Linux estate. Use `ssh -Q key` plus `ssh-keygen -l
 **What did the Ethereum Foundation say about BN254?**
 
 It published a warning on December 6 saying BN254 should be treated as insecure against classical attackers. It told Tornado Cash users to withdraw calmly over the coming weeks. Because the curve is used inside SNARK verifiers, the exposure lives in applications rather than in the base chain.
+
+## Sources
+
+- [Newsroom \ Anthropic](https://www.anthropic.com/news)
+- [Post-Quantum Cryptography | CSRC](https://www.nist.gov/pqcrypto)

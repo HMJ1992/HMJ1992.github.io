@@ -147,3 +147,8 @@ Dump the whole cluster with `pg_dumpall`, verify the dump has content and ends c
 **Does changing the locale during a PostgreSQL migration affect query results?**
 
 Yes. If the old cluster used a different collation, sorting order in indexes changes, and a query with `ORDER BY name` can return rows in a different order. That is a different collation rather than a bug, and it shows up as a failing test rather than a corrupt database.
+
+## Sources
+
+- [Oh no! Forbidden](https://wiki.alpinelinux.org/wiki/PostgreSQL)
+- [Alpine release branches | Alpine Linux](https://alpinelinux.org/releases/)

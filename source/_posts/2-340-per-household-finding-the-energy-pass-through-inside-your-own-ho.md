@@ -116,3 +116,9 @@ Index weights drift with price, so the weight you measure today reflects whateve
 **Does an energy shock hurt a technology-heavy portfolio more than an energy-heavy one?**
 
 It can. Sustained energy prices raise expected inflation, which raises the discount rate applied to long-duration assets, compressing the multiple on growth equities without touching their earnings. That is why the household number and the portfolio number can move in opposite directions for months before the economy catches up.
+
+## Sources
+
+- [How Are Rising Energy Bills Impacting Household Budgets? | Smart Energy Consumer](https://smartenergycc.org/how-are-rising-energy-bills-impacting-household-budgets/)
+- [Iran conflict has cost US households $2,340 on average, Moody's chief economist](https://www.dawn.com/news/2049679)
+- [RELEASE: Trump’s War With Iran Has Cost Americans $2,340 per Household as Famili](https://www.americanprogress.org/press/release-trumps-war-with-iran-has-cost-americans-2340-per-household-as-families-head-into-the-holidays/)

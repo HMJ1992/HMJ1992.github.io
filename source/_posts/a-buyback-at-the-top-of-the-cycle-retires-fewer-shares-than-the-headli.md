@@ -126,3 +126,8 @@ Look at the actual repurchase pace in the 10-Q rather than the announced authori
 **How much of a buyback goes to offsetting stock-based compensation?**
 
 Most large buybacks are designed to offset stock-based compensation rather than shrink the share count. In the article's example, a company repurchasing $2.0 billion a year while issuing $1.6 billion of stock to employees has a net reduction of $0.4 billion, or 2.0 million shares at $200. That is 0.2% of the share count a year.
+
+## Sources
+
+- [Micron Revenue Growth Soars, Buyback Authorization ...](https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e)
+- [Micron's Big Stock Buyback Plan Comes With a Catch](https://www.barrons.com/articles/micron-stock-buybacks-0485b94c)

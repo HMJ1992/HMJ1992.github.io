@@ -169,3 +169,8 @@ Install the runtime before the application. A verb that runs after an install of
 **How do you confirm a headless Wine app is actually running and not just starting?**
 
 A headless app that exits immediately looks identical to one that is running from the outside, so capture a screenshot of the virtual display. Use xwininfo to check the window tree and import or xwd to capture what the app is drawing. Keep WINEDEBUG off in production, since `+all` produces hundreds of megabytes a minute.
+
+## Sources
+
+- [www.winehq.org](https://www.winehq.org/)
+- [gitlab.winehq.org](https://gitlab.winehq.org/wine/wine)

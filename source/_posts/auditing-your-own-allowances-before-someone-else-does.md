@@ -104,3 +104,9 @@ Some tokens require the existing allowance to be zeroed before a new approve is 
 **What should I automate in an allowance audit?**
 
 A nightly job comparing `allowance(me, spender)` for every known spender against the previous night's snapshot, alerting on any increase. An increase you did not initiate means a compromised key or a phishing signature. That alert is worth more than the revocations combined — the sweep is cleanup, the diff is detection.
+
+## Sources
+
+- [ERC-20 Allowances: Risks and Controls | Proof of Talk](https://proofoftalk.io/blog/institutional-token-approval-allowances/)
+- [ERC20 | OpenZeppelin Docs](https://docs.openzeppelin.com/contracts/5.x/api/token/ERC20)
+- [ERC-20 Token Standard | ethereum.org](https://ethereum.org/developers/docs/standards/tokens/erc-20/)

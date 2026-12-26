@@ -117,3 +117,8 @@ Fine-tuning cannot teach facts it never saw, so tasks needing live data such as 
 **What should I do before starting a fine-tune?**
 
 Build a 1,000-example held-out set and write the prompt until it plateaus, then train and compare against that plateau number rather than a naive baseline. A weak baseline inflates the fine-tune result and is the most common way teams justify training they did not need. Ship only if it clears the plateau by 5+ points.
+
+## Sources
+
+- [Model optimization | OpenAI API](https://platform.openai.com/docs/guides/fine-tuning)
+- [[2408.08435] Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435)

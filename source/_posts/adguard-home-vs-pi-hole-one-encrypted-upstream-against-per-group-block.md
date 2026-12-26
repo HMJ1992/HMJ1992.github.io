@@ -131,3 +131,8 @@ Run five lookups of a blocked name and an allowed name against the filter and re
 **Which tool should I pick if I filter different devices differently?**
 
 Take Pi-hole. Its group management assigns blocklists to groups of devices, so you can be strict on the televisions and permissive on the work laptop without rewriting policy. AdGuard Home offers per-client settings and different upstreams per client, but group management is the feature that survives contact with a household.
+
+## Sources
+
+- [GitHub - AdguardTeam/AdGuardHome: Network-wide ads & trackers blocking DNS serve](https://github.com/AdguardTeam/AdGuardHome)
+- [AdGuard Home | Network-wide software for any OS: Windows, macOS, Linux](https://adguard.com/en/adguard-home/overview.html)

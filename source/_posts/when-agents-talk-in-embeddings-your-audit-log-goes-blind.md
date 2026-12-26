@@ -157,3 +157,8 @@ Constrain the schema at the bus so every message must be a JSON object with a de
 **If I can't read the vectors, what should I log or measure instead?**
 
 Log every tool call at the boundary with the calling agent, arguments, result, and run id, since side effects cross there. Measure the channel's properties: latent hops per run, bytes per hop, which agent pairs use latent messages, and tool calls per latent hop. Keep SHA-256 digests of payloads rather than the payloads themselves.
+
+## Sources
+
+- [BBC Technology | Technology, Health, Environment, AI](https://www.bbc.com/news/technology)
+- [Category: AI - Ars Technica](https://arstechnica.com/ai/)

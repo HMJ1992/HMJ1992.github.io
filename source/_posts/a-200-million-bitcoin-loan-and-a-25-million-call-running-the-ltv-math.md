@@ -127,3 +127,8 @@ A bitcoin treasury company publishes its holdings but not the lien on those hold
 **How does retail crypto margin compare to a corporate bitcoin-backed loan?**
 
 Retail margin uses the same equation with worse terms. Exchanges quote maintenance margin in tiers, from 0.5 percent under $50k up to 5 to 20 percent over $1M. A 0.5 percent maintenance margin means a half-percent move liquidates you, and the distance from entry to liquidation is set by the venue, not chosen by the trader.
+
+## Sources
+
+- [Trump Media transfers $25 million to cover Blockchain.com ...](https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/)
+- [Trump Media reportedly hit by margin call on bitcoin- ...](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
