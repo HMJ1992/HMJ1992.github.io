@@ -117,3 +117,8 @@ Count your failures before training anything. Take the last fifty failed runs, r
 **What is the zero-advantage rate and why does it matter?**
 
 GRPO needs variance within a group of rollouts; if all eight attempts pass or all eight fail, the group teaches the model nothing. Hugging Face measured a zero-advantage rate of 53.4 percent on unfiltered coding data and 45.5 percent on unfiltered hard tasks, and filtering brought it to 23.2 percent. Half your compute can go to rollouts with no learning signal.
+
+## Sources
+
+- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
+- [terminal-bench - 2.1 - 2.](https://www.tbench.ai/?version=2.1)

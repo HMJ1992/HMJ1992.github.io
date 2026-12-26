@@ -167,3 +167,8 @@ Only if you actually serve historical `eth_call`, `debug_trace`, or storage proo
 **How do I know which block is the oldest my node can serve state for?**
 
 Binary-search with `eth_getBalance` or `eth_call` using decreasing block numbers until you hit an error. The boundary moves forward as the node prunes, so re-check after client upgrades or config changes rather than hardcoding an assumption.
+
+## Sources
+
+- [Database Pruning](https://geth.ethereum.org/docs/fundamentals/dbpruning)
+- [Full Node vs Archive Node Explained](https://www.quicknode.com/answers/full-node-vs-archive-node)

@@ -181,3 +181,9 @@ Daily. Interest accrues on the daily debit balance, so a balance that spikes mid
 **What happens if I hold debit balances in more than one currency?**
 
 Each currency accrues margin interest separately; debit and credit balances are not netted across currencies for interest purposes. A statement with two interest lines reflects two separate currency accruals, each against its own tiered schedule.
+
+## Sources
+
+- [Margin Rates and Financing](https://www.interactivebrokers.com/en/trading/margin-rates.php)
+- [Margin Reference Benchmark Rates](https://www.interactivebrokers.com/en/trading/margin-benchmarks.php)
+- [Interest Rates | Interactive Brokers LLC](https://www.interactivebrokers.com/en/accounts/fees/pricing-interest-rates.php)

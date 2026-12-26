@@ -90,3 +90,8 @@ When the sum is large relative to existing net worth, such as a windfall of a ye
 **How should I structure a DCA plan?**
 
 Twelve monthly tranches, fixed dates, fixed size, no discretion. Shorter than 6 months captures less protection; longer than 12 lets the cash drag dominate. Decide the structure before looking at a chart, and never pause tranches when the market falls — that converts the plan into market timing.
+
+## Sources
+
+- [Cost averaging: Invest now or temporarily hold your cash?](https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf)
+- [Lump-sum versus cost averaging - Vanguard](https://corporate.vanguard.com/content/dam/corp/research/pdf/lump_sum_vs_cost_averaging.pdf)

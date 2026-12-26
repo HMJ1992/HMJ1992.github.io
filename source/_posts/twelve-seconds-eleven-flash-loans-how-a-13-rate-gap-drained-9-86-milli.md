@@ -116,3 +116,8 @@ The protocol lost about 9.86 million hyUSD, but net proceeds were roughly $5.2 m
 **What control would have prevented the loss?**
 
 A cap on how far the live rate may deviate from the epoch rate before the swap path halts would have turned the $9.86 million loss into a paused market for one epoch. The article frames this as a compensating control rather than a judgement call, and recommends setting the halt threshold at three times the maximum deviation observed over the last 30 days.
+
+## Sources
+
+- [Hylo Confirms Exploit in Preliminary Incident Report, Earn ...](https://www.tradingview.com/news/binance_news:9a01b6c50094b:0-hylo-confirms-exploit-in-preliminary-incident-report-earn-pool-loses-about-9-86-million-hyusd/)
+- [Hylo Exploit: 11 Flash Loans Drain $9.86M in 12 Seconds](https://airdropalert.com/blogs/hylo-exploit/)

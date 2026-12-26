@@ -124,3 +124,9 @@ Constrained output guarantees well-formed JSON, not semantically valid JSON. A S
 **What does `strict: True` do in the OpenAI `response_format` call?**
 
 `strict: True` is what turns the schema into a hard constraint; without it you get best-effort. Note that strict schemas require every property to be in `required`, so adding an optional field later is a breaking change unless the client defaults it.
+
+## Sources
+
+- [platform.openai.com](https://platform.openai.com/docs/guides/structured-outputs)
+- [docs.vllm.ai](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/)

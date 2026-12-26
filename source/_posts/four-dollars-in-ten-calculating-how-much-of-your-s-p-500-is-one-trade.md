@@ -117,3 +117,8 @@ Their revenue is tied to a capex cycle decided by four or five buyers. A cooling
 **Does the AI share of my index stay fixed once I measure it?**
 
 No. Because the S&P 500 is cap-weighted, the index keeps raising the AI weight as long as those stocks outperform. Your position size becomes a function of price, so it grows exactly when you should be trimming. That is why the article recommends logging the look-through number monthly to see whether concentration is drifting up.
+
+## Sources
+
+- [www.spglobal.com](https://www.spglobal.com/spdji/en/indices/equity/sp-500/)
+- [Retail investors' exposure to AI stocks](https://www.jpmorganchase.com/content/dam/jpmorganchase/institute/documents/retail-investors-exposure-to-ai-stocks-performance.pdf)

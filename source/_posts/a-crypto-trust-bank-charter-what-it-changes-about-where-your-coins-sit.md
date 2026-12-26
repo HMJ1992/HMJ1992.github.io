@@ -136,3 +136,9 @@ Four clauses decide almost everything: segregation, rehypothecation, insolvency 
 **Does proof of reserves prove my coins are safe?**
 
 No. A reserves attestation proves a point-in-time snapshot of assets, not liabilities, unless the firm also publishes customer balances, and most do not. The number that matters is coverage, and a coverage of 1.00 at one timestamp says nothing about the next block. What you can verify is inclusion: your leaf exists in a tree whose root the auditor signed.
+
+## Sources
+
+- [Payward receives conditional approval to charter ...](https://www.payward.com/press-release/payward-conditional-approval-national-trust-charter)
+- [Payward National Trust Company – Charter Application ...](https://www.occ.treas.gov/topics/charters-and-licensing/public-comment/payward-national-trust-company.pdf)
+- [Corporate Decision #1399 December 2026](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1399.pdf)

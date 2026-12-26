@@ -116,3 +116,8 @@ Reported volume counts every trade, including ones that never touched the order 
 **What numbers should I check before reacting to the story?**
 
 The article names three: the block-space ceiling for the relevant output type, spot depth within 2% on the venues you would actually use, and the fee rate at which a large spend stops being economic. The fee point matters because a spend of a million legacy inputs pays a fee proportional to 113 vbytes per coin, denominated in the asset being sold.
+
+## Sources
+
+- [github.com](https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki)
+- [What Is Block Weight? How SegWit Changed Block Size ...](https://scryptwallet.io/glossary/block-weight)

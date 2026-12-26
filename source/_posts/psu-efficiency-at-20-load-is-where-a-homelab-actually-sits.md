@@ -92,3 +92,8 @@ Below 20% load, many units are in semi-passive mode and cycle the fan on and off
 **Does a titanium PSU save money on a low-power server?**
 
 No. Titanium's advantage is at 50% load and above. At 12% load the gap to gold is only 2–3 points, and the price premium for a 1600 W titanium on a 90 W load never pays back.
+
+## Sources
+
+- [What do the different PSU (power supply units) ratings ...](https://www.clearesult.com/80plus/80plus-psu-ratings-explained)
+- [Power Supply Efficiency Guide 2026 | 80 Plus Certification ...](https://www.newegg.com/insider/understanding-power-supply-efficiency-ratings-the-complete-80-plus-certification-guide-for-2026/?srsltid%5Cu003dAfmBOoo5cQTi34wyHaUIEDJpGceqnFzUiWmApTu8G4UIJfYYNQhwoIJK&srsltid=AY6E960K9DGq9UkdjJBLNe8Nou9_t6_5HPinoZeqjhvbcSfgn7ySqtet)

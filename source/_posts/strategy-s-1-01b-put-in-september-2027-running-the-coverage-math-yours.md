@@ -116,3 +116,8 @@ With no asset sales and no capital raises, $4.5 billion of liquidity covers abou
 **What coverage ratio signals that the September 2027 put has become a problem?**
 
 If the coverage ratio falls below 2× while the stock's premium to net asset value is negative, September 2027 stops being a scheduling item and starts setting the price of everything else. Track the share count, the dollar reserve line, and the preferred dividend run rate each quarter, and recompute the ratio from the filings.
+
+## Sources
+
+- [MSTR Stock: Strategy May Have To Cough Up $1 Bil In ...](https://www.investors.com/news/mstr-stock-strategy-convertible-debt-put-option-bitcoin-price/)
+- [Strategy: The Digital Credit Framework Changes The ...](https://seekingalpha.com/article/4918868-strategy-the-digital-credit-framework-changes-the-investment-case)

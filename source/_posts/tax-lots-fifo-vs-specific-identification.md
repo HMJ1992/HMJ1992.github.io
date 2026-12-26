@@ -91,3 +91,9 @@ Check the holding period first, then the lot. A lot held over a year is long-ter
 **What records should I keep for identified lots?**
 
 Export the full lot table before selling, not after, because brokers consolidate lots in the 1099-B and lose the identification trail. Keep a per-sale record with date, lot id, quantity, cost, and election evidence, then reconcile the year-end 1099-B against your own list. The difference is what an auditor will ask about.
+
+## Sources
+
+- [IRS Publication 551, Basis of Assets](https://www.irs.gov/publications/p551)
+- [Specific Identification Method: Cost Basis — Vanguard](https://investor.vanguard.com/investor-resources-education/taxes/cost-basis-specific-identification-method)
+- [Save on Taxes: Know Your Cost Basis — Schwab](https://www.schwab.com/learn/story/save-on-taxes-know-your-cost-basis)

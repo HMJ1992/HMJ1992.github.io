@@ -93,3 +93,8 @@ It is safe only if held to maturity with no mark-to-market need. Sold after a 1%
 **How do I check the real interest-rate risk of a bond fund?**
 
 Read the reported effective duration from the fund's own page, never infer it from the category label. A "short-term" fund at 3.8 duration moves nearly 4% per point, because the category name describes the mandate, not the risk. A fund with 6.5 duration moves about ±6.5% per 1%, the same risk as a 7-year bond.
+
+## Sources
+
+- [fm-duration-convexity-present-value. ...](https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf)
+- [Understanding Macaulay and Modified Duration](https://www.investopedia.com/ask/answers/051415/what-difference-between-macaulay-duration-and-modified-duration.asp)

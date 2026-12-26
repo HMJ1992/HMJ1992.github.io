@@ -112,3 +112,8 @@ The read timeout must exceed the client's ping interval by a margin. A 60 s ping
 **How do I test that rate limiting is not closing WebSockets?**
 
 First run `seq 1 200 | xargs -P 50 curl -w "%{http_code}\n"` against the API and expect 200s up to `burst` and 429s after. Then hold 60 WebSockets open with `websocat` and confirm none are closed by the limiter.
+
+## Sources
+
+- [nginx.org](https://nginx.org/en/docs/http/ngx_http_limit_req_module.html)
+- [Rate Limiting with NGINX](https://blog.nginx.org/blog/rate-limiting-nginx)

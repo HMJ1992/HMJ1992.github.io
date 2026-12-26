@@ -132,3 +132,8 @@ Set `gitlab_rails['nginx']['custom_gitlab_server_config']` in `gitlab.rb` with `
 **Do the 19.4 group custom instructions change who controls the text?**
 
 Yes, and that is the defensible part. In 19.4 group owners can add free-text custom instructions inherited by every subgroup and project, so there is an owner inside the organisation who can be asked to remove something. The hidden global block in 19.2 has no such person, which is why it puts a third party in the path.
+
+## Sources
+
+- [GitLab Quietly Shipped Hidden Instructions for AI Agents ...](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
+- [GitLab AI Context Block: Who Instructs Your AI?](https://www.secure.com/news/gitlab-ai-context-block)

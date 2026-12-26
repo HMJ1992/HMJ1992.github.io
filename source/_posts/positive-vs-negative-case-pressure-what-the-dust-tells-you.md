@@ -82,3 +82,8 @@ Make intake CFM exceed exhaust by roughly 10–20%, using one extra intake fan o
 **How often should I clean or replace intake filters?**
 
 Vacuum all intake filters every 4–6 weeks and replace them when the mesh clogs. A clogged filter turns positive pressure into a furnace: fans run, no air moves, and temps climb 10 °C with no obvious cause.
+
+## Sources
+
+- [FAQ: Airflow guide part 2 - setup ideas](https://www.noctua.at/en/support/faqs/airflow-guide-setup-ideas)
+- [PC CASE AIR PRESSURE: POSITIVE, NEGATIVE ...](https://www.xpg.com/rs/knowledgehub/pc-chassis/positive-vs-negative-vs-neutral-pc-case-pressure)

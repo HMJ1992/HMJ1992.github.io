@@ -106,3 +106,8 @@ The article's sensitivity script prices the full 600 million shares at $20, $30,
 **What should I look for in the prospectus filing?**
 
 The dilution table is the section most retail holders skip: it gives net tangible book value per share before and after the offering, plus the dilution per share to existing holders. Also extract the maximum aggregate offering price from the cover page, whether the plan of distribution is an at-the-market programme or a firm commitment, and the percentage of proceeds allocated to acquisitions versus general corporate purposes.
+
+## Sources
+
+- [Weekly Recap: GameStop plans share sale of up to 600 ...](https://www.tradingview.com/news/tradingview:56990747ed8e2:0-weekly-recap-gamestop-plans-share-sale-of-up-to-600-million-and-sells-bitcoin-holdings/)
+- [GameStop Stock Crashes 18% on 600 Million-Share Offering](https://stocksdownunder.com/gamestop-stock-crash-million-share-offering/)

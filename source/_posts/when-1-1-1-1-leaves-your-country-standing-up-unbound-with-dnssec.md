@@ -143,3 +143,8 @@ The rrset cache holds individual records, while the message cache holds assemble
 **What cache hit ratio should a residential Unbound resolver reach?**
 
 A residential resolver typically lands between 60% and 85% after a week, depending on how much of the household uses the same domains. A ratio near zero means something upstream is bypassing the cache or clients are using a different resolver than you think. Both are worth a ten-minute check.
+
+## Sources
+
+- [Cloudflare set to remove 1.1.1.1 DNS resolver from ...](https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization)
+- [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on ...](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/)

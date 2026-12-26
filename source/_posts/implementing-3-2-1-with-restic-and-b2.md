@@ -108,3 +108,8 @@ Restore into a scratch directory monthly, then run `diff -r` against the source 
 **What should I monitor to know backups are still running?**
 
 Alert on three things: last snapshot older than 26 hours, repository size change over 40% in a day, and any non-zero exit from the backup timer. A backup that silently stopped is far more common than one that silently corrupted.
+
+## Sources
+
+- [How to Use Restic for Backups with Backblaze B2 Cloud ...](https://www.backblaze.com/docs/cloud-storage-integrate-restic-with-backblaze-b2)
+- [www.backblaze.com](https://www.backblaze.com/cloud-storage/pricing)

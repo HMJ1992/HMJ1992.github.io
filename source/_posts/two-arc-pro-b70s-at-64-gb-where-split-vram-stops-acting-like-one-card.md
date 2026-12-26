@@ -107,3 +107,9 @@ The two cards draw 542 W at their configured limits before the CPU, drives and f
 **How long does a model take to load over 10GbE on this build?**
 
 Model loads over 10GbE run at roughly 1.1 GB/s, so a 40 GB model takes about 36 seconds to fetch. A cold start after a reboot is a minute rather than fifteen seconds.
+
+## Sources
+
+- [Intel Arc Pro B70 Graphics — Product Specifications](https://www.intel.com/content/www/us/en/products/sku/245797/intel-arc-pro-b70-graphics/specifications.html)
+- [Intel Arc Pro B70 datasheet (PDF)](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-03/datasheet-b70-gpu.pdf)
+- [Intel Arc Pro B70 Specs — GPU Database](https://www.techpowerup.com/gpu-specs/arc-pro-b70.c4388)

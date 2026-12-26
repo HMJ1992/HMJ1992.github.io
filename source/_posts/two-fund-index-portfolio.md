@@ -208,3 +208,8 @@ tax, professional advice is worth paying for.
 Then favour accumulating funds, rebalance with new contributions rather than sales, and
 hold bonds in the tax-sheltered account where possible. The strategy survives high taxes;
 it just needs to trade less.
+
+## Sources
+
+- [www.bogleheads.org](https://www.bogleheads.org/wiki/Two-fund_portfolio)
+- [Two Fund Portfolio](https://www.bogleheads.org/blog/tag/two-fund-portfolio/)

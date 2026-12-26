@@ -106,3 +106,9 @@ Astra's hallucination rate on AA-Omniscience is 64%, five points above its prede
 **What two metrics should be logged per task to decide routing?**
 
 Log total input tokens including cache reads, and whether the task had an automatic verifier. Those two fields decide which model should handle a task, not leaderboard rank. Cache reads and writes account for $4.28 of Astra's $6.13 cost per task, so context volume drives the bill.
+
+## Sources
+
+- [GPT-6.3 Astra: Intelligence, Performance & Price Analysis](https://artificialanalysis.ai/models/gpt-6-3-astra)
+- [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)

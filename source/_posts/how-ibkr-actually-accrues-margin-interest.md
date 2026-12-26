@@ -105,3 +105,9 @@ Posted interest increases the debit, which raises tomorrow's accrual. At 6.3%, t
 **What alternatives to margin does the article suggest for cheaper financing?**
 
 The article lists box spreads on SPX options, which give a fixed rate for a fixed term but carry a round-trip commission and assignment mechanics. Portfolio margin, where eligible, is risk-based rather than Reg-T and lowers requirements on hedged positions. Futures instead of stock embed leverage at an implied financing rate usually below retail margin.
+
+## Sources
+
+- [www.interactivebrokers.com](https://www.interactivebrokers.com/en/trading/margin-rates.php)
+- [Margin Reference Benchmark Rates](https://www.interactivebrokers.com/en/trading/margin-benchmarks.php)
+- [How is margin interest calculated and charged in ...](https://www.interactivebrokers.com/support/faq/content/margin-interest-calculated-charged-interactive-32647013)

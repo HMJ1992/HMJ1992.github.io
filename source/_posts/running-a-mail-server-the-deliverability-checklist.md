@@ -102,3 +102,9 @@ A residential IP is heavily penalised and often blocked outright on port 25 by t
 **How long does it take to set up and maintain a mail server?**
 
 Setup takes three to five hours, and ongoing maintenance is about 20 minutes a month. If that is unappealing, a mail relay or a hosted mailbox with a custom domain gets 90% of the result for the same money.
+
+## Sources
+
+- [datatracker.ietf.org](https://datatracker.ietf.org/doc/html/rfc7208)
+- [datatracker.ietf.org](https://datatracker.ietf.org/doc/html/rfc7489)
+- [datatracker.ietf.org](https://datatracker.ietf.org/doc/html/rfc8461)

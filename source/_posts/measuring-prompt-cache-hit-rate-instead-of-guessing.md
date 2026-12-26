@@ -126,3 +126,8 @@ Providers expire prefixes on their own schedule, commonly a few minutes of inact
 **Why does my cache miss when many requests run in parallel?**
 
 Fifty parallel requests with a cold prefix all miss, and all fifty compute the same prefix. Serialise the first request of a burst, or accept the warm-up cost once per minute rather than once per burst.
+
+## Sources
+
+- [platform.openai.com](https://platform.openai.com/docs/guides/prompt-caching)
+- [Prompt caching | OpenAI API](https://developers.openai.com/api/docs/guides/prompt-caching)

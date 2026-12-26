@@ -91,3 +91,8 @@ No — use two separate PCIe cables, never a daisy chain, for any card above 250
 **How do I measure GPU power spikes?**
 
 Use a wattmeter with peak hold or a shunt on the 12 V line. Average-only meters are useless for this because they cannot see a millisecond spike. Play the worst-case scene for 10 minutes and read the peak.
+
+## Sources
+
+- [ATX Version 3.0 Multi Rail Desktop Platform Power Supply](https://www.cybenetics.com/attachs/52.pdf)
+- [ATX 3.0 PSU Specification Loophole Lets Manufacturers ...](https://www.techpowerup.com/298287/atx-3-0-psu-specification-loophole-lets-manufacturers-evade-stringent-excursion-tolerance-testing-by-simply-excluding-the-12-4-pin-connector)

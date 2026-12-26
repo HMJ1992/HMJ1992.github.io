@@ -92,3 +92,8 @@ No — get the current forward points for your pair before deciding, not the pol
 **Why did my hedged fund underperform when my currency weakened?**
 
 Judging a hedged fund by its trailing return in a period when your currency weakened is a trap: both the currency move and the hedge cost are in that number, and the attribution is not obvious from the fact sheet. Compare hedged and unhedged share classes of the same fund over the same period — the gap is the cost, cleanly measured.
+
+## Sources
+
+- [www.bis.org](https://www.bis.org/publ/qtrpdf/r_qt0703e.htm)
+- [What is the difference between Cost of Currency Hedging ...](https://quant.stackexchange.com/questions/49129/what-is-the-difference-between-cost-of-currency-hedging-and-the-price-of-a-curre)

@@ -106,3 +106,9 @@ Retrieval quality is decided at the chunk boundary before the model sees anythin
 **Can I replace all my PDFs with Portable Markdown?**
 
 No. Signatures are reserved space with no specification yet, so anything needing a legally recognised signature stays on PDF. The build tooling targets Windows 11 and Direct3D 12 today, and a format nobody else has heard of is a format your counterparties will send you as a PDF anyway. Consume PDFs; produce Portable Markdown for documents you generate and control.
+
+## Sources
+
+- [portable-markdown/spec: The specification ...](https://github.com/portable-markdown/spec)
+- [Portable Markdown (PMD) – Markdown with a fixed page layout](https://portablemarkdown.com/)
+- [Portable Markdown – A PDF Alternative](https://news.ycombinator.com/item?id=50859578)

@@ -93,3 +93,8 @@ Most 120 mm fans will not start below about 25% PWM. Test the start voltage and 
 **How do I find the right point to stop raising fan speed?**
 
 Use a phone sound meter at 50 cm with the case closed, stepping PWM one at a time with temperature under the same load, and plot both. The knee is where a step in PWM buys less than 2 °C, usually around 55%. Set the curve below the knee and stop.
+
+## Sources
+
+- [www.noctua.at](https://www.noctua.at/en/support/faq)
+- [Fan Laws Explained: Speed, Diameter, Density & Noise](https://www.cloudair.tech/blog/fan-laws-explained)

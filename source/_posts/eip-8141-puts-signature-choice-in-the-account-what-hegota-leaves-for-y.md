@@ -142,3 +142,8 @@ No. Frame Transactions address account-layer signatures only. A validator's sign
 **When will Ethereum be quantum-safe, and is the March 2027 date confirmed?**
 
 The March 2027 mainnet release is described by the Foundation as a target, not a confirmed date. Only one item carries a commitment with a date attached: finalization of the leanSPHINCS and leanXMSS signature parameters within days of December 8. Anyone saying Ethereum will be quantum-safe in March is reading a target as a schedule.
+
+## Sources
+
+- [eips.ethereum.org](https://eips.ethereum.org/EIPS/eip-8141)
+- [Ethereum Has a Post-Quantum Plan. Here's What Crypto ...](https://finance.yahoo.com/markets/crypto/articles/ethereum-post-quantum-plan-heres-192002154.html)

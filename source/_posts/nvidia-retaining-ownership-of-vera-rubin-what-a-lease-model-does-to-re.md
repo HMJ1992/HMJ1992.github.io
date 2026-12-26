@@ -106,3 +106,8 @@ Ownership concentrates three risks on the seller: utilization risk, because an i
 **What should readers watch for in Nvidia's filings?**
 
 Watch four lines rather than the headline number: capital expenditures, where the hardware cost lands; depreciation expense and the assumed useful life; disclosure about operating lease income and its term structure; and segment margin, because a mix shift toward leasing shows up as margin compression before revenue growth.
+
+## Sources
+
+- [Nvidia to tackle chip smuggling by leasing advanced AI ...](https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin)
+- [NVIDIA Vera Rubin Opens Agentic AI Frontier](http://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform)

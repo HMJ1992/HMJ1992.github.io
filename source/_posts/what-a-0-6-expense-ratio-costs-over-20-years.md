@@ -104,3 +104,8 @@ Yes. A 0.9% fund that tracks its benchmark well beats a 0.05% fund with a 3% tra
 **How often should I recompute my total costs?**
 
 Recompute total cost annually and after any fee change. A 0.15% increase on a $300k portfolio is $450 a year — worth a switch, and worth noticing before the statement arrives. Also check the brokerage's cash-sweep yield, since parking cash at 0.01% while paying 6% margin is a six-point spread.
+
+## Sources
+
+- [www.sec.gov](https://www.sec.gov/investor/alerts/ib_mutualfundfees.pdf)
+- [What is an expense ratio? Costs of investing explained](https://investor.vanguard.com/investor-resources-education/education/expense-ratio)

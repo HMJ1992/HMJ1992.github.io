@@ -109,3 +109,8 @@ Rebuild time. A RAIDZ2 of eight 20 TB drives takes days to rebuild, and during t
 **When should I buy instead of waiting for prices to fall?**
 
 Buy now if the cheapest option per usable terabyte is within 10% of what you paid last time, because the forward commitment says the next four quarters are already spoken for. If it is 40% higher, check whether the capacity you need can come from deleting data rather than from a new drive.
+
+## Sources
+
+- [Seagate has sold out all of next year's HDD supply, keeps ...](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
+- [Seagate Sold Out Its 2027 HDD Production, Sees Room for ...](https://www.techpowerup.com/355785/seagate-sold-out-its-2027-hdd-production-sees-room-for-higher-prices)

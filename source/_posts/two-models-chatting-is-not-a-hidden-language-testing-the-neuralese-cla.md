@@ -112,3 +112,8 @@ Constrain the channel at the bus, not at the model. Enforce a text-only message 
 **What should I log to keep an audit trail usable?**
 
 Log the channel, not just the endpoint. Record the exact bytes or vectors crossing between agents with a timestamp and hash, plus model name and version per hop, tool calls with arguments and returns, and human approvals with their content. Keep channel data for session lifetime plus one quarter, and run the ablation test quarterly on your most autonomous workflow.
+
+## Sources
+
+- [blogs.microsoft.com](https://blogs.microsoft.com/on-the-issues/2025/12/08/ai-safety-can-t-wait/)
+- [AI Safety Can't Wait](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf)

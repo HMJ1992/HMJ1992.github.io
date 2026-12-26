@@ -100,3 +100,8 @@ Check for DRAM in a teardown or the controller datasheet, not the marketing page
 **Is a DRAM-less SSD acceptable for a backup target or VM store?**
 
 No. Backup targets absorbing a burst, VM and container stores, video capture, and game libraries are the workloads that suffer from the write cliff. DRAM-less drives are fine for boot, desktop use, browsing, and documents, where they are also cheaper.
+
+## Sources
+
+- [HMB (Host Memory Buffer) technology for DRAM-less SSDs](https://www.kioxia.com/en-jp/rd/technology/topics/topics-14.html)
+- [NAND Flash 101: Host Memory Buffer](https://phisonblog.com/host-memory-buffer-2/)

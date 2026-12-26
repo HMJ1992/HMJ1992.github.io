@@ -123,3 +123,9 @@ Most members expect two or three more increases, which implies six to nine month
 **Should the long end of a ladder be sized against the 25 or 75 basis point scenario?**
 
 Size long duration against the 75 basis point scenario, not the 25. The article states the 30-year loses roughly 12.75% at +75 bp, and two or three more hikes from here fall within the committee's own published expectation. A position that only survives the benign path is a forecast, not a position.
+
+## Sources
+
+- [www.federalreserve.gov](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20241218.htm)
+- [Summary of Economic Projections, December 18, 2024](https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20241218.pdf)
+- [The Fed's dot plot](https://www.reuters.com/graphics/DOTPLOT-AUTOMATED/FED-202412/znpnlqyjbpl/)

@@ -122,3 +122,8 @@ No. Short liquidations sit at $3.8 billion for the quarter, down from $5.46 bill
 **What moves bitcoin after the Q4 crash?**
 
 The Fed raised rates by 25 basis points on Wednesday to a range of 4% to 4.25%, and bitcoin came under renewed pressure after recovering some of the crash. CryptoQuant said the same day that bitcoin's outlook depends largely on progress toward quantum-resistant cryptography, with new signatures potentially taking all of 2027 or longer.
+
+## Sources
+
+- [Bitcoin (BTC) Liquidations](https://coinalyze.net/bitcoin/liquidations/)
+- [Bitcoin long liquidations reach $9.97 billion in Q4, second- ...](https://primexbt.com/news/bitcoin-long-liquidations-reach-9-97-billion-in-q4-second-highest-on-record/)

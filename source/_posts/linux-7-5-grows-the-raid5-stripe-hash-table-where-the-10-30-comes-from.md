@@ -114,3 +114,9 @@ The new table is allocated before any hash lock is taken, so allocation failure 
 **How long does the resize pause last when writing stripe_cache_size?**
 
 Moving about 24,000 stripes took roughly 2 milliseconds with interrupts off on the test machine. That is a one-time pause, and resizes only happen when someone writes the sysfs file, not on every I/O. Stripes are moved with all hash locks held, so concurrent lookups see either the old or new table.
+
+## Sources
+
+- [md/raid5: grow stripe hash table with the size of stripe cache](https://patchew.org/linux/20261116133954.5111-1-mc@raidlab.org/)
+- [[PATCH] md/raid5: grow stripe hash table with ... - Linux-Kernel Archive](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/01644.html)
+- [linux-kernel - Re: [PATCH] md/raid5: grow stripe hash table ...](https://lists.openwall.net/linux-kernel/2026/11/29/86)

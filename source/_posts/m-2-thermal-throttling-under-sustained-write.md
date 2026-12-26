@@ -88,3 +88,8 @@ Use a 1.0–1.5 mm pad sized to the controller and NAND, and remove the factory 
 **How do I know if my M.2 drive is spending time throttled?**
 
 Track `Temperature_Sensor_1` and `Warning_Temp_Time` from `nvme smart-log` monthly. A rising warning-time counter means the drive is spending hours throttled and a heatsink is overdue. Anything above 80 °C under sustained write is a mounting problem.
+
+## Sources
+
+- [How to overcome Thermal Throttling for NVMe SSDs](https://www.atpinc.com/about/stories/overcoming-nvme-thermal-throttling-temperature)
+- [How NVMe SSD thermal throttling works](https://www.hagisol.com/techblog/?p=635)

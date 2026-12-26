@@ -123,3 +123,8 @@ Twenty minutes is normal, four hours is a queue, and two days is a policy. A req
 **How much should be kept on an exchange in a country with high inflation?**
 
 Keep on the exchange only what you plan to trade in the next month, and hold the rest in self-custody with a seed you have tested. The risk is not the exchange's solvency alone but the combination of solvency and the state's ability to slow the exit. Test it by timing a small withdrawal monthly and recording the change.
+
+## Sources
+
+- [Iran rial falls to near 3 million to US dollar as sanctions ...](https://finance.yahoo.com/markets/currencies/articles/iran-rial-falls-near-3-191750909.html)
+- [Iran Restricts Bank Withdrawals at 8 Crypto Exchanges as ...](https://bitcoinke.io/2026/12/iran-restricts-withdrawals-on-crypto-exchanges/)

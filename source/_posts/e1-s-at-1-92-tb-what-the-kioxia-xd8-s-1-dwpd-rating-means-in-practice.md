@@ -115,3 +115,8 @@ No. It carries the same read spec as the 7.68 TB model: 12.5 GB/s sequential rea
 **How do I measure my own workload's real DWPD on these drives?**
 
 Snapshot the Data Units Written value from `smartctl -a` weekly; multiply by 512,000 to get bytes, and the delta over seven days is your actual DWPD. `Percentage Used` is the drive's own estimate against rated endurance. That measured figure is the only endurance number that reflects your workload, so check it before committing a node.
+
+## Sources
+
+- [Kioxia XD8 E1.S 1.92TB SSD Review](https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/)
+- [Kioxia XD8 PCIe 5.0 EDSFF E1.S Solid-State Drives (SSDs)](https://www.mouser.com/new/kioxia/kioxia-xd8-e1-s-ssds/)

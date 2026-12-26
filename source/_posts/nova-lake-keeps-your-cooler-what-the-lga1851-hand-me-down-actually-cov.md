@@ -123,3 +123,9 @@ Not if the base is convex and the die sits off-center. It will handle a 125 W su
 **Should I install a contact frame when changing sockets?**
 
 Yes, and do it while the board is out of the case. The stock loading mechanism bends the substrate slightly, which changes the die-to-cold-plate gap by tens of microns, and an aftermarket contact frame addresses that geometry. Installing it later means pulling the motherboard again.
+
+## Sources
+
+- [Intel's Nova Lake processors will not require new CPU cooler](https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support)
+- [LGA1851 Coolers Should Carry Over to Nova Lake, More ...](https://www.techpowerup.com/355505/lga1851-coolers-should-carry-over-to-nova-lake-more-vendors-confirm)
+- [MSI confirms existing cooler brackets will work with LGA ...](https://www.tweaktown.com/news/115090/msi-confirms-existing-cooler-brackets-will-work-with-lga-1954-socket-motherboards/index.html)

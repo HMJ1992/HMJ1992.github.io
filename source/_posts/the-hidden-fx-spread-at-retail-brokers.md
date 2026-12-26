@@ -98,3 +98,8 @@ The spread is charged again on the reverse conversion when you withdraw. A round
 **How can I reduce FX conversion costs?**
 
 Hold a multi-currency account and convert only when the spread is tight, and convert in larger, rarer lumps rather than per trade. Use the broker's FX-friendly tier if one exists, or a second broker purely for conversion. Avoid same-day round trips in a foreign currency entirely.
+
+## Sources
+
+- [Foreign exchange pricing - Direct Investing](https://www.td.com/ca/en/investing/direct-investing/pricing/fx-pricing)
+- [www.investor.gov](https://www.investor.gov/introduction-investing/investing-basics/glossary/currency-conversion-fees)

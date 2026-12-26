@@ -91,3 +91,8 @@ Spread it thin and even across the whole die, not as a centre blob, and use slig
 **Should I use a phase-change pad instead of paste?**
 
 Pads suit laptops used plugged in, mostly at load, and machines repasted on a schedule. They do not pump out and do not need redoing, at roughly 3 °C of steady-state penalty versus fresh premium paste — which they keep.
+
+## Sources
+
+- [Pump-Out Effect, Laptop Thermal Paste Recommendation ...](https://forums.tomshardware.com/threads/pump-out-effect-laptop-thermal-paste-recommendation-and-thermal-pads.3358479/)
+- [Thermal Paste Pump-Out: Why Laptop and GPU ...](https://windowsforum.com/news/thermal-paste-pump-out-why-laptop-and-gpu-temperatures-rise-and-how-to-fix-it.453541/)

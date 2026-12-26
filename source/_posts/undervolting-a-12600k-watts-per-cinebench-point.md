@@ -86,3 +86,8 @@ Cinebench loops alone miss instability. Watch WHEA-Logger events 19 and 18 acros
 **What LLC setting should I use when undervolting?**
 
 Set LLC to a mid level, roughly 4 of 8, so the offset is not fought by vdroop compensation. Maximum LLC plus a large offset overshoots at idle and causes the very instability you are testing for.
+
+## Sources
+
+- [Intel Core i5 12600K review](https://www.pcgamer.com/intel-alder-lake-core-i5-12600k-review-benchmarks-performance/)
+- [Intel Core i5-12600K Specs - CPU Database](https://www.techpowerup.com/cpu-specs/core-i5-12600k.c2509)

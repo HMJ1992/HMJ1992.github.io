@@ -172,3 +172,8 @@ No. Each `eth_call` gets a fresh copy of state with the overrides applied. If yo
 **What is the difference between `state` and `stateDiff` in the override object?**
 
 `state` replaces the entire storage of the contract with the map you provide, so any slot you omit reads as zero. `stateDiff` merges your values into the existing storage, leaving everything else intact. For simulating a swap you almost always want `stateDiff`, because wiping a pool's storage will break the call in ways that have nothing to do with the swap.
+
+## Sources
+
+- [eth_call State Override Simulation](https://onfinality.io/en/learn/ethereum-eth-call-state-override-simulation)
+- [eth_call state overrides: simulate without deploy](https://www.dwellir.com/blog/eth-call-state-overrides-production)

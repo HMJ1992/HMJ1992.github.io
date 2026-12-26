@@ -120,3 +120,8 @@ The 72-hour window is only credible if the vendor has shipped a fix. For a novel
 **Which metric shows whether triage is working?**
 
 Median time from CVE publication to a decision, not the count of open tickets. A queue that grows while decision time falls is healthy, because you are closing duplicates and accepted risks faster than new findings arrive. Track three numbers weekly: findings closed as not-reachable, findings patched, and findings accepted with a written reason.
+
+## Sources
+
+- [Lightwell](https://www.redhat.com/en/blog/channel/lightwell)
+- [Lightwell](https://www.redhat.com/en/lightwell)

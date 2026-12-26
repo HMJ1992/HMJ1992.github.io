@@ -109,3 +109,8 @@ If the transaction no longer matters, send 0 ETH to yourself at the same nonce w
 **How many times should I try replacing a transaction before giving up?**
 
 Cap replacement attempts at five per nonce. Beyond that, the base fee has usually moved enough that cancelling and re-planning is cheaper than chasing the transaction.
+
+## Sources
+
+- [eips.ethereum.org](https://eips.ethereum.org/EIPS/eip-1559)
+- [ethereum.org](https://ethereum.org/en/developers/docs/gas/)

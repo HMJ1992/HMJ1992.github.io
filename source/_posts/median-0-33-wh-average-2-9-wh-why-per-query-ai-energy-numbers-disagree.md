@@ -109,3 +109,8 @@ The report lists data-center water and generation water separately, and only U.S
 **When does a per-query energy figure stop being useful?**
 
 It stops being useful when the question changes from what a request costs to what you need to buy. Sizing a rack needs sustained kW per accelerator plus PUE, and per-seat pricing needs cost per active user per month. Per-query figures are location-blind and say nothing about concurrent load.
+
+## Sources
+
+- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+- [OpenAI: Average ChatGPT query consumes 2.9 watt-hours ...](https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/)

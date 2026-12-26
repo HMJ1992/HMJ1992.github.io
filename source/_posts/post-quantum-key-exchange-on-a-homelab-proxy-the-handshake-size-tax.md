@@ -134,3 +134,9 @@ No. Key exchange and authentication are separate migrations. Hybrid key exchange
 **How do I confirm the server actually negotiated the hybrid group?**
 
 Use `openssl s_client -connect nas.example.net:443 -tls1_3 -groups X25519MLKEM768 -brief` and grep for the group and protocol lines. Then run the same command with `-groups X25519` to prove an old client still connects. Run both tests: one confirms the upgrade landed, the other confirms the fallback survived.
+
+## Sources
+
+- [datatracker.ietf.org](https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/)
+- [RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key ...](https://www.rfc-editor.org/info/rfc10024/)
+- [www.rfc-editor.org](https://www.rfc-editor.org/rfc/rfc9000)

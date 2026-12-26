@@ -91,3 +91,8 @@ No. An Irish-domiciled ETF suffers 15% on underlying US dividends under the USâ€
 **Can I reclaim the withheld tax in my home country?**
 
 The withheld amount is generally creditable at home, subject to the home country's rules and a ceiling. Keep the annual tax statement â€” without it the credit is unavailable and the withheld amount is a pure loss. A credit above the ceiling is not refundable.
+
+## Sources
+
+- [2026 Publication 515](https://www.irs.gov/pub/irs-pdf/p515.pdf)
+- [W-8BEN: When to Use It and Other Types of W-8 Tax Forms](https://www.investopedia.com/terms/w/w8form.asp)

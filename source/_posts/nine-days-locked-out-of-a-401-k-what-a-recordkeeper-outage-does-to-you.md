@@ -107,3 +107,8 @@ Verify four lines before anything else: contribution amounts for each pay period
 **How do I protect myself from phishing during a recordkeeper outage?**
 
 Navigate to the portal by typing the address, never from a message, and treat any request for your plan PIN, one-time code, or full account number as hostile. A provider restoring service does not need your credentials to do it. Outages produce messages offering to "restore access" or "verify your identity to release your balance."
+
+## Sources
+
+- [Principal Financial's 401(k) plans are back online following ...](https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735)
+- [Principal CEO points to scary detail about its 401(k) outage](https://www.thestreet.com/retirement/principal-ceo-ai-cyberattack-401k-outage)

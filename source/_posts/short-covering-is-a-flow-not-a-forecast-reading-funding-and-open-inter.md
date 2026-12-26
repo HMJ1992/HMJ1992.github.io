@@ -130,3 +130,8 @@ Easing outflows means the marginal seller from that channel has stopped selling;
 **Why do covering rallies tend to be fast and shallow?**
 
 The buying is bounded by the size of the short position and stops when the last short is flat. When funding has been deeply negative, leveraged shorts accumulate stop orders just above recent highs, and a price touching those stops makes the exchange do the buying. Once the stops clear, the forced buyer is gone.
+
+## Sources
+
+- [www.cmegroup.com](https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.html)
+- [Understanding Funding Rates in Perpetual Futures and ...](https://www.coinbase.com/learn/perpetual-futures/understanding-funding-rates-in-perpetual-futures)

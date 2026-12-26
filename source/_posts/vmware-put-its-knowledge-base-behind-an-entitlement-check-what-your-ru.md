@@ -105,3 +105,9 @@ Keep an index of your citations and run a weekly link checker that requests each
 **Can VMware's AI Assistant replace the gated knowledge base?**
 
 Not for incident response. A retrieval system is only as good as the corpus it can reach, and the corpus got narrower for everyone outside the entitlement boundary; if it was trained on the public KB before the gate, its answers are frozen at that moment. During an outage you want the exact article for the exact build and to be able to cite a KB number with a version table.
+
+## Sources
+
+- [VMware now requires “entitlement-verified logins” to ...](https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/)
+- [Broadcom sharply restricts access to VMware knowledge ...](https://www.heise.de/en/news/Broadcom-sharply-restricts-access-to-VMware-knowledge-base-11561567.html)
+- [kb.vmware.com](https://kb.vmware.com)

@@ -108,3 +108,8 @@ A back end without a cost model produces code that is correct and slow, because 
 **Should I deploy PISA output in production this quarter?**
 
 No. The pull requests landing now include a back-end stub and a code generation pipeline, the stage where a compiler produces correct-looking assembly that is wrong in the corners. Put PISA in a side toolchain, compile a known-good kernel, and diff the assembly against what you get today. The runtime, math libraries and profiling tools are still being built in Intel's Compute Runtime.
+
+## Sources
+
+- [Introduction — Portable ISA (PISA) Specification v0.1](https://intel.github.io/pisa/)
+- [Intel proposes upstreaming PISA GPU backend to LLVM](https://freenode.net/article/intel-proposes-upstreaming-pisa-gpu-backend-to-llvm)

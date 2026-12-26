@@ -114,3 +114,8 @@ Roughly two percent in single-thread benchmarks, and close to nothing in workloa
 **Is the Core 5 2400 worth upgrading to from a 12th generation i5?**
 
 It is the only part in the lineup where a 12th generation i5 owner would feel the change. The 2400 has 24 MB of L3 cache against the i5-14400's 20 MB, plus 300 MHz more boost at 5.0 GHz, on the same 10 cores and 65 W base power. Whether it makes sense depends on launch price versus a used 14400.
+
+## Sources
+
+- [Intel Core 2000 'Raptor Lake Next' desktop and mobile ...](https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips)
+- [Intel Core 2000 "Raptor Lake-S Next" Desktop Specs Leak](https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak)

@@ -108,3 +108,8 @@ A MiniLM cross-encoder in int8 on 8 cores processes 38 candidates per second, so
 **Why is my reranker not improving results?**
 
 A reranker can only reorder what the first stage retrieves, so reranking before fixing retrieval limits gains. The article advises fixing chunking and the BM25/dense balance first, confirming baseline NDCG, then adding reranking and measuring the delta. If p99 spikes on a subset of queries, those queries retrieve garbage and retrieval should be fixed, not the reranker.
+
+## Sources
+
+- [huggingface.co](https://huggingface.co/BAAI/bge-reranker-base)
+- [How to Select the Right Reranking Model](https://www.splunk.com/en_us/blog/artificial-intelligence/reranker-models.html)

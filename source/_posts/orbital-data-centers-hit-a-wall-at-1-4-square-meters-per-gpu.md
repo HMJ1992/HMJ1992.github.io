@@ -126,3 +126,8 @@ Nobody in these decks publishes an areal density for flight-qualified radiator p
 **Why do orbital compute pitches describe training rather than inference?**
 
 Training consumes data and emits weights, which is a tiny uplink and a tiny downlink. Inference emits the product itself, and the article's estimate for a 5 GW campus is roughly 690 Gbps of payload against demonstrated optical inter-satellite links in the 100 Gbps class. That gap is why the pitches stay on training.
+
+## Sources
+
+- [How data centres in space sustainably enable the AI ...](https://www.starcloud.com/how-data-centres-in-space-sustainably-enable-the-ai-revolution)
+- [Why cooling is the real obstacle to space-based data centres](https://www.weforum.org/stories/artificial-intelligence/space-data-centres-cooling)

@@ -101,3 +101,8 @@ Neural codecs win on material sets because the channels are correlated: albedo, 
 **What should I measure before trusting the 18× figure?**
 
 Encode one material set from a known project with the TSNC tools, decode it, and measure peak signal-to-noise on the albedo, angular error on the normals, and the shader cost of a decode-then-filter path against the sampler version. The first two decide whether it looks right; the third decides whether the saved bandwidth survives the frame budget.
+
+## Sources
+
+- [Texture Set Neural Compression Sample · GitHub](https://github.com/GameTechDev/TextureSetNeuralCompressionSample)
+- [tsnc - Intel(R) Texture Set Neural Compression SDK](https://github.com/intel/tsnc)
