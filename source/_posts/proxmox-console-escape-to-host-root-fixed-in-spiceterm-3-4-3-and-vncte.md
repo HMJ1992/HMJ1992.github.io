@@ -13,7 +13,7 @@ description: "A console-only Proxmox VE account could run commands as root on th
 cover: /img/covers/f07c3b4e.webp
 abbrlink: "f07c3b4e"
 ---
-Two package versions stand between a console-only Proxmox VE account and root on the host. Proxmox published security advisory PSA-2026-00144-1 on its forum on 22 December 2026 for five memory-safety bugs in spiceterm and vncterm, the root-owned programs that serve SPICE and VNC consoles, and the fixed builds are spiceterm 3.4.3 and vncterm 1.9.3.
+Two package versions stand between a console-only Proxmox VE account and root on the host. Proxmox published [security advisory PSA-2026-00144-1](/posts/1991ac58/) on its forum on 22 December 2026 for five memory-safety bugs in spiceterm and vncterm, the root-owned programs that serve SPICE and VNC consoles, and the fixed builds are spiceterm 3.4.3 and vncterm 1.9.3.
 
 The researcher who reported the flaws, John Jean, showed a run that starts with an API account limited to VM.Console on one container and ends with a root shell on the host running `qm list --full`. No in-the-wild exploitation was reported as of the advisory date, and none of the five CVE records was in CISA's Known Exploited Vulnerabilities catalog then. The proof-of-concept code stays private.
 

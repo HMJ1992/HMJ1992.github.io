@@ -27,7 +27,7 @@ If you rebalance a handful of ETFs a few times a year, the web UI is fine. Autom
 
 - It talks to the same gateway your logged-in browser session uses, so you get account, position, and order endpoints that reflect your real permissions.
 - It exposes an order preview that returns [margin impact](/posts/ab35df90/) and warnings before anything is transmitted.
-- It works across account types, including cash and margin accounts, and supports the standard US equity and ETF order types you would use for a rebalance.
+- It works across account types, including cash and margin accounts, and supports the [standard US equity and ETF order types](/posts/4da27020/) you would use for a rebalance.
 
 The trade-off is that it is not a fire-and-forget HTTP API. The gateway must be running and authenticated, and your script inherits all the fragility of a session-based login. Plan for that up front.
 

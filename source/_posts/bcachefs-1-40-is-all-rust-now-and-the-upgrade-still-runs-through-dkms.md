@@ -13,7 +13,7 @@ abbrlink: "16248f62"
 ---
 Bcachefs 1.40.2 finished its package builds this week, and Phoronix's benchmark of the release, published on 16 December, leads with something you rarely see attached to a filesystem: the code is now 100% Rust, with no C left in the codebase.
 
-Read past the language-war framing. The part that affects a pool mounted on your own machine tonight is narrower. A storage engine changed implementation language, the kernel stopped shipping it, and the upgrade path is now a DKMS module plus a userspace tool that has to be at least as new as the filesystem's own [on-disk version](/posts/e23df6d3/). The language is the least of the three things that can stop a mount.
+Read past the language-war framing. The part that affects a pool mounted on your own machine tonight is narrower. A [storage engine](/posts/1465a1ad/) changed implementation language, the kernel stopped shipping it, and the upgrade path is now a DKMS module plus a userspace tool that has to be at least as new as the filesystem's own [on-disk version](/posts/e23df6d3/). The language is the least of the three things that can stop a mount.
 
 ## What the release changes, and what it does not
 

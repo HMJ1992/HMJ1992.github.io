@@ -17,7 +17,7 @@ abbrlink: "4da27020"
 
 The commission on a stock order at Interactive Brokers is determined by more than the order type: the pricing plan (Fixed or Tiered), the routing destination, the monthly volume tier, and the exchange and regulatory pass-throughs all change the final number. Two limit orders for the same quantity of the same symbol can settle at different all-in costs because one routes to a maker-taker venue and the other to a midpoint or dark pool, and because the Tiered plan adds exchange fees and credits that the Fixed plan folds into a flat per-share rate.
 
-This post maps the order types exposed through the TWS and Client Portal APIs to their commission and fee consequences. It covers how the pricing plans differ, which order attributes affect routing and therefore fees, how to pull the actual commission report back through the API, and where the common cost surprises come from.
+This post maps the order types exposed through the TWS and [Client Portal APIs](/posts/6c590ab1/) to their commission and fee consequences. It covers how the pricing plans differ, which order attributes affect routing and therefore fees, how to pull the actual commission report back through the API, and where the common cost surprises come from.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
