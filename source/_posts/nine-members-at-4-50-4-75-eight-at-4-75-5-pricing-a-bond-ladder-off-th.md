@@ -39,7 +39,7 @@ There is a second number hidden in the projections that matters more than the sp
 
 ## What another 50 basis points does to a ladder
 
-Duration is the only thing that matters here, and it is measurable per rung. The table below uses typical [modified durations](/posts/f11b1962/) for on-the-run Treasuries. They are approximations — pull the actual figure from the security's own page before you size a position.
+Duration is the only thing that matters here, and it is measurable per rung. The table below uses typical [modified durations](/posts/f11b1962/) for on-the-run Treasuries. They are approximations — pull the actual figure from [the security's own page](/posts/f07c3b4e/) before you size a position.
 
 | Rung | Typical modified duration | Price change, +25 bp | +50 bp | +75 bp |
 |---|---|---|---|---|

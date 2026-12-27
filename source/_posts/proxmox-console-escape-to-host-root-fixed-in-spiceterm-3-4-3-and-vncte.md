@@ -110,3 +110,25 @@ The next command on this list should be `dpkg -l spiceterm vncterm`: if either v
 - [Proxmox VE pveum manual page](https://pve.proxmox.com/pve-docs/pveum.1.html)
 - [Proxmox VE User Management documentation](https://pve.proxmox.com/pve-docs/chapter-pveum.html)
 - [LibVNCServer advisory GHSA-h6cx-vwvv-2xf4](https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4)
+
+## FAQ
+
+**Which Proxmox versions fix the console escape bugs?**
+
+The fixed builds are spiceterm 3.4.3 and vncterm 1.9.3, available on Proxmox VE 9 (Debian 13, trixie). Proxmox VE 8 (Debian 12, bookworm) had no fixed package in pve-no-subscription as of 27 December 2026, with the index still listing spiceterm 3.3.1 and vncterm 1.8.2.
+
+**How do I check whether my node has the vulnerable console packages?**
+
+Run `dpkg -l spiceterm vncterm` on the node to see the installed versions, and `pveversion -v` for the Proxmox VE package versions. Do not rely on the top-line version alone: a host on Proxmox VE 9.3.1 can still carry spiceterm 3.4.2 and vncterm 1.9.2, the vulnerable baseline the researcher tested.
+
+**Why is VM.Console dangerous if it only looks like view-only access?**
+
+Behind the permission, the API starts a root-owned console process on the host for each session, spiceterm for SPICE and vncterm for VNC. A memory bug in that process is a memory bug in host root, so the container boundary only limits who can send the triggering message. The built-in PVEVMUser role includes VM.Console.
+
+**Do I need to restart console sessions after upgrading?**
+
+Yes. A running spiceterm or vncterm process keeps the old binary loaded until its session ends, so end any console sessions opened before the upgrade and open a new one. This step comes from the reporter's write-up rather than the Proxmox advisory, and it is easy to skip because the package version already looks correct while an old tab still holds the old process.
+
+**What can I do on Proxmox VE 8 or a host I cannot patch yet?**
+
+Until a fixed bookworm build appears, restrict VM.Console and Sys.Console to accounts trusted with the host and plan the move to Proxmox VE 9. The reporter's interim mitigation is the same: keep console rights with host-trusted accounts only. Proxmox's advisory also notes xterm.js-based consoles were not affected, so that viewer avoids the affected programs where offered.
