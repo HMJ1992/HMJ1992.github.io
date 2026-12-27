@@ -3,7 +3,6 @@ title: "Proxmox Console Escape to Host Root Fixed in spiceterm 3.4.3 and vncterm
 date: 2026-12-27 09:23:45
 updated: 2026-12-27 09:23:45
 tags:
-  - proxmox
   - self-hosting
   - security
   - linux
