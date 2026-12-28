@@ -23,8 +23,8 @@ menu:
     On-Chain Data: /categories/crypto/onchain/
     Nodes: /categories/crypto/nodes/
   Investing||fa-solid fa-chart-line||hide:
-    Index Funds: /categories/investing/index-funds/
     Brokers: /categories/investing/brokers/
+    Index Funds: /categories/investing/index-funds/
   Hardware||fa-solid fa-microchip||hide:
     Homelab: /categories/hardware/homelab/
     Storage: /categories/hardware/storage/

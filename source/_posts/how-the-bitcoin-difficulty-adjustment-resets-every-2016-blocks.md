@@ -4,9 +4,6 @@ date: 2026-12-28 09:24:08
 updated: 2026-12-28 09:24:08
 tags:
   - bitcoin
-  - mining
-  - difficulty
-  - consensus
   - crypto
 categories:
   - Crypto & Web3
