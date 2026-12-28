@@ -129,3 +129,25 @@ The next retarget is due at height 983,808, which The Block expected around 10 J
 - [Difficulty - Bitcoin Wiki](https://en.bitcoin.it/wiki/Difficulty)
 - [getblockchaininfo - Bitcoin Developer Reference](https://developer.bitcoin.org/reference/rpc/getblockchaininfo.html)
 - [mempool.space REST API](https://mempool.space/docs/api/rest)
+
+## FAQ
+
+**How often does Bitcoin's mining difficulty adjust?**
+
+Bitcoin's difficulty is recomputed every 2016 blocks, which is the interval after which the protocol allows it to move. The mainnet parameters set nPowTargetTimespan to 1,209,600 seconds and nPowTargetSpacing to 600 seconds, and dividing the two gives 2016. GetNextWorkRequired returns the parent's nBits unchanged whenever the height plus one is not a multiple of 2016.
+
+**How much can difficulty change in a single adjustment?**
+
+The span used in the calculation is clamped between a quarter and four times the 1,209,600-second target. A span shorter than 302,400 seconds is raised to that value, which at most multiplies difficulty by four; a span longer than 4,838,400 seconds is cut to that value, which at most divides difficulty by four. The largest single adjustment is therefore a 75 percent drop.
+
+**Why doesn't my difficulty calculation match the block explorer exactly?**
+
+nBits is a four-byte floating-point encoding with one exponent byte and three mantissa bytes, and the node rounds when it calls GetCompact(). The difficulty value published by explorers is derived from that rounded nBits, so a long decimal will not always match a hand calculation to the last digit. The underlying formula is difficulty_new = difficulty_old * 1,209,600 / span.
+
+**What happened to Bitcoin's difficulty in 2026?**
+
+Difficulty fell 5.94 percent at block height 981,792, making 2026 the first year on record in which the network's difficulty ends lower than it started. The year saw 14 negative adjustments out of 26, with difficulty at 126.67 trillion against 148.26 trillion at the start of January. The seven-day hashrate averaged about 859 EH/s.
+
+**How do I check the next difficulty adjustment myself?**
+
+Call getblockchaininfo for the current difficulty and use getblockhash then getblockheader to fetch the timestamps of the first and last blocks in the period. The next retarget is at height 983,808; run the calculation after block 983,807 exists, since before then the period is still being filled and any result is a running estimate rather than a consensus value.

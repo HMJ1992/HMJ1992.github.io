@@ -81,7 +81,7 @@ zfs get all tank | grep feature@ | grep enabled
 
 ## The features worth the one-way door
 
-Block cloning lets a copy operation reference existing blocks instead of duplicating them, which makes VM clones and snapshot-heavy workflows cheaper. Raidz expansion lets you add a drive to an existing raidz vdev, which was impossible for a decade and is the reason many pools were rebuilt from scratch. Fast dedup replaces the old dedup table with a more compact structure that does not demand gigabytes of RAM per terabyte of unique data.
+Block cloning lets a copy operation reference existing blocks instead of duplicating them, which makes VM clones and snapshot-heavy workflows cheaper. [Raidz expansion lets you add a drive](/posts/b5127c50/) to an existing raidz vdev, which was impossible for a decade and is the reason many pools were rebuilt from scratch. Fast dedup replaces the old dedup table with a more compact structure that does not demand gigabytes of RAM per terabyte of unique data.
 
 | Feature | What it changes | Cost |
 |---|---|---|

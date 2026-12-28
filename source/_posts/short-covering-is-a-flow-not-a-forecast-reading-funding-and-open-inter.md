@@ -15,7 +15,7 @@ abbrlink: 49c8c939
 
 Short covering is a flow, not a forecast. JPMorgan's call that covering has started is testable from funding, open interest and basis, and the three disagree often enough that you should compute them yourself rather than take the label.
 
-The Block reported on December 3 that JPMorgan told clients bitcoin short covering had begun after positioning reached what it called extreme bearish levels, adding that easing ETF outflows could support a near-term recovery in bitcoin and gold. That is a positioning argument dressed as a price call. The distinction matters because covering is mechanical: someone who is short must buy, and when they are done buying, the bid they created disappears.
+The Block reported on December 3 that JPMorgan told clients [bitcoin short covering](/posts/eb60de4b/) had begun after positioning reached what it called extreme bearish levels, adding that easing ETF outflows could support a near-term recovery in bitcoin and gold. That is a positioning argument dressed as a price call. The distinction matters because covering is mechanical: someone who is short must buy, and when they are done buying, the bid they created disappears.
 
 The useful question is not whether JPMorgan is right. It is which observable series would have to move for the claim to be true, and whether those series are moving. All of them are public, and none of them require a subscription.
 
