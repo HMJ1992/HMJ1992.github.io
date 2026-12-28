@@ -14,9 +14,9 @@ cover: /img/covers/b5127c50.webp
 abbrlink: "b5127c50"
 ---
 
-Mirrors rebuild faster than RAIDZ2 because a mirror resilver copies only the live data from the surviving disk, while a RAIDZ2 resilver must reconstruct parity across every disk in the vdev. The layout decision should come down to how many hours a rebuild takes and how long the pool sits with reduced redundancy, not to raw capacity efficiency.
+Mirrors rebuild faster than RAIDZ2 because a mirror resilver copies only the live data from the surviving disk, while a RAIDZ2 resilver must reconstruct parity across every disk in the vdev. The layout decision should come down to [how many hours a rebuild takes](/posts/e4c70738/) and how long the pool sits with reduced redundancy, not to raw capacity efficiency.
 
-A two-way mirror and a RAIDZ2 vdev both survive one drive failure without data loss, but they do not degrade the same way afterwards. After a single disk dies, a two-way mirror has no redundancy left: the next read error or drive failure is unrecoverable. A RAIDZ2 vdev still tolerates one more failure, which means its resilver can run for days without the pool being one fault away from loss. That difference in the degraded window is the real trade-off, and it is decided by measured rebuild time, not by the percentage of usable capacity printed by `zpool list`.
+A two-way mirror and a RAIDZ2 vdev both survive one drive failure without data loss, but they do not degrade the same way afterwards. After a single disk dies, a two-way mirror has no redundancy left: the next read error or drive failure is unrecoverable. A RAIDZ2 vdev still tolerates one more failure, which means its resilver can run for days without the pool being one fault away from loss. That difference in the degraded window is the real trade-off, and it is decided by measured rebuild time, not by the [percentage of usable capacity](/posts/da6166dd/) printed by `zpool list`.
 
 ## How ZFS rebuilds a mirror versus a RAIDZ2 vdev
 

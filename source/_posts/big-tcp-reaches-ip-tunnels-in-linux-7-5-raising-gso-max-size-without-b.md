@@ -90,7 +90,7 @@ Run the same test twice, once with the default `gso_max_size` and once with 196,
 
 Lossy paths are the second exception. Larger GSO units mean larger retransmission units, so a link with one percent loss can get slower rather than faster. Measure on the link you have, not on the one in the benchmark.
 
-Small flows are the third. A single SSH session or a DNS query will not notice. The gain appears when a small number of long-lived TCP flows are moving bulk data, which is exactly the shape of a backup, a replication stream, or a VM migration.
+Small flows are the third. A single SSH session or a DNS query will not notice. The gain appears when a small number of long-lived TCP flows are moving bulk data, which is exactly the shape of a backup, a [replication stream](/posts/04dc10d5/), or a VM migration.
 
 ## What the receiver does with a 192 KB buffer
 

@@ -14,7 +14,7 @@ abbrlink: "eb60de4b"
 ---
 Bitcoin's mining difficulty fell 5.94 percent at block height 981,792, and The Block reported on 27 December 2026 that the drop makes 2026 the first year on record in which the network's difficulty ends lower than it started. The same report counts 14 negative adjustments out of 26 this year, with difficulty at 126.67 trillion against 148.26 trillion at the start of January and the seven-day hashrate averaging about 859 EH/s per Mempool data.
 
-None of that is decided by anyone's opinion. The number is recomputed inside every Bitcoin Core node from two block timestamps in a string of arithmetic that has not changed since 2009, and checking it takes less work than reading the news around it.
+None of that is decided by anyone's opinion. The number is recomputed inside [every Bitcoin Core node](/posts/3b8e1d07/) from two block timestamps in a string of arithmetic that has not changed since 2009, and checking it takes less work than reading the news around it.
 
 ## What the 2016-block window actually covers
 
