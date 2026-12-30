@@ -20,7 +20,7 @@ A seed backup you have never restored is a hypothesis, not a backup — and time
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
-Treat [seed recovery](/posts/459e039f/) the same way as database restores: if it hasn't been tested on a schedule, assume it's broken. A timed recovery drill across 12-, 18-, and 24-word BIP39 backups, with and without passphrases, on a sub-$60 hardware wallet, plus one deliberately corrupted share, answers the question that matters. Not which brand is better — how long a real restore takes, which steps fail silently, and what the failure modes look like when you're tired and reading from a paper card under bad light.
+Treat [seed recovery](/posts/459e039f/) the same way as database restores: if it hasn't been tested on a schedule, assume it's broken. A [timed recovery drill](/posts/057ba251/) across 12-, 18-, and 24-word BIP39 backups, with and without passphrases, on a sub-$60 hardware wallet, plus one deliberately corrupted share, answers the question that matters. Not which brand is better — how long a real restore takes, which steps fail silently, and what the failure modes look like when you're tired and reading from a paper card under bad light.
 
 ## What BIP39 actually commits you to
 

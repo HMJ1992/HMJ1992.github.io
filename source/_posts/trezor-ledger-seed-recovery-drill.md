@@ -14,7 +14,7 @@ cover: /img/covers/057ba251.webp
 abbrlink: "057ba251"
 ---
 
-A seed recovery drill is the only way to know a backup works, and it should be run on a spare device before the original is ever lost. The procedure below restores a wiped hardware wallet from its mnemonic on a second unit, checks that the derived addresses match a known BIP-39 test vector, and records how long the whole thing takes so that recovery is a measured capability rather than an assumption.
+A [seed recovery drill](/posts/459e039f/) is the only way to know a backup works, and it should be run on a spare device before the original is ever lost. The procedure below restores a wiped hardware wallet from its mnemonic on a second unit, checks that the derived addresses match a known BIP-39 test vector, and records how long the whole thing takes so that recovery is a measured capability rather than an assumption.
 
 > **Not investment advice.** This describes how the mechanism works and what the operational risks are. It does not tell you what to buy. See the [editorial policy](/disclaimer/).
 
