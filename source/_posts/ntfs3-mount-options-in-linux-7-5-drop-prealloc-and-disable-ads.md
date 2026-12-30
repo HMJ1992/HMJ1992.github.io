@@ -4,10 +4,7 @@ date: 2026-12-30 09:22:50
 updated: 2026-12-30 09:22:50
 tags:
   - linux
-  - filesystem
-  - ntfs
-  - kernel
-  - self-hosted
+  - self-hosting
 categories:
   - Self-Hosted
 keywords: "linux, filesystem, ntfs, kernel, self-hosted, ntfs3 mount options in linux 7 5 drop prealloc and disable ads"
