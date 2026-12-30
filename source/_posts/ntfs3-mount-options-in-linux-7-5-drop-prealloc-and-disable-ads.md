@@ -118,3 +118,25 @@ On 7.5 that returns a parser error and the message in dmesg is the literal strin
 - [NTFS3, The Linux Kernel documentation](https://docs.kernel.org/filesystems/ntfs3.html)
 - [Paragon-Software-Group/linux-ntfs3, tag ntfs3_for_7.5](https://github.com/Paragon-Software-Group/linux-ntfs3/tree/ntfs3_for_7.5)
 - [torvalds/linux, fs/ntfs3/super.c](https://github.com/torvalds/linux/blob/master/fs/ntfs3/super.c)
+
+## FAQ
+
+**Will my NTFS drive fail to mount after upgrading to Linux 7.5?**
+
+Yes, if its fstab line contains the prealloc option. The kernel does not skip unrecognized options: ntfs_fs_parse_param passes each key to fs_parse, and a key absent from ntfs_fs_parameters prints `ntfs3: unknown option "prealloc"` and returns -ENOPARAM, so the mount fails. An fstab entry without nofail takes the boot down with it.
+
+**What should I replace prealloc with in my fstab?**
+
+Replace it with delalloc. The pull request states the migration directly: "The 'prealloc' option has been removed. Use 'delalloc' to reduce fragmentation when growing files." delalloc already existed in 7.4, so the single-token edit boots on either kernel. prealloc is gone rather than deprecated, with no alias and no warning before the mount fails.
+
+**Why did my file:stream syntax stop working after the upgrade?**
+
+The ads option still exists under the same name, but its default flipped in 7.5. A volume mounted without ads in the option string now treats a colon as an ordinary character in a file name, so the file:stream syntax stops resolving. Add ads to the mount options if colons are meant as stream separators.
+
+**What does the new permissions mount option do?**
+
+It lets trusted WSL volumes supply file types, device numbers and special mode bits, which ntfs3 now ignores by default. It takes nothing on the command line; presence is the whole switch. Add it only on a volume whose metadata you wrote yourself, since there is no per-file switch, only the mount option.
+
+**How can I check what options a running ntfs3 mount was actually given?**
+
+Use findmnt to print the mount options and filter for the one you want. For example, `findmnt -no OPTIONS /mnt/win | tr ',' '\n' | grep -x ads` shows whether ads is present. Running `findmnt -t ntfs3 -o TARGET,SOURCE,FSTYPE,OPTIONS` lists all ntfs3 mounts with their options before you reboot.

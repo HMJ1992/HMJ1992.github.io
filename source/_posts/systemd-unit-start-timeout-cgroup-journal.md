@@ -83,7 +83,7 @@ systemd-cgtop -m -k --depth=2
 systemd-analyze critical-chain myapp.service
 ```
 
-`systemd-analyze critical-chain` is the fastest way to see whether the unit is waiting on a mount, a socket, or a target. Units with `WorkingDirectory=`, `StateDirectory=`, `RuntimeDirectory=`, or `PrivateTmp=yes` automatically gain `Requires=` and `After=` dependencies on the relevant mount units. A slow NFS mount backing `StateDirectory=` will hold the unit in dependency resolution for the entire timeout window, and the journal will show nothing from your service because it has not run yet.
+`systemd-analyze critical-chain` is the fastest way to see whether the unit is [waiting on a mount](/posts/27619533/), a socket, or a target. Units with `WorkingDirectory=`, `StateDirectory=`, `RuntimeDirectory=`, or `PrivateTmp=yes` automatically gain `Requires=` and `After=` dependencies on the relevant mount units. A slow NFS mount backing `StateDirectory=` will hold the unit in dependency resolution for the entire timeout window, and the journal will show nothing from your service because it has not run yet.
 
 ## The comparison that matters
 
