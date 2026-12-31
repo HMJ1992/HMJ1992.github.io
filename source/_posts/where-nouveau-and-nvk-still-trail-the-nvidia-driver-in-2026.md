@@ -141,3 +141,25 @@ If the answer is that the card qualifies and the workload is a browser and a ter
 - [Mesa 26.3.2 Release Notes](https://docs.mesa3d.org/relnotes/26.3.2.html)
 - [NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video](https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan)
 - [VA-API on Vulkan Video driver - nvpro-samples/vk_video_samples](https://github.com/nvpro-samples/vk_video_samples/tree/vaapi-vulkan_drv_video/vk_video_vaapi)
+
+## FAQ
+
+**What percentage of NVIDIA's driver performance does NVK reach on an RTX 4080 and RTX 5080?**
+
+Phoronix's year-end 2026 comparison put Nouveau with NVK at 61 percent of NVIDIA's R620 stack on a GeForce RTX 4080 and 59 percent on an RTX 5080. Those figures are geometric means across the review's gaming and graphics benchmarks, not a single score. The open stack was tested on Linux 7.4 with Mesa 26.3.2 against NVIDIA 620.73.04.
+
+**Why did GPUScore Breaking Limit fail to launch on NVK?**
+
+Breaking Limit would not start on the open stack at all, whether ray tracing was enabled or disabled. The review expects Vulkan ray tracing support in NVK to come together in 2027, which lines up with the launch failure occurring even with ray tracing off. The article treats this as evidence that the driver has holes rather than being uniformly slower.
+
+**What kernel and Mesa versions do I need for NVK?**
+
+Mesa's NVK documentation gives the kernel floor as Linux 6.6, while ArchWiki asks for kernel 6.7 or newer and Mesa 24.1 or newer. On a rolling distribution the one-version difference rarely binds, but on an LTS kernel it decides whether the card is visible at all. NVK is documented as a conformant Vulkan 1.4 implementation.
+
+**Why is Nouveau slower than the NVIDIA driver on Turing and newer cards?**
+
+ArchWiki names the lack of proper power management as the single largest cause: most cards sit in a lower power state with lower clocks while in use. That is a design gap, not a configuration mistake. GPU reclocking exists in experimental form for some cards via a debugfs pstate interface, but Turing and newer cards expose no such interface at all.
+
+**How do I check whether NVK is actually being used?**
+
+Run `lspci -k -d ::03xx` and check the "Kernel driver in use" line: nouveau means the kernel side is bound to Nouveau, while nvidia means the proprietary module holds the card. Then run `vulkaninfo --summary` and look for a GPU name with "(NVK GA107)" or similar in parentheses. If the kernel driver line still says nvidia after installing vulkan-nouveau, the module is loading earlier than userspace can stop it.
