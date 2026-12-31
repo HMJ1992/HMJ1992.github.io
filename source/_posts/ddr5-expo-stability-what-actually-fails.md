@@ -17,7 +17,7 @@ EXPO failure is almost always the memory controller or the board's training, not
 
 ## Why the cold pass lies
 
-EXPO raises VDDQ and VDD to 1.35–1.45 V, and the DIMMs run 12–18 °C hotter under load than at idle. A pass at 35 °C says nothing about 55 °C. Run the memory test after [30 minutes of GPU load](/posts/a75160f1/) with the side panel on.
+EXPO raises VDDQ and VDD to 1.35–1.45 V, and the DIMMs run 12–18 °C hotter under load than [at idle](/posts/9924248d/). A pass at 35 °C says nothing about 55 °C. Run the memory test after [30 minutes of GPU load](/posts/a75160f1/) with the side panel on.
 
 ## The failure modes, ranked
 

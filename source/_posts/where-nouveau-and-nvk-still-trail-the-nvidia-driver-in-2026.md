@@ -78,7 +78,7 @@ The lspci call needs the PCI class filter to avoid listing every other device on
 
 ## Where the missing clocks come from
 
-ArchWiki is blunt about the single largest cause of slow Nouveau numbers: the lack of proper power management means most cards sit in a lower power state with lower clocks while in use. That is a design gap, not a configuration mistake on the user's side, and it explains why the gap in the benchmark charts is not spread evenly across workloads.
+ArchWiki is blunt about the single largest cause of slow Nouveau numbers: the lack of proper [power management](/posts/3a81017a/) means most cards sit in a lower power state with [lower clocks](/posts/a75160f1/) while in use. That is a design gap, not a configuration mistake on the user's side, and it explains why the gap in the benchmark charts is not spread evenly across workloads.
 
 GPU reclocking support exists in an experimental form for some cards and is exposed through a debugfs interface. It is not available on the cards that matter most for these comparisons:
 
