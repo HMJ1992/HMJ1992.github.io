@@ -16,9 +16,9 @@ menu:
     Local LLM: /categories/ai/local-llm/
     Agents: /categories/ai/agents/
   Crypto & Web3||fa-solid fa-coins||hide:
+    Wallets: /categories/crypto/wallets/
     DeFi: /categories/crypto/defi/
     Ethereum: /categories/crypto/ethereum/
-    Wallets: /categories/crypto/wallets/
     Bitcoin: /categories/crypto/bitcoin/
     On-Chain Data: /categories/crypto/onchain/
     Nodes: /categories/crypto/nodes/

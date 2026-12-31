@@ -3,9 +3,6 @@ title: "Where Nouveau and NVK Still Trail the NVIDIA Driver in 2026"
 date: 2026-12-31 09:23:27
 updated: 2026-12-31 09:23:27
 tags:
-  - NVK
-  - NVIDIA
-  - Mesa
   - linux
   - gpu
 categories:
