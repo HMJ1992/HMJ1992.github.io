@@ -30,7 +30,7 @@ There are four failure points in the lifecycle of an NVIDIA driver on a Linux bo
 | Userspace/kernel split | Manual `.run` install | X fails, `dmesg` says version mismatch | never mix `.run` with packages |
 | Initramfs without module | Driver moved to early load | black screen at boot | regenerate initramfs |
 
-There is a fifth variable that the table hides: the open kernel modules. NVIDIA ships two builds of the kernel interface, the proprietary one and the open one, and mixing them across a userspace version is another way to get a stack that reports a version and renders nothing. Pick one and stay on it; on recent cards the open build is the default and the proprietary build is the fallback, not the other way round.
+There is a fifth variable that the table hides: the [open kernel modules](/posts/387e1e46/). NVIDIA ships two builds of the kernel interface, the proprietary one and the open one, and mixing them across a userspace version is another way to get a stack that reports a version and renders nothing. Pick one and stay on it; on recent cards the open build is the default and the proprietary build is the fallback, not the other way round.
 
 The third row catches people who install the `.run` file to get a newer version than the distro ships, then accept an `apt upgrade` that pulls the packaged userspace on top. The two halves then disagree and nothing renders even though both are installed.
 
