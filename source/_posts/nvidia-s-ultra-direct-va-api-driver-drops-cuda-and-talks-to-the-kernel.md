@@ -3,11 +3,8 @@ title: "NVIDIA's Ultra Direct VA-API Driver Drops CUDA and Talks to the Kernel"
 date: 2027-01-01 09:22:25
 updated: 2027-01-01 09:22:25
 tags:
-  - nvidia
-  - vaapi
   - linux
-  - video-decode
-  - self-hosted
+  - self-hosting
 categories:
   - Self-Hosted
 keywords: "nvidia, vaapi, linux, video-decode, self-hosted, nvidia s ultra direct va api driver drops cuda and talks to the kernel"
