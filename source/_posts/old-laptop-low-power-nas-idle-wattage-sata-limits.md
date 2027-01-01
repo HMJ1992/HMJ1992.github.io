@@ -37,7 +37,7 @@ grep -E 'Pkg|Core|DRAM' /tmp/powertop.html | head -20
 cpupower idle-info
 ```
 
-If `powertop` shows the package sitting in C2 rather than C6/C7, something is waking it constantly — usually a USB device, a timer, or a NIC interrupt. That is your first clue that the idle figure will be worse than expected.
+If `powertop` shows the package sitting in C2 rather than C6/C7, something is waking it constantly — usually a USB device, [a timer, or a NIC interrupt](/posts/d0329b04/). That is your first clue that the idle figure will be worse than expected.
 
 On a Haswell-era laptop (i5-4300U, 8GB, one 2.5" drive in a USB 3.0 enclosure, [gigabit Ethernet](/posts/427794a0/)), the draw is 11-14W at the wall with the panel off and the drive spun down, 16-19W with the drive spinning. A newer low-power platform will land lower; an old quad-core workstation laptop will land higher. Treat those as a range, not a spec.
 

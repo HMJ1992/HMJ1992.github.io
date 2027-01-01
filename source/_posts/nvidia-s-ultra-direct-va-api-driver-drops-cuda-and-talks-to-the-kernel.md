@@ -121,3 +121,25 @@ For a machine that has to keep decoding video today, the practical sequence is t
 - [nvidia-vaapi-driver ultra-direct branch README](https://github.com/elFarto/nvidia-vaapi-driver/blob/ultra-direct/README.md)
 - [libva 2.23.0 release](https://github.com/intel/libva/releases/tag/2.23.0)
 - [NVIDIA open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules)
+
+## FAQ
+
+**Does the ultra-direct branch still require CUDA?**
+
+No. The ultra-direct branch submits decode work directly to the NVIDIA kernel driver, with no CUDA initialisation or library dependency. The old master branch translated VA-API calls into NVDEC calls through NVIDIA's user-space libraries, but that translation layer is removed in the new design.
+
+**What is the minimum libva version needed to build the ultra-direct branch?**
+
+The branch requires libva 2.23 or newer, which corresponds to VA-API 1.23 or newer. Older headers lack VAProfileH264High422, so the newer libva is not optional. Debian 13 ships libva 2.22, so check the installed version with pkg-config before assuming a recent distribution is sufficient.
+
+**Does the ultra-direct driver work with Firefox's RDD sandbox enabled?**
+
+Yes. The new driver runs inside the RDD sandbox, so the old MOZ_DISABLE_RDD_SANDBOX=1 workaround is no longer required. The module has to be placed where the sandboxed process can read it, which is why the README suggests installing it into its own directory rather than overwriting the system driver.
+
+**Can I decode on an NVIDIA GPU and display on a different GPU with this driver?**
+
+Yes. The alpha can decode on an NVIDIA card and present on an Intel integrated GPU or another NVIDIA card. AMD is expected to work as well per the release notes, but the author does not have AMD hardware to test it on. The old design generally tied decode and display to the same GPU.
+
+**Which NVIDIA driver branches were tested with the ultra-direct alpha?**
+
+Driver branches 470, 580 and 620 were tested, and the release notes say differences between them were surprisingly small. The tested hardware is a sample rather than a matrix, and the notes recommend keeping a copy of the previous driver if you rely on hardware decoding day to day.
